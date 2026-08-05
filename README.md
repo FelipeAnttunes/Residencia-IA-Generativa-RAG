@@ -54,7 +54,7 @@ Nesta etapa foram trabalhados:
 
 ---
 
-# 🚀 Objetivos da Residência
+# Objetivos da Residência
 
 Durante o programa serão explorados conceitos e tecnologias como:
 
@@ -71,14 +71,14 @@ Durante o programa serão explorados conceitos e tecnologias como:
 
 ---
 
-# 📌 Status
+# Status
 
-🟢 Em andamento
+ Em andamento
 
 Este repositório será atualizado conforme o avanço da residência e desenvolvimento dos projetos.
 
 ---
 
-# 📌 Observações
+# Observações
 
 Este repositório possui finalidade educacional e representa minha evolução prática durante a Residência em IA Generativa & RAG.
