@@ -5,5 +5,12 @@
         "Guilhermina Rego",
         "Rui Nunes"
     ],
-    "ano": 2026
+    "ano": 2026,
+    "resumo": "O avanço da inteligência artificial tem transformado profundamente a prática médica, oferecendo potencial para diagnósticos precoces, terapias personalizadas, otimização de recursos, redução de erros e ampliação do acesso a cuidados especializados. Contudo, essa revolução tecnológica impõe desafios éticos significativos aos princípios clássicos da bioética, como beneficência, não maleficência, confidencialidade e respeito à autonomia do paciente, consagrados desde o Juramento de Hipócrates. Este artigo revisa a literatura sobre os principais dilemas éticos da aplicação da inteligência artificial na prática médica e avalia em que medida os princípios hipocráticos podem ser preservados ou adaptados diante das transformações tecnológicas, contribuindo para o debate sobre os rumos éticos da medicina contemporânea em um cenário de crescente automação.",
+    "palavras_chave": [
+        "Bioética",
+        "Inteligência artificial",
+        "Ética médica",
+        "Autonomia pessoal"
+    ]
 }

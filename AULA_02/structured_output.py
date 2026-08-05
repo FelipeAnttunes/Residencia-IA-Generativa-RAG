@@ -28,7 +28,7 @@ def extract_metadata(markdown_file):
                 "role": "system",
                 "content": (
                     "Você é um especialista em análise de artigos científicos. "
-                    "Extraia apenas o título, os autores e o ano de publicação. "
+                    "Extraia o título, os autores, o ano de publicação, o resumo e as palavras-chave. "
                     "Se alguma informação não estiver presente, retorne null."
                 )
             },
@@ -56,12 +56,23 @@ def extract_metadata(markdown_file):
                         },
                         "ano": {
                             "type": ["integer", "null"]
+                        },
+                        "resumo": {
+                            "type": ["string", "null"]
+                        },
+                        "palavras_chave": {
+                            "type": ["array", "null"],
+                            "items": {
+                                "type": "string"
+                            }
                         }
                     },
                     "required": [
                         "titulo",
                         "autores",
-                        "ano"
+                        "ano",
+                        "resumo",
+                        "palavras_chave"
                     ],
                     "additionalProperties": False
                 }
@@ -69,8 +80,8 @@ def extract_metadata(markdown_file):
         },
         temperature=0,
         max_tokens=500
-    )
 
+)
     metadata = json.loads(response.choices[0].message.content)
 
     output_file = json_folder / markdown_file.with_suffix(".json").name
