@@ -1,0 +1,84 @@
+# Residência em Inteligência Artificial Generativa & RAG | PUC-Rio
+
+Repositório dedicado aos estudos, exercícios, experimentos e projetos desenvolvidos durante a Residência em IA Generativa & RAG, uma formação realizada em parceria com PUC-Rio, Instituto ECOA e SERRATEC.
+
+O objetivo deste repositório é documentar minha evolução prática no desenvolvimento de soluções utilizando Inteligência Artificial Generativa, LLMs e técnicas de RAG (Retrieval-Augmented Generation).
+
+---
+
+## Desenvolvedor
+
+**Luiz Felipe Antunes**
+
+Estudante de Big Data & Inteligência Analítica, com interesse em Inteligência Artificial, Engenharia de Dados e desenvolvimento de soluções baseadas em dados.
+
+---
+
+## Sobre o Repositório
+
+Aqui serão registrados os aprendizados e projetos desenvolvidos ao longo da formação, incluindo:
+
+-  Conteúdos e práticas das aulas
+-  Exercícios de implementação
+-  Anotações e estudos
+-  Experimentos com LLMs e IA Generativa
+-  Aplicações utilizando RAG
+-  Projetos práticos desenvolvidos durante o programa
+
+---
+
+# Conteúdo 
+
+## Aula 01 — Primeira integração com LLM via API
+
+### O que foi desenvolvido
+
+Primeira aplicação realizando uma chamada para um modelo de linguagem através de API.
+
+Nesta etapa foram trabalhados:
+
+- Configuração do ambiente Python
+- Criação e utilização de ambiente virtual (`venv`)
+- Configuração de variáveis de ambiente com `.env`
+- Integração com API de modelos de IA
+- Primeiros testes de comunicação com um LLM
+
+### Tecnologias utilizadas
+
+- Python
+- OpenAI SDK
+- OpenRouter API
+- python-dotenv
+- VS Code
+- Git/GitHub
+
+---
+
+# 🚀 Objetivos da Residência
+
+Durante o programa serão explorados conceitos e tecnologias como:
+
+- Inteligência Artificial Generativa
+- Large Language Models (LLMs)
+- Engenharia de Prompt
+- Retrieval-Augmented Generation (RAG)
+- Embeddings
+- Bancos de dados vetoriais
+- LangChain
+- LangGraph
+- Agentes de IA
+- Integração de APIs de Inteligência Artificial
+
+---
+
+# 📌 Status
+
+🟢 Em andamento
+
+Este repositório será atualizado conforme o avanço da residência e desenvolvimento dos projetos.
+
+---
+
+# 📌 Observações
+
+Este repositório possui finalidade educacional e representa minha evolução prática durante a Residência em IA Generativa & RAG.
