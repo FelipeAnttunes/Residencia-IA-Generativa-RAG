@@ -54,6 +54,33 @@ Nesta etapa foram trabalhados:
 
 ---
 
+## Aula 02 — Conversão de PDFs e Extração de Metadados
+
+### O que foi desenvolvido
+
+Implementação de um pipeline para preparação de documentos utilizando IA Generativa.
+
+Nesta etapa foram trabalhados:
+
+- Conversão de documentos PDF para Markdown utilizando o Docling
+- Processamento automático de múltiplos arquivos
+- Extração estruturada de metadados com Structured Outputs
+- Geração automática de arquivos JSON contendo informações dos documentos
+- Organização do pipeline para aplicações futuras de RAG
+
+### Tecnologias utilizadas
+
+- Python
+- Docling
+- OpenAI SDK
+- OpenRouter API
+- Structured Outputs (JSON Schema)
+- JSON
+- python-dotenv
+
+
+---
+
 # Objetivos da Residência
 
 Durante o programa serão explorados conceitos e tecnologias como:
