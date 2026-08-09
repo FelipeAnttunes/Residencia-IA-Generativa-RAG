@@ -12,7 +12,6 @@ O objetivo deste repositório é documentar minha evolução prática no desenvo
 
 Estudante de Big Data & Inteligência Analítica, com interesse em Inteligência Artificial, Engenharia de Dados e desenvolvimento de soluções baseadas em dados.
 
----
 
 ## Sobre o Repositório
 
@@ -78,6 +77,37 @@ Nesta etapa foram trabalhados:
 - JSON
 - python-dotenv
 
+---
+
+## AULA_03 - Embeddings e Similaridade Semântica
+
+Nesta aula foram explorados conceitos de embeddings e comparação entre vetores, utilizando palavras e frases para analisar relações de proximidade semântica.
+
+### Conteúdos trabalhados
+
+- Geração de embeddings
+- Representação de textos em vetores
+- Distância Euclidiana
+- Similaridade de Cosseno
+- Distância de Cosseno
+- Comparação entre embeddings
+- Redução de dimensionalidade com PCA
+- Visualização de embeddings em 3D
+
+### Atividades
+
+Foram gerados embeddings para diferentes termos e realizadas comparações utilizando Distância Euclidiana e Distância de Cosseno.
+
+Também foi realizada uma visualização dos embeddings em um espaço tridimensional utilizando PCA, permitindo observar a distribuição dos termos e seus agrupamentos.
+
+### Estrutura
+
+```text
+AULA_03/
+├── embeddings.py
+├── embeddings_distancia.py
+├── grafico_embeddings_3d.py
+└── README.md
 
 ---
 
