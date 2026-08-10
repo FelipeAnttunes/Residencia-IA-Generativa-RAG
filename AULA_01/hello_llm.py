@@ -11,7 +11,7 @@ client = OpenAI(
 )
 
 # Utilizando o modelo pre definido
-modelo = os.getenv("OPENAI_MODEL", "openai/gpt-4.1-mini")
+modelo = os.getenv("OPENAI_MODEL", "gpt-4.1-mini")
 
 response = client.chat.completions.create(
     model=modelo,
