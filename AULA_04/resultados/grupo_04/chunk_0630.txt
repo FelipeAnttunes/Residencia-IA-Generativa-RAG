@@ -1,0 +1,17 @@
+) = ‖ U i ⊤ A U B ‖ 2 F min { i,j } to measure the subspace similarity between two column orthonormal matrices U i A ∈ R d × i and U j B ∈ R d × j , obtained by taking columns of the left singular matrices of A and B . We point out that this similarity is simply a reverse of the standard Projection Metric that measures distance between subspaces Ham &amp; Lee (2008).
+
+Table 15: Hyperparameter analysis of different adaptation approaches on WikiSQL and MNLI. Both prefix-embedding tuning (PrefixEmbed) and prefix-layer tuning (PrefixLayer) perform worse as we increase the number of trainable parameters, while LoRA's performance stabilizes. Performance is measured in validation accuracy.
+
+| Method      | Hyperparameters                    | # Trainable Parameters   |   WikiSQL | MNLI-m    |
+|-------------|------------------------------------|--------------------------|-----------|-----------|
+| Fine-Tune   | -                                  | 175B                     |      73.8 | 89.5      |
+|             | l p = 32 , l i = 8                 | 0.4M                     |      55.9 | 84.9      |
+|             | l p = 64 , l i = 8                 | 0.9M                     |      58.7 | 88.1      |
+| PrefixEmbed | l p = 128 , l i = 8                | 1.7M                     |      60.6 | 88.0      |
+|             | l p = 256 , l i = 8                | 3.2M                     |      63.1 | 88.6      |
+|             | l p = 512 , l i = 8                | 6.4M                     |      55.9 | 85.8      |
+|             | l p = 2 , l i = 2                  | 5.1M                     |      68.5 | 89.2      |
+|             | l p = 8 , l i = 0                  | 10.1M                    |      69.8 | 88.2      |
+| PrefixLayer | l p = 8 , l i = 8                  | 20.2M                    |      70.1 | 89.5      |
+|             | l p = 32 , l i = 4                 | 44.1M                    |      66.4 | 89.6      |
+|             | l p = 64 , l i = 0                 | 76.1M

@@ -1,0 +1,9 @@
+hedge in its responses. Some of our early studies suggest that this epistemic humility may inadvertently foster overreliance, as users develop trust in the model's cautious approach. It's crucial to recognize that the model isn't always accurate in admitting its limitations, as evidenced by its tendency to hallucinate. Additionally, users might grow less attentive to the model's hedging and refusal cues over time, further complicating the issue of overreliance.
+
+## 3 Deployment Preparation
+
+OpenAI has been iterating[21] on GPT-4 and our deployment plan since early August to prepare for a safer launch. We believe this has reduced the risk surface, though has not completely eliminated it. Today's deployment represents a balance between minimizing risk from deployment, enabling positive use cases, and learning from deployment. Our work during the period consisted of the following interrelated steps:
+
+1. Evaluation Approach (As Described Above)
+2. (a) Qualitative Evaluations
+3. (b) Quantit

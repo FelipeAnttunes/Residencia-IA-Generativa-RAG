@@ -1,0 +1,2 @@
+Albert: A lite bert for self-supervised learning of language representations, 2019, 1909.11942. 9
+- [LOG + 19] Yinhan Liu, Myle Ott, Naman Goyal, Jingfei Du, Mandar Joshi, Danqi Chen, Omer Levy, Mike

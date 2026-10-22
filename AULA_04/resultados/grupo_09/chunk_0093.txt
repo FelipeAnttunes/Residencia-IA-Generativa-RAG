@@ -1,0 +1,7 @@
+The General Language Understanding Evaluation (GLUE) benchmark (Wang et al., 2018a) is a collection of diverse natural language understanding tasks. Detailed descriptions of GLUE datasets are included in Appendix B.1.
+
+To fine-tune on GLUE, we represent the input sequence (for single sentence or sentence pairs) as described in Section 3, and use the final hidden vector C ∈ R H corresponding to the first input token ( [CLS] ) as the aggregate representation. The only new parameters introduced during fine-tuning are classification layer weights W ∈ R K × H , where K is the number of labels. We compute a standard classification loss with C and W , i.e., log(softmax( CW T )) .
+
+7 For example, the BERT SQuAD model can be trained in around 30 minutes on a single Cloud TPU to achieve a Dev F1 score of 91.0%.
+
+[8 See (10) in https://gluebenchmark.com/faq .](https://gluebenchmark.com/faq)

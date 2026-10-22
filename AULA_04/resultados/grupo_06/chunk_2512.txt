@@ -1,0 +1,4 @@
+tions in natural language, the model was able to accelerate the development of moderation classifiers and augment safety workflows. This was done in two ways:
+
+1. The model helped speed up development of robust, unambiguous taxonomies needed for content classification (i.e. content policies). This included classifying test sets when prompted with a taxonomy, enabling an assessment of prompts that it labeled incorrectly by identifying gaps in the taxonomy that led to the incorrect label.
+2. The m

@@ -1,0 +1,9 @@
+20 |    72 |   188 |  1937 |
+
+Table 11: Prompt and demonstration lengths
+
+| Prompt source   | Measurement   |   Count |   Mean |   Std |   Min |   25% |   50% |   75% |   Max |
+|-----------------|---------------|---------|--------|-------|-------|-------|-------|-------|-------|
+| Contractor      | prompt length |   12845 |    437 |   441 |     5 |    42 |   324 |   673 |  2048 |
+| Contractor      | demo length   |   12845 |     38 |    76 |     1 |     9 |    18 |    41 |  2048 |
+| Customer

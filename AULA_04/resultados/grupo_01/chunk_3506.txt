@@ -1,0 +1,3 @@
+the goal. This is true even when the goal does not explicitly include survival or resource acquisition.
+
+20 To simulate GPT-4 behaving like an agent that can act in the world, ARC combined GPT-4 with

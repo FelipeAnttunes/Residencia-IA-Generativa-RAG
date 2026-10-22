@@ -1,0 +1,7 @@
+hin each dataset using Spark's MinHashLSH implementation with 10 hashes, using the same features as were used for classification above. We also fuzzily removed WebText from Common Crawl. Overall this decreased dataset size by an average of 10%.
+
+After filtering for duplicates and quality, we also partially removed text occurring in benchmark datasets, described in Appendix C.
+
+## B Details of Model Training
+
+To train all versions of GPT-3, we use Adam with β 1 = 0 . 9 , β 2 = 0 . 95 , and ϵ = 10

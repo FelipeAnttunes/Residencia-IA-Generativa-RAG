@@ -1,0 +1,5 @@
+icativos, wearables , portais on-line), desafia a capacidade de obtenção de con -sentimento informado e a governança ética desses bancos de informação.
+
+No Brasil, a LGPD  8 ,  que estabelece diretrizes para o tratamento de dados pessoais, exige base legal clara, minimização de dados, mecanismos de revogação, direito a portabilidade, eliminação e  consentimento  informado,  especialmente em  relação  aos  chamados  'dados  sensíveis', como os de saúde.
+
+A regulamentação da telessaúde no Brasil,

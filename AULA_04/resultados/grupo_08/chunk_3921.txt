@@ -1,0 +1,2 @@
+arXiv , 2019, 1901.01608. 18                                             |
+| [GKX19]    | [GKX19]                                        | Behrooz Ghorbani, Shankar Krishnan, and Ying Xiao. An investigation into neural net op- timization via hessian eigenvalue density.

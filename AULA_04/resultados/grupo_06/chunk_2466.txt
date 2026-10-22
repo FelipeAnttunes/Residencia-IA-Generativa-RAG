@@ -1,0 +1,9 @@
+ed steps:
+
+1. Evaluation Approach (As Described Above)
+2. (a) Qualitative Evaluations
+3. (b) Quantitative Evaluations
+2. Model Mitigations
+3. System Safety
+
+Our approach involves combining model-level changes (like training the model to refuse certain requests) with system-level mitigations (like applying best practices to support the user in the user interface, and monitoring for violations of our usage policies). Evaluations with experts in specific domains helped to inform which automatic eva

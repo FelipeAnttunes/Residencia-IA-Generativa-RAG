@@ -1,0 +1,3 @@
+batch size with the size of the model (see Table 2 for details).
+
+Figure 1: Training loss over train tokens for the 7B, 13B, 33B, and 65 models. LLaMA-33B and LLaMA65B were trained on 1.4T tokens. Th

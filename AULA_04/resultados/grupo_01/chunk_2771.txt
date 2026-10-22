@@ -1,0 +1,5 @@
+ew-shot prompting, and after RLHF fine-tuning. GPT-4 significantly outperforms both GPT-3.5 and Anthropic-LM from Bai et al. [67].
+
+<!-- image -->
+
+confidence in an answer generally matches the probab

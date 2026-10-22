@@ -1,0 +1,1 @@
+A corpus and evaluation framework for deeper understanding of commonsense stories. arXiv preprint arXiv:1604.01696 , 2016. - [MCKS18] Todor Mihaylov, Peter Clark, Tushar Khot, and Ashish Sabharwal.

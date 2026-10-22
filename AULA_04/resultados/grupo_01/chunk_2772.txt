@@ -1,0 +1,3 @@
+ility of being correct). However, after the post-training process, the calibration is reduced (Figure 8).
+
+GPT-4 has various biases in its outputs that we have taken efforts to correct but which will

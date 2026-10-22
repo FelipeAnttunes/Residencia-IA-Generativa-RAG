@@ -1,0 +1,8 @@
+| 52.2 |
+
+Table 2: Generation and classification Test Scores. MS-MARCO SotA is [4], FEVER-3 is [68] and FEVER-2 is [57] *Uses gold context/evidence. Best model without gold access underlined.
+
+| Model             | Jeopardy   | Jeopardy   | MSMARCO   | MSMARCO   | FVR3   | FVR2 Acc.   |
+|-------------------|------------|------------|-----------|-----------|--------|-------------|
+| Model             | B-1        | QB-1       | R-L       | B-1       | Label  | Label       |
+| SotA              |

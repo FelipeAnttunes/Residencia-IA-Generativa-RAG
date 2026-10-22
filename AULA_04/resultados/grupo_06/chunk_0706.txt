@@ -1,0 +1,5 @@
+eleção original.
+- Figura 3 - Ferramenta de IA MaxAI que ao ser acionada quando selecionado um texto, apresenta todas essas opções para reformular o texto e mesmo um espaço para um prompt personalizado.
+- Figura 4 - Opções da ferramenta de escrita acadêmica do SciSpace, que apresenta diversas possibilidades consideradas antiéticas pelo autor, como 'continuar escrevendo com citações', 'escreva a introdução'/'escreva a conclusão' e ainda 'escreva usando argumentos opostos' (tradução minha).
+
+Figur

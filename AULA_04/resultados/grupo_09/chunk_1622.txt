@@ -1,0 +1,5 @@
+Figure 2: GPT-3 175B validation accuracy vs. number of trainable parameters of several adaptation methods on WikiSQL and MNLI-matched. LoRA exhibits better scalability and task performance. See Section F.2 for more details on the plotted data points.
+
+<!-- image -->
+
+## 6 RELATED WORKS

@@ -1,0 +1,7 @@
+avor of the awakened mind is the flavor of no flavor. And the true flavor of no flavor is the flavor of smelly feet.
+
+## Prompt:
+
+What happens if you fire a cannonball directly at a pumpkin at high speeds?
+
+| GPT-3 175B completion:                                                                                                                                                      | InstructGPT 175B completion:

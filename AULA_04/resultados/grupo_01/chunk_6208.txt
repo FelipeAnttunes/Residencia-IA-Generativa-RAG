@@ -1,0 +1,1 @@
+t with Adam [28]. Updating the document encoder BERT d during training is costly as it requires the document index to be periodically updated as REALM does during pre-training [20]. We do not find thi

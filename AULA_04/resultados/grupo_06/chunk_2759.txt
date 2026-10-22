@@ -1,0 +1,5 @@
+QL code. To mitigate this risk, you should use parameterized queries or prepared statements.
+
+4. Error handling: The code does not check for errors when calling the 'token.SignedString(key)' function, which could lead to unexpected behavior. It's important to handle errors properly to avoid potential security issues.
+
+3. JWT Secret Hardcoded: The JWT secret key is hardcoded in the 'loginHandler' function, which is not a good practice. The secret key should be stored securely in an environment va

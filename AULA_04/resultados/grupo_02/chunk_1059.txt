@@ -1,0 +1,3 @@
+re-training for neural machine translation. arXiv preprint arXiv:2001.08210 , 2020.
+- [LGH + 15] Xiaodong Liu, Jianfeng Gao, Xiaodong He, Li Deng, Kevin Duh, and Ye-Yi Wang. Representation learning using multi-task deep neural networks for semantic classification and information retrieval. In Proceedings of the 2015 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies , 2015.
+- [LH17] Ilya Loshchilov and Frank Hutter. Decoupled we

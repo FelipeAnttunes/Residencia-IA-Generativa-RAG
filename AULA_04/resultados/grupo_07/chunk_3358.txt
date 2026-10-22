@@ -1,0 +1,1 @@
+The retrieval component p η ( z | x ) is based on DPR [26]. DPR follows a bi-encoder architecture:

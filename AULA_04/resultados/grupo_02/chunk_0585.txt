@@ -1,0 +1,5 @@
+e 3.9, and model capacity scaling for all three settings is shown in Appendix H.
+
+Table 3.9: Results on basic arithmetic tasks for GPT-3 175B. { 2,3,4,5 } D { +,-} is 2, 3, 4, and 5 digit addition or subtraction, 2Dx is 2 digit multiplication. 1DC is 1 digit composite operations. Results become progressively stronger moving from the zero-shot to one-shot to few-shot setting, but even the zero-shot shows significant arithmetic abilities.
+
+| Setting         |   2D+ |   2D- |   3D+ |   3D- |   4D+

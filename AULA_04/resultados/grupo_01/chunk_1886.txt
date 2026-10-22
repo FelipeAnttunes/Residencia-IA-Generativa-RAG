@@ -1,0 +1,3 @@
+ormance. This suggests that GPT-3 is relatively insensitive to contamination. See Section 4 for details on the datasets we flagged for further review.
+
+[11 https://github.com/openai/gpt-3/blob/master/

@@ -1,0 +1,3 @@
+se n ctx d model parameters for positional embeddings, but we do not include these when discussing the 'model size' N ; we will see that this produces significantly cleaner scaling laws.
+
+Evaluating a

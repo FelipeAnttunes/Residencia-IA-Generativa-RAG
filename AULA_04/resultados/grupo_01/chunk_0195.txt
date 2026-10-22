@@ -1,0 +1,4 @@
+92.1 |
+| Vinyals &Kaiser el al. (2014) [37] | semi-supervised          |        92.1 |
+| Transformer (4 layers)             | semi-supervised          |        92.7 |
+| Luong et al. (2015) [23]

@@ -1,0 +1,1 @@
+In Advances in Neural Information Processing Systems, (NIPS) , 2016. - [17] Łukasz Kaiser and Ilya Sutskever. Neural GPUs learn algorithms.

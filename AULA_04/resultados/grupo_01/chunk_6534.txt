@@ -1,0 +1,5 @@
+bserve precise power-law scalings for performance as a function of training time, context length, dataset size, model size, and compute budget.
+
+## 1.1 Summary
+
+Our key findings for Transformer langua

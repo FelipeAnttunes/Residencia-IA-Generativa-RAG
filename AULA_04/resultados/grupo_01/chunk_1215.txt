@@ -1,0 +1,1 @@
+er (we always have the feedforward layer four times the size of the bottleneck layer, dff = 4 ∗ d model ), and d head is the dimension of each attention head. All models use a context window of n ctx

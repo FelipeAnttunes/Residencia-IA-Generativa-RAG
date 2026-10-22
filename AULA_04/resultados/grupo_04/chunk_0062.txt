@@ -1,0 +1,21 @@
+273
+
+<!-- image -->
+
+## Entre o algoritmo e o Juramento de Hipócrates: bioética na era da inteligência artificial
+
+Juracy Barbosa dos Santos 1 , Guilhermina Rego 1 , Rui Nunes 1
+
+1. Faculdade de Medicina da Universidade do Porto, Porto, Portugal.
+
+## Resumo
+
+O avanço da inteligência artificial tem transformado profundamente a prática médica. De sistemas de apoio à decisão clínica a algoritmos de triagem e diagnóstico, a inteligência artificial tem demons -trado potencial para diagnósticos precoces, terapias personalizadas, otimização de recursos, redução de erros e ampliação do acesso a cuidados especializados. Contudo, essa revolução tecnológica impõe desafios éticos significativos aos princípios clássicos da bioética, como beneficência, não maleficência, confidencialidade e respeito à autonomia do doente, consagrados desde o Juramento de Hipócrates. A incorporação da inteligência artificial na medicina suscita tensões entre eficiência automatizada e valores humanos. Este artigo revisa a literatura sobre os principais dilemas éticos da aplicação da inteli -gência artificial na prática médica e avalia em que medida os princípios hipocráticos podem ser preser -vados ou adaptados diante das transformações tecnológicas, a fim de contribuir para o debate sobre os rumos éticos da medicina contemporânea em um cenário de crescente automação.
+
+Palavras-chave: Bioética. Inteligência artificial. Ética médica. Autonomia pessoal.
+
+## Resumen
+
+## Entre el algoritmo y el Juramento Hipocrático: bioética en la era de la inteligencia artificial
+
+El avance de la inteligencia artificial ha transformado profundamente la práctica médica. Desde sistemas de apoyo a la decisión clínica hasta algoritmos de triaje y diagnóstico, la inteligencia artificial ha demostrado potencial para diagnósticos precoces, terapias personalizadas, optimización de recursos, reducción de errores y ampliación del acceso a cuidados especializados. No obstante, esta revolución tecnológica impone desafíos éticos s

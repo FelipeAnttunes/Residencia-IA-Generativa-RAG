@@ -1,0 +1,3 @@
+as trained on some of our benchmark test sets. Accurately detecting test contamination from internet-scale datasets is a new area of research without established best practices. While it is common practice to train large models without investigating contamination, given the increasing scale of pretraining datasets, we believe this issue is becoming increasingly important to attend to.
+
+This concern is not just hypothetical. One of the first papers to train a language model on Common Crawl data [

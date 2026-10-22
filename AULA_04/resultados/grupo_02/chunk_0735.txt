@@ -1,0 +1,9 @@
+pporting them, including creation of synthetic tasks.
+
+Jared Kaplan and Sam McCandlish initially predicted that a giant language model should show continued gains, and applied scaling laws to help predict and guide model and data scaling decisions for the research.
+
+Ben Mann implemented sampling without replacement during training.
+
+Alec Radford originally demonstrated few-shot learning occurs in language models.
+
+Jared Kaplan and Sam McCandlish showed that larger models learn more quickly in-co

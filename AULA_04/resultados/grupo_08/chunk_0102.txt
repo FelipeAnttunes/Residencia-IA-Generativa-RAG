@@ -1,0 +1,1 @@
+Adam: A method for stochastic optimization. In ICLR , 2015. - [21] Oleksii Kuchaiev and Boris Ginsburg.

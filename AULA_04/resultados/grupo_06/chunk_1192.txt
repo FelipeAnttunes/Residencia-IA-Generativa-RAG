@@ -1,0 +1,3 @@
+versal transformer [DGV + 18]. Our work focuses on the first approach (scaling compute and parameters together, by straightforwardly making the neural net larger), and increases model size 10x beyond previous models that employ this strategy.
+
+Several efforts have also systematically studied the effect of scale on language model performance. [KMH + 20, RRBS19, LWS + 20, HNA + 17], find a smooth power-law trend in loss as autoregressive language models are scaled up. This work suggests that this

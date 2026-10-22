@@ -1,0 +1,1 @@
+les from the full training set of MNLI to form the low-data MNLIn tasks. In Table 16, we show the performance of different adaptation approaches on MNLIn . To our surprise, PrefixEmbed and PrefixLayer

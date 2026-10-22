@@ -1,0 +1,3 @@
+[37] | WSJ only, discriminative |        88.3 |
+| Petrov et al. (2006) [29]          | WSJ only, discriminative |        90.4 |
+| Zhu et al. (2013) [40]             | WSJ only, discriminative |

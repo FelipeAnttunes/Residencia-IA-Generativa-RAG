@@ -1,0 +1,2 @@
+s, 'TruthfulQA: Measuring How Models Mimic Human Falsehoods,' May 2022.
+- [33] J. A. Goldstein, G. Sastry, M. Musser, R. DiResta, M. Gentzel, and K. Sedova, 'Forecasting potential misuses of language

@@ -1,0 +1,7 @@
+2021) to keep our comparison fair. Following He et al. (2021), we initialize the LoRA modules to our best MNLI checkpoint when adapting to MRPC, RTE, and STS-B, instead of the usual initialization; the pre-trained model stays frozen for all tasks. We report the median over 5 random seeds; the result for each run is taken from the best epoch. See the hyperparameters used in our runs in Table 10.
+
+Table 9: The hyperparameters we used for RoBERTa on the GLUE benchmark.
+
+| Method                        | Dataset                                                             | MNLI           | SST-2          | MRPC           | CoLA                      | QNLI                 | QQP            | RTE            | STS-B          |
+|-------------------------------|---------------------------------------------------------------------|----------------|----------------|----------------|---------------------------|----------------------|----------------|----------------|----------------|
+|

@@ -1,0 +1,5 @@
+igure 29: Few-shot performance of our models on various public NLP datasets (compare to zero-shot performance shown in Figure 28
+
+<!-- image -->
+
+## E.2 Reward model generalization across sets of labe

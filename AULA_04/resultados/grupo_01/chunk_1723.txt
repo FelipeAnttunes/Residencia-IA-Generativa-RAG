@@ -1,0 +1,1 @@
+uch as the assumption that most occupants are by default male. We found that the language models learnt some of these biases such as a tendency to associate female pronouns with participant positions

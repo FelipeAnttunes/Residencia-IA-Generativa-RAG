@@ -1,0 +1,2 @@
+thke, A., and Reddy, S. (2020). Stereoset: Measuring stereotypical bias in pretrained language models. arXiv preprint arXiv:2004.09456 .
+- Nahian, M. S. A., Frazier, S., Harrison, B., and Riedl, M. (2

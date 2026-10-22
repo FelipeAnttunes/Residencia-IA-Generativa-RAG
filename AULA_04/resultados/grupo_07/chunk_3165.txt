@@ -1,0 +1,1 @@
+2 They represent a negligible number of parameters compared to weights.

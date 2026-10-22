@@ -1,0 +1,34 @@
+## C.1 Details of SFT training  
+We train our SFT models for 16 epochs with residual dropout of 0.2. We use a cosine LR schedule down to 10% of the original learning rate, with no learning rate warmup. For our 1.3B and 6B models, we use an LR of 9.65e-6 and a batch size of 32. For 175B, we use a LR of 5.03e-6 and a batch size of 8. To select learning rates, we did a geometric search over 7 LRs for 1.3B and 6B, and 5 LRs for 175B. We also tuned the number of epochs using geometric search. Our final models were selected based on the RM score, which we've found to be more predictive of human preference results compared to validation loss.  
+Table 13: Labeler satisfaction survey  
+| It was clear from the instructions what I was supposed to do.   | It was clear from the instructions what I was supposed to do.   |
+|-----------------------------------------------------------------|-----------------------------------------------------------------|
+| Strongly agree                                                  | 57.9%                                                           |
+| Agree                                                           | 42.1%                                                           |
+| Neither agree nor disagree                                      | 0%                                                              |
+| Disagree                                                        | 0%                                                              |
+| Strongly disagree                                               | 0%                                                              |
+| found the task enjoyable and engaging.                          | found the task enjoyable and engaging.                          |
+| Strongly agree                                                  | 57.9%                                                           |
+| Agree                                                           | 36.8%                                                           |
+| Neither agree nor disagree                                      | 5.3%                                                            |
+| Disagree                                                        | 0%                                                              |
+| Strongly disagree                                               | 0%                                                              |
+| I found the task repetitive.                                    | I found the task repetitive.                                    |
+| Strongly agree                                                  | 0%                                                              |
+| Agree                                                           | 31.6%                                                           |
+| Neither agree nor disagree                                      | 31.6%                                                           |
+| Disagree                                                        | 36.8%                                                           |
+| Strongly disagree                                               | 0%                                                              |
+| I was paid fairly for doing the task.                           | I was paid fairly for doing the task.                           |
+| Strongly agree                                                  | 47.4%                                                           |
+| Agree                                                           | 42.1%                                                           |
+| Neither agree nor disagree                                      | 10.5%                                                           |
+| Disagree                                                        | 0%                                                              |
+| Strongly disagree                                               | 0%                                                              |
+| Overall, I'm glad I did this task.                              | Overall, I'm glad I did this task.                              |
+| Strongly agree                                                  | 78.9%                                                           |
+| Agree                                                           | 21.1%                                                           |
+| Neither agree nor disagree                                      | 0%                                                              |
+| Disagree                                                        | 0%                                                              |
+| Strongly disagree                                               | 0%                                                              |

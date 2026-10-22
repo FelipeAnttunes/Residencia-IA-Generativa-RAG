@@ -1,0 +1,1 @@
+2 M trainable parameters. We use l p = 8 and l i = 8 for prefix-layer tuning with 20 . 2 M trainable parameters to obtain the overall best performance.

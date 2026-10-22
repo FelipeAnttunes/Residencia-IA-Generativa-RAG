@@ -1,0 +1,8 @@
+|           |           |              | 35.1                |           |           |           |
+|                                     |                       |           |           |              | 46.9                | 57.8      | 63.4      |           |
+
+## C Generations from LLaMA-65B
+
+In this section, we show some examples of generations obtained with LLaMA-65B (without instruction finetuning). Prompts are in bold.
+
+1 1 2 3 5 8 13 21 34 55 89 144 233 377 610 987 Every

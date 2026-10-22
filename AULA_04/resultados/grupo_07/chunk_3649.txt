@@ -1,0 +1,1 @@
+for the loss. We include all training steps after the warmup period of the learning rate schedule, and find a fit to the data with the parameters:

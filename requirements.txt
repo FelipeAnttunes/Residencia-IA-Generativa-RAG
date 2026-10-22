@@ -1,2 +1,8 @@
 openai
 python-dotenv
+docling
+numpy
+langchain-text-splitters
+langchain-core
+sentence-transformers
+langchain-huggingface

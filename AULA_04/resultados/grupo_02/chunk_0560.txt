@@ -1,0 +1,5 @@
+s relatively weakly and is only competitive with the earliest work utilizing contextual representations and is still 45% behind SOTA.
+
+## 3.7 SuperGLUE
+
+In order to better aggregate results on NLP tasks and compare to popular models such as BERT and RoBERTa in a more systematic way, we also evaluate GPT-3 on a standardized collection of datasets, the SuperGLUE benchmark [WPN + 19] [WPN + 19] [CLC + 19] [DMST19] [RBG11] [KCR + 18] [ZLL + 18] [DGM06] [BHDD + 06] [GMDD07] [BDD + 09] [PCC18] [PHR +

@@ -1,0 +1,2 @@
+1). So our scalings with compute may be confounded in practice in the regime of very large n ctx , specifically where n ctx ≳ 12 d model .
+- We tuned learning rates, and we experimented with learning

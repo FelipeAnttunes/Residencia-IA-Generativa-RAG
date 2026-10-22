@@ -1,0 +1,2 @@
+n future models, while also being open-ended enough to detect unforeseen risks.
+- Be cognizant of, and plan for, capability jumps 'in the wild': Methods like fine-tuning and chain-of-thought prompting

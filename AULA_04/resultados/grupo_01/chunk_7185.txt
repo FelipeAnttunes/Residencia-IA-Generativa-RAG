@@ -1,0 +1,1 @@
+ndexação acadêmica: OpenAlex, Crossref Metadata API e SciELO ArticleMeta  API,  além  do  software  Publish  or  Perish  (Harzing,  2007).  Nas  APIs, utilizou-se paginação via cursor -capaz de retorn

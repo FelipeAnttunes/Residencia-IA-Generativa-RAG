@@ -1,0 +1,3 @@
+uctions. There are many open questions to explore to further align language model behavior with what people actually want them to do.
+
+Many methods could be tried to further decrease the models' propensity to generate toxic, biased, or otherwise harmful outputs. For example, one could use an adversarial set-up where labelers find the worst-case behaviors of the model, which are then labeled and added to the dataset (Dinan et al., 2019b). One could also combine our method with ways of filtering t

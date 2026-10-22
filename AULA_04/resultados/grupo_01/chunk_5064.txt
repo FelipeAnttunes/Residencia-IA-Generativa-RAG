@@ -1,0 +1,7 @@
+if num &lt;= 0: raise ValueError(f""num: Invalid input, please enter a positive integer.")
+
+Next, we declare a set of Boolean flags:
+
+sieve = [True] * (num + 1)
+
+Next, we declare a variable called p

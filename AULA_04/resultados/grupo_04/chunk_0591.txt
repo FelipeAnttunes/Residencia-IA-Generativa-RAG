@@ -1,0 +1,15 @@
+lism, such as running inference on GPT-2 (Radford et al., b) medium on a single GPU, we see a noticeable increase in latency when using adapters, even with a very small bottleneck dimension (Table 1).
+
+This problem gets worse when we need to shard the model as done in Shoeybi et al. (2020); Lepikhin et al. (2020), because the additional depth requires more synchronous GPU operations such as AllReduce and Broadcast , unless we store the adapter parameters redundantly many times.
+
+Directly Optimizing the Prompt is Hard The other direction, as exemplified by prefix tuning (Li &amp; Liang, 2021), faces a different challenge. We observe that prefix tuning is difficult to optimize and that its performance changes non-monotonically in trainable parameters, confirming similar observations in the original paper. More fundamentally, reserving a part of the sequence length for adaptation necessarily reduces the sequence length available to process a downstream task, which we suspect makes tuning the prompt less performant compared to other methods. We defer the study on task performance to Section 5.
+
+| Batch Size      | 32                   | 16                  | 1                   |
+|-----------------|----------------------|---------------------|---------------------|
+| Sequence Length | 512                  | 256                 | 128                 |
+| &#124; Θ &#124; | 0.5M                 | 11M                 | 11M                 |
+| Fine-Tune/LoRA  | 1449.4 ± 0.8         | 338.0 ± 0.6         | 19.8 ± 2.7          |
+| Adapter L H     | 1482.0 ± 1.0 (+2.2%) | 354.8 ± 0.5 (+5.0%) | 23.9 ± 2.1 (+20.7%) |
+| Adapter         | 1492.2 ± 1.0 (+3.0%) | 366.3 ± 0.5 (+8.4%) | 25.8 ± 2.2 (+30.3%) |
+
+Table 1: Infernece latency of a single forward pass in GPT-2 medium measured in milliseconds, averaged over 100 trials. We use an NVIDIA Quadro RTX8000. ' | Θ | ' denotes the number of trainable parameters in adapter layers. Adapter L and Adapter H are two variants of adapter tunin

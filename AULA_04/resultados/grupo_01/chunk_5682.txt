@@ -1,0 +1,3 @@
+vide an example in Appendix E.
+
+Terminologies and Conventions We make frequent references to the Transformer architecture and use the conventional terminologies for its dimensions. We call the input a

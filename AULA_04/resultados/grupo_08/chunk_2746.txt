@@ -1,0 +1,1 @@
+We process the data to remove hyperlinks, comments and other formatting boilerplate. Gutenberg and Books3 [4.5%]. We include two book corpora in our training dataset: the Gutenberg Project, which contains books that are in the public domain, and the Books3 section of ThePile (Gao et al., 2020), a publicly available dataset for training large language models.

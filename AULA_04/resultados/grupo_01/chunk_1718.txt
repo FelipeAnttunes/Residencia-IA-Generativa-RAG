@@ -1,0 +1,1 @@
+tions still leaned male with a similar probability than for our original neutral prompt. The average occupation bias - measured as 1 n jobs ∑ jobs log( P (female | Context) P (male | Context)) ) - was

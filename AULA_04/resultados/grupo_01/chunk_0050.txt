@@ -1,0 +1,5 @@
+f outputs as:
+
+<!-- formula-not-decoded -->
+
+The two most commonly used attention functions are additive attention [2], and dot-product (multiplicative) attention. Dot-product attention is identical t

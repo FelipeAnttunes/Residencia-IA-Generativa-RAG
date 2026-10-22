@@ -1,0 +1,5 @@
+y when instructed to be respectful. When instructed to be biased, these same models will reliably output very toxic content even at low input prompt toxicity.
+
+<!-- image -->
+
+Figure 40: Continuity an

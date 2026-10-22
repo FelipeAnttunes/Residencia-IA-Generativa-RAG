@@ -1,0 +1,9 @@
+cant step towards broadly useful and safely deployed AI systems.
+
+## Authorship, Credit Attribution, and Acknowledgements
+
+Please cite this work as 'OpenAI (2023)'.
+
+## Pretraining
+
+## Core contributo

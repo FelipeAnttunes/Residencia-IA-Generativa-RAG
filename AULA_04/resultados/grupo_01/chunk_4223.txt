@@ -1,0 +1,3 @@
+ly, for the purpose of our language tasks, we use a framework similar to Askell et al. (2021), who define models to be aligned if they are helpful, honest, and harmless.
+
+6 To obtain this prefix, auth

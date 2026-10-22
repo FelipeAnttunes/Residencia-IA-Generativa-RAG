@@ -1,0 +1,5 @@
+rategy.[29] We are thus particularly interested in evaluating power-seeking behavior due to the high risks it could present.[73, 74]
+
+Preliminary assessments of GPT-4's abilities, conducted with no task-specific finetuning, found it ineffective at autonomously replicating, acquiring resources, and avoiding being shut down 'in the wild.' 20
+
+We granted the Alignment Research Center (ARC) early access to the models as a part of our expert red teaming efforts in order to enable their team to assess

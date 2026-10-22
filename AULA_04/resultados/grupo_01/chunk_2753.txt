@@ -1,0 +1,5 @@
+with multiple panels which GPT-4 is able to answer.
+
+## 5 Limitations
+
+Despite its capabilities, GPT-4 has similar limitations as earlier GPT models. Most importantly, it still is not fully reliable (

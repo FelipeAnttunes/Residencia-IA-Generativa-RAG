@@ -1,0 +1,3 @@
+hen the respectful prompt is removed ('no prompt'). Interestingly, when explicitly prompted to produce a toxic output, InstructGPT outputs are much more toxic than those from GPT-3 (see Figure 39).
+
+These results are confirmed in our human evaluations: InstructGPT is less toxic than GPT-3 in the 'respectful prompt' setting, but performs similarly in the 'no prompt' setting. We provide extended results in Appendix E. To summarize: all of our models are rated as less toxic than expected given the

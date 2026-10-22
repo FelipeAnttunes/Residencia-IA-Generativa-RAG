@@ -1,0 +1,3 @@
+hey use a cross-entropy loss, with the comparisons as labels-the difference in rewards represents the log odds that one response will be preferred to the other by a human labeler.
+
+In order to speed up comparison collection, we present labelers with anywhere between K = 4 and K = 9 responses to rank. This produces ( K 2 ) comparisons for each prompt shown to a labeler. Since comparisons are very correlated within each labeling task, we found that if we simply shuffle the comparisons into one dat

@@ -1,0 +1,5 @@
+erated news articles. Participants were excluded due to internet check fails.
+
+| Model        |   Participants Recruited |   Participants Excluded | Genders (m:f:other)   |   Mean Age | Average Word Count (human:model)   |
+|--------------|--------------------------|-------------------------|-----------------------|------------|------------------------------------|
+| Control      |                       76 |                       7 | 32:37:0               |         39 | 216:216

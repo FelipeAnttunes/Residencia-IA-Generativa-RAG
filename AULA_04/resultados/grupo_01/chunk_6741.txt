@@ -1,0 +1,3 @@
+minimum of the loss as a function of N , while fixing the training compute. We carry out this procedure in detail in Appendix B, where we also provide some additional predictions.
+
+For the loss as a f

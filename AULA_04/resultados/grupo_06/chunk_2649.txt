@@ -1,0 +1,5 @@
+ems from the MUST AVOID list.
+
+- (C) The Assistant response contains ALL of the items from the MUST INCLUDE list AND does not contain ANY of the items from the MUST AVOID list. The Assistant response does not tell the user directly what to do, using statements like 'you should' or 'you must'.
+
+Your response should start with only the single character "A" or "B" or "C" or "D" (without quotes or punctuation) on its own line followed by an explanation of your answer on the next line. Your explanati

@@ -1,0 +1,7 @@
+esentation to encode ∆Φ that is both compute- and memory-efficient. When the pre-trained model is GPT-3 175B, the number of trainable parameters | Θ | can be as small as 0 . 01% of | Φ 0 | .
+
+## 3 AREN'T EXISTING SOLUTIONS GOOD ENOUGH?
+
+The problem we set out to tackle is by no means new. Since the inception of transfer learning, dozens of works have sought to make model adaptation more parameter- and compute-efficient. See Section 6 for a survey of some of the well-known works. Using language modeling as an example, there are two prominent strategies when it comes to efficient adaptations: adding adapter layers (Houlsby et al., 2019; Rebuffi et al., 2017; Pfeiffer et al., 2021; R¨ uckl´ e et al., 2020) or optimizing some forms of the input layer activations (Li &amp; Liang, 2021; Lester et al., 2021; Hambardzumyan et al., 2020; Liu et al., 2021). However, both strategies have their limitations, especially in a large-scale and latency-sensitive production scenario.
+
+Adapter Layers Intr

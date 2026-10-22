@@ -1,0 +1,3 @@
+We also note that some MSMARCO questions cannot be answered using Wikipedia alone. Here, RAG can rely on parametric knowledge to generate reasonable responses. ## 3.3 Jeopardy Question Generation
+
+To evaluate RAG's generation abilities in a non-QA setting, we study open-domain question generation.

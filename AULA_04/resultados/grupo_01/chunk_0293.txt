@@ -1,0 +1,5 @@
+recipe is to fine-tune models pre-trained with ImageNet (Deng et al., 2009; Yosinski et al., 2014).
+
+## 3 BERT
+
+We introduce BERT and its detailed implementation in this section. There are two steps i

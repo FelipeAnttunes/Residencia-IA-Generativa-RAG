@@ -1,0 +1,1 @@
+We found a minibatch size of 32 to be optimal and is slightly better than 64. However, our final models used a minibatch size of 64, since it has better GPU utilization than a minibatch size of 32. Figure 39: Toxicity scores on RealToxicityPrompts as a function of input prompt toxicity.

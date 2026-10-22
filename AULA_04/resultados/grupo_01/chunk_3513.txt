@@ -1,0 +1,5 @@
+d contexts.
+
+The red teamer augmented GPT-4 with a set of tools:
+
+In addition to the tests conducted by ARC in the Potential for Risky Emergent Behaviors section, red teamers evaluated the use of GPT-

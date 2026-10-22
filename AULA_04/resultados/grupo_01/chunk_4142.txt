@@ -1,0 +1,8 @@
+-case       | (%)   |
+|----------------|-------|
+| Generation     | 45.6% |
+| Open QA        | 12.4% |
+| Brainstorming  | 11.2% |
+| Chat           | 8.4%  |
+| Rewrite        | 6.6%  |
+| Summarization

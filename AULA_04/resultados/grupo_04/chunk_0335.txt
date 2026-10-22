@@ -1,0 +1,12 @@
+| 10.01%        |
+| Graduate Record Examination (GRE) Quantitative            |           40 | 35.00%          | 82.50%        | 88.46%                      | 71.43%                      | 7.23%         |
+| AP Art History (FRQ)                                      |            6 | 33.33%          | 100.00%       | 100.00%                     | 100.00%                     | 0.00%         |
+| AP World History (MCQ)                                    |           55 | 27.27%          | 94.55%        | 92.50%                      | 100.00%                     | -2.16%        |
+| Graduate Record Examination                               |           40 | 25.00%          | 97.50%        | 96.67%                      | 100.00%                     | -0.85%        |
+| (GRE) Verbal AP US Government (FRQ)                       |            4 | 25.00%          | 82.35%        | 85.71%                      | 66.67%                      | 4.08%         |
+| AP Physics 2 (FRQ)                                        |            4 | 25.00%          | 70.45%        | 67.65%                      | 80.00%                      | -3.98%        |
+| AP US Government (MCQ)                                    |           55 | 23.64%          | 89.09%        | 88.10%                      | 92.31%                      | -1.12%        |
+| SAT EBRW - Reading Portion                                |           52 | 23.08%          | 90.38%        | 90.00%                      | 91.67%                      | -0.43%        |
+| MKSAP Questions (MCQ)                                     |         1080 | 18.52%          | 74.72%        | 75.11%                      | 73.00%                      | 0.52%         |
+| AP Chemistry (MCQ)                                        |           60 | 18.33%          | 71.67%        | 71.43%                      | 72.73%                      | -0.33%        |
+| AP Statistics (FRQ)                                       |            6 | 16.67%          | 72.92%

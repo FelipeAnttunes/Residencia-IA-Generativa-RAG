@@ -1,0 +1,3 @@
+nte texto' tendem a ser efetivos. Essa definição ajuda a IA a compreender o tipo de saída ( output ) esperado e aumenta a precisão das respostas (Mollick &amp; Mollick, 2024).
+
+Além de definir um papel, o prompt deve fornecer um contexto claro, incluindo a tarefa exata a ser realizada, incluindo o formato , o público-alvo , e o estilo de escrita desejado, o que maximiza a relevância do resultado (Trindade &amp; Oliveira, 2024), como 'corrija esta seção de discussão teórica sobre a governabilidad

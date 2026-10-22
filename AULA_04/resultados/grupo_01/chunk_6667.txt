@@ -1,0 +1,5 @@
+longer decreasing. The results are displayed in Figure 9, including a fit to the four parameters α N , α D , N c , D c in Equation (1.5):
+
+Table 2 Fits to L ( N,D )
+
+| Parameter   | α N     | α D

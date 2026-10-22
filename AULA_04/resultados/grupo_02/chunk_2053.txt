@@ -1,0 +1,3 @@
+PT (PPO-ptx) models. We sample at T = 1 for InstructGPT, and use T = 0 . 7 for GPT-3, since GPT-3 performs poorly at high temperatures (this slightly disadvantages InstructGPT).
+
+In Figure 42, we show the full French sample from Figure 8, illustrating that our model is sometimes able to follow instructions in other languages, despite our dataset containing almost exclusively English. In Figure 44, we show our model's propensity to answer instructions that may be harmful, a result of us prioritiz

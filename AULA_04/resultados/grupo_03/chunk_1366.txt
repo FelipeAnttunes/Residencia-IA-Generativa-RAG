@@ -1,0 +1,13 @@
+ends.
+
+The result appears as the heavy black line on the left-hand plot in Figure 1. It can be fit with
+
+<!-- formula-not-decoded -->
+
+The figure also includes images of individual learning curves to clarify when individual models are optimal. Wewill study the optimal allocation of compute more closely later on. The data strongly suggests that sample efficiency improves with model size, and we also illustrate this directly in Figure 19 in the appendix.
+
+## 4 Charting the Infinite Data Limit and Overfitting
+
+In Section 3 we found a number of basic scaling laws for language modeling performance. Here we will study the performance of a model of size N trained on a dataset with D tokens while varying N and D simultaneously. We will empirically demonstrate that the optimally trained test loss accords with the scaling law of Equation (1.5). This provides guidance on how much data we would need to train models of increasing size while keeping overfitting under control.
+
+## 4.1 Proposed L ( N,

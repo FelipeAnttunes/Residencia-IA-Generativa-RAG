@@ -1,0 +1,5 @@
+ise, fully connected layers for both the encoder and decoder, shown in the left and right halves of Figure 1, respectively.
+
+## 3.1 Encoder and Decoder Stacks
+
+Encoder: The encoder is composed of a stack of N = 6 identical layers. Each layer has two sub-layers. The first is a multi-head self-attention mechanism, and the second is a simple, positionwise fully connected feed-forward network. We employ a residual connection [11] around each of the two sub-layers, followed by layer normalization [1]

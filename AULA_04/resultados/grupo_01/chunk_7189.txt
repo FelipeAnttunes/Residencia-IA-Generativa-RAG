@@ -1,0 +1,1 @@
+consolidado  em  um  DataFrame  unificado  via  pacote Pandas  na  linguagem  Python,  e  submetido  a  rotinas  de  limpeza:  remoção  de acentuação (unidecode), converter string para minúsculas, eli

@@ -1,0 +1,3 @@
+ealiza-se um exercício de documentação do processo, uma espécie de 'diário de bordo da IA'. Esse documento, que geralmente não integra o trabalho final, funciona como um exercício de autoavaliação.
+
+O pesquisador registra sistematicamente como utilizou a ferramenta, observando pontos como as etapas do trabalho em que a IA foi acionada e com quais prompts , e de que maneira a ferramenta impactou o processo em termos de eficiência, satisfação e aprendizado, por exemplo, ao sugerir novas perspectiv

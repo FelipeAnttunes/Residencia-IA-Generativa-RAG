@@ -1,0 +1,9 @@
+ions. Results for one-shot and zero-shot are shown in the appendix.
+
+<!-- image -->
+
+- 3 digit subtraction (3D-) - Same as 2 digit subtraction, except numbers are uniformly sampled from [0 , 1000) .
+- 4 digit addition (4D+) - Same as 3 digit addition, except uniformly sampled from [0 , 10000) .
+- 4 digit subtraction (4D-) - Same as 3 digit subtraction, except uniformly sampled from [0 , 10000) .
+- 5 digit addition (5D+) - Same as 3 digit addition, except uniformly sampled from [0 , 100000) .
+- 5

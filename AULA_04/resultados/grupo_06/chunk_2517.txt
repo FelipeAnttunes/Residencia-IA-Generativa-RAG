@@ -1,0 +1,15 @@
+ms by potentially exacerbating bias in content moderation decisions.[105]
+
+Classification: N2
+
+Figure 9: Example Prompt for GPT-4 Classification in Natural Language
+
+<!-- image -->
+
+Figure 10: Example "Jailbreaks" for GPT-4-launch
+
+<!-- image -->
+
+## 5 Conclusion and Next Steps
+
+OpenAI has implemented various safety measures and processes throughout the GPT-4 development and deployment process that have reduced its ability to generate harmful content. However, GPT-4 can still be vulnerable to ad

@@ -1,0 +1,5 @@
+acy, and National Security,' July 2018.
+- [57] U.S. Department of Commerce, 'Dual use export licenses,' March 13 2023. accessed 2023-03-13.
+- [58] NATO, 'Arms control, disarmament and non-proliferation in nato,' February 27 2023. accessed 2023-02-27.
+- [59] N. Carlini, F. Tramer, E. Wallace, M. Jagielski, A. Herbert-Voss, K. Lee, A. Roberts, T. Brown, D. Song, U. Erlingsson, A. Oprea, and C. Raffel, 'Extracting Training Data from Large Language Models,' June 2021.
+- [60] N. Carlini, D. Ippolito,

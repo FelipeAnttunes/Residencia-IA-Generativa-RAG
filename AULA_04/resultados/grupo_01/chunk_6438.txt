@@ -1,0 +1,2 @@
+8910 .
+- [53] Stephen Robertson and Hugo Zaragoza. The probabilistic relevance framework: Bm25 and beyond. Found. Trends Inf. Retr. , 3(4):333-389, April 2009. ISSN 1554-0669. doi: 10.1561/ 1500000019

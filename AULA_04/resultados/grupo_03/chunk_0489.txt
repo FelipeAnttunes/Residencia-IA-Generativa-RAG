@@ -1,0 +1,4 @@
+ession to the European Union, despite Turkey's continuing refusal to recognise Cyprus and despite the fact that the democratic reforms are at a standstill.                              |
+|                   |              | Figure G.41: Formatted dataset example for Ro → En                                                                                                                                                                                                                                                                               |
+|                   | Context →    | Q: What is (2 * 4) * 6? A:                                                                                                                                                                                                                                                                                                       |
+| Target            | Completion → | 48

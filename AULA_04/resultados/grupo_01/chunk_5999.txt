@@ -1,0 +1,3 @@
+on-Pairs
+
+WikiSQL is introduced in Zhong et al. (2017) and contains 56 , 355 / 8 , 421 training/validation examples. The task is to generate SQL queries from natural language questions and table schem

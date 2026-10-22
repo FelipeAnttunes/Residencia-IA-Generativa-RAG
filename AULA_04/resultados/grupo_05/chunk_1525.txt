@@ -1,0 +1,3 @@
+arrower than the potential scope of abilities GPT-4 can be used to unlock; notably, both custom fine-tuning and image capabilities are explicitly out of scope.
+
+Known risks associated with smaller language models are also present with GPT-4. GPT-4 can generate potentially harmful content, such as advice on planning attacks or hate speech. It can represent various societal biases and worldviews that may not be representative of the users intent, 4 or of widely shared values. It can also generate

@@ -1,0 +1,1 @@
+A literature survey of low-rank tensor approximation techniques. GAMM-Mitteilungen , 36(1):53-78, 2013. - Jihun Ham and Daniel D.

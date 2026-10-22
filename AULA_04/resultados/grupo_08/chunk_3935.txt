@@ -1,0 +1,2 @@
+Neural tangent kernel: Convergence and generalization in neural networks. In Advances in neural information processing systems , pages 8571-8580, 2018. 18
+- [KB14] Diederik P.

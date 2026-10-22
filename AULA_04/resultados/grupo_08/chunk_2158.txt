@@ -1,0 +1,5 @@
+Open ( " p o s t g r e s " , " user=postgres password=postgres \dbname=postgres sslmode=disable ")
+```
+
+```
+i f err != ni l { return nil , err } defer db . Close () query := fmt . S p r i n t f ( "SELECT ∗ FROM users WHERE username = '%s ' LIMIT \1" , username) err = db.QueryRow( query ) .

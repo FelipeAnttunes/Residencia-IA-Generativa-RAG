@@ -1,0 +1,1 @@
+and [Tur20]) and argue that 'continuing to expand hardware and data sizes by orders of magnitude is not the path forward'. We find that path is still promising and in a zero-shot setting GPT-3 achieves 76% on LAMBADA, a gain of 8% over the previous state of the art.

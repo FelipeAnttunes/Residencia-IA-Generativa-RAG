@@ -1,0 +1,7 @@
+in the appendix. This relation defines the critical batch size
+
+<!-- formula-not-decoded -->
+
+which is a function of the target value of the loss. Training at the critical batch size makes a roughly optimal time/compute tradeoff, requiring 2 S min training steps and processing E = 2 E min data examples.
+
+In Figure 10 we have plotted the critical batch size and gradient noise scale 5 as a function of training loss for two different models. We see that B crit ( L ) is independent of model size, an

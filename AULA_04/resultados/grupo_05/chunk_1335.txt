@@ -1,0 +1,13 @@
+Zhang, Marvin Zhang, Shengjia Zhao, Barret Zoph
+
+## Acceleration forecasting 11
+
+Alan Hickey, Daniel Kokotajlo, Cullen O'Keefe, Sarah Shoker
+
+## ChatGPT evaluations 11
+
+Juan Felipe Cerón Uribe, Hyung Won Chung, Rapha Gontijo-Lopes, Liam Fedus, Luke Metz, Michael Rai Pokorny, Jason Wei, Shengjia Zhao, Barret Zoph
+
+## Capability evaluations 11
+
+Sully Chen, Tyna Eloundou, Shengli Hu, Roger Jiang, Jamie Kiros, Teddy Lee, Scott Mayer McKinney, Jakub Pachocki, Alex Paino, Giambattista Parascandolo, Bo

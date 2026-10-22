@@ -1,0 +1,3 @@
+|
+| rewrite        | Covert my resume into a profile overview. {resume} Profile overview:                                                                                                                                                                                   |
+| rewrite        | Rephrase this for me: "I can't seem to find out how to work this darn thing." Alternate phrasing: "

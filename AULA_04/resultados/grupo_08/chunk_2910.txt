@@ -1,0 +1,1 @@
+CrowS-pairs: A challenge dataset for measuring social biases in masked language models. In EMNLP 2020 . - Erik Nijkamp, Bo Pang, Hiroaki Hayashi, Lifu Tu, Huan Wang, Yingbo Zhou, Silvio Savarese, and Caiming Xiong.

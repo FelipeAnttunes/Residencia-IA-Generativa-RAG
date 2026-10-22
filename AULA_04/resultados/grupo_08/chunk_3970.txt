@@ -1,0 +1,2 @@
+Xlnet: Generalized autoregressive pretraining for language understanding, 2019, arXiv:1906.08237. 2
+- [ZK16] Sergey Zagoruyko and Nikos Komodakis. Wide residual networks.

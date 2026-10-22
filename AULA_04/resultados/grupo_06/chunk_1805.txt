@@ -1,0 +1,4 @@
+s.CL/0309035, 2003.
+- [Tur20] Project Turing. Microsoft research blog, Feb 2020.
+- [VBL + 16] Oriol Vinyals, Charles Blundell, Timothy Lillicrap, Daan Wierstra, et al. Matching Networks for One Shot Learning. In Advances in neural information processing systems , pages 3630-3638, 2016.
+- [VSP + 17] Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser, and Illia Polosukhin. Attention is all you need. In Advances in neural information processing sy

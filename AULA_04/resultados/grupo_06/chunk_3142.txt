@@ -1,0 +1,4 @@
+|
+| rewrite    | Translate this sentence to Spanish:                                                                                                                               |
+| rewrite    | Create turn-by-turn navigation given this text: Go west on {road1} unto you hit {road2}. then take it east to {road3}. Desination will be a red barn on the right |
+| rewrite    | Rewrite the following text to be more light-hearted: - {very formal text} -

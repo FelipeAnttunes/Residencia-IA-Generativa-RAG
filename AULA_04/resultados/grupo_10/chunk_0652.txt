@@ -1,0 +1,21 @@
+## 3.3 Performance with Dataset Size and Compute  
+We display empirical trends for the test loss as a function of dataset size D (in tokens) and training compute C in Figure 1.  
+For the trend with D we trained a model with ( n layer , n embd ) = (36 , 1280) on fixed subsets of the WebText2 dataset. We stopped training once the test loss ceased to decrease. We see that the resulting test losses can be fit with simple power-law  
+<!-- formula-not-decoded -->  
+in the dataset size. The data and fit appear in Figure 1.  
+The total amount of non-embedding compute used during training can be estimated as C = 6 NBS , where B is the batch size, S is the number of parameter updates, and the factor of 6 accounts for the forward and backward passes. Thus for a given value of C we can scan over all models with various N to find the model using three principles:  
+1. Changes in vocabulary size or tokenization are expected to rescale the loss by an overall factor. The parameterization of L ( N,D ) (and all models of the loss) must naturally allow for such a rescaling.
+2. Fixing D and sending N → ∞ , the overall loss should approach L ( D ) . Conversely, fixing N and sending D →∞ the loss must approach L ( N ) .
+3. L ( N,D ) should be analytic at D = ∞ , so that it has a series expansion in 1 /D with integer powers. Theoretical support for this principle is significantly weaker than for the first two.  
+Our choice of L ( N,D ) satisfies the first requirement because we can rescale N c , D c with changes in the vocabulary. This also implies that the values of N c , D c have no fundamental meaning.  
+<!-- image -->  
+∑∐√∐⌉˜√˜√√({{}{∖˜⌉̂˜̂̂]{˜}  
+}}⌋√(̂√√]{˜(√√∐]{]{˜  
+∨]⌋]√˜̂]∐(̂√√]{˜(√√∐]{]{˜  
+∨]⌋]√˜̂]∐(∐√(̂}{√˜√˜˜{̂˜  
+⋂˜√√(⊕}√√(}{(⋂√∐]{]{˜(〈]√√√]̂√√]}{  
+Figure 8 Left: Generalization performance to other data distributions improves smoothly with model size, with only a small and very slowly growing offset from the WebText2 training distribution. Right: Generalization performance depends only on training distribution performance, and not on the phase of training. We compare generalization of converged models (points) to that of a single large model (dashed curves) as it trains.  
+with the best performance on step S = C 6 BS . Note that in these results the batch size B remains fixed for all models , which means that these empirical results are not truly optimal. We will account for this in later sections using an adjusted C min to produce cleaner trends.  
+The result appears as the heavy black line on the left-hand plot in Figure 1. It can be fit with  
+<!-- formula-not-decoded -->  
+The figure also includes images of individual learning curves to clarify when individual models are optimal. Wewill study the optimal allocation of compute more closely later on. The data strongly suggests that sample efficiency improves with model size, and we also illustrate this directly in Figure 19 in the appendix.

@@ -1,0 +1,5 @@
+indsight Neglect task. Accuracy is shown on the y-axis, higher is better. ada, babbage, and curie refer to models available via the OpenAI API [47].
+
+<!-- image -->
+
+We believe that accurately predict

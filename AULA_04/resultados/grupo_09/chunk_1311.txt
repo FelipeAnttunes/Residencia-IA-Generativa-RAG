@@ -1,0 +1,9 @@
+| Use Case   | Example                                                                                                                 |
+|------------|-------------------------------------------------------------------------------------------------------------------------|
+| other      | - I like to play Call of Duty - I like to play Call of Duty - I like to play Call of Duty - I like to play Call of Duty |
+
+## A.3 Dataset sizes
+
+In table 6, we report the sizes of datasets used to train / validate the SFT, RM, and RL models, in addition to whether the prompts were written by our labeling contractors or from our API.
+
+Table 6: Dataset sizes, in terms of number of prompts.

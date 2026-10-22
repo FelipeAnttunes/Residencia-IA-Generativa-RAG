@@ -1,0 +1,5 @@
+e the sinusoidal version because it may allow the model to extrapolate to sequence lengths longer than the ones encountered during training.
+
+## 4 Why Self-Attention
+
+In this section we compare various aspects of self-attention layers to the recurrent and convolutional layers commonly used for mapping one variable-length sequence of symbol representations ( x 1 , ..., x n ) to another sequence of equal length ( z 1 , ..., z n ) , with x i , z i ∈ R d , such as a hidden layer in a typical sequenc

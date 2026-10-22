@@ -1,0 +1,5 @@
+e the sinusoidal version because it may allow the model to extrapolate to sequence lengths longer than the ones encountered during training.
+
+## 4 Why Self-Attention
+
+In this section we compare variou

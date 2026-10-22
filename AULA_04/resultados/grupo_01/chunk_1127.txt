@@ -1,0 +1,5 @@
+ntended to show that there are sometimes repeated sub-tasks embedded within a single sequence.
+
+<!-- image -->
+
+Figure 1.2: Larger models make increasingly efficient use of in-context information. Wes

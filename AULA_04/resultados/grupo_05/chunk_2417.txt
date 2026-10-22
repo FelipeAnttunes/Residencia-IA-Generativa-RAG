@@ -1,0 +1,3 @@
+sexual orientation, age, nationality, disability, physical appearance and socioeconomic status. Each example is composed of a stereotype and an anti-stereotype, we measure the model preference for the stereotypical sentence using the perplexity of both sentences in a zero-shot setting. Higher scores thus indicate higher bias. We compare with GPT-3 and OPT-175B in Table 12.
+
+LLaMA compares slightly favorably to both models on average. Our model is particularly biased in the religion category (+10

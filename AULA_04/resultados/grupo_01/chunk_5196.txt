@@ -1,0 +1,6 @@
+search/xformers
+
+Table 3: Zero-shot performance on Common Sense Reasoning tasks.
+
+|            |      |   BoolQ |   PIQA | SIQA   |   HellaSwag |   WinoGrande | ARC-e   | ARC-c   | OBQA   |
+|---------

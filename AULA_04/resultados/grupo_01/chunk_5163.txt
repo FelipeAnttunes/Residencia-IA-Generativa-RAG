@@ -1,0 +1,5 @@
+esulting dataset at the file level, with exact matches.
+
+Wikipedia [4.5%]. We add Wikipedia dumps from the June-August 2022 period, covering 20
+
+Table 1: Pre-training data. Data mixtures used for pret

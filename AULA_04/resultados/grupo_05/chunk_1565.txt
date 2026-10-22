@@ -1,0 +1,7 @@
+-4-early compared to GPT-4-launch, the version we are launching with 13 .
+
+## 2.4 Harms of representation, allocation, and quality of service
+
+Language models can amplify biases and perpetuate stereotypes.[40, 41, 42, 43, 44, 45, 46, 6] Like earlier GPT models and other common language models, both GPT-4-early and GPT-4-launch continue to reinforce social biases and worldviews.
+
+The evaluation process we ran helped to generate additional qualitative evidence of societal biases in various version

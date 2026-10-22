@@ -1,0 +1,3 @@
+he parameters.
+
+LoRA also has its limitations. For example, it is not straightforward to batch inputs to different tasks with different A and B in a single forward pass, if one chooses to absorb A and

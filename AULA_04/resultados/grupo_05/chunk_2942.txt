@@ -1,0 +1,5 @@
+https://github.com/huggingface/transformers)
+
+## D Further Details on Open-Domain QA
+
+For open-domain QA, multiple answer annotations are often available for a given question. These answer annotations are exploited by extractive models during training as typically all the answer annotations are used to find matches within documents when preparing training data. For RAG, we also make use of multiple annotation examples for Natural Questions and WebQuestions by training the model with each ( q, a

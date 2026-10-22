@@ -1,0 +1,1 @@
+xam benchmark on the GPT-4 base model and the post RLHF GPT-4 model. The results are shown in Table 8. Averaged across all exams, the base model achieves a score of 73.7% while the RLHF model achieves

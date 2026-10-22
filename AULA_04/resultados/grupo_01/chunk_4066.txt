@@ -1,0 +1,5 @@
+preferred to those from the 175B GPT-3. Error bars throughout the paper are 95% confidence intervals.
+
+<!-- image -->
+
+We make progress on aligning language models by training them to act in accordanc

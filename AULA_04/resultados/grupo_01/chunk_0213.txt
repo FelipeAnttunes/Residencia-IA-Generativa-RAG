@@ -1,0 +1,2 @@
+Deep residual learning for image recognition. In Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition , pages 770-778, 2016.
+- [12] Sepp Hochreiter, Yoshua Bengio, Paolo Fras

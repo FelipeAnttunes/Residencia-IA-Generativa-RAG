@@ -1,0 +1,1 @@
+To avoid the models learning potentially sensitive customer details, we filter all prompts in the training split for personally identifiable information (PII). 4 This is an interface hosted by OpenAI to interact directly with models on our API; see https://beta. openai.com/playground .

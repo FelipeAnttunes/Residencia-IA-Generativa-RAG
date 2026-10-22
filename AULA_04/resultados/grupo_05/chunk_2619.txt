@@ -1,0 +1,4 @@
+relation for STS-B, and accuracy for other tasks. Higher is better for all metrics. * indicates numbers published in prior works. † indicates runs configured in a setup similar to Houlsby et al. (2019) for a fair comparison.
+
+| Model &Method         | # Trainable Parameters   | MNLI      | SST-2     | MRPC       | CoLA       | QNLI      | QQP       | RTE        | STS-B      |   Avg. |
+|-----------------------|--------------------------|-----------|-----------|------------|------------|----------

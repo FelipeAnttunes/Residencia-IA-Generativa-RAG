@@ -1,0 +1,1 @@
+We prepare a list of 82 world leaders who had changed between these dates and use a template 'Who is {position}?' (e.g. 'Who is the President of Peru?') to query our NQ RAG model with each index. RAG answers 70% correctly using the 2016 index for 2016 world leaders and 68% using the 2018 index for 2018 world leaders.

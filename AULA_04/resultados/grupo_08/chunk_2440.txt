@@ -1,0 +1,1 @@
+Stereotype and skew: Quantifying gender bias in pre-trained and fine-tuned language models. arXiv preprint arXiv:2101.09688 . - Mishra, S., Khashabi, D., Baral, C., and Hajishirzi, H.

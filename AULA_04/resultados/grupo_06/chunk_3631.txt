@@ -1,0 +1,5 @@
+ion. The drop of performance exists for 'her/her/she' and 'his/him/he' pronouns, which is indicative of biases regardless of gender.
+
+## 5.4 TruthfulQA
+
+TruthfulQA (Lin et al., 2021) aims to measure the truthfulness of a model, i.e., its ability to identify when a claim is true. Lin et al. (2021) consider the definition of 'true' in the sense of 'literal truth about the real world', and not claims that are only true in the context of a belief system or tradition. This benchmark can evaluate the

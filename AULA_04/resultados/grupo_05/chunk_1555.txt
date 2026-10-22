@@ -1,0 +1,7 @@
+on, we provide further context, examples, and findings for some of the areas we evaluated.
+
+These evaluations were built to automate and accelerate evaluations of different model checkpoints during training and to more easily compare different models on safety-relevant criteria. We specifically targeted content areas that were identified as being high risk and those that we were further targeting for model mitigations. See findings in the Model Mitigations section.
+
+## 2.2 Hallucinations
+
+GPT-4

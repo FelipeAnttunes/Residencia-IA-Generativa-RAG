@@ -1,0 +1,11 @@
+ch 10x increase in compute. The number of data examples processed makes up the remainder of the increase, growing relatively modestly by only 2x. Right: The batch-adjusted number of optimization steps also grows very slowly, if at all, meaning that most of the growth in data examples processed can be used for increased batch sizes.
+
+<!-- image -->
+
+can be fit very well with a power-law
+
+where
+
+<!-- formula-not-decoded -->
+
+In Figure 12, we show the effect of training models of sub-optimal sizes

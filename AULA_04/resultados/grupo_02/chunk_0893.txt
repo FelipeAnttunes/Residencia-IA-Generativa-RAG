@@ -1,0 +1,11 @@
+e sealant.  |
+
+Figure G.4: Formatted dataset example for PIQA
+
+| Context → My body cast a shadow over the grass because                     |
+|----------------------------------------------------------------------------|
+| Correct Answer → the sun was rising. Incorrect Answer → the grass was cut. |
+
+Figure G.5: Formatted dataset example for COPA
+
+|           | Context →   | (CNN) Yuval Rabin, whose father, Yitzhak Rabin, was assassinated while serving as Prime Minister of Israel, criticized Dona

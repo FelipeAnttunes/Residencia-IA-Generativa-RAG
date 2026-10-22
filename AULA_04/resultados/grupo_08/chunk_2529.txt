@@ -1,0 +1,4 @@
+Introduction, his life and background A: His early life B:                                                                                                 |
+| rewrite        | Covert my resume into a profile overview. {resume} Profile overview:                                                                                                                                                                                   |
+| rewrite        | Rephrase this for me: "I can't seem to find out how to work this darn thing." Alternate phrasing: "                                                                                                                                                    |
+| rewrite        | Original: She no go to sleep. Standard American English: She didn't go to sleep Original: It real bad for I to make do of this.

@@ -1,0 +1,4 @@
+nt arXiv:1810.06638 .
+- Wilson L Taylor. 1953. Cloze procedure: A new tool for measuring readability. Journalism Bulletin , 30(4):415-433.
+- Erik F Tjong Kim Sang and Fien De Meulder. 2003. Introduction to the conll-2003 shared task: Language-independent named entity recognition. In CoNLL .
+- Joseph Turian, Lev Ratinov, and Yoshua Bengio. 2010. Word representations: A simple and general method for semi-supervised learning. In Proceedings of the 48th Annual Meeting of the Association for Computat

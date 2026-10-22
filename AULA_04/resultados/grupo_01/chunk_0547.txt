@@ -1,0 +1,9 @@
+6, 32
+
+13 https://cloudplatform.googleblog.com/2018/06/CloudTPU-now-offers-preemptible-pricing-and-globalavailability.html
+
+- Learning rate (Adam) : 5e-5, 3e-5, 2e-5
+
+- Number of epochs : 2, 3, 4
+
+We

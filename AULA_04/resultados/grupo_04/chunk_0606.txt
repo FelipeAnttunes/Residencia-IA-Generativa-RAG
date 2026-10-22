@@ -1,0 +1,13 @@
+Trainable Parameters = 18M   | # of Trainable Parameters = 18M   | # of Trainable Parameters = 18M   |
+|-----------------------|-----------------------------------|-----------------------------------|-----------------------------------|-----------------------------------|-----------------------------------|-----------------------------------|-----------------------------------|
+| Weight Type Rank r    | W q 8                             | W k 8                             | W v 8                             | W o 8                             | W q ,W k 4                        | W q ,W v 4                        | W q ,W k ,W v ,W o 2              |
+| WikiSQL ( ± 0 . 5 %)  | 70.4                              | 70.0                              | 73.0                              | 73.2                              | 71.4                              | 73.7                              | 73.7                              |
+| MultiNLI ( ± 0 . 1 %) | 91.0                              | 90.8                              | 91.0                              | 91.3                              | 91.3                              | 91.3                              | 91.7                              |
+
+Table 5: Validation accuracy on WikiSQL and MultiNLI after applying LoRA to different types of attention weights in GPT-3, given the same number of trainable parameters. Adapting both W q and W v gives the best performance overall. We find the standard deviation across random seeds to be consistent for a given dataset, which we report in the first column.
+
+Note that putting all the parameters in ∆ W q or ∆ W k results in significantly lower performance, while adapting both W q and W v yields the best result. This suggests that even a rank of four captures enough information in ∆ W such that it is preferable to adapt more weight matrices than adapting a single type of weights with a larger rank.
+
+## 7.2 WHAT IS THE OPTIMAL RANK r FOR LORA?
+
+We turn our attention to the effec

@@ -1,0 +1,5 @@
+Validate your work with tools if you are uncertain. Do not guess compound SMILES, use tools to get them. Thought: I need to find a few compounds with the same MOA/target as Dasatinib
+
+Action: Literature Answer
+
+Action Input: What are a few compounds with the same MOA/target as Dasatinib?

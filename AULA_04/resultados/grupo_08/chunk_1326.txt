@@ -1,0 +1,1 @@
+Scaling language models: Methods, analysis &amp; insights from training gopher. arXiv preprint arXiv:2112.11446 , 2021. - [5] Zihang Dai, Zhilin Yang, Yiming Yang, Jaime Carbonell, Quoc V.

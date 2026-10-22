@@ -1,0 +1,15 @@
+ure in detail in Appendix B, where we also provide some additional predictions.
+
+For the loss as a function of training compute, we predict that
+
+<!-- formula-not-decoded -->
+
+<!-- formula-not-decoded -->
+
+in excellent agreement with the exponent of Figure 13. We also predict that
+
+<!-- formula-not-decoded -->
+
+which also matches the scaling of Figure 14 to within a few percent. Our scaling laws provide a predictive framework for the performance of language modeling.
+
+Figure 15 Far beyond the mo

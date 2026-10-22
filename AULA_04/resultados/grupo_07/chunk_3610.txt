@@ -1,0 +1,1 @@
+In any case, we will see that our equation for L ( N,D ) fi ts the data well, which is the most important justification for our L ( N,D ) ansatz.

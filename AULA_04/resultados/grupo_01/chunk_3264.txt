@@ -1,0 +1,9 @@
+ht prompting.
+
+## GPT-4 visual input example, Extreme Ironing :
+
+User What is unusual about this image?
+
+<!-- image -->
+
+Source: https://www.barnorama.com/wp-content/uploads/2016/12/03-Confusing-Pictu

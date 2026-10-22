@@ -1,0 +1,11 @@
+anagement Maddie Simens Design lead Felipe Petroski Such Inference optimization &amp; reliability lead Andrea Vallone Detection &amp; refusals policy lead Lilian Weng Applied research lead Dave Willner Trust &amp; safety lead
+
+Michael Wu Inference research lead
+
+## Inference research 11
+
+Paul Baltescu, Scott Gray, Yuchen He, Arvind Neelakantan, Michael Wu
+
+## GPT-4 API &amp; ChatML deployment 11
+
+Greg Brockman, Brooke Chan, Chester Cho, Atty Eleti, Rachel Lim, Andrew Peng, Michelle Pokrass, Sher

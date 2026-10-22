@@ -1,0 +1,5 @@
+|
+| Dataset features            | Dataset features                                                                              |
+|                             | • 2,500 Reddit posts to summarize.                                                            |
+|                             | • In the few-shot setting, there are 15 additional French / English pairs.                    |
+|                             | • Summaries are judged via their ROUGE-L scores with resp

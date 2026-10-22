@@ -1,0 +1,1 @@
+The first thing we do is check that the input is positive:

@@ -1,0 +1,3 @@
+(2022) studied the effect of scaling on the abilities of large language models. ## 8 Conclusion
+
+In this paper, we presented a series of language models that are released openly, and competitive with state-of-the-art foundation models. Most notably, LLaMA-13B outperforms GPT-3 while being more than 10 × smaller, and LLaMA-65B is competitive with Chinchilla-70B and PaLM-540B.

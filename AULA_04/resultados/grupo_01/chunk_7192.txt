@@ -1,0 +1,1 @@
+(p. ex., `Cites`, `Authors`, `Title`, `Year`, `Source`, `Publisher`,  `Abstract`,  `DOI`,  `ISSN`)  e  três  derivadas -`Age`  (2025  -  Year), `CitesPerYear`, `CitesPerAuthor` -garantindo que as mét

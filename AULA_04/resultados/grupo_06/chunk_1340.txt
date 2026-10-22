@@ -1,0 +1,3 @@
+rom a context suggesting the model compose a poem in the style of Wallace Stevens with the title 'Shadows on the Way'.
+
+| Context →

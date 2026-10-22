@@ -1,0 +1,3 @@
+task involves giving the model a word distorted by some combination of scrambling, addition, or deletion of characters, and asking it to recover the original word. The 5 tasks are:
+
+- Cycle letters i

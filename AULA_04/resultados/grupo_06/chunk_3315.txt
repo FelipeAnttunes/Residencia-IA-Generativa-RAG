@@ -1,0 +1,9 @@
+checkpoint. In one experiment, we used a batch size of 128, a learning rate of 4e-6 and 1.28 million examples. The other experiment used a batch size of 64, a learning rate of 6e-6 and 1 million examples. Once again using the reward model score, we picked the checkpoint from the former experiment after 896k examples of training.
+
+Figure 13: Tuning FLAN and T0 based on reward model scores
+
+<!-- image -->
+
+## D Automatic evaluation details
+
+We perform automatic evaluations on the following benchm

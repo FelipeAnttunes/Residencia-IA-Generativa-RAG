@@ -1,0 +1,5 @@
+age models and draw attention to where progress is most needed.
+
+A heuristic sense of the overall results can be seen in Figure 1.3, which aggregates the various tasks (though it should not be seen as a rigorous or meaningful benchmark in itself).
+
+We also undertake a systematic study of 'data contamination' - a growing problem when training high capacity models on datasets such as Common Crawl, which can potentially include content from test datasets simply because such content often exists on

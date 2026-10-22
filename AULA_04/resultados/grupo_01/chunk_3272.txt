@@ -1,0 +1,5 @@
+ning language models with human intent.
+
+- User Could you explain the process described in Figure 2?
+- GPT-4 Figure 2 in the InstructGPT paper illustrates the three steps of their method:
+1. Supervise

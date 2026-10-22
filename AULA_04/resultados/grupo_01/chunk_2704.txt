@@ -1,0 +1,3 @@
+ted (see Appendix B).
+
+Wealso evaluated the pre-trained base GPT-4 model on traditional benchmarks designed for evaluating language models. For each benchmark we report, we ran contamination checks fo

@@ -1,0 +1,5 @@
+he point before which we expect our predictions to break down. The location of this point is highly sensitive to the precise exponents from our power-law fits.
+
+<!-- image -->
+
+## 6.3 Contradictions a

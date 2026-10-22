@@ -1,0 +1,3 @@
+[67]. <!-- image -->
+
+confidence in an answer generally matches the probability of being correct). However, after the post-training process, the calibration is reduced (Figure 8).

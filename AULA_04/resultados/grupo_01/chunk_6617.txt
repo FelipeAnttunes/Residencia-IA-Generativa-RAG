@@ -1,0 +1,5 @@
+yer , d model ) = (6 , 4288) reaches a loss within 3% of the (48 , 1600) model used in [RWC + 19].
+
+<!-- image -->
+
+Figure 6 Left: When we include embedding parameters, performance appears to depend s

@@ -1,0 +1,5 @@
+We find that the critical batch size approximately doubles for every 13% decrease in loss. B crit is measured empirically from the data shown in Figure 18, but it is also roughly predicted by the gradient noise scale, as in [MKAT18]. <!-- image -->
+
+<!-- formula-not-decoded -->
+
+and studying it as a function of N,D .

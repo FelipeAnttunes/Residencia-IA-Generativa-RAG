@@ -1,0 +1,20 @@
+Dario Amodei provided guidance throughout the project. ## Contents
+
+| 1          | Introduction                                     |   2 |
+|------------|--------------------------------------------------|-----|
+| 2          | Background and Methods                           |   6 |
+| 3          | Empirical Results and Basic Power Laws           |   7 |
+| 4          | Charting the Infinite Data Limit and Overfitting |  10 |
+| 5          | Scaling Laws with Model Size and Training Time   |  12 |
+| 6          | Optimal Allocation of the Compute Budget         |  14 |
+| 7          | Related Work                                     |  18 |
+| 8          | Discussion                                       |  18 |
+| Appendices | Appendices                                       |  20 |
+| A          | Summary of Power Laws                            |  20 |
+| B          | Empirical Model of Compute-Efficient Frontier    |  20 |
+| C          | Caveats                                          |  22 |
+| D          | Supplemental Figures                             |  23 |
+
+## 1 Introduction
+
+Language provides a natural domain for the study of artificial intelligence, as the vast majority of reasoning tasks can be efficiently expressed and evaluated in language, and the world's text provides a wealth of data for unsupervised learning via generative modeling. Deep learning has recently seen rapid progress in language modeling, with state of the art models [RNSS18, DCLT18, YDY + 19, LOG + 19, RSR + 19] approaching human-level performance on many specific tasks [WPN + 19], including the composition of coherent multiparagraph prompted text samples [RWC + 19].

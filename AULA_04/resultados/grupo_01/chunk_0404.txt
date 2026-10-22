@@ -1,0 +1,3 @@
+v set to maximize F1. We did not use TriviaQA data for this model. We fine-tuned for 2 epochs with a learning rate of 5e-5 and a batch size of 48.
+
+The results compared to prior leaderboard entries an

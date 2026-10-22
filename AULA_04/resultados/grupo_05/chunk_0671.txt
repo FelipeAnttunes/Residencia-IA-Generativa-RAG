@@ -1,0 +1,5 @@
+ach model. However, we also ran an experiment to control for participant effort and attention that followed the same format but involved intentionally bad model generated articles. This was done by generating articles from a 'control model': a 160M parameter model with no context and increased output randomness.
+
+3 This task is also relevant to the potential misuse of language models discussed in Section 6.1.
+
+4 We wanted to identify how good an average person on the internet is at detecting lan

@@ -1,0 +1,1 @@
+2019. Quantifying social biases in contextual word representations. In 1st ACL Workshop on Gender Bias for Natural Language Processing .

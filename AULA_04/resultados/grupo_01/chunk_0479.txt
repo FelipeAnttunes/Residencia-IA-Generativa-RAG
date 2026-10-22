@@ -1,0 +1,2 @@
+sequence learning. In Advances in neural information processing systems , pages 3079-3087.
+- J. Deng, W. Dong, R. Socher, L.-J. Li, K. Li, and L. FeiFei. 2009. ImageNet: A Large-Scale Hierarchical Im

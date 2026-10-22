@@ -1,0 +1,8 @@
+ji, and Timnit Gebru. Model Cards for Model Reporting. In Proceedings of the Conference on Fairness, Accountability, and Transparency , pages 220229, January 2019. doi: 10.1145/3287560.3287596.
+- [85] Nekesha Green, Chavez Procope, Adeel Cheema, and Adekunle Adediji. System Cards, a new resource for understanding how AI systems work. https://ai.facebook.com/blog/system-cards-anew-resource-for-understanding-how-ai-systems-work/, February 2022.
+
+## Appendix
+
+## A Exam Benchmark Methodology
+
+## A.1

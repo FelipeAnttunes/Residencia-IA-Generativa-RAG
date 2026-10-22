@@ -1,0 +1,3 @@
+mple Essay Prompt 2 from Test Specifications for the Redesigned SAT (CollegeBoard, 2015) plus the official SAT Practice Essay #1 (CollegeBoard, 2016) and took the average score; for the GRE, we used the issue essay and argument essay prompts from a commercially-available prep book.
+
+Due to the longer iteration time of human expert grading, we did no methodology iteration on temperature or prompt, instead we simply ran these free response questions each only a single time at our best-guess temper

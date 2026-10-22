@@ -1,0 +1,3 @@
+t of misuse from these actors is not immediate, but significant improvements in reliability could change this.
+
+Because APTs do not typically discuss operations in the open, we have consulted with professional threat analysts about possible APT activity involving the use of language models. Since the release of GPT-2 there has been no discernible difference in operations that may see potential gains by using language models. The assessment was that language models may not be worth investing sign

@@ -1,0 +1,3 @@
+ormance on both Winograd and Winogrande, as usual in the zero-, one-, and few-shot setting.
+
+Table 3.6: GPT-3 results on three commonsense reasoning tasks, PIQA, ARC, and OpenBookQA. GPT-3 Few-Shot PI

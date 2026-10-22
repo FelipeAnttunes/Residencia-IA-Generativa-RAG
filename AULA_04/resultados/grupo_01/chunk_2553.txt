@@ -1,0 +1,3 @@
+/1809.02789, 2018.
+- [MKAT18] Sam McCandlish, Jared Kaplan, Dario Amodei, and OpenAI Dota Team. An empirical model of large-batch training, 2018.
+- [MKM + 94] Mitchell Marcus, Grace Kim, Mary Ann Marc

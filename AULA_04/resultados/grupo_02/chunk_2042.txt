@@ -1,0 +1,3 @@
+| 0.182        | 0.197        | 0.196        | 0.198        | 0.235        | 0.225        | 0.218        | 0.231        | 0.227        | 0.214              | 0.231              | 0.220              |
+
+In Figure 35, we show that training for longer results in regressions on public NLP datasets, on the 1.3B model. We apply our default training method for PPO with pretraining mix, with three different random seeds. Instead of training for 256k episodes, we train for 512k episodes. As

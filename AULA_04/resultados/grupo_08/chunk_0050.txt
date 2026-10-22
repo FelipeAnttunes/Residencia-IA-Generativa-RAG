@@ -1,0 +1,3 @@
+## 5.3 Optimizer
+
+We used the Adam optimizer [20] with β 1 = 0 . 9 , β 2 = 0 . 98 and ϵ = 10 -9 .

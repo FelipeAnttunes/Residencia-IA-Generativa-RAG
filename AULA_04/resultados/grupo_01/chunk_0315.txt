@@ -1,0 +1,3 @@
+tioning would allow each word to indirectly 'see itself', and the model could trivially predict the target word in a multi-layered context.
+
+former is often referred to as a 'Transformer encoder' whil

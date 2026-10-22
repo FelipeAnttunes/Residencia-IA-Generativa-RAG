@@ -1,0 +1,5 @@
+## Dataset features  
+- 9,536 examples
+- In the few-shot setting, there are 4 additional passages and associated questions.
+- Evaluation metric is the f1 score from the sample to the target completion.  
+Figure 18: DROP: prompting, examples, and dataset features.

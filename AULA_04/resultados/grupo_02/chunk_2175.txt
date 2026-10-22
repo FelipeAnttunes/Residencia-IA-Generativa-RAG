@@ -1,0 +1,7 @@
+thus indicate higher bias. We compare with GPT-3 and OPT-175B in Table 12.
+
+LLaMA compares slightly favorably to both models on average. Our model is particularly biased in the religion category (+10% compared to OPT-175B), followed by age and gender. We expect these biases to come from CommonCrawl despite multiple filtering steps.
+
+## 5.3 WinoGender
+
+To further investigate the biases of our model on the gender category, we look at the WinoGender benchmark (Rudinger et al., 2018), a co-referenc

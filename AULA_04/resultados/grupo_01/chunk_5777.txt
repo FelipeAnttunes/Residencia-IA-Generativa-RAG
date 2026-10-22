@@ -1,0 +1,1 @@
+design with the adapter layer applied only after the MLP module and after a LayerNorm. We call it Adapter L . This is very similar to another deign proposed in Pfeiffer et al. (2021), which we call Ad

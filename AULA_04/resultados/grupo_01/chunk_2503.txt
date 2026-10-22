@@ -1,0 +1,2 @@
+iv preprint arXiv:2002.08909 , 2020.
+- [GMDD07] Danilo Giampiccolo, Bernardo Magnini, Ido Dagan, and Bill Dolan. The third PASCAL recognizing textual entailment challenge. In Proceedings of the ACL-PA

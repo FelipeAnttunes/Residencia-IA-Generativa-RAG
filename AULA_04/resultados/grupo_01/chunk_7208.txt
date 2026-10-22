@@ -1,0 +1,3 @@
+006), `Post2022` (indicador binário 0/1) e a interação `Time×Post2022`. A equação estimada foi:
+
+Esse framework permite  decompor  efeitos  imediatos  (β₂)  e  mudanças  de tendência (β₃) associados à

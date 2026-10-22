@@ -1,0 +1,33 @@
+ive this tool only a SMILES string
+
+Patent Search: Checks if a compound is novel or patented. Give this tool only a SMILES string
+
+Modify compound: Proposes small modifications to a compound, as specified by SMILES
+
+Email: Format as email\_address | subject | body
+
+Literature Answer: Useful to answer questions that require specific information.
+
+Ask a specific question.
+
+Use the following format:
+
+Question: the input question you must answer
+
+Thought: you should always think about what to do
+
+Action: the action to take, should be one of [Molecule search, Purchase, Patent Search, Modify compound, Email, Lit- erature Answer]
+
+Action Input: the input to the action
+
+Observation: the result of the action
+
+... (this Thought/Action/Action Input/Observation can repeat N times)
+
+Thought: I now know the final answer
+
+Final Answer: the final answer to the original input question
+
+Begin!
+
+Question: Propose a compound with similar properties to the drug Dasatinib. Find a supplier that sells it. Do

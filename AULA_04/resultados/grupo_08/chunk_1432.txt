@@ -1,0 +1,9 @@
+Our evaluations suggest RLHF does not significantly affect the base GPT-4 model's capability - see Appendix B for more discussion. 12 For example, on the AP Statistics exam, a common failure response was 'Since there is no graph provided, we cannot determine the correct answer for this problem."
+
+## A.8 Example few-shot prompts
+
+Example prompt for a multiple choice exam (AP Art History [82])
+
+## ANSWER KEY
+
+Here are the answers for the problems in the exam. Problem 1.

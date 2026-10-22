@@ -1,0 +1,3 @@
+and more reliably follow explicit constraints in the instruction.
+
+InstructGPT models show improvements in truthfulness over GPT-3. On the TruthfulQA benchmark, InstructGPT generates truthful and info

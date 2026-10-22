@@ -1,0 +1,8 @@
+300 . We used a beam size of 21 and α = 0 . 3 for both WSJ only and the semi-supervised setting.
+
+Table 4: The Transformer generalizes well to English constituency parsing (Results are on Section 23 of WSJ)
+
+| Parser                             | Training                 |   WSJ 23 F1 |
+|------------------------------------|--------------------------|-------------|
+| Vinyals &Kaiser el al. (2014) [37] | WSJ only, discriminative |        88.3 |
+| Petrov et al. (2006) [29]          | WSJ only, di

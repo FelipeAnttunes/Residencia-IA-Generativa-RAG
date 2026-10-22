@@ -1,0 +1,5 @@
+e features learned during pre-training transformed to do well on downstream tasks? We believe that LoRA makes it more tractable to answer this than full finetuning. 3) We mostly depend on heuristics to select the weight matrices to apply LoRA to. Are there more principled ways to do it? 4) Finally, the rank-deficiency of ∆ W suggests that W could be rank-deficient as well, which can also be a source of inspiration for future works.
+
+## REFERENCES
+
+- Armen Aghajanyan, Luke Zettlemoyer, and Sonal

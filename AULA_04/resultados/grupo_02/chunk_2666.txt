@@ -1,0 +1,7 @@
+icient Frontier    |  20 |
+| C          | Caveats                                          |  22 |
+| D          | Supplemental Figures                             |  23 |
+
+## 1 Introduction
+
+Language provides a natural domain for the study of artificial intelligence, as the vast majority of reasoning tasks can be efficiently expressed and evaluated in language, and the world's text provides a wealth of data for unsupervised learning via generative modeling. Deep learning has recently seen rapid

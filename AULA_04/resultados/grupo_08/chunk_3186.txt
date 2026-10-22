@@ -1,0 +1,1 @@
+Kingma and Jimmy Ba. Adam: A method for stochastic optimization, 2017. - Dmitry Lepikhin, HyoukJoong Lee, Yuanzhong Xu, Dehao Chen, Orhan Firat, Yanping Huang, Maxim Krikun, Noam Shazeer, and Zhifeng Chen.

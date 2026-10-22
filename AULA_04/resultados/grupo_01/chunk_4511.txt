@@ -1,0 +1,3 @@
+v:1909.05863 .
+- Qian, Y., Muaz, U., Zhang, B., and Hyun, J. W. (2019). Reducing gender bias in word-level language models with a gender-equalizing loss function. arXiv preprint arXiv:1905.12801 .
+- R

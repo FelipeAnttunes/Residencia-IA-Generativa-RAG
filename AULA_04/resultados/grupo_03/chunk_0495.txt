@@ -1,0 +1,3 @@
+lus 497? A:                                                                                                                                                                                                                                                                                                      |
+| Target            | Completion → | 1053                                                                                                                                                                                                                                                                                                                             |
+|                   |              | Figure G.47: Formatted dataset example for Arithmetic 3D+

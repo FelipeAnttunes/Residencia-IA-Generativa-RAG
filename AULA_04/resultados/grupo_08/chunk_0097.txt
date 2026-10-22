@@ -1,0 +1,1 @@
+arXiv preprint arXiv:1602.02410 , 2016. - [16] Łukasz Kaiser and Samy Bengio. Can active memory replace attention?

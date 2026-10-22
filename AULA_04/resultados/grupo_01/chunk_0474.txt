@@ -1,0 +1,2 @@
+Christopher Clark and Matt Gardner. 2018. Simple and effective multi-paragraph reading comprehension. In ACL .
+- Kevin Clark, Minh-Thang Luong, Christopher D Manning, and Quoc Le. 2018. Semi-supervise

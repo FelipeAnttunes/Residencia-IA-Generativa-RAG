@@ -1,0 +1,3 @@
+aluating each output individually, labelers rank all the outputs for a given prompt. Ties are encouraged in cases where two outputs seem to be of similar quality.
+
+Table 12: Labeler demographic data

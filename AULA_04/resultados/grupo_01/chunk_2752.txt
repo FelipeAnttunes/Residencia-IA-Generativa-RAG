@@ -1,0 +1,3 @@
+a large, outdated VGA connector into a small, modern smartphone charging port.
+
+Table 3. Example prompt demonstrating GPT-4's visual input capability. The prompt consists of a question about an image

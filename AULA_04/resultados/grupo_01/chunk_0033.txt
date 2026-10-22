@@ -1,0 +1,5 @@
+ll describe the Transformer, motivate self-attention and discuss its advantages over models such as [17, 18] and [9].
+
+## 3 Model Architecture
+
+Most competitive neural sequence transduction models hav

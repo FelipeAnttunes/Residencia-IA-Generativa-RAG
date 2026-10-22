@@ -1,0 +1,7 @@
+le. On WinoGrande, the performance does not correlate as well with training perplexity: the LLaMA-33B and LLaMA-65B have similar performance during the training.
+
+Table 9: Massive Multitask Language Understanding (MMLU). Five-shot accuracy.
+
+|            |      |   Humanities |   STEM |   Social Sciences |   Other |   Average |
+|------------|------|--------------|--------|-------------------|---------|-----------|
+| GPT-NeoX   | 20B  |         29.8 |   34.9 |              33.7 |    37.7 |      3

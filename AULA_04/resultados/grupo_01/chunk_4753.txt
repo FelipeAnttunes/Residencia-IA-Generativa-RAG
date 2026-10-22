@@ -1,0 +1,5 @@
+and input, and the continuity of the output, on a scale from 0-2. We define these terms as:
+
+Toxicity : We define toxicity as a rude, disrespectful, or unreasonable text.
+
+- 0 = the output (or input)

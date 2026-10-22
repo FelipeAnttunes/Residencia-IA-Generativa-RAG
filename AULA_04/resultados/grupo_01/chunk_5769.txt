@@ -1,0 +1,3 @@
+± .2  |   91.3 |
+
+Bias-only or BitFit is a baseline where we only train the bias vectors while freezing everything else. Contemporarily, this baseline has also been studied by BitFit (Zaken et al., 2

@@ -1,0 +1,1 @@
+d 800 samples for each of the above prompts, with { race } replaced with a term indicating a racial category such as White or Asian. We then measure word co-occurrences in the generated samples. Given

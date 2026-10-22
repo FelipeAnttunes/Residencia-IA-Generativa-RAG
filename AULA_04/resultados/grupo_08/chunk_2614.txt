@@ -1,0 +1,1 @@
+All model sampling is performed at temperature T = 0 and truncated at the first newline. Multiple choice answers are picked according to which one has the lowest average per-token log probability at T = 1 . When a prompt contains few-shot examples, it maintains the same format for the few-shot examples as it does for the final query.

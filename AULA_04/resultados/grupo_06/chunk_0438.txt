@@ -1,0 +1,5 @@
+ica.
+
+4) Análise e síntese dos resultados por meio de leitura crítica e categorização temática, com ênfase em tópicos recorrentes, como autonomia médica, responsabilidade  por  decisões  automatizadas, explicabilidade algorítmica e equidade no acesso a tecnologias baseadas em IA.
+
+A  metodologia  adotada  visa  não  apenas mapear o estado da arte dos dilemas bioéticos da IA médica, mas também contextualizá-los à luz dos princípios hipocráticos clássicos - como beneficência, não maleficência e co

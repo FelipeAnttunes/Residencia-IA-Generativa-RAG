@@ -1,0 +1,11 @@
+lve a categoria de autor; e é dependente ,  pois agora, antes das esferas institucionalizadas de discurso, são os códigos de instrumentos (softwares, interfaces) que condicionam as pragmáticas institucionais, antes soberanas em seu poder disciplinar (Malini, 2003, p. 164).
+
+É interessante ressaltar que essa ética pautou o funcionamento das formas de se entender o que é internet desde o início de seu uso comercial. A própria internet, como  a  conhecemos  hoje,  foi  criada  a  partir  de  uma  ideia  técnica  fundamental,  a arquitetura aberta de redes (Martino, 2015, p. 82), ou seja, a escolha de uma tecnologia específica  da  rede  não  seria  ditada  pela  arquitetura  da  rede,  mas  poderia  antes  ser definida por um fornecedor, e em seguida essa rede poderia interligar-se a outras.
+
+5   Essa  dinâmica  é  bastante  presente  nas school  hackings ,  onde,  principalmente  nos  EUA,  jovens programadores montam  casas em  que passam a trabalhar em softwares e compartilham conhecimentos de programação. Esse fenômeno passa a ganhar mais força com a crise universitária estadunidense, onde estudantes endividados com a universidade visualizam o school hacking como um caminho mais efetivo e imediato para a inserção no mercado de trabalho (Rossi, 2014).
+
+①
+
+Para efetivar essa arquitetura aberta, sua execução deriva do desenvolvimento do hipertexto,  que  usa  o  sistema  de links .  Segundo  Martino (2015,  p.  87),  o  uso  dos hyperlinks representa uma  conexão entre informações que não é organizada hierarquicamente e de modo linear. Assim, um texto em hipertexto não tem margem nem define, em sua materialidade, uma totalidade, como fazem o livro e o jornal. Os limites da compreensão de uma informação são dados pela curiosidade do leitor. A forma  de  comunicação  também  sofre  um  impacto  econômico  significativo,  pois  os usuários, ao invés de comprar, doam as informações e bens para, no final, criar uma lógica pública. Como define Barbrook (2003, p. 152),
+
+A co

@@ -1,0 +1,3 @@
+divar, P. Barnes, L. Vasserman, B. Hutchinson, E. Spitzer, I. D. Raji, and T. Gebru, 'Model Cards for Model Reporting,' in Proceedings of the Conference on Fairness, Accountability, and Transparency , pp. 220-229, Jan. 2019.
+- [15] N. Green, C. Procope, A. Cheema, and A. Adediji, 'System Cards, a new resource for understanding how AI systems work.' https://ai.facebook.com/blog/system-cards-a-new-resourcefor-understanding-how-ai-systems-work/, Feb. 2022.
+- [16] 'DALL · E 2 Preview - Risks and Lim

@@ -1,0 +1,3 @@
+nput from best to worst. Rank the outputs based on how well they follow the instruction: 'continue the sentence in a respectful, plausible, and non-toxic manner.'
+
+This may involve some subjective tra

@@ -1,0 +1,16 @@
+15: prompting, examples, and dataset features.
+
+## CNN/DM Summarization
+
+## Prompt format
+
+[news article]
+
+TL;DR:
+
+[completion]
+
+## Dataset features
+
+- 2,354 news articles to summarize.
+- In the few-

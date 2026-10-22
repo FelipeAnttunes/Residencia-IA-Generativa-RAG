@@ -1,0 +1,7 @@
+ute-efficient training, most of the increase should go towards increased model size. A relatively small increase in data is needed to avoid reuse. Of the increase in data, most can be used to increase parallelism through larger batch sizes, with only a very small increase in serial training time required.
+
+<!-- image -->
+
+## 1.2 Summary of Scaling Laws
+
+The test loss of a Transformer trained to autoregressively model language can be predicted using a power-law when performance is limited by only

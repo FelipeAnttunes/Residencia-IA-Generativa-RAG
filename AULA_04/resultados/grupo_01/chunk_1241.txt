@@ -1,0 +1,5 @@
+uture work we will more aggressively remove data contamination.
+
+## 2.3 Training Process
+
+As found in [KMH + 20, MKAT18], larger models can typically use a larger batch size, but require a smaller lea

@@ -1,0 +1,5 @@
+W. Zaremba, 'Evaluating Large Language Models Trained on Code,' July 2021.
+- [6] L. Weidinger, J. Mellor, M. Rauh, C. Griffin, J. Uesato, P.-S. Huang, M. Cheng, M. Glaese, B. Balle, A. Kasirzadeh, Z. Kenton, S. Brown, W. Hawkins, T. Stepleton, C. Biles, A. Birhane, J. Haas, L. Rimell, L. A. Hendricks, W. Isaac, S. Legassick, G. Irving, and I. Gabriel, 'Ethical and social risks of harm from Language Models,' Dec. 2021.
+- [7] I. Solaiman, M. Brundage, J. Clark, A. Askell, A. Herbert-Voss, J. Wu, A. Radford, G. Krueger, J. W. Kim, S. Kreps, M. McCain, A. Newhouse, J. Blazakis, K. McGuffie, and J. Wang, 'Release Strategies and the Social Impacts of Language Models,' Nov. 2019.
+- [8] A. Radford, 'Improving language understanding with unsupervised learning.' https://openai.com/research/language-unsupervised, June 2018.
+- [9] A. Radford, J. Wu, D. Amodei, D. Amodei, J. Clark, M. Brundage, I. Sutskever, A. Askell, D. Lansky, D. Hernandez, and D. Luan, 'Better language models and their implica

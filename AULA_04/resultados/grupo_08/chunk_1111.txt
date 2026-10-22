@@ -1,0 +1,1 @@
+The third PASCAL recognizing textual entailment challenge. In Proceedings of the ACL-PASCAL workshop on textual entailment and paraphrasing , pages 1-9. Association for Computational Linguistics, 2007.

@@ -1,0 +1,29 @@
+4.4 Identificação de referências ao espaço público
+
+A  hipótese  central  requer  mensurar  a  frequência  com  que  pesquisadores descrevem o Twitter/X como arena de deliberação pública. Para tanto, selecionamos quatro  expressõeschave:  'espaço  público',  'public  sphere',  'arena  de  debate'  e 'opinião pública' (Feldman ; Sanger, 2007; Jurafsky; Martin, 2020). Implementamos em Python uma função de busca baseada em expressões regulares com delimitadores finegrained (`\b...\b`), aplicada de forma iterativa aos campos `Title` e `Abstract` de cada registro. Quando um termo era detectado, a variável binária `mentions\_public` recebia valor 1, indicando correspondência confiável; caso contrário, recebia 0. Esse método garante  objetividade  e  evita  enviesamentos  manuais,  ao  mesmo  tempo  que  facilita auditoria posterior do código-fonte.
+
+<!-- image -->
+
+11
+
+## 4.5 Séries temporais e cálculo de proporções
+
+Com  a  sinalização  de  menções  a  espaço  público,  agrupamos  o corpus por `Year` para derivar duas séries temporais: N ₜ (quantidade total de publicações em cada ano) e M ₜ (quantidade de publicações com `mentions\_public = 1`). A proporção anual P ₜ = (M ₜ / N ₜ ) × 100% foi então calculada para oferecer perspectiva relativa. Plotamos as  séries  N ₜ (Figura  1)  e  P ₜ (Figura  2),  utilizando  o  pacote  `matplotlib`  com configurações de alta legibilidade -fonte sem serifa, grid sutil e exportação a 300 dpi -conforme recomendações de Tufte (2001) e Cleveland (1994). Os gráficos destacam o crescimento inicial, estabilização e queda no volume de publicações relacionadas à plataforma digital.
+
+<!-- image -->
+
+Fonte
+
+: Elaboração própria
+
+<!-- image -->
+
+<!-- image -->
+
+Fonte
+
+: Elaboração própria
+
+## 4.6 Análise de intervenção em séries temporais
+
+Para investigar o impacto específico da aquisição do Twitter por Elon Musk (outubro/2022), adotamos o método de séries temporais interrompidas (ITS) descrito em Bernal, Cummins e Gasparrini (2017). Empregamos

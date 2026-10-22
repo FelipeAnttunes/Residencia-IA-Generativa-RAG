@@ -1,0 +1,7 @@
+n Advances in Neural Information Processing Systems 30 , pages 5998-6008.
+- Ben Wang and Aran Komatsuzaki. 2021. GPT-J6B: A 6 Billion Parameter Autoregressive Language Model. https://github.com/kingoflolz/ mesh-transformer-jax .
+- Xuezhi Wang, Jason Wei, Dale Schuurmans, Quoc Le, Ed Chi, Sharan Narang, Aakanksha Chowdhery,
+
+and Denny Zhou. 2022. Self-consistency improves chain of thought reasoning in language models.
+
+- Jason Wei, Yi Tay, Rishi Bommasani, Colin Raffel, Barret Zoph, Sebastian Bor

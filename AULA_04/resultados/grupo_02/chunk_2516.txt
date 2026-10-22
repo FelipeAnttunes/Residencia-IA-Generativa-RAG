@@ -1,0 +1,3 @@
+those of ∆ W q with varying r and a random baseline. ∆ W q amplifies directions that are important but not emphasized in W . ∆ W with a larger r tends to pick up more directions that are already emphasized in W .
+
+<!-- image -->

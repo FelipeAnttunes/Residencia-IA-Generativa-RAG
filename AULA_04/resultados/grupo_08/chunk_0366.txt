@@ -1,0 +1,1 @@
+Quando uma decisão clínica é tomada com base em recomendação algorítmica, quem deve ser responsabilizado por seus resultados? O médico? O desenvolvedor do algoritmo?

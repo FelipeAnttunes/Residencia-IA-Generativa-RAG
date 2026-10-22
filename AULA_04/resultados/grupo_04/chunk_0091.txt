@@ -1,0 +1,13 @@
+reencher a lacuna de orientação prática, oferecendo um guia metodológico para o escrita acadêmica ética, responsável e humana com inteligência artificial com ênfase na Ciência Política e voltado especialmente para jovens pesquisadores e estudantes ainda receosos em utilizar a IA em seus trabalhos. O uso ético refere-se à adesão aos princípios de integridade científica (não fabricar dados, não plagiar); o uso responsável tange à transparência algorítmica e à privacidade de dados de pesquisa; já o uso humano diz respeito à preservação da agência e da voz do pesquisador, impedindo que a tecnologia substitua o pensamento crítico.
+
+O guia é estruturado em cinco fases que orientam o pesquisador para uma colaboração ética e responsável, assegurando que a autoria humana permaneça central no processo. Nesse sentido, em vez de focar somente no que evitar, o objetivo é mostrar como unir a eficiência da máquina com a prevalência do pensamento humano, lidando diretamente com os três riscos aqui apresentados.
+
+## II. Guia prático para uso ético, responsável e humano da IA generativa na escrita acadêmica
+
+Diante de tais desafios, elaboramos um guia prático composto por sete etapas a serem observadas durante a escrita com IA buscando equilíbrio entre um uso ético, responsável e que valorize o humano. O Quadro 1 resume as etapas para efeitos didáticos.
+
+Quadro 1 - Etapas para uso ético, responsável e humano da IA na escrita acadêmica
+
+|              | Fase                                       | Foco Principal                                                 | Objetivo                                                                                                   |
+|--------------|--------------------------------------------|----------------------------------------------------------------|------------------------------------------------------------------------------------------------------------|
+| Pré- escrita | 1. Planejamento humano para o uso de IA    | Estruturação pré-IA, pro

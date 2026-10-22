@@ -1,0 +1,3 @@
+social biases and worldviews.
+
+The evaluation process we ran helped to generate additional qualitative evidence of societal biases in various versions of the GPT-4 model. We found that the model has

@@ -1,0 +1,3 @@
+s sistemas e na rastreabilidade  das  decisões.  Isso  implica,  por exemplo,  que  todo  sistema  de  IA  utilizado  em saúde deve manter registros acessíveis dos dados que foram utilizados, dos modelos que foram apli -cados e das recomendações que foram emitidas, dos contextos em que o foram e por quem  5 .
+
+Na prática clínica, é essencial que o médico man -tenha autonomia crítica diante dos sistemas auto -matizados e os utilize como ferramentas de apoio, e  não  como  substitutos  do  julgame

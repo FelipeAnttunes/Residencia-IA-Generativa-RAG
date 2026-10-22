@@ -1,0 +1,1 @@
+We thank our collaborators at Casetext and Stanford CodeX for conducting the simulated bar exam: P. Arredondo (Casetext/Stanford CodeX), D. Katz (Stanford CodeX), M. Bommarito (Stanford CodeX), S. Gao (Casetext).

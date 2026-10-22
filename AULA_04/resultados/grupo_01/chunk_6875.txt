@@ -1,0 +1,5 @@
+of thumb was used for most runs:
+
+<!-- formula-not-decoded -->
+
+We expect that this formula could be improved. There may be a dependence on network width, likely set by the initialization scale. The

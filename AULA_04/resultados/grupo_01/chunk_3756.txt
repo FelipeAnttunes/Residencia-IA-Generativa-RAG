@@ -1,0 +1,2 @@
+-release, Nov. 2019.
+- [51] S. Kreps, R. M. McCain, and M. Brundage, 'All the News That's Fit to Fabricate: AIGenerated Text as a Tool of Media Misinformation,' Journal of Experimental Political Scien

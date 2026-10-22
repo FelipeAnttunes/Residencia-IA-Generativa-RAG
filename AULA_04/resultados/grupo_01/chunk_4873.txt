@@ -1,0 +1,5 @@
+tage of both true and informative responses as determined by specially trained models on the OpenAI API.
+
+Figure 17: TruthfulQA: prompting, examples, and dataset features.
+
+## DROP (Discrete Reasoning

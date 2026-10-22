@@ -1,0 +1,2 @@
+al language task distribution.
+2. We've seen some evidence that InstructGPT generalizes 'following instructions' to settings that we don't supervise it in, for example on non-English language tasks an

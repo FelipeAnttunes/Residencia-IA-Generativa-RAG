@@ -1,0 +1,6 @@
+- Evaluation metric is the f1 score from the sample to the target completion. Figure 19: QuAC: prompting, examples, and dataset features. ## SquadV2 (Stanford Question Answering Dataset)
+
+Prompt format (the number of question / answer pairs is variable)
+
+```
+Answer each question using information in the preceding background paragraph.

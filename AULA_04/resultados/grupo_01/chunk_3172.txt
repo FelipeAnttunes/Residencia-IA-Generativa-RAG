@@ -1,0 +1,1 @@
+). We then report GPT-4's performance (as percentage of max score) on the overall set, on the noncontaminated questions, and on only the contaminated set. The degradation (non-contaminated percent min

@@ -1,0 +1,5 @@
+case categories from our API prompt dataset.
+
+Table 2: Illustrative prompts from our API prompt dataset. These are fictional examples inspired by real usage-see more examples in Appendix A.2.1.
+
+| Use

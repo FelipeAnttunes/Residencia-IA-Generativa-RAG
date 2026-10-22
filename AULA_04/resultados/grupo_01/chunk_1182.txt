@@ -1,0 +1,1 @@
+ompletion (for example an English sentence and the French translation), and few-shot works by giving K examples of context and completion, and then one final example of context, with the model expecte

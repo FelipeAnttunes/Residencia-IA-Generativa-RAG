@@ -1,0 +1,7 @@
+## B.2 Efficient Training
+
+Now we assemble the implications of (B.3) and (B.4). First, note that inserting (B.4) into (B.3) yields
+
+<!-- formula-not-decoded -->
+
+which implies that for compute-efficient training, we should train to a fi xed percentage α N α S ≈ 10% above the converged loss. Next, let's determine how the optimal loss depends on the compute budget.

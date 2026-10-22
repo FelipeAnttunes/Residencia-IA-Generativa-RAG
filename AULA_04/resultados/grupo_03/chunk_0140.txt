@@ -1,0 +1,5 @@
+predi -ção de eventos cardiovasculares 22 .  No  entanto, essa superioridade técnica não implica neutra -lidade  ética.  Como  advertem  alguns  autores, o  desempenho  dos  algoritmos  depende  forte -mente da qualidade, diversidade e representativi -dade dos dados utilizados em seu treinamento 21 .
+
+Diversos estudos apontam que sistemas trei -nados  com  dados  historicamente  enviesados tendem a replicar e até amplificar desigualdades preexistentes.  Um  exemplo  emblemático  é  o algoritmo  de  gerenciamento  populacional  de saúde que subestimava a gravidade da condição de pacientes negros, pois utilizava como proxy o custo com cuidados de saúde 14 -  um indica -dor  influenciado  por  desigualdade  estrutural. A  aplicação  acrítica  desses  sistemas  pode, portanto, violar o princípio da beneficência por produzir resultados discriminatórios e ineficazes para determinados grupos.
+
+Além disso,  o  risco  de  viés  algorítmico  não se limita a questões raciais ou socioeconômicas.

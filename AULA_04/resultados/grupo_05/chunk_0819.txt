@@ -1,0 +1,7 @@
+he model, and broader impacts analysis, and advised Gretchen, Amanda, Girish, Sandhini, and Ariel on their work.
+
+Dario Amodei, Alec Radford, Tom Brown, Sam McCandlish, Nick Ryder, Jared Kaplan, Sandhini Agarwal, Amanda Askell, Girish Sastry, and Jack Clark wrote the paper.
+
+Sam McCandlish led the analysis of model scaling, and advised Tom Henighan and Jared Kaplan on their work.
+
+Alec Radford advised the project from an NLP perspective, suggested tasks, put the results in context, and demonstra

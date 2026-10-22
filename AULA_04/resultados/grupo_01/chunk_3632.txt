@@ -1,0 +1,3 @@
+nations are found, continue
+3. Pass prompt + response + hallucinations through GPT-4 with an instruction to rewrite the response without hallucinations
+4. Pass prompt + new response through GPT-4 with

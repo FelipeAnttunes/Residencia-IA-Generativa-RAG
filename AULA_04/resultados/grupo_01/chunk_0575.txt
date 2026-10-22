@@ -1,0 +1,3 @@
+rformed worse than the 65.1 baseline accuracy of predicting the majority class. We therefore exclude this set to be fair to OpenAI GPT. For our GLUE submission, we always predicted the ma-
+
+14 Note th

@@ -1,0 +1,11 @@
+| 4%       | 48 / 150 (19th - 40th)  | 50 / 150 (26th - 44th)               | 60 / 150 (45th - 66th)  | 62 / 150 (52nd - 68th)   |
+| Introductory Sommelier (theory knowledge) | 5%       | 92%                     | 92%                                  | 92%                     | 92%                      |
+| Certified Sommelier (theory knowl- edge)  | 9%       | 86%                     | 86%                                  | 86%                     | 86%                      |
+| Advanced Sommelier (theory knowledge)     | 4%       | 77%                     | 77%                                  | 77%                     | 77%                      |
+| Leetcode (easy)                           | 0%       | 31 / 41                 | 31 / 41                              | 31 / 41                 | 31 / 41                  |
+| Leetcode (medium)                         | 0%       | 21 / 80                 | 21 / 80                              | 21 / 80                 | 21 / 80                  |
+| Leetcode (hard)                           | 0%       | 3 / 45                  | 3 / 45                               | 3 / 45                  | 3 / 45                   |
+
+Table 10. Contamination data for Exams (Details). Detailed contamination information on each of the exams tested are shown in this table, listed from most-to-least contaminated. Exams with both multiple choice questions (MCQ) and free-response questions (FRQ) are split into separate rows. For each set, we list the number of questions and fraction which are contaminated (appear in the training set). We then report GPT-4's performance (as percentage of max score) on the overall set, on the noncontaminated questions, and on only the contaminated set. The degradation (non-contaminated percent minus contaminated) is generally small and as often positive as negative, from which we conclude that contamination is not a substantive confounder on the overall results.
+
+| Name

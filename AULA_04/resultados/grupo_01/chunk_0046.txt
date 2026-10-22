@@ -1,0 +1,5 @@
+(right) Multi-Head Attention consists of several attention layers running in parallel.
+
+<!-- image -->
+
+of the values, where the weight assigned to each value is computed by a compatibility function

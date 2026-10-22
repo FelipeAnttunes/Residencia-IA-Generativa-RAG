@@ -1,0 +1,8 @@
+oduction to methodology and encoding rules,' Journal of chemical information and computer sciences , vol. 28, no. 1, pp. 31-36, 1988.
+- [81] E. Calvano, G. Calzolari, V. Denicolò, and S. Pastorello, 'Artificial Intelligence, Algorithmic Pricing and Collusion,' Apr. 2019.
+
+- [82] D. Krueger, T. Maharaj, and J. Leike, 'Hidden Incentives for Auto-Induced Distributional Shift,' Sept. 2020.
+- [83] S. J. DeCanio, 'Robots and humans - complements or substitutes?,' Journal of Macroeconomics , vol. 49, pp. 280-291, Sept. 2016.
+- [84] A. Korinek and J. E. Stiglitz, 'Artificial Intelligence and Its Implications for Income Distribution and Unemployment,' in The Economics of Artificial Intelligence: An Agenda , pp. 349-390, University of Chicago Press, Jan. 2018.
+- [85] J. H. Choi, K. E. Hickman, A. Monahan, and D. Schwarcz, 'ChatGPT Goes to Law School,' Jan. 2023.
+- [86] L. R. Raymond, E. Brynjolfsson, and D. Li, 'Augmented intelligence: The effects of ai on productivity and work practices,' Sep 2

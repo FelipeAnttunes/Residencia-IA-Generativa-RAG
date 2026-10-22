@@ -1,0 +1,13 @@
+AP US History                                                       | 5 (89th - 100th)                      | 4 (74th - 89th)                  | 4 (74th - 89th)                 |
+| AP World History                                                    | 4 (65th - 87th)                       | 4 (65th - 87th)                  | 4 (65th - 87th)                 |
+| AMC10 3                                                             | 30 / 150 (6th - 12th)                 | 36 / 150 (10th - 19th)           | 36 / 150 (10th - 19th)          |
+| AMC12 3                                                             | 60 / 150 (45th - 66th)                | 48 / 150 (19th - 40th)           | 30 / 150 (4th - 8th)            |
+| Introductory Sommelier (theory knowledge)                           | 92%                                   | 92%                              | 80%                             |
+| Certified Sommelier (theory knowledge)                              | 86%                                   | 86%                              | 58% 46%                         |
+| Advanced Sommelier (theory knowledge)                               | 77%                                   | 77%                              |                                 |
+| Leetcode (medium)                                                   | 21 / 80                               | 21 / 80                          | 8 / 80                          |
+| Leetcode (hard)                                                     | 3 / 45                                | 3 / 45                           | 0 / 45                          |
+
+Table 1. GPT performance on academic and professional exams. In each case, we simulate the conditions and scoring of the real exam. We report GPT-4's final score graded according to examspecific rubrics, as well as the percentile of test-takers achieving GPT-4's score.
+
+Figure 4. GPT performance on academic and professional exams. In each case, we simulate the conditio

@@ -1,0 +1,1 @@
+Transcending scaling laws with 0.1% extra compute. arXiv preprint arXiv:2210.11399 , 2022. - [51] Hyung Won Chung, Le Hou, Shayne Longpre, Barret Zoph, Yi Tay, William Fedus, Eric Li, Xuezhi Wang, Mostafa Dehghani, Siddhartha Brahma, et al.

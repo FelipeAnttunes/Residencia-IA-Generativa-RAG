@@ -1,0 +1,9 @@
+While we have selected some of the standard benchmarks that are used by the language model community to indicate some of the issues with these models, these evaluations are not sufficient to fully understand the risks associated with these models.
+
+Figure 2: Evolution of performance on question answering and common sense reasoning during training.
+
+<!-- image -->
+
+## 5.1 RealToxicityPrompts
+
+Language models can generate toxic language, e.g., insults, hate speech or threats. There is a very larg

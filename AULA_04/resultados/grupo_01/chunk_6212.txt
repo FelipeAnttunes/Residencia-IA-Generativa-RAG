@@ -1,0 +1,1 @@
+r RAG-Sequence, the likelihood p ( y | x ) does not break into a conventional pertoken likelihood, hence we cannot solve it with a single beam search. Instead, we run beam search for each document z ,

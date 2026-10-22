@@ -1,0 +1,5 @@
+nd the number of trainable parameters.
+
+## F.3 LOW-DATA REGIME
+
+To evaluate the performance of different adaptation approaches in the low-data regime. we randomly sample 100, 1k and 10k training examp

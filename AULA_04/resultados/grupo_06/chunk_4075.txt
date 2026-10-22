@@ -1,0 +1,5 @@
+natural language using reinforcement learning. CoRR , abs/1709.00103, 2017. URL http:// arxiv.org/abs/1709.00103 .
+
+## A LARGE LANGUAGE MODELS STILL NEED PARAMETER UPDATES
+
+Few-shot learning, or prompt engineering, is very advantageous when we only have a handful of training samples. However, in practice, we can often afford to curate a few thousand or more training examples for performance-sensitive applications. As shown in Table 8, fine-tuning improves the model performance drastically compa

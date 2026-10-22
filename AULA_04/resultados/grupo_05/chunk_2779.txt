@@ -1,0 +1,6 @@
+91.1      |
+| LoRA+PE     | r = r = 64 , l = 8 , l = 4         | 302.1M                   |      76.2 | 91.4 91.3 |
+|             | r q = r v = 32 , l p = 8 , l i = 4 | 151.1M                   |      75.9 |           |
+| LoRA+PL     | r q = r v = 8 , l p = 8 , l i = 4  | 52.8M                    |      72.9 | 90.2      |
+
+Table 16: Validation accuracy of different methods on subsets of MNLI using GPT-3 175B. MNLIn describes a subset with n training examples. We evaluate with the full validatio

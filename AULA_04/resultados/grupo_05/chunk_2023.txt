@@ -1,0 +1,3 @@
+2021), or augment this data with synthetic instructions.
+
+As discussed in detail in Gabriel (2020), there are subtle differences between aligning to instructions, intentions, revealed preferences, ideal preferences, interests, and values. Gabriel (2020) advocate for a principle-based approach to alignment: in other words, for identifying 'fair principles for alignment that receive reflective endorsement despite widespread variation in people's moral beliefs.' In our paper we align to the inferre

@@ -1,0 +1,3 @@
+4 ± 2% winrate vs. our baseline, compared to 26.8 ± 2% and 29.8 ± 2% for our version of T0 and FLAN, respectively).
+
+InstructGPT models show promising generalization to instructions outside of the RLH

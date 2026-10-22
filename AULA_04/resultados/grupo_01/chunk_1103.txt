@@ -1,0 +1,2 @@
+Compute Used to Train Language Models         | Total Compute Used to Train Language Models          |  46 |
+| E                | Human Quality Assessment of Synthetic News Articles | Human Quality A

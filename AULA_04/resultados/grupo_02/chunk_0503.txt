@@ -1,0 +1,3 @@
+set by normalizing by the unconditional probability of each completion, by computing P (completion | context) P (completion | answer context) , where answer context is the string "Answer: " or "A: " and is used to prompt that the completion should be an answer but is otherwise generic.
+
+On tasks that involve binary classification, we give the options more semantically meaningful names (e.g. 'True' or 'False' rather than 0 or 1) and then treat the task like multiple choice; we also sometimes fram

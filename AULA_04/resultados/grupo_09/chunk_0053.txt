@@ -1,0 +1,2 @@
+| Luong et al. (2015) [23]           | multi-task               |        93.0 |
+| Dyer et al. (2016) [8]             | generative               |        93.3 |

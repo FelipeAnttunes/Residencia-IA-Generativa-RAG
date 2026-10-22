@@ -1,0 +1,1 @@
+In this paper, we adopt a more parameter-efficient approach, where the task-specific parameter increment ∆Φ = ∆Φ(Θ) is further encoded by a much smaller-sized set of parameters Θ with | Θ | ≪| Φ 0 | . The task of finding ∆Φ thus becomes optimizing over Θ :

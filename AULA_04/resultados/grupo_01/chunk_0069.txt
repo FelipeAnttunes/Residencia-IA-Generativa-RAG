@@ -1,0 +1,5 @@
+ward network, which is applied to each position separately and identically. This consists of two linear transformations with a ReLU activation in between.
+
+<!-- formula-not-decoded -->
+
+While the line

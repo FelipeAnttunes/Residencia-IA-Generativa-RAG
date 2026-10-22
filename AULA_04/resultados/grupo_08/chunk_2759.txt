@@ -1,0 +1,1 @@
+1 and gradient clipping of 1 . 0 . We use 2 , 000 warmup steps, and vary the learning rate and batch size with the size of the model (see Table 2 for details).

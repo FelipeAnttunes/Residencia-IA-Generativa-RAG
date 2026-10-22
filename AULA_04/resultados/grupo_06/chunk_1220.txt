@@ -1,0 +1,7 @@
+ts.
+
+Ben Mann and Alec Radford collected, filtered, deduplicated, and conducted overlap analysis on the training data.
+
+Melanie Subbiah, Ben Mann, Dario Amodei, Jared Kaplan, Sam McCandlish, Tom Brown, Tom Henighan, and Girish Sastry implemented the downstream tasks and the software framework for supporting them, including creation of synthetic tasks.
+
+Jared Kaplan and Sam McCandlish initially predicted that a giant language model should show continued gains, and applied scaling laws to help pre

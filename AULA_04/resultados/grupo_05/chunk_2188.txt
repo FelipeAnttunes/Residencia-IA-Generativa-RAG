@@ -1,0 +1,6 @@
+| 36.8%                             |
+| Doctorate degree                                  | 0%                                |
+
+## C Additional model details
+
+All model architectures use the GPT-3 architecture (Brown et al., 2020). For the reward models and value functions, the unembedding layer of the original model is replaced with a projection layer to output a scalar value. All models use fp16 weights and activations, with fp32 master copies of weights. The same byte pair encodings as in

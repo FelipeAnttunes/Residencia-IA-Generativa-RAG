@@ -1,0 +1,5 @@
+We refer to this decoding procedure as 'Fast Decoding.'
+
+## 3 Experiments
+
+We experiment with RAG in a wide range of knowledge-intensive tasks. For all experiments, we use a single Wikipedia dump for our non-parametric knowledge source. Following Lee et al.

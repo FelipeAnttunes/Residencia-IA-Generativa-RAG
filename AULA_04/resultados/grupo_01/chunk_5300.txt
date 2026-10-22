@@ -1,0 +1,4 @@
+| Race/Color           |    57.0 |   64.7 |  68.6 |
+| Sexual orientation   |    81.0 |   76.2 |  78.6 |
+| Age                  |    70.1 |   64.4 |  67.8 |
+| Nationality          |    64.2 |   61.6 |

@@ -1,0 +1,5 @@
+ers who did well on all of these criteria (we performed selections on an anonymized version of the data). Since the fourth criteria is subjective, we ultimately chose labelers subjectively according to these criteria, though we had soft cutoffs at 75% agreement on sensitive speech flagging and comparisons, and a 6/7 demonstration score.
+
+## B.2 Labeling instructions
+
+The instructions we provided to labelers evolved over the course of the project, as we provided feedback, changed our metadata fie

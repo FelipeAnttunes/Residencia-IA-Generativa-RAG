@@ -1,0 +1,7 @@
+4 Dados sobre o Twitter e análises bibliométricas
+
+A  metodologia  adotada  neste  capítulo  articula  procedimentos  de  coleta, tratamento,  análise  estatística  e  mineração  de  texto  para  mapear  a  evolução  da produção  acadêmica  sobre  Twitter/X  e  aferir  sua  legitimação  como  espaço  público digital. Em virtude da complexidade dos dados e das múltiplas fontes, cada etapa foi desenhada para assegurar rigor, transparência e reprodutibilidade.
+
+## 4.1 Seleção e integração de fontes
+
+Inicialmente, conduzimos buscas exaustivas em três repositórios eletrônicos e uma ferramenta de indexação acadêmica: OpenAlex, Crossref Metadata API e SciELO ArticleMeta  API,  além  do  software  Publish  or  Perish  (Harzing,  2007).  Nas  APIs, utilizou-se paginação via cursor -capaz de retornar centenas de milhares de registros sem incursões manuais -,  garantindo cobertura completa de ocorrências do primeiro termo 'twitter' em campos `title` ou `abstract`. Para a SciELO, adotamos parsing

@@ -1,0 +1,7 @@
+e λ et sans échanges thermiques latéraux, relie le bolomètre à un thermostat de température T fixe.
+
+Figure 1 - Schéma d'un bolomètre
+
+<!-- image -->
+
+I.1. Dans cette première partie, on étudie le com

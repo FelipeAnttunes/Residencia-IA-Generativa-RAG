@@ -1,0 +1,4 @@
+mmary of Power Laws                            |  20 |
+| B          | Empirical Model of Compute-Efficient Frontier    |  20 |
+| C          | Caveats                                          |  22 |
+|

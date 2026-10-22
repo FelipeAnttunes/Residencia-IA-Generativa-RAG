@@ -1,0 +1,11 @@
+ns), it may be possible to use a larger learning rate. We did not experiment with higher learning rates for training runs that did not proceed to convergence.
+
+## D Supplemental Figures
+
+## D.1 Early Stopping and Test vs Train
+
+In section 5.3 we described the result shown in Figure 16, which provides a prediction for a lower bound on the early stopping step. We also show the train and test loss for a given model size when training on different sized datasets.
+
+## D.2 Universal Transformers
+
+We c

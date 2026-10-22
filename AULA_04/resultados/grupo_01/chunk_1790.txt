@@ -1,0 +1,1 @@
+ect of scale on language model performance. [KMH + 20, RRBS19, LWS + 20, HNA + 17], find a smooth power-law trend in loss as autoregressive language models are scaled up. This work suggests that this

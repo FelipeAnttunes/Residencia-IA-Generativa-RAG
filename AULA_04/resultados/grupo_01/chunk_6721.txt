@@ -1,0 +1,5 @@
+this equation should not be trusted for very large models, as it is only valid in the power-law region of the learning curve, after initial transient effects.
+
+<!-- image -->
+
+Figure 13 When adjustin

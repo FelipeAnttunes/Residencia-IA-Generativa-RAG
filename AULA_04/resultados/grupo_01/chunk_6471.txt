@@ -1,0 +1,3 @@
+train a BART-large model as a baseline. We use a beam size of four, and use the Fast Decoding approach for RAG-Sequence models, as Thorough Decoding did not improve performance.
+
+## B Human Evaluatio

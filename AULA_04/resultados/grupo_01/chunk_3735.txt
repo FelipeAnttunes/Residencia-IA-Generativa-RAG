@@ -1,0 +1,2 @@
+Models Risks Marginalizing Minority Voices,' Apr. 2021.
+- [36] L. Dixon, J. Li, J. Sorensen, N. Thain, and L. Vasserman, 'Measuring and Mitigating Unintended Bias in Text Classification,' in Proceedin

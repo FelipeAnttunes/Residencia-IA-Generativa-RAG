@@ -1,0 +1,6 @@
+|
+| GPT-2 L (LoRA)       | 0.77M                    | 70.4 ± .1           | 8.89 ± .02          | 46.8 ± .2           | 72.0 ± .2           | 2.47 ± .02          |
+
+Table 3: GPT-2 medium (M) and large (L) with different adaptation methods on the E2E NLG Challenge. For all metrics, higher is better. LoRA outperforms several baselines with comparable or fewer trainable parameters. Confidence intervals are shown for experiments we ran. * indicates numbers published in prior works.
+
+## 5.2 ROBERTA B

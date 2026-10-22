@@ -1,0 +1,1 @@
+30 We collected 5,214 user prompts sent to us through ChatGPT and the OpenAI API, sampled one response from each model, and sent these prompts and responses to human labelers. The labelers were instru

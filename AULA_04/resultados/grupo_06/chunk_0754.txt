@@ -1,0 +1,3 @@
+desired task (illustrated in Figure 1.1). Recent work [RWC + 19] attempts to do this via what we call 'in-context learning', using the text input of a pretrained language model as a form of task specification: the model is conditioned on a natural language instruction and/or a few demonstrations of the task and is then expected to complete further instances of the task simply by predicting what comes next.
+
+While it has shown some initial promise, this approach still achieves results far inferi

@@ -1,0 +1,13 @@
+t: The batch-adjusted number of optimization steps also grows very slowly, if at all, meaning that most of the growth in data examples processed can be used for increased batch sizes.
+
+<!-- image -->
+
+can be fit very well with a power-law
+
+where
+
+<!-- formula-not-decoded -->
+
+In Figure 12, we show the effect of training models of sub-optimal sizes (see Appendix B.4).
+
+By definition C min ≡ 6 NB crit S , and so we can use N ( C min ) to extract further results. In particular, since prior fits sho

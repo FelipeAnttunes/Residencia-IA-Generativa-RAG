@@ -1,0 +1,7 @@
+ends.
+
+The result appears as the heavy black line on the left-hand plot in Figure 1. It can be fit with
+
+<!-- formula-not-decoded -->
+
+The figure also includes images of individual learning curves to

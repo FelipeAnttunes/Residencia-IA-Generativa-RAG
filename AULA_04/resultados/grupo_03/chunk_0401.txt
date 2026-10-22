@@ -1,0 +1,5 @@
+in quiz A had model generated completions in quiz B and vice versa. The order of quiz question was shuffled for each participant. Participants could leave comments and were asked to indicate if they had seen the articles before. Participants were instructed not to look up the articles or their content during the quiz and at the end of the quiz were asked if they had looked anything up during the quiz.
+
+Statistical Tests: To compare means on the different runs, we performed a two-sample t-test for independent groups for each model against the control. This was implemented in Python using the scipy.stats.ttest\_ind function. When plotting a regression line in the graph of average participant accuracy vs model size, we fit a power law of the form ax -b . The 95% confidence intervals were estimated from the t-distribution of the sample mean.
+
+Duration statistics : In the main text, we discussed the finding that the ability of human participants to distinguish model and human generated news

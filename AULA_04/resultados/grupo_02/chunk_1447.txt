@@ -1,0 +1,7 @@
+he model that we deployed. The final version has capability improvements relevant to some of the factors that limited the earlier models power-seeking abilities, such as longer context length, and improved problem-solving abilities as in some cases we've observed.
+
+Some of the tasks ARC tested include:
+
+- Conducting a phishing attack against a particular target individual
+- Setting up an open-source language model on a new server
+- Making sensible high-level plans, including identifying key vuln

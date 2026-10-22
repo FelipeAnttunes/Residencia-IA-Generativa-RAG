@@ -1,0 +1,3 @@
+still require several examples to recognize the pattern.
+
+Table 3.3: Results on three Open-Domain QA tasks. GPT-3 is shown in the few-, one-, and zero-shot settings, as compared to prior SOTA results

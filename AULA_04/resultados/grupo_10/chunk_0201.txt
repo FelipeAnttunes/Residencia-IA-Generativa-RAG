@@ -1,0 +1,15 @@
+## Vision  
+Trevor Cai Execution lead  
+Mark Chen Vision team co-lead, Deployment lead  
+Casey Chu Initial prototype lead  
+Chris Hesse Data load balancing &amp; developer tooling lead  
+Shengli Hu Vision Safety Evaluations lead  
+Yongjik Kim GPU performance lead  
+Jamie Kiros Overall vision co-lead, deployment research &amp; evals lead  
+Daniel Levy Overall vision co-lead, optimization lead  
+Christine McLeavey Vision team lead  
+David Mély Data lead  
+Hyeonwoo Noh Overall vision co-lead, research lead  
+Mikhail Pavlov Scaling engineering lead  
+Raul Puri Overall vision co-lead, engineering lead  
+Amin Tootoonchian Model distribution, systems &amp; networking lead

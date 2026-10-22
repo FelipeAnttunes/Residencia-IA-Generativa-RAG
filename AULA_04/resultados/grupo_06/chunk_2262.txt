@@ -1,0 +1,4 @@
+l samples (from best to worst). This data is used to train the reward model.
+3. Reinforcement learning using Proximal Policy Optimization (PPO): They optimize a policy against the reward model using reinforcement learning. For each new prompt sampled from the dataset, the policy generates an output. The reward model calculates a reward for the output, and the reward is used to update the policy using the PPO algorithm.
+
+These three steps are iteratively performed to train the InstructGPT model,

@@ -1,0 +1,5 @@
+oth RAG models are equivalent.
+
+| Model               |   NQ | TQA         | WQ          |   CT | Jeopardy-QGen   | Jeopardy-QGen   | MSMarco   | MSMarco   | FVR-3          | FVR-2          |
+|---------------------|------|-------------|-------------|------|-----------------|-----------------|-----------|-----------|----------------|----------------|
+|                     |      | Exact Match | Exact Match |      | B-1             | QB-1            | R-L       | B-1       | Label Accuracy | Label

@@ -1,0 +1,5 @@
+t period, the learning curves can be accurately fit by (see the right of figure 4)
+
+<!-- formula-not-decoded -->
+
+where S c ≈ 2 . 1 × 10 3 and α S ≈ 0 . 76 , and S min ( S ) is the minimum possible nu

@@ -1,0 +1,13 @@
+d user education documents are essential to responsible uptake of increasingly powerful language models like GPT-4.
+
+31 We will be sharing more about this work in a forthcoming publication.
+
+32 Content classifiers cannot fix all issues related with content harms and can themselves be a source of harms by potentially exacerbating bias in content moderation decisions.[105]
+
+Classification: N2
+
+Figure 9: Example Prompt for GPT-4 Classification in Natural Language
+
+<!-- image -->
+
+Figure 10: Example

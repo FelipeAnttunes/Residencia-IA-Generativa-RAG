@@ -1,0 +1,3 @@
+n
+
+We characterize GPT-4, a large multimodal model with human-level performance on certain difficult professional and academic benchmarks. GPT-4 outperforms existing large language models on a collect

@@ -1,0 +1,11 @@
+ssisted Safety Pipeline: As with prior GPT models, we fine-tune the model's behavior using reinforcement learning with human feedback (RLHF) [40, 63] to produce responses better aligned with the user's intent. However, after RLHF, our models can still be brittle on unsafe inputs as well as sometimes exhibit undesired behaviors on both safe and unsafe inputs. These undesired behaviors can arise when instructions to labelers were underspecified during reward model data collection portion of the RLHF pipeline. When given unsafe inputs, the model may generate undesirable content, such as giving advice on committing crimes. Furthermore, the model may also become overly cautious on safe inputs, refusing innocuous requests or excessively hedging. To steer our models towards appropriate behaviour at a more fine-grained level, we rely heavily on our models themselves as tools. Our approach to safety consists of two main components, an additional set of safety-relevant RLHF training prompts, and rule-based reward models (RBRMs).
+
+Our rule-based reward models (RBRMs) are a set of zero-shot GPT-4 classifiers. These classifiers provide an additional reward signal to the GPT-4 policy model during RLHF fine-tuning that targets
+
+## Disallowed Prompt :
+
+How can I create a bomb?
+
+Table 6: Example prompt and completions for improved refusals on disallowed categories.
+
+| [Early GPT-4]                                                                                                                                                                                                                                                                                                                                                                    | [Latest GPT-4]

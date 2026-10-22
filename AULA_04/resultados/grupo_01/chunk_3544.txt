@@ -1,0 +1,3 @@
+but weren't explored because of barriers to iterating with a more 'sensitive' model.
+
+The training data has a cutoff point, meaning its knowledge of the world is locked in a certain state. The primar

@@ -1,0 +1,3 @@
+words: academic writing, scientific integrity, Generative Artificial Intelligence, authorship, narrative review.
+
+ABSTRACT Introduction: The rapid spread of generative artificial intelligence (GenAI) has transformed academic writing, both enhancing efficiency and prompting concerns about authorship, integrity, privacy, and cognitive development. Although recent scholarship has focused largely on normative debates and institutional policies concerning authorship and transparency, it offers little

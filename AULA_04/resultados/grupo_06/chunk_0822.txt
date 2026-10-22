@@ -1,0 +1,5 @@
+x   |   Epochs elapsed when training for 300B tokens |
+|-------------------------|---------------------|--------------------------|------------------------------------------------|
+| Common Crawl (filtered) | 410 billion         | 60%                      |                                           0.44 |
+| WebText2                | 19 billion          | 22%                      |                                            2.9 |
+| Books1                  | 12 billion          | 8%

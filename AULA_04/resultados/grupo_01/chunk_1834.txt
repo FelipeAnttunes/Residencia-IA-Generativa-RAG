@@ -1,0 +1,3 @@
+language models.
+
+Jared Kaplan and Sam McCandlish showed that larger models learn more quickly in-context, and systematically studied in-context learning curves, task prompting, and evaluation methods

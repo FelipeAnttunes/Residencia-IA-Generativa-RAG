@@ -1,0 +1,1 @@
+Compared to V1, this draft includes better baselines, experiments on GLUE, and more on adapter latency. While GPT-3 175B achieves non-trivial performance with few-shot learning, fine-tuning boosts its perfor-

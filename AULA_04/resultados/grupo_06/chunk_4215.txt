@@ -1,0 +1,5 @@
+scribe the p η and p θ components, as well as the training and decoding procedure.
+
+## 2.1 Models
+
+RAG-Sequence Model The RAG-Sequence model uses the same retrieved document to generate the complete sequence . Technically, it treats the retrieved document as a single latent variable that is marginalized to get the seq2seq probability p ( y | x ) via a top-K approximation. Concretely, the top K documents are retrieved using the retriever, and the generator produces the output sequence probability

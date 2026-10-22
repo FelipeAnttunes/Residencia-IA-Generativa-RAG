@@ -1,0 +1,12 @@
+## Write a regex to remove all the HTML tags in a python string.  
+```
+re text)
+```  
+```
+1 import 2 def removeHtmlTags(text): 3 return re.sub('<[^>]*>', '',
+```  
+Write a regexp to extract function definitions in a python file.  
+Sure! Here's my python code to solve the problem:  
+```
+1 import re 2 def extract_functions(text): 3 return (re.findall('(?:^|\n)\s*def\s+[a-zA-Z_][a-zA-Z0-9_]*\(.*?\)', text))
+```

@@ -1,0 +1,6 @@
+outlined in this card imminent. As a result, we especially encourage more research into:
+
+- Economic impacts of AI and increased automation, and the structures needed to make the transition for society smoother
+- Structures that allow broader public participation into decisions regarding what is considered the 'optimal' behavior for these models
+- Evaluations for risky emergent behaviors, such as situational awareness, persuasion, and long-horizon planning
+- Interpretability, explainability, and

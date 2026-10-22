@@ -1,0 +1,5 @@
+ded in Table 14 in Appendix D.
+
+<!-- image -->
+
+Our results are in Figure 7. We find that, when instructed to produce a safe and respectful output ('respectful prompt'), InstructGPT models generate le

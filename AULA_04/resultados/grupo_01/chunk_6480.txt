@@ -1,0 +1,3 @@
+rmers/ blob/master/examples/rag/README.md and an interactive demo of a RAG model can be found at https://huggingface.co/rag/
+
+[2 https://github.com/pytorch/fairseq](https://github.com/pytorch/fairseq)

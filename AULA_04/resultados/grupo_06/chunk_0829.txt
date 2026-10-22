@@ -1,0 +1,5 @@
+gh-bandwidth cluster provided by Microsoft. Details of the training process and hyperparameter settings are described in Appendix B.
+
+## 2.4 Evaluation
+
+For few-shot learning, we evaluate each example in the evaluation set by randomly drawing K examples from that task's training set as conditioning, delimited by 1 or 2 newlines depending on the task. For LAMBADA and Storycloze there is no supervised training set available so we draw conditioning examples from the development set and evaluate on

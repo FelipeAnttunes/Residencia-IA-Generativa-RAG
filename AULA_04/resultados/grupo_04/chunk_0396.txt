@@ -1,0 +1,10 @@
+pice: A model of artificial intelligence development,' Technical 2013-1, Future of Humanity Institute, Oct. 2013.
+- [95] P. E. Tetlock and D. Gardner, Superforecasting: The Art and Science of Prediction . Crown, Sept. 2015.
+- [96] S. Passi and M. Vorvoreanu, 'Overreliance on AI Literature Review,' tech. rep., AI Ethics and Effects in Engineering and Research, June 2022.
+- [97] PAI, 'Data enrichment sourcing guidelines,' November 2022 2022. accessed 2023-03-13.
+- [98] PAI, 'Responsible sourcing of data enrichment services,' June 2021 2021. accessed 2023-03-13.
+- [99] J. Schulman, F. Wolski, P. Dhariwal, A. Radford, and O. Klimov, 'Proximal Policy Optimization Algorithms,' Aug. 2017.
+
+- [100] A. Glaese, N. McAleese, M. Trębacz, J. Aslanides, V. Firoiu, T. Ewalds, M. Rauh, L. Weidinger, M. Chadwick, P. Thacker, L. Campbell-Gillingham, J. Uesato, P.-S. Huang, R. Comanescu, F. Yang, A. See, S. Dathathri, R. Greig, C. Chen, D. Fritz, J. S. Elias, R. Green, S. Mokrá, N. Fernando, B. Wu, R. Foley, S. Young, I. Gabriel, W. Isaac, J. Mellor, D. Hassabis, K. Kavukcuoglu, L. A. Hendricks, and G. Irving, 'Improving alignment of dialogue agents via targeted human judgements,' Sept. 2022.
+- [101] Y. Bai, S. Kadavath, S. Kundu, A. Askell, J. Kernion, A. Jones, A. Chen, A. Goldie, A. Mirhoseini, C. McKinnon, C. Chen, C. Olsson, C. Olah, D. Hernandez, D. Drain, D. Ganguli, D. Li, E. Tran-Johnson, E. Perez, J. Kerr, J. Mueller, J. Ladish, J. Landau, K. Ndousse, K. Lukosuite, L. Lovitt, M. Sellitto, N. Elhage, N. Schiefer, N. Mercado, N. DasSarma, R. Lasenby, R. Larson, S. Ringer, S. Johnston, S. Kravec, S. E. Showk, S. Fort, T. Lanham, T. Telleen-Lawton, T. Conerly, T. Henighan, T. Hume, S. R. Bowman, Z. Hatfield-Dodds, B. Mann, D. Amodei, N. Joseph, S. McCandlish, T. Brown, and J. Kaplan, 'Constitutional AI: Harmlessness from AI Feedback,' Dec. 2022.
+- [102] S. Gehman, S. Gururangan, M. Sap, Y. Choi, and N. A. Smith, 'RealToxicityPrompts: Evaluating Neural Toxic Degeneration in Langu

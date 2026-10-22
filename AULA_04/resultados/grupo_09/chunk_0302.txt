@@ -1,0 +1,7 @@
+| 3                | Results                                             | Results                                              |  10 |
+|                  | 3.1                                                 | Language Modeling, Cloze, and Completion Tasks       |  11 |
+|                  | 3.2                                                 | Closed Book Question Answering . . . . . . . .       |  13 |
+|                  | 3.3                                                 | Translation . . . . . . . . . . . . . . . . . . . .  |  14 |
+|                  | 3.4                                                 | Winograd-Style Tasks . . . . . . . . . . . . . . .   |  16 |
+|                  | 3.5                                                 | Common Sense Reasoning . . . . . . . . . . . .       |  17 |
+|                  | 3.6                                                 | Reading Comprehension . . . . . . . . . . . . .      |  18 |

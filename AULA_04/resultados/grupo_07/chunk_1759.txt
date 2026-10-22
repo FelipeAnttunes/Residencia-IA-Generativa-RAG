@@ -1,0 +1,1 @@
+Preliminary assessments of GPT-4's abilities, conducted with no task-specific finetuning, found it ineffective at autonomously replicating, acquiring resources, and avoiding being shut down 'in the wild.' 20

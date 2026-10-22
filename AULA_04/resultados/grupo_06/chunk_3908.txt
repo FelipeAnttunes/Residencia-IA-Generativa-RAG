@@ -1,0 +1,9 @@
+switch to another downstream task, we can recover W 0 by subtracting BA and then adding a different B ′ A ′ , a quick operation with very little memory overhead. Critically, this guarantees that we do not introduce any additional latency during inference compared to a fine-tuned model by construction.
+
+2 They represent a negligible number of parameters compared to weights.
+
+3 An inevitability when adapting to hard tasks.
+
+## 4.2 APPLYING LORA TO TRANSFORMER
+
+In principle, we can apply LoRA to an

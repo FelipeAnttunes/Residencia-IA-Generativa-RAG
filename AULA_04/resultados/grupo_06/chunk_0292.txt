@@ -1,0 +1,5 @@
+tional parameters, the taskspecific models can benefit from the larger, more expressive pre-trained representations even when downstream task data is very small.
+
+## 5.3 Feature-based Approach with BERT
+
+All of the BERT results presented so far have used the fine-tuning approach, where a simple classification layer is added to the pre-trained model, and all parameters are jointly fine-tuned on a downstream task. However, the feature-based approach, where fixed features are extracted from the pre

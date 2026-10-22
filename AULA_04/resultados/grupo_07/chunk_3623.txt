@@ -1,0 +1,1 @@
+Note that at large D this formula also has a series expansion in powers of 1 /D .

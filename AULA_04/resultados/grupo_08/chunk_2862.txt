@@ -1,0 +1,1 @@
+try arc, the ai2 reasoning challenge. arXiv preprint arXiv:1803.05457 . - Karl Cobbe, Vineet Kosaraju, Mohammad Bavarian, Mark Chen, Heewoo Jun, Lukasz Kaiser, Matthias Plappert, Jerry Tworek, Jacob Hilton, Reiichiro Nakano, et al.

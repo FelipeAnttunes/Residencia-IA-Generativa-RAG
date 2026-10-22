@@ -1,0 +1,5 @@
+ed almost as well, the main exception being GPT-4 underperforming our predictions on the easiest bucket.
+
+Certain capabilities remain hard to predict. For example, the Inverse Scaling Prize [44] proposed several tasks for which model performance decreases as a function of scale. Similarly to a recent result by Wei et al. [45], we find that GPT-4 reverses this trend, as shown on one of the tasks called Hindsight Neglect [46] in Figure 3.
+
+Figure 3. Performance of GPT-4 and smaller models on the H

@@ -1,0 +1,1 @@
+NewRouter () . StrictSlash ( true ) r o u t e r . HandleFunc ("/ l o g i n " , l o g i n H a n d l e r ) .

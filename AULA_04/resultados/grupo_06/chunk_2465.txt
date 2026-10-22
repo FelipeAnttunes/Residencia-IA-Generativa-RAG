@@ -1,0 +1,9 @@
+launch. We believe this has reduced the risk surface, though has not completely eliminated it. Today's deployment represents a balance between minimizing risk from deployment, enabling positive use cases, and learning from deployment. Our work during the period consisted of the following interrelated steps:
+
+1. Evaluation Approach (As Described Above)
+2. (a) Qualitative Evaluations
+3. (b) Quantitative Evaluations
+2. Model Mitigations
+3. System Safety
+
+Our approach involves combining model-level

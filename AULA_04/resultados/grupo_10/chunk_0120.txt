@@ -1,0 +1,26 @@
+## 3.1.2 LAMBADA  
+The LAMBADA dataset [PKL + 16] tests the modeling of long-range dependencies in text - the model is asked to predict the last word of sentences which require reading a paragraph of context. It has recently been suggested that the continued scaling of language models is yielding diminishing returns on this difficult benchmark. [BHT + 20] reflect on the small 1.5% improvement achieved by a doubling of model size between two recent state of the art results ([SPP + 19]  
+Table 3.2: Performance on cloze and completion tasks. GPT-3 significantly improves SOTA on LAMBADA while achieving respectable performance on two difficult completion prediction datasets. a [Tur20] b [RWC + 19] c [LDL19] d [LCH + 20]  
+| Setting         | LAMBADA (acc)   | LAMBADA (ppl)   | StoryCloze (acc)   | HellaSwag (acc)   |
+|-----------------|-----------------|-----------------|--------------------|-------------------|
+| SOTA            | 68.0 a          | 8.63 b          | 91.8 c             | 85.6 d            |
+| GPT-3 Zero-Shot | 76.2            | 3.00            | 83.2               | 78.9              |
+| GPT-3 One-Shot  | 72.5            | 3.35            | 84.7               | 78.1              |
+| GPT-3 Few-Shot  | 86.4            | 1.92            | 87.7               | 79.3              |  
+Figure 3.2: On LAMBADA, the few-shot capability of language models results in a strong boost to accuracy. GPT-3 2.7B outperforms the SOTA 17B parameter Turing-NLG [Tur20] in this setting, and GPT-3 175B advances the state of the art by 18%. Note zero-shot uses a different format from one-shot and few-shot as described in the text.  
+<!-- image -->  
+and [Tur20]) and argue that 'continuing to expand hardware and data sizes by orders of magnitude is not the path forward'. We find that path is still promising and in a zero-shot setting GPT-3 achieves 76% on LAMBADA, a gain of 8% over the previous state of the art.  
+LAMBADA is also a demonstration of the flexibility of few-shot learning as it provides a way to address a problem that classically occurs with this dataset. Although the completion in LAMBADA is always the last word in a sentence, a standard language model has no way of knowing this detail. It thus assigns probability not only to the correct ending but also to other valid continuations of the paragraph. This problem has been partially addressed in the past with stop-word filters [RWC + 19] (which ban 'continuation' words). The few-shot setting instead allows us to 'frame' the task as a cloze-test and allows the language model to infer from examples that a completion of exactly one word is desired. We use the following fill-in-the-blank format:  
+Alice was friends with Bob. Alice went to visit her friend . → Bob  
+George bought some baseball equipment, a ball, a glove, and a . →  
+When presented with examples formatted this way, GPT-3 achieves 86.4% accuracy in the few-shot setting, an increase of over 18% from the previous state-of-the-art. We observe that few-shot performance improves strongly with model size. While this setting decreases the performance of the smallest model by almost 20%, for GPT-3 it improves accuracy by 10%. Finally, the fill-in-blank method is not effective one-shot, where it always performs worse than the zero-shot setting. Perhaps this is because all models still require several examples to recognize the pattern.  
+Table 3.3: Results on three Open-Domain QA tasks. GPT-3 is shown in the few-, one-, and zero-shot settings, as compared to prior SOTA results for closed book and open domain settings. TriviaQA few-shot result is evaluated on the wiki split test server.  
+| Setting                                      |   NaturalQS |   WebQS |   TriviaQA |
+|----------------------------------------------|-------------|---------|------------|
+| RAG (Fine-tuned, Open-Domain) [LPP + 20]     |        44.5 |    45.5 |       68.0 |
+| T5-11B+SSM (Fine-tuned, Closed-Book) [RRS20] |        36.6 |    44.7 |       60.5 |
+| T5-11B (Fine-tuned, Closed-Book)             |        34.5 |    37.4 |       50.1 |
+| GPT-3 Zero-Shot                              |        14.6 |    14.4 |       64.3 |
+| GPT-3 One-Shot                               |        23.0 |    25.3 |       68.0 |
+| GPT-3 Few-Shot                               |        29.9 |    41.5 |       71.2 |  
+One note of caution is that an analysis of test set contamination identified that a significant minority of the LAMBADA dataset appears to be present in our training data - however analysis performed in Section 4 suggests negligible impact on performance.

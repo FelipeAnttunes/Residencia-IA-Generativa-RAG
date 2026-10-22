@@ -1,0 +1,5 @@
+thin the context.
+- N - the number of model parameters, excluding all vocabulary and positional embeddings
+- C ≈ 6 NBS - an estimate of the total non-embedding training compute, where B is the batch size, and S is the number of training steps (ie parameter updates). We quote numerical values in PF-days, where one PF-day = 10 15 × 24 × 3600 = 8 . 64 × 10 19 floating point operations.
+- D - the dataset size in tokens
+- B crit - the critical batch size [MKAT18], defined and discussed in Section 5.1

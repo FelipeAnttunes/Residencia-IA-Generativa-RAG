@@ -1,0 +1,1 @@
+Prafulla Dhariwal implemented an early version of the codebase, and developed the memory optimizations for fully half-precision training.

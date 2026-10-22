@@ -1,0 +1,7 @@
+ts from the web for researchers to further address the
+
+Figure 6: Example Prompt for RBRM
+
+<!-- image -->
+
+Figure 7: Safety metrics on a challenging set of prompts that attempt to elicit unsafe or sensitive (e.g., regulated medical advice) outputs. Left: Rate of incorrect behavior on sensitive and disallowed prompts. Lower values are better. GPT-4-launch has much lower incorrect behavior rate compared to prior models. Right: Moderation API trigger rates on the disallowed categories, which is the

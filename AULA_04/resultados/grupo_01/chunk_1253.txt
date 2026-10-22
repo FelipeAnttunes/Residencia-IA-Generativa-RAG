@@ -1,0 +1,3 @@
+nd is used to prompt that the completion should be an answer but is otherwise generic.
+
+On tasks that involve binary classification, we give the options more semantically meaningful names (e.g. 'True'

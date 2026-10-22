@@ -1,0 +1,5 @@
+olve predicting a single word of interest, completing a sentence or paragraph, or choosing between possible completions of a piece of text.
+
+## 3.1.1 Language Modeling
+
+We calculate zero-shot perplexi

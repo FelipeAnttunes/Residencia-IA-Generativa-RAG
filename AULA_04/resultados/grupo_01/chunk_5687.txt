@@ -1,0 +1,3 @@
+ization of conditional probabilities given a task-specific prompt.
+
+Suppose we are given a pre-trained autoregressive language model P Φ ( y | x ) parametrized by Φ . For instance, P Φ ( y | x ) can b

@@ -1,0 +1,1 @@
+. Valores nulos foram preenchidos com `None` para manter compatibilidade com metodologias de imputação futura.

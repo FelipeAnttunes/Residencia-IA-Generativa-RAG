@@ -1,0 +1,1 @@
+Table 6: Ablation over BERT model size. #L = the number of layers; #H = hidden size; #A = number of attention heads. 'LM (ppl)' is the masked LM perplexity of held-out training data.

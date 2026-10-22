@@ -1,0 +1,2 @@
+Workshop on Gender Bias for Natural Language Processing .
+- Tom Kwiatkowski, Jennimaria Palomaki, Olivia Redfield, Michael Collins, Ankur Parikh, Chris Alberti, Danielle Epstein, Illia Polosukhin, Ja

@@ -1,0 +1,8 @@
+--|
+| Target Completion → | defeat                                                                     |
+
+Figure G.27: Formatted dataset example for Reversed Words
+
+what team did he play for?
+
+Context

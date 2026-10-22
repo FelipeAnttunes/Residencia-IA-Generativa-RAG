@@ -1,0 +1,7 @@
+n (MCQ)    | 63.6%        | 69.1%        |
+| AP Environmental Science (MCQ)                 | 72.5%        | 67.5%        |
+| AP Macroeconomics (MCQ)                        | 83.3%        | 76.7%        |
+| AP Microeconomics (MCQ)                        | 90.0%        | 76.7%        |
+| AP Physics 2 (MCQ)                             | 62.2%        | 71.1%        |
+| AP Psychology (MCQ)                            | 98.0%        | 96.0%        |
+| AP Statistics (MCQ)                            | 6

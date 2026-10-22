@@ -1,0 +1,3 @@
+putational Linguistics. doi: 10.18653/v1/P17-1020. URL https://www.aclweb.org/anthology/P17-1020 .
+
+- [7] Christopher Clark and Matt Gardner. Simple and Effective Multi-Paragraph Reading Comprehension

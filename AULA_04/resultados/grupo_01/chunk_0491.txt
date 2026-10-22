@@ -1,0 +1,3 @@
+erence on Learning Representations .
+- Bryan McCann, James Bradbury, Caiming Xiong, and Richard Socher. 2017. Learned in translation: Contextualized word vectors. In NIPS .
+- Oren Melamud, Jacob Goldb

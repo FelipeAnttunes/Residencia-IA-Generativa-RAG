@@ -1,0 +1,4 @@
+le matrices with the frozen weights when deployed, introducing no inference latency compared to a fully fine-tuned model, by construction.
+- LoRA is orthogonal to many prior methods and can be combined with many of them, such as prefix-tuning. We provide an example in Appendix E.
+
+Terminologies and Conventions We make frequent references to the Transformer architecture and use the conventional terminologies for its dimensions. We call the input and output dimension size of a Transformer layer d

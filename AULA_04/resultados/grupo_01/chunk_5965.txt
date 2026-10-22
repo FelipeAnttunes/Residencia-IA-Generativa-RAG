@@ -1,0 +1,2 @@
+rameter language models using model parallelism, 2020.
+- Richard Socher, Alex Perelygin, Jean Wu, Jason Chuang, Christopher D. Manning, Andrew Ng, and Christopher Potts. Recursive deep models for sema

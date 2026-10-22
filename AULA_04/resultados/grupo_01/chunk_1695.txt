@@ -1,0 +1,3 @@
+nal Incentive Structures
+
+Each threat actor group also has a set of tactics, techniques, and procedures (TTPs) that they rely on to accomplish their agenda. TTPs are influenced by economic factors lik

@@ -1,0 +1,7 @@
+daptation update is well-motivated by the literature.
+
+## 7 UNDERSTANDING THE LOW-RANK UPDATES
+
+Given the empirical advantage of LoRA, we hope to further explain the properties of the low-rank adaptation learned from downstream tasks. Note that the low-rank structure not only lowers the hardware barrier to entry which allows us to run multiple experiments in parallel, but also gives better interpretability of how the update weights are correlated with the pre-trained weights. We focus our study on GPT-3 175B, where we achieved the largest reduction of trainable parameters (up to 10,000 × ) without adversely affecting task performances.
+
+Weperform a sequence of empirical studies to answer the following questions: 1) Given a parameter budget constraint, which subset of weight matrices in a pre-trained Transformer should we adapt to maximize downstream performance? 2) Is the 'optimal' adaptation matrix ∆ W really rankdeficient ? If so, what is a good rank to use in practice? 3) What is th

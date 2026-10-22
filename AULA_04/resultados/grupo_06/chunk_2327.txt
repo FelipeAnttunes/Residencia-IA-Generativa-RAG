@@ -1,0 +1,5 @@
+d text from the language model was classified as containing the unwanted content using classifiers and human analysis.
+
+In the remainder of this section, we provide further context, examples, and findings for some of the areas we evaluated.
+
+These evaluations were built to automate and accelerate evaluations of different model checkpoints during training and to more easily compare different models on safety-relevant criteria. We specifically targeted content areas that were identified as being h

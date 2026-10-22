@@ -1,0 +1,1 @@
+Contamination data for Exams (Summary). For each of the exams tested, we show the fraction of questions in the exam which are contaminated (i.e. present in the training dataset).

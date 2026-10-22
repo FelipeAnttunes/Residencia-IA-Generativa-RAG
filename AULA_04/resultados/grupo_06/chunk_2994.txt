@@ -1,0 +1,7 @@
+. Our work provides grounding for alignment research in AI systems that are being used in production in
+
+the real world with customers. 10 This enables an important feedback loop on the techniques' effectiveness and limitations.
+
+## 5.2 Who are we aligning to?
+
+When aligning language models with human intentions, their end behavior is a function of the underlying model (and its training data), the fine-tuning data, and the alignment method used. In this section, we describe a number of factors t

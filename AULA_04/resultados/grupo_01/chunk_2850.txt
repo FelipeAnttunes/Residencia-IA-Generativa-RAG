@@ -1,0 +1,13 @@
+Phil Tillet
+
+## Core contributors 11
+
+## Vision
+
+Trevor Cai Execution lead
+
+Mark Chen Vision team co-lead, Deployment lead
+
+Casey Chu Initial prototype lead
+
+Chris Hesse Data load balancing &amp; dev

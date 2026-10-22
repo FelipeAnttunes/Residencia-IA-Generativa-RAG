@@ -1,0 +1,1 @@
+) ) } f u n c l o g i n H a n d l e r (w http . ResponseWriter , r ∗http . Request ) { var i n p u t LoginRequest s e c r e t := " your-secret -key " err := j s o n . NewDecoder ( r . Body) . Decode(&

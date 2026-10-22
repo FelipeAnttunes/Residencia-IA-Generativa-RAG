@@ -1,0 +1,5 @@
+| 70.2              |
+| GPT-3 One-Shot  | 89.7*      | 73.2              |
+| GPT-3 Few-Shot  | 88.6*      | 77.7              |
+
+Figure 3.5: Zero-, one-, and few-shot performance on the adversaria

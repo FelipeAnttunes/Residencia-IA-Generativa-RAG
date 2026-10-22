@@ -1,0 +1,5 @@
+| Use Case      | Example                                                                                                             |
+|---------------|---------------------------------------------------------------------------------------------------------------------|
+| brainstorming | List five ideas for how to regain enthusiasm for my career                                                          |
+| brainstorming | What are some key points I should know when studying Ancient Greece?                                                |
+| brainstorming | What are 4 questions a user might have after reading the instruction manual for a trash compactor? {user manual} 1. |

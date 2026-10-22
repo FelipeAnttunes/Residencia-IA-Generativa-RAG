@@ -1,0 +1,25 @@
+cant step towards broadly useful and safely deployed AI systems.
+
+## Authorship, Credit Attribution, and Acknowledgements
+
+Please cite this work as 'OpenAI (2023)'.
+
+## Pretraining
+
+## Core contributors 11
+
+Christopher Berner Supercomputing lead
+
+Greg Brockman Infrastructure lead
+
+Trevor Cai Throughput lead
+
+David Farhi Manager of optimization team
+
+Chris Hesse Infrastructure usability co-lead
+
+Shantanu Jain Infrastructure usability co-lead
+
+Kyle Kosic Uptime and stability lead
+
+Jakub Pachocki O

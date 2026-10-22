@@ -1,0 +1,3 @@
+roduct manager Jan Leike Alignment co-lead Ryan Lowe Alignment co-lead Luke Metz Infrastructure lead, ChatML format lead Long Ouyang IF data collection lead John Schulman Overall lead Jerry Tworek Code lead Carroll Wainwright IF data infrastructure lead Jonathan Ward Data collection engineering co-lead Jiayi Weng RL Infrastructure author Sarah Yoo Human data operations manager Wojciech Zaremba Human data lead Chong Zhang Refusals &amp; model safety co-lead Shengjia Zhao Reward model lead
+
+Barret

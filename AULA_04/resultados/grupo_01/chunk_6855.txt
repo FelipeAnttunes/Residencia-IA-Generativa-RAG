@@ -1,0 +1,5 @@
+well, improving by a factor of almost 100 when comparing the smallest possible model to a very large one.
+
+<!-- image -->
+
+Figure 20 This figure provides information about the performance per token as

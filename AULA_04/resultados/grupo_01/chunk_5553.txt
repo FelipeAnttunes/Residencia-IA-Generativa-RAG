@@ -1,0 +1,1 @@
+float,b: float, c: float): 2 """finds real roots of ax^2+bx+c""" 3 #discriminant 4 d = b**2-4*a*c 5 if d > 0: 6 return (-b+math.sqrt(d))/(2*a), (-b-math.sqrt(d))/(2*a) 7 elif d == 0: 8 return (-b)/(2

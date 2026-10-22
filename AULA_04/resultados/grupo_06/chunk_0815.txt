@@ -1,0 +1,3 @@
+first two points (processing of Common Crawl) are described in Appendix A. For the third, we added several curated high-quality datasets, including an expanded version of the WebText dataset [RWC + 19], collected by scraping links over a longer period of time, and first described in [KMH + 20], two internet-based books corpora (Books1 and Books2) and English-language Wikipedia.
+
+Table 2.2 shows the final mixture of datasets that we used in training. The CommonCrawl data was downloaded from 41 sh

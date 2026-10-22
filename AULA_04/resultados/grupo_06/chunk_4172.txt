@@ -1,0 +1,10 @@
+E-04 1.00E-04 |
+| Adaptation- Specific                         | PrefixEmbed l p PrefixEmbed l i PrefixTune LoRA | 16                        | 32 l p r q =      | 64 8 l i = 8 r v = 8      | 256               |
+
+where our similarity is defined as:
+
+<!-- formula-not-decoded -->
+
+This similarity satisfies that if U i A and U j B share the same column span, then φ ( A,B,i,j ) = 1 . If they are completely orthogonal, then φ ( A,B,i,j ) = 0 . Otherwise, φ ( A,B,i,j ) ∈ (0 , 1) .
+
+## H ADDITIONAL EXPE

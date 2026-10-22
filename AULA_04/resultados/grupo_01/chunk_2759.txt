@@ -1,0 +1,5 @@
+4 improves on the latest GPT-3.5 model by 19 percentage points, with significant gains across all topics.
+
+<!-- image -->
+
+GPT-4 makes progress on public benchmarks like TruthfulQA [66], which tests t

@@ -1,0 +1,12 @@
+ed on n -gram count statistics (Bahl et al., 1983), and various smoothing techniques were proposed to improve the estimation of rare events (Katz, 1987; Kneser and Ney, 1995). In the past two decades, neural networks have been successfully applied to the language modelling task, starting from feed forward models (Bengio et al., 2000), recurrent neural networks (Elman, 1990; Mikolov et al., 2010) and LSTMs (Hochreiter and Schmidhuber, 1997; Graves, 2013). More recently, transformer networks, based on self-attention, have led to important improvements, especially for capturing long range dependencies (Vaswani et al., 2017; Radford et al., 2018; Dai et al., 2019).
+
+[4 https://github.com/facebookresearch/metaseq/ tree/main/projects/OPT/chronicles](https://github.com/facebookresearch/metaseq/tree/main/projects/OPT/chronicles)
+
+Table 15: Carbon footprint of training different models in the same data center. We follow Wu et al. (2022) to compute carbon emission of training OPT, BLOOM and our models in the same data center. For the power consumption of a A100-80GB, we take the thermal design power for NVLink systems, that is 400W. We take a PUE of 1.1 and a carbon intensity factor set at the national US average of 0.385 kg CO 2 e per KWh.
+
+|            | GPU Type   | GPU Power consumption   |   GPU-hours | Total power consumption   |   Carbon emitted (tCO 2 eq) |
+|------------|------------|-------------------------|-------------|---------------------------|-----------------------------|
+| OPT-175B   | A100-80GB  | 400W                    |     809,472 | 356MWh                    |                         137 |
+| BLOOM-175B | A100-80GB  | 400W                    |   1,082,880 | 475MWh                    |                         183 |
+| LLaMA-7B   | A100-80GB  | 400W                    |      82,432 | 36MWh                     |                          14 |
+| LLaMA-13B  | A100-80GB  | 400W                    |     135,168 | 59MWh                     |

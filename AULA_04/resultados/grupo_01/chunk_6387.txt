@@ -1,0 +1,2 @@
+Hervé Jégou. Billion-scale similarity search with gpus. arXiv preprint arXiv:1702.08734 , 2017. URL https://arxiv.org/abs/1702.08734 .
+- [24] Mandar Joshi, Eunsol Choi, Daniel Weld, and Luke Zettlemoy

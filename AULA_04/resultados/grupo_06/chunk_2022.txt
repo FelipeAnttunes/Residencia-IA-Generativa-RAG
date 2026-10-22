@@ -1,0 +1,19 @@
+er, Preston Tuggle
+
+## Legal 11
+
+Jake Berdine, Che Chang, Sheila Dunning, Ashley Pantuliano
+
+## Security &amp; privacy engineering 11
+
+Kevin Button, Fotis Chantzis, Wade Hickey, Xin Hu, Shino Jomoto, Matt Knight, Jake McNeil, Vinnie Monaco, Joel Parish, Bob Rotsted
+
+## System administration &amp; on-call support 11
+
+Morgan Grafstein, Francis Real, Mario Saltarelli
+
+## Authorship &amp; credit attribution 11
+
+David Farhi
+
+We also acknowledge and thank every OpenAI team member not explicitly mentio

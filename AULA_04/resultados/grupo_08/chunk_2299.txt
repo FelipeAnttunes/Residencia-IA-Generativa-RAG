@@ -1,0 +1,3 @@
+Écrivez une histoire sur un jeune homme qui a une aventure dans une époque lointaine avec une fille de l'époque. Écrivez une histoire sur un enfant qui est envoyé à l'école et qui a un ami imaginaire qui lui permet de voyager dans le temps. ## Prompt:
+
+What is the purpose of the list C in the code below?

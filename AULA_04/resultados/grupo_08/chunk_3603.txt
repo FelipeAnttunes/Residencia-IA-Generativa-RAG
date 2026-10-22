@@ -1,0 +1,3 @@
+Very similar symmetric expressions 4 are possible, but they would not have a 1 /D expansion with integer powers, and would require the introduction of an additional parameter. In any case, we will see that our equation for L ( N,D ) fi ts the data well, which is the most important justification for our L ( N,D ) ansatz. ## 4.2 Results
+
+We regularize all our models with 10% dropout, and by tracking test loss and stopping once it is no longer decreasing.

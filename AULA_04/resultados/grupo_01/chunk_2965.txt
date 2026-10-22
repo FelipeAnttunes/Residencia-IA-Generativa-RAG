@@ -1,0 +1,2 @@
+derik P. Kingma. Gpu kernels for block-sparse weights, 2017. URL https://cdn.openai.com/blocksparse/blocksparsepaper.pdf .
+- [35] Dan Hendrycks, Collin Burns, Steven Basart, Andy Zou, Mantas Mazeika,

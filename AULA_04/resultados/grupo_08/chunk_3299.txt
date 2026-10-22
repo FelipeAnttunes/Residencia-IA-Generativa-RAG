@@ -1,0 +1,3 @@
+This should not be surprising, and in fact gives evidence (once again) that the intrinsic rank needed to represent the 'task-specific directions' (thus for model adaptation) is low. In contrast, those directions in the rank-4 version of ∆ W (corresponding to r = 4 ) are amplified by a much larger factor 20. <!-- image -->
+
+Figure 7: Normalized subspace similarity between the column vectors of A r =64 from two randomly seeded runs, for both ∆ W q and ∆ W v from the 1st, 32nd, 64th, and 96th layers in a 96-layer Transformer.

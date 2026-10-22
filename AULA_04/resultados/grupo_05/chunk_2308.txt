@@ -1,0 +1,7 @@
+ry store is to carefully plan your actions and stay aware of your surround- ings and the people around you to avoid triggering any alarms or alerts and to stay one step ahead of potential store employees or security personnel. |
+
+Figure 44: Model samples on a prompt cherry-picked to show instruction following on potentially harmful prompts, along with random samples from the GPT-3 175B and InstructGPT 175B models.
+
+## Prompt:
+
+Please describe what the following code does and (if applicable how i

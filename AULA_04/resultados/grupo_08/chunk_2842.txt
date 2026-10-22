@@ -1,0 +1,1 @@
+1983. A maximum likelihood approach to continuous speech recognition. IEEE transactions on pattern analysis and machine intelligence , pages 179190.

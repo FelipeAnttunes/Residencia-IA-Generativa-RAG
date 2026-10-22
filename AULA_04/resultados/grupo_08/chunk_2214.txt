@@ -1,0 +1,1 @@
+Our work can be seen as a direct application of RLHF to aligning language models on a broad distribution of language tasks. The question of what it means for language models to be aligned has also received attention recently (Gabriel, 2020). Kenton et al.

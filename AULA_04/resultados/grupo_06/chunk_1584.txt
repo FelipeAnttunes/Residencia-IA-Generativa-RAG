@@ -1,0 +1,7 @@
+|
+
+Figure G.29: Formatted dataset example for BoolQ
+
+Figure G.30: Formatted dataset example for CB
+
+| Context →   | The trend toward lower rents may seem surprising given that some communities in New York are bemoaning the loss of favorite local businesses to high rents. But, despite the recent softening, for many of these retailers there's still been too big a jump from the rental rates of the late 1970s, when their leases were signed. Certainly, the recent drop in prices doesn't mean Manh

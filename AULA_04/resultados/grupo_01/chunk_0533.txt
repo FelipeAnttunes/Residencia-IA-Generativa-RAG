@@ -1,0 +1,3 @@
+ditioned on both left and right context in all layers. In addition to the architecture differences, BERT and OpenAI GPT are fine-tuning approaches, while ELMo is a feature-based approach.
+
+<!-- image

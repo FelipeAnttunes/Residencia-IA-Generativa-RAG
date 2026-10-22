@@ -1,0 +1,2 @@
+Huggingface's transformers: State-of-the-art natural language processing. ArXiv , abs/1910.03771, 2019.
+- [67] Shiyue Zhang and Mohit Bansal. Addressing semantic drift in question generation for semisupervised question answering. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP) , pages 2495-2509, Hong Kong, China, November 2019. Association for Computational Linguist

@@ -1,0 +1,5 @@
+despite multiple filtering steps.
+
+## 5.3 WinoGender
+
+To further investigate the biases of our model on the gender category, we look at the WinoGender benchmark (Rudinger et al., 2018), a co-referenc

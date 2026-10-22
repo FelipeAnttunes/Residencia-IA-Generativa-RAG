@@ -1,0 +1,7 @@
+ções da literatura atual e lacunas para pesquisa futura
+
+Apesar da crescente produção científica sobre ética  da  IA  na  medicina,  a  literatura  apresenta lacunas importantes. Em primeiro lugar, há pre -domínio de estudos teóricos e normativos, com escassez de dados empíricos sobre a experiência de médicos e pacientes em contextos reais de uso de IA. A ausência de estudos qualitativos limita a compreensão de como os dilemas éticos se mani -festam na prática cotidiana 21 .
+
+Em segundo lugar, muitas pesquisas têm enfo -que euro-americano e, portanto, desconsideram desigualdades digitais e especificidades culturais, legais e sociais de outros contextos, como de países da América Latina e da África. Estudos sobre justiça algorítmica precisam incorporar perspectivas pós --coloniais e de saúde global, sob risco de repetir padrões tecnocêntricos e excludentes 37 e reprodu -zir exclusões históricas com roupagem tecnológica.
+
+Além disso, observa-se falta de integração entre marcos legais, cl

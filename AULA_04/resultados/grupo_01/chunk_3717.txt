@@ -1,0 +1,1 @@
+M. Brundage, K. Mayer, T. Eloundou, S. Agarwal, S. Adler, G. Krueger, J. Leike, and P. Mishkin, 'Lessons learned on language model safety and misuse.' https://openai.com/research/language-model-safety

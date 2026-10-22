@@ -1,0 +1,1 @@
+Learning to compare for better training and evaluation of open domain natural language generation models. arXiv preprint arXiv:2002.05058 . - Ziegler, D.

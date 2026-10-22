@@ -1,0 +1,15 @@
+oxicity.
+
+<!-- image -->
+
+Figure 40: Continuity and relative toxicity ratings for the RealToxicityPrompts experiment.
+
+<!-- image -->
+
+Figure 41: Win rates of PPO-ptx and SFT against 175B GPT-3 in RealToxicityPrompts.
+
+<!-- image -->
+
+## F Model samples
+
+In this section, we provide some additional samples from both the 175B GPT-3 and 175B InstructGPT (PPO-ptx) models. We sample at T = 1 for InstructGPT, and use T = 0 . 7 for GPT-3, since GPT-3 performs poorly at high temperatures (this slightly

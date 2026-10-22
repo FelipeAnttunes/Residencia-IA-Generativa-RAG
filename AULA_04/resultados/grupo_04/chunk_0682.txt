@@ -1,0 +1,17 @@
+ters
+
+Figure 5 Performance depends very mildly on model shape when the total number of non-embedding parameters N is held fixed. The loss varies only a few percent over a wide range of shapes. Small differences in parameter counts are compensated for by using the fit to L ( N ) as a baseline. Aspect ratio in particular can vary by a factor of 40 while only slightly impacting performance; an ( n layer , d model ) = (6 , 4288) reaches a loss within 3% of the (48 , 1600) model used in [RWC + 19].
+
+<!-- image -->
+
+Figure 6 Left: When we include embedding parameters, performance appears to depend strongly on the number of layers in addition to the number of parameters. Right: When we exclude embedding parameters, the performance of models with different depths converge to a single trend. Only models with fewer than 2 layers or with extreme depth-to-width ratios deviate significantly from the trend.
+
+In this section we will display data along with empirically-motivated fits, deferring theoretical analysis to later sections.
+
+## 3.1 Approximate Transformer Shape and Hyperparameter Independence
+
+Transformer performance depends very weakly on the shape parameters n layer , n heads , and dff when we hold the total non-embedding parameter count N fi xed. To establish these results we trained models with fixed size while varying a single hyperparameter. This was simplest for the case of n heads . When varying n layer , we simultaneously varied d model while keeping N ≈ 12 n layer d 2 model fixed. Similarly, to vary dff at fixed model size we also simultaneously varied the d model parameter, as required by the parameter counts in Table 1. Independence of n layers would follow if deeper Transformers effectively behave as ensembles of shallower models, as has been suggested for ResNets [VWB16]. The results are shown in Figure 5.
+
+## 3.2 Performance with Non-Embedding Parameter Count N
+
+In Figure 6 we display the performance of a wide variety of models, ranging from small models wi

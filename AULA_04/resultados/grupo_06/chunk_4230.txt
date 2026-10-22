@@ -1,0 +1,5 @@
+s for the marginals. We refer to this decoding procedure as 'Thorough Decoding.' For longer output sequences, | Y | can become large, requiring many forward passes. For more efficient decoding, we can make a further approximation that p θ ( y | x, z i ) ≈ 0 where y was not generated during beam search from x, z i . This avoids the need to run additional forward passes once the candidate set Y has been generated. We refer to this decoding procedure as 'Fast Decoding.'
+
+## 3 Experiments
+
+We experi

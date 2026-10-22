@@ -1,0 +1,6 @@
+| multi-task               |        93.0 |
+| Dyer et al. (2016) [8]             | generative               |        93.3 |
+
+Our results in Table 4 show that despite the lack of task-specific tuning our model performs surprisingly well, yielding better results than all previously reported models with the exception of the Recurrent Neural Network Grammar [8].
+
+In contrast to RNN sequence-to-sequence models [37], the Transformer outperforms the BerkeleyParser [29] even when training only on t

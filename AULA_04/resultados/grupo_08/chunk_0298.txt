@@ -1,0 +1,1 @@
+QANet: Combining local convolution with global self-attention for reading comprehension. In ICLR . - Rowan Zellers, Yonatan Bisk, Roy Schwartz, and Yejin Choi.

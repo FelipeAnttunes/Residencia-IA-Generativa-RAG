@@ -1,0 +1,3 @@
+, 'AI and Job Quality,' tech. rep., Partnership on AI, Sept. 2022.
+- [93] 'OpenAI Charter.' https://openai.com/charter, Apr. 2018.
+- [94] S. Armstrong, N. Bostrom, and C. Shulman, 'Racing to the preci

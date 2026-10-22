@@ -1,0 +1,8 @@
+ya chini B) Tofauti ya juu C) Tofauti sawa D) Hakuna kati ya zilizo hapo juu Answer: |
+
+Table 12. MMLUExample prompt, presented in two different languages. Note we do not translate the choice (A-D) or 'Answer' tokens for prompt format consistency.
+
+Table 13: An example MMLU question translated into Marathi, Latvian, and Welsh.
+
+| Language             | Example                                                                                                                                                                                                                                                                                                                |
+|----------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------

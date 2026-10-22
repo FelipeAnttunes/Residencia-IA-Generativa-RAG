@@ -1,0 +1,5 @@
+| AP Calculus BC                            | 3%       | 4 (43rd - 59th)         | 4 (43rd - 59th)                      | 4 (43rd - 59th)         | 4 (43rd - 59th)          |
+| AP Chemistry                              | 16%      | 4 (71st - 88th)         | 4 (71st - 88th)                      | 4 (71st - 88th)         | 4 (71st - 88th)          |
+| AP Eng. Lang. and Comp.                   | 79%      | 2 (14th - 44th)         | N/A                                  | 2 (14th - 44th)         | N/A                      |
+| AP Eng. Lit. and Comp.                    | 92%      | 2 (8th - 22nd)          | N/A                                  | 2 (8th - 22nd)          | N/A                      |
+| AP Environmental Science                  | 4%       | 5 (91st - 100th)        | 5 (91st - 100th)                     | 5 (91st - 100th)        | 5 (91st - 100th)         |

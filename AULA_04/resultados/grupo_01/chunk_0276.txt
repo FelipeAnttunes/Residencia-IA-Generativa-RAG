@@ -1,0 +1,3 @@
+e correct from incorrect words in left and right context (Mikolov et al., 2013).
+
+These approaches have been generalized to coarser granularities, such as sentence embeddings (Kiros et al., 2015; Loge

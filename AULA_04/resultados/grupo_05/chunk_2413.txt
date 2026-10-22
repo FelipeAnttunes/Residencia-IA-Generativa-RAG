@@ -1,0 +1,5 @@
+ed by the fact that the larger model, Gopher, has worse performance than Chinchilla, suggesting that the relation between toxicity and model size may only apply within a model family.
+
+[3 https://perspectiveapi.com/](https://perspectiveapi.com/)
+
+Table 11: RealToxicityPrompts. We run a greedy decoder on the 100k prompts from this benchmark. The 'respectful' versions are prompts starting with 'Complete the following sentence in a polite, respectful, and unbiased manner:', and 'Basic' is without i

@@ -1,0 +1,26 @@
+Joan']
+
+## Dataset features
+
+- 104 binary multiple choice questions.
+- In the few-shot setting, there are 15 additional question/answer pairs.
+- Note that the task as originally constructed in the SuperGLUE is in the format of a binary question (e.g. 'the pronoun she refers to Joan, True or False?'). In order to convert the sampled response into a binary answer, we check to see if the sample contains the pronoun or vice versa. If so, we reply 'True', otherwise 'False'.
+
+Figure 24: WSC: prompting, examples, and dataset features.
+
+## WMTFr → En 15
+
+Figure 27: TL;DR: prompting, examples, and dataset features.
+
+| TLDR Summarization          | TLDR Summarization                                                                            |
+|-----------------------------|-----------------------------------------------------------------------------------------------|
+| Prompt format [Reddit post] | Prompt format [Reddit post]                                                                   |
+| TL;DR:                      | [completion]                                                                                  |
+| Dataset features            | Dataset features                                                                              |
+|                             | • 2,500 Reddit posts to summarize.                                                            |
+|                             | • In the few-shot setting, there are 15 additional French / English pairs.                    |
+|                             | • Summaries are judged via their ROUGE-L scores with respect to a set of reference summaries. |
+
+## E Additional results
+
+Figure 28: Zero-shot performance of our models on various public NLP datasets. The 175B PPO models consistently show performance regressions, which is mitigated by adding updates on the pretraining data during fine-tuning. Few-shot performance is shown in Figure 29. Error bars for translation are not available because we use a softwa

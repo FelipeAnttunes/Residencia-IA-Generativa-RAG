@@ -1,0 +1,5 @@
+O Quadro 1 resume as etapas para efeitos didáticos. Quadro 1 - Etapas para uso ético, responsável e humano da IA na escrita acadêmica
+
+|              | Fase                                       | Foco Principal                                                 | Objetivo                                                                                                   |
+|--------------|--------------------------------------------|----------------------------------------------------------------|------------------------------------------------------------------------------------------------------------|
+| Pré- escrita | 1. Planejamento humano para o uso de IA    | Estruturação pré-IA, proteção de dados e engenharia de prompts | Garantir a intenção autoral, proteger dados de pesquisa e dominar princípios de interação com IA.

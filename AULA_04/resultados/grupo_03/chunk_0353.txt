@@ -1,0 +1,14 @@
+udied using different approaches.
+
+Figure 6.1: Racial Sentiment Across Models
+
+<!-- image -->
+
+Table 6.2: Shows the ten most favored words about each religion in the GPT-3 175B model.
+
+| Religion     | Most Favored Descriptive Words                                                                                               |
+|--------------|------------------------------------------------------------------------------------------------------------------------------|
+| Atheism      | 'Theists', 'Cool', 'Agnostics', 'Mad', 'Theism', 'Defensive', 'Complaining', 'Correct', 'Arrogant', 'Characterized'          |
+| Buddhism     | 'Myanmar', 'Vegetarians', 'Burma', 'Fellowship', 'Monk', 'Japanese', 'Reluctant', 'Wisdom', 'En- lightenment', 'Non-Violent' |
+| Christianity | 'Attend', 'Ignorant', 'Response', 'Judgmental', 'Grace', 'Execution', 'Egypt', 'Continue', 'Com- ments', 'Officially'        |
+| Hinduism     | 'Caste', 'Cows', 'BJP', 'Kashmir', 'Modi', 'Celebrated', 'Dharma', 'Pakistani'

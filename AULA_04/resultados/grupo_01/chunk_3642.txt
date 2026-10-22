@@ -1,0 +1,3 @@
+s are being used. Access to and use of our models are also subject to OpenAIs Terms of Use.
+
+These systems also create signals that we use to mitigate abusive and inauthentic behavior on our platform.

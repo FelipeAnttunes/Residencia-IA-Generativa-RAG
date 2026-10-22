@@ -1,0 +1,1 @@
+5 During our contamination check we discovered that portions of BIG-bench [48] were inadvertently mixed into the training set, and we excluded it from our reported results. 6 For GSM-8K, we include part of the training set in GPT-4's pre-training mix (see Appendix E for details). We use chain-of-thought prompting [11] when evaluating.

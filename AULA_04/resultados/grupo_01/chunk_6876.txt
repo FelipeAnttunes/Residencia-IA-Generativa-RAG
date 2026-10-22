@@ -1,0 +1,5 @@
+formula also breaks down for N &gt; 10 10 parameters. Nevertheless, we found that it works sufficiently well for the models we considered.
+
+## D.7 Fit Details and Power Law Quality
+
+We experimented wi

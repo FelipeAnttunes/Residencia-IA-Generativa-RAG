@@ -1,0 +1,1 @@
+At test time, RAG-Sequence and RAG-Token require different ways to approximate arg max y p ( y | x ) .

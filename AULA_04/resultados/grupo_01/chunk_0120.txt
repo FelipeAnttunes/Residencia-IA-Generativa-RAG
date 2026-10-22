@@ -1,0 +1,7 @@
+alue ϵ ls = 0 . 1 [36]. This hurts perplexity, as the model learns to be more unsure, but improves accuracy and BLEU score.
+
+## 6 Results
+
+## 6.1 Machine Translation
+
+On the WMT 2014 English-to-German

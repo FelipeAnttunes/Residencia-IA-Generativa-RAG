@@ -1,0 +1,1 @@
+Lin, J. Hilton, and O. Evans, 'TruthfulQA: Measuring How Models Mimic Human Falsehoods,' May 2022.

@@ -1,0 +1,9 @@
+g-based NLP tasks. 7
+
+## 4 Results
+
+In this section, we provide experimental evidence for our claims in Section 1, sorted into three parts: results on the API prompt distribution, results on public NLP datasets, and qualitative results.
+
+[7 Accessible here: https://github.com/openai/following-instructions-human-feedback .](https://github.com/openai/following-instructions-human-feedback)
+
+Figure 3: Preference results of our models, measured by winrate against the 175B SFT model. Left: results on

@@ -1,0 +1,2 @@
+lite BERT for self-supervised learning of language representations. arXiv preprint arXiv:1909.11942 , 2019.
+- [LCH + 20] Xiaodong Liu, Hao Cheng, Pengcheng He, Weizhu Chen, Yu Wang, Hoifung Poon, and

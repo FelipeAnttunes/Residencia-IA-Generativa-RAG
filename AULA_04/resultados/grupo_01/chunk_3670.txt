@@ -1,0 +1,2 @@
+s and testing of model mitigations on datasets in multiple languages.
+- Ensure that safety assessments cover emergent risks: As models get more capable, we should be prepared for emergent capabilities

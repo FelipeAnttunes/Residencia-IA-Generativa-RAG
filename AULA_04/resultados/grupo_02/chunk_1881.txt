@@ -1,0 +1,4 @@
+|
+| extract                | Extract all place names from the article below:                                                                                                                                                                 |
+|                        | {news article}                                                                                                                                                                                                  |
+| extract

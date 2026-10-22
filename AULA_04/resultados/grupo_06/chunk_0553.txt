@@ -1,0 +1,4 @@
+-80. DOI: 10.1080/0142159X.2019.1595557
+17. Floridi L, Cowls J, Beltrametti M, Chatila R, Chazerand P, Dignum V et al . AI4People - an ethical framework for a good AI society: opportunities, risks, principles, and recommendations. Minds Mach [Internet]. 2018 [acesso 6 jun 2025];28(4):689-707. DOI: 10.1007/s11023-018-9482-5
+18. Mittelstadt BD. Principles alone cannot guarantee ethical AI. Nat Mach Intell [Internet]. 2019 [acesso 6 jun 2025];1(11):501-7. DOI: 10.1038/s42256-019-0114-4
+19. Gil AC.

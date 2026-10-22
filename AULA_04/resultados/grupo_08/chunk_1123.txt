@@ -1,0 +1,1 @@
+In International Conference on Artificial Neural Networks , pages 87-94. Springer, 2001. - [HZJ + 19] Po-Sen Huang, Huan Zhang, Ray Jiang, Robert Stanforth, Johannes Welbl, Jack Rae, Vishal Maini, Dani Yogatama, and Pushmeet Kohli.

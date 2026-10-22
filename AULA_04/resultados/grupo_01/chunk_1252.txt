@@ -1,0 +1,1 @@
+set by normalizing by the unconditional probability of each completion, by computing P (completion | context) P (completion | answer context) , where answer context is the string "Answer: " or "A: " a

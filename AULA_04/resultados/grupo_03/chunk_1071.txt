@@ -1,0 +1,13 @@
+here we were found the inspiration for this change (in bracket):
+
+Pre-normalization [GPT3]. To improve the training stability, we normalize the input of each transformer sub-layer, instead of normalizing the output. We use the RMSNorm normalizing function, introduced by Zhang and Sennrich (2019).
+
+SwiGLU activation function [PaLM]. We replace the ReLU non-linearity by the SwiGLU activation function, introduced by Shazeer (2020) to improve the performance. We use a dimension of 2 3 4 d instead of 4 d as in PaLM.
+
+Rotary Embeddings [GPTNeo]. We remove the absolute positional embeddings, and instead, add rotary positional embeddings (RoPE), introduced by Su et al. (2021), at each layer of the network.
+
+The details of the hyper-parameters for our different models are given in Table 2.
+
+## 2.3 Optimizer
+
+Our models are trained using the AdamW optimizer (Loshchilov and Hutter, 2017), with the following hyper-parameters: β 1 = 0 . 9 , β 2 = 0 . 95 . We use a cosine learning rate schedule, suc

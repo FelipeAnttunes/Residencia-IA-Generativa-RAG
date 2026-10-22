@@ -1,0 +1,1 @@
+aining set, but rather palindromes or trivial unscramblings, e.g ' kayak = kayak '. The amount of overlap was small, but removing the trivial tasks lead to an increase in difficulty and thus a spuriou

@@ -1,0 +1,3 @@
+fic question.
+- German translation: We found 25% of the examples in the WMT16 German-English test set were marked as potentially contaminated, with an associated total effect size of 1-2 BLEU. Upon inspection, none of the flagged examples contain paired sentences resembling NMT training data and collisions were monolingual matches mostly of snippets of events discussed in the news.
+- Reversed Words and Anagrams: Recall that these tasks are of the form ' alaok = koala '. Due to the short length o

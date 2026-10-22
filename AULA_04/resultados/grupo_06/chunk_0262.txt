@@ -1,0 +1,6 @@
+| Top Leaderboard     | Systems         | (Dec      | 10th,     | 2018)     |           |
+| Human               |                 | 86.3      | 89.0      | 86.9      | 89.5      |
+| #1 Single -         | MIR-MRC (F-Net) | -         | -         | 74.8      | 78.0      |
+| #2 Single -         | nlnet           | -         | -         | 74.2      | 77.1      |
+| Published           | Published       | Published | Published | Published | Published |
+| unet (Ensemble)     |                 | -

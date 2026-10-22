@@ -1,0 +1,3 @@
+RT
+
+All of the BERT results presented so far have used the fine-tuning approach, where a simple classification layer is added to the pre-trained model, and all parameters are jointly fine-tuned on a d

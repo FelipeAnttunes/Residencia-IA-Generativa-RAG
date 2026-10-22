@@ -1,0 +1,1 @@
+In this section, we evaluate two combinations of LoRA and variants of prefix-tuning on WikiSQL and MNLI. LoRA+PrefixEmbed (LoRA+PE) combines LoRA with prefix-embedding tuning, where we insert l p + l i special tokens whose embeddings are treated as trainable parameters. For more on prefixembedding tuning, see Section 5.1.

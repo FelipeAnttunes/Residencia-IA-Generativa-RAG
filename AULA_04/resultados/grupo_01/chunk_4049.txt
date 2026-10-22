@@ -1,0 +1,17 @@
+## Training language models to follow instructions with human feedback
+
+Long Ouyang ∗
+
+Jeff Wu ∗
+
+Xu Jiang ∗
+
+Diogo Almeida ∗
+
+Carroll L. Wainwright ∗
+
+Pamela Mishkin ∗
+
+Chong Zhang
+
+Sandhini Agarwal

@@ -1,0 +1,2 @@
+Bengio, and Hod Lipson. 2014. How transferable are features in deep neural networks? In Advances in neural information processing systems , pages 3320-3328.
+- Adams Wei Yu, David Dohan, Minh-Thang Lu

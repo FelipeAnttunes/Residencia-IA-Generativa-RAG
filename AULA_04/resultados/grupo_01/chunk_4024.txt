@@ -1,0 +1,7 @@
+ations across GPT3.5, GPT3.5-Turbo, GPT-4-launch
+
+<!-- image -->
+
+## Example of Chemical Compound Similarity and Purchase Tool Use
+
+Answer the following questions as best you can. You have access to t

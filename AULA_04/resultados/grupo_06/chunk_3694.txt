@@ -1,0 +1,4 @@
+easuring mathematical problem solving with the math dataset. arXiv preprint arXiv:2103.03874 .
+- Joel Hestness, Sharan Narang, Newsha Ardalani, Gregory Diamos, Heewoo Jun, Hassan Kianinejad, Md Patwary, Mostofa Ali, Yang Yang, and Yanqi Zhou. 2017. Deep learning scaling is predictable, empirically. arXiv preprint arXiv:1712.00409 .
+- Sepp Hochreiter and Jürgen Schmidhuber. 1997. Long short-term memory. Neural computation , 9(8):1735-1780.
+- Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, Ele

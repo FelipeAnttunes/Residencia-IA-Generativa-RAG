@@ -1,0 +1,4 @@
+## Prompt format  
+[news article]  
+TL;DR:  
+[completion]

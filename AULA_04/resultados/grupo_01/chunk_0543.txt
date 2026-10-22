@@ -1,0 +1,3 @@
+erformed on 16 Cloud TPUs (64 TPU chips total). Each pretraining took 4 days to complete.
+
+Longer sequences are disproportionately expensive because attention is quadratic to the sequence length. To s

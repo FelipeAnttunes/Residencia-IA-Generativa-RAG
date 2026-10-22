@@ -1,0 +1,5 @@
+Passage: Jane gave Joan candy because she was hungry. Question: In the passage above, what does the pronoun 'she' refer to? Answer: [target completion: 'Joan']
+
+## Dataset features
+
+- 104 binary multiple choice questions.

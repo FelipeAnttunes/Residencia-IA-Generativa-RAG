@@ -1,0 +1,1 @@
+Scaling laws for neural language models. arXiv preprint arXiv:2001.08361 , 2020. - [15] Tom Henighan, Jared Kaplan, Mor Katz, Mark Chen, Christopher Hesse, Jacob Jackson, Heewoo Jun, Tom B.

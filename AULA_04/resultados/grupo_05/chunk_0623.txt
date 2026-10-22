@@ -1,0 +1,5 @@
+ed to fine-tuned baselines and SOTA. All results are reported on the test set. GPT-3 few-shot is given a total of 32 examples within the context of each task and performs no gradient updates.
+
+|                       | SuperGLUE Average   | BoolQ Accuracy   | CB Accuracy      | CB F1       | COPA Accuracy   | RTE Accuracy   |
+|-----------------------|---------------------|------------------|------------------|-------------|-----------------|----------------|
+| Fine-tuned SOTA       | 89.0

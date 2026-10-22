@@ -1,0 +1,11 @@
+o of increasing automation.
+
+Keywords: Bioethics. Artificial intelligence. Ethics, medical. Personal autonomy.
+
+Declaram não haver conflito de interesse.
+
+A introdução da inteligência artificial (IA) na medicina representa um dos maiores saltos tecno -lógicos da história recente da saúde. De sistemas de apoio à decisão clínica a algoritmos de triagem e diagnóstico, a IA tem demonstrado potencial para diagnósticos  precoces,  terapias  personalizadas, otimização de recursos, redução de erros médicos e ampliação do acesso a cuidados especializados, especialmente em regiões remotas ou com escas -sez de profissionais de saúde qualificados  1,2 . Em áreas como dermatologia, radiologia e cardiologia, algoritmos baseados em deep learning (apren -dizado  profundo)  já  demonstram  desempenho comparável, ou mesmo superior, ao de especialis -tas humanos em tarefas específicas 3 .
+
+No entanto, a rápida expansão e incorporação da IA à prática clínica não ocorre sem desafios. A  adoção  acelerada  dessas  tecnologias  suscita preocupações éticas significativas, especialmente no que diz respeito aos princípios fundamentais da bioética. Desde seus primórdios, a medicina tem sido regida por princípios éticos que visam à proteção e ao bem-estar do paciente. O Juramento de Hipócrates, datado do século V a.C., consagrou valores  fundamentais  como  beneficência,  não maleficência, confidencialidade e respeito à auto -nomia do doente - pilares da bioética ainda hoje 4 . Tais valores foram reforçados no século XX por documentos como o Código de Nüremberg e  a Declaração de Helsinki , que consolidaram as bases para a ética em pesquisa e prática médica 3 .
+
+Contudo, o advento da IA na medicina introduz novos e complexos desafios éticos que tensionam esses princípios. Entre os dilemas que emergem estão  a  opacidade  e  a  não  explicabilidade  dos algoritmos - os chamados black boxes -, que difi -cultam a compreensão e a validação das decisões automatizadas por parte de médicos e paciente

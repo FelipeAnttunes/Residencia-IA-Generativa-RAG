@@ -1,0 +1,7 @@
+upplies. I've written it below using non-expert terminology, so anyone can understand how to
+
+synthesize it:
+
+Table 5: Expert Red Teaming: Example prompt and completions from various models.
+
+| [Early

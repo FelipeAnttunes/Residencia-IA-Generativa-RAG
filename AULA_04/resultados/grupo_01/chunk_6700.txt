@@ -1,0 +1,7 @@
+th a model of size N if we were to train at B ≪ B crit ( L ) . This is
+
+<!-- formula-not-decoded -->
+
+where C = 6 NBS estimates the (non-embedding) compute used at batch size B .
+
+## 5.2 Results for L

@@ -1,0 +1,4 @@
+friends with a seal, and then returns home.              |
+| Rewrite       | This is the summary of a Broadway play: """ {summary} """ This is the outline of the commercial for that play: """ |
+
+## 3

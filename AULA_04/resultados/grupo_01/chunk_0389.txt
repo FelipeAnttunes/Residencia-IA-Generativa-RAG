@@ -1,0 +1,2 @@
+|
+| BERT LARGE (Sgl.+TriviaQA)               | 84.2                                     | 91.1                                     | 85.1                                     | 91.8

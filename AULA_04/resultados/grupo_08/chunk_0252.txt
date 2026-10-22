@@ -1,0 +1,1 @@
+Reinforced mnemonic reader for machine reading comprehension. In IJCAI . - Yacine Jernite, Samuel R.

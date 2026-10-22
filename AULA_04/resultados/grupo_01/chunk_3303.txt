@@ -1,0 +1,5 @@
+useful.
+
+## 1.1 Overview of findings and mitigations
+
+In this system card, 1 we outline the safety challenges that arise from GPT-4, and explain the interventions we implemented to mitigate potential

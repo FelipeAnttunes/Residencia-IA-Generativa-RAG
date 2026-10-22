@@ -24,7 +24,20 @@ def converter_pdf_para_markdown(caminho_pdf, caminho_saida):
     print(f"Convertido: {arquivo_saida.name}")
 
 
-converter_pdf_para_markdown(
-    "pdfs/twitter_algoritmo.pdf",
-    "markdown/twitter_algoritmo.md"
-)
+pasta_pdfs = Path("pdfs")
+pasta_markdown = Path("markdown")
+
+pasta_markdown.mkdir(exist_ok=True)
+
+for arquivo_pdf in pasta_pdfs.glob("*.pdf"):
+
+    arquivo_saida = pasta_markdown / f"{arquivo_pdf.stem}.md"
+
+    if arquivo_saida.exists():
+        print(f"Já existe: {arquivo_saida.name}")
+        continue
+
+    converter_pdf_para_markdown(
+        arquivo_pdf,
+        arquivo_saida
+    )

@@ -1,0 +1,1 @@
+To tackle overreliance, we've refined the model's refusal behavior, making it more stringent in rejecting requests that go against our content policy, while being more open to requests it can safely fulfill. One objective here is to discourage users from disregarding the model's refusals.

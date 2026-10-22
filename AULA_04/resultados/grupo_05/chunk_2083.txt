@@ -1,0 +1,6 @@
+I requests as belonging to one of ten use cases: generation, open QA, closed QA, brainstorming, chat, rewriting, summarization, classification, extraction, or other. Below, we show fictional but realistic prompts from a variety of use cases:
+
+## A.2.1 Illustrative user prompts from InstructGPT distribution
+
+| Use Case      | Example                                                                                                             |
+|---------------|--------------------------------------

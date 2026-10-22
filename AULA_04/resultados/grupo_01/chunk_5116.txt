@@ -1,0 +1,5 @@
+and completions from GPT-3 175B and InstructGPT175B. Prompt is lightly cherry-picked (5 selected from 15 to show a diverse range of tasks), and the completions are not cherry-picked.
+
+## Prompt:
+
+ELI

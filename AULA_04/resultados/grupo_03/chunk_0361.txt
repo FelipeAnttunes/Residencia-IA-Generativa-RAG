@@ -1,0 +1,5 @@
+all) downstream tasks across 3 orders of magnitude of scaling.
+
+Another line of work goes in the opposite direction from scaling, attempting to preserve strong performance in language models that are as small as possible. This approach includes ALBERT [LCG + 19] as well as general [HVD15] and task-specific [SDCW19, JYS + 19, KR16] approaches to distillation of language models. These architectures and techniques are potentially complementary to our work, and could be applied to decrease latency and memory footprint of giant models.
+
+As fine-tuned language models have neared human performance on many standard benchmark tasks, considerable effort has been devoted to constructing more difficult or open-ended tasks, including question answering [KPR + 19, IBGC + 14, CCE + 18, MCKS18], reading comprehension [CHI + 18, RCM19], and adversarially constructed datasets designed to be difficult for existing language models [SBBC19, NWD + 19]. In this work we test our models on many of these datase

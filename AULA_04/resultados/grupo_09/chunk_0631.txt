@@ -1,0 +1,5 @@
+| Context →                                                                 | Making a cake: Several cake pops are shown on a display. A woman and girl are shown making the cake pops in a kitchen. They                                               |
+|---------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Correct Answer → Incorrect Answer → Incorrect Answer → Incorrect Answer → | bake them, then frost and decorate. taste them as they place them on plates. put the frosting on the cake as they pan it. come out and begin decorating the cake as well. |
+
+Figure G.9: Formatted dataset example for HellaSwag

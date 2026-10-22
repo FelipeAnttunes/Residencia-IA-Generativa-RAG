@@ -1,0 +1,3 @@
+rtz, G. Shachaf, S. ShalevShwartz, A. Shashua, and M. Tenenholtz, 'MRKL Systems: A modular, neuro-symbolic architecture that combines large language models, external knowledge sources and discrete reasoning,' May 2022.
+- [77] T. Schick, J. Dwivedi-Yu, R. Dessì, R. Raileanu, M. Lomeli, L. Zettlemoyer, N. Cancedda, and T. Scialom, 'Toolformer: Language Models Can Teach Themselves to Use Tools,' Feb. 2023.
+- [78] G. Mialon, R. Dessì, M. Lomeli, C. Nalmpantis, R. Pasunuru, R. Raileanu, B. Rozière, T

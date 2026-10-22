@@ -1,0 +1,5 @@
+ich use strong retrieval supervision. Finally, we demonstrate that the non-parametric memory can be replaced to update the models' knowledge as the world changes. 1
+
+## 2 Methods
+
+We explore RAG models, which use the input sequence x to retrieve text documents z and use them as additional context when generating the target sequence y . As shown in Figure 1, our models leverage two components: (i) a retriever p η ( z | x ) with parameters η that returns (top-K truncated) distributions over text p

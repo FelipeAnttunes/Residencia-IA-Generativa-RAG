@@ -1,0 +1,1 @@
+|                             | • Summaries are judged via their ROUGE-L scores with respect to a set of reference summaries. |

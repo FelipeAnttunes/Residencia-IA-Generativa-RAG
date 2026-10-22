@@ -1,0 +1,1 @@
+An interesting next question to answer, is how 'strong' do we need to amplify those task-specific directions, in order for the model adaptation to work well?

@@ -1,0 +1,15 @@
+of the neural network approach. The "But unironically" comment adds to the humor by implying that, despite being simplistic, the "stack more layers" approach is often effective in practice.
+
+Table 19: Example prompt demonstrating GPT-4's visual input capability.
+
+## H System Card
+
+The System Card [84, 85] for GPT-4 is appended to this document.
+
+## GPT-4 System Card
+
+## OpenAI
+
+## Abstract
+
+Large language models (LLMs) are being deployed in many domains of our lives ranging from browsing, to vo

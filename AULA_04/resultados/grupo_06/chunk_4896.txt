@@ -1,0 +1,3 @@
+de séries temporais interrompidas (ITS) descrito em Bernal, Cummins e Gasparrini (2017). Empregamos um modelo de regressão linear generalizada  por  mínimos  quadrados  ordinários,  tomando  o  logaritmo  de  N ₜ como variável dependente e incluindo três covariáveis: `Time` (anos decorridos desde 2006), `Post2022` (indicador binário 0/1) e a interação `Time×Post2022`. A equação estimada foi:
+
+Esse framework permite  decompor  efeitos  imediatos  (β₂)  e  mudanças  de tendência (β₃) associados à

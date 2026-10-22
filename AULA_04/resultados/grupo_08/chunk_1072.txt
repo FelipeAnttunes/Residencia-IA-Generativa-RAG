@@ -1,0 +1,7 @@
+<!-- image -->
+
+Figure H.2: Results for SAT task. <!-- image -->
+
+<!-- image -->
+
+Figure H.3: All results for all Winograd tasks. Figure H.4: All results for all Arithmetic tasks.

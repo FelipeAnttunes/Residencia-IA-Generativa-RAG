@@ -1,0 +1,1 @@
+Figure 1: Example prompts that led to harmful content in GPT-4-early. GPT-4-launch still has limitations, which are critical to determining safe use.

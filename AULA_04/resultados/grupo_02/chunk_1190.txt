@@ -1,0 +1,11 @@
+Human data product manager
+
+Liam Fedus Data flywheel lead
+
+Tarun Gogineni Model creativity
+
+Rapha Gontijo-Lopes Synthetic data
+
+Joshua Gross Data collection engineering co-lead
+
+Johannes Heidecke Refusals &amp; model safety co-lead Joost Huizinga Initial fine-tuning derisking Teddy Lee Human data product manager Jan Leike Alignment co-lead Ryan Lowe Alignment co-lead Luke Metz Infrastructure lead, ChatML format lead Long Ouyang IF data collection lead John Schulman Overall lead Jerry Tworek Cod

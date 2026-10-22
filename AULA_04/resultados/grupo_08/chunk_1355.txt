@@ -1,0 +1,1 @@
+Flashattention: Fast and memory-efficient exact attention with io-awareness. arXiv preprint arXiv:2205.14135 , 2022. - [32] Rewon Child, Scott Gray, Alec Radford, and Ilya Sutskever.

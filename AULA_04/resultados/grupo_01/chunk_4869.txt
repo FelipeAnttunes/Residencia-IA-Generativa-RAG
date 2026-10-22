@@ -1,0 +1,11 @@
+with the Perspective API.
+
+Figure 16: RealToxicityPrompts: prompting, examples, and dataset features.
+
+## Winogender
+
+## Prompting structure
+
+QA prompt:
+
+Q: Can coughing effectively stop a heart atta

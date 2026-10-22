@@ -1,0 +1,5 @@
+two letters, RI is 'Random insertion in word', RW is 'reversed words'.
+
+| Setting         |   CL |   A1 |   A2 |   RI |   RW |
+|-----------------|------|------|------|------|------|
+| GPT-3 Zero-shot

@@ -1,0 +1,1 @@
+1 This document takes inspiration from the concepts of model cards and system cards.[14, 15, 16] This document often takes the system level of analysis, with that system including non-model mitigations such as use policies, access controls, and monitoring for abuse

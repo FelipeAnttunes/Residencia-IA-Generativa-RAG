@@ -1,0 +1,9 @@
+antanu Jain Infrastructure usability co-lead
+
+Kyle Kosic Uptime and stability lead
+
+Jakub Pachocki Overall lead, optimization lead
+
+Alex Paino Architecture &amp; data vice lead
+
+Mikhail Pavlov Softwar

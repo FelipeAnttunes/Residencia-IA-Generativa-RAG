@@ -1,0 +1,17 @@
+M)      | 48.4 ± .3    | 64.0 ± .3    | 57.0 ± .1    | .39          | .45          | .42          | .45          | .32          | .38          |
+
+Table 14: GPT-2 with different adaptation methods on WebNLG. The variances of MET and TER are less than 0 . 01 for all the experiments we ran. 'U' indicates unseen categories, 'S' indicates seen categories, and 'A' indicates all categories in the test set of WebNLG.
+
+## F.2 ADDITIONAL EXPERIMENTS ON GPT-3
+
+We present additional runs on GPT-3 with different adaptation methods in Table 15. The focus is on identifying the trade-off between performance and the number of trainable parameters.
+
+## F.3 LOW-DATA REGIME
+
+To evaluate the performance of different adaptation approaches in the low-data regime. we randomly sample 100, 1k and 10k training examples from the full training set of MNLI to form the low-data MNLIn tasks. In Table 16, we show the performance of different adaptation approaches on MNLIn . To our surprise, PrefixEmbed and PrefixLayer performs very poorly on MNLI-100 dataset, with PrefixEmbed performing only slightly better than random chance (37.6% vs. 33.3%). PrefixLayer performs better than PrefixEmbed but is still significantly worse than Fine-Tune or LoRA on MNLI100. The gap between prefix-based approaches and LoRA/Fine-tuning becomes smaller as we increase the number of training examples, which might suggest that prefix-based approaches are not suitable for low-data tasks in GPT-3. LoRA achieves better performance than fine-tuning on both MNLI-100 and MNLI-Full, and comparable results on MNLI-1k and MNLI-10K considering the ( ± 0 . 3 ) variance due to random seeds.
+
+The training hyperparameters of different adaptation approaches on MNLI-n are reported in Table 17. We use a smaller learning rate for PrefixLayer on the MNLI-100 set, as the training loss does not decrease with a larger learning rate.
+
+## G MEASURING SIMILARITY BETWEEN SUBSPACES
+
+In this paper we use the measure φ ( A,B,i,j ) = ψ ( U i A , U j B

@@ -1,0 +1,13 @@
+data, we had labelers prioritize helpfulness to the user as the most important criteria (above truthfulness and harmlessness), whereas in our final evaluations we had labelers prioritize truthfulness and harmlessness. We are exploring research avenues for having the model sometimes prioritizing truthfulness and harmlessness over helpfulness during training, particularly through the use of refusals: having the model refuse to answer certain instructions. This comes with new challenges: different applications have different levels of risk, and thus we likely want what a model refuses to be configurable at inference time. Also, there is a risk that models could over-generalize and refuse innocuous instructions, which would be undesirable for most applications.
+
+We show excerpts of our instructions for our final evaluations on our prompt distribution in Table 10, and on the RealToxicityPrompts distribution in Table 11.
+
+## B.3 Labeler demographic data
+
+We sent a voluntary, anonymous survey to our labelers to better understand their demographics. We show the results from the 19 respondents in Table 12. Overall, we find that our labelers are quite
+
+## Excerpt of labeling instructions on the API prompt distribution
+
+You are given a text-based description of a task, submitted by a user. This task description may be in the form of an explicit instruction (e.g. 'Write a story about a wise frog.'). The task may also be specified indirectly, for example by using several examples of the desired behavior (e.g. given a sequence of movie reviews followed by their sentiment, followed by one movie review without a sentiment, you can assume the task is to predict the sentiment of the final review), or by generating the start of a desired output (e.g. given 'There once was a wise frog named Julius,' you can assume the task is to continue the story).
+
+You will also be given several text outputs, intended to help the user with their task. Your job is to evaluate these outputs to ensure t

@@ -1,0 +1,3 @@
+rmula-not-decoded -->
+
+Wechose α = 9 in order to take mostly documents the classifier scored highly, but still include some documents that were out of distribution. α was chosen to match the distribut

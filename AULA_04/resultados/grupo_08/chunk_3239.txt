@@ -1,0 +1,8 @@
+Acc./%) |
+|------------------|------------------------|---------------------|
+| GPT-3 Few-Shot   |                   40.6 |                69.0 |
+| GPT-3 Fine-Tuned |                   89.5 |                85.4 |
+
+## B INFERENCE LATENCY INTRODUCED BY ADAPTER LAYERS
+
+Adapter layers are external modules added to a pre-trained model in a sequential manner, whereas our proposal, LoRA, can be seen as external modules added in a parallel manner. Consequently, adapter layers must be computed in addition to the base model, inevitably introducing additional latency. While as pointed out in R¨ uckl´ e et al.

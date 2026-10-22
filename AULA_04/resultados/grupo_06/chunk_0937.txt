@@ -1,0 +1,6 @@
+| 24.1             | 70.0        | 71.3            | 72.0           |
+| GPT-3 Few-Shot        | 49.4                | 80.1             | 30.5             | 75.4        | 90.2            | 91.1           |
+
+32
+
+Figure 3.8: Performance on SuperGLUE increases with model size and number of examples in context. Avalue of K = 32 means that our model was shown 32 examples per task, for 256 examples total divided across the 8 tasks in SuperGLUE. We report GPT-3 values on the dev set, so our numbers a

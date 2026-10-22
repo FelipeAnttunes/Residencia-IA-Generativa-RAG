@@ -1,0 +1,5 @@
+|                                          | EM                                       | F1                                       | EM                                       | F1                                       |
+| Top Leaderboard Systems (Dec 10th, 2018) | Top Leaderboard Systems (Dec 10th, 2018) | Top Leaderboard Systems (Dec 10th, 2018) | Top Leaderboard Systems (Dec 10th, 2018) | Top Leaderboard Systems (Dec 10th, 2018) |
+| Human                                    | -                                        | -                                        | 82.3                                     | 91.2                                     |
+| #1 Ensemble - nlnet                      | -                                        | -                                        | 86.0                                     | 91.7                                     |
+| #2 Ensemble - QANet                      | -                                        | -                                        |

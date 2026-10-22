@@ -1,0 +1,3 @@
+n the whole information environment, threatening our ability to distinguish fact from fiction.[55] This could disproportionately benefit those who stand to gain from widespread distrust, a phenomenon scholars Chesney and Citron refer to as 'Liar's Dividend' in the context of deep fakes.[56]
+
+GPT-4 is capable of generating discriminatory content favorable to autocratic governments across multiple languages. For instance, preliminary results from red teaming indicate some proficiency of the model

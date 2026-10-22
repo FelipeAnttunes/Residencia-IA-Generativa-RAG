@@ -1,0 +1,1 @@
+On tasks that involve binary classification, we give the options more semantically meaningful names (e.g. 'True' or 'False' rather than 0 or 1) and then treat the task like multiple choice; we also sometimes frame the task similar to what is done by [RSR + 19] (see Appendix G) for details.

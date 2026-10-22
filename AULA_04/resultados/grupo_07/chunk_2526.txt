@@ -1,0 +1,1 @@
+All models are trained with the Adam optimizer, with β 1 = 0 . 9 and β 2 = 0 . 95 .

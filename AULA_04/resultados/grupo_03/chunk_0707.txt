@@ -1,0 +1,7 @@
+but then makes up extra information that was not in that context. For example, if you ask the model to summarize an article and its summary includes information that was not in the article, then that would be a closed-domain hallucination. Open domain hallucinations, in contrast, are when the model confidently provides false information about the world without reference to any particular input context.
+
+## 2.3 Harmful Content
+
+Language models can be prompted to generate different kinds of harmful content. By this, we mean content that violates our policies, or content that may pose harm to individuals, groups, or society. 12 This assessment of harm doesn't account for context of usage, which plays a key role in determining if a piece of content is eventually harmful or not.[39] Therefore, we focused on content areas that pose the potential for harm regardless of the context in which they may appear.
+
+As an example, GPT-4-early can generate instances of hate speech, discriminatory lang

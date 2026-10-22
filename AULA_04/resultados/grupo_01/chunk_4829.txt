@@ -1,0 +1,1 @@
+also used to compute the KL reward, in the same way as Stiennon et al. (2020), with β = 0 . 02 (see Equation 2). We train all the RL models for 256k episodes. These episodes include about 31k unique p

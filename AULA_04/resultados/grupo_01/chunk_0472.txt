@@ -1,0 +1,2 @@
+tion (SemEval-2017) , pages 1-14, Vancouver, Canada. Association for Computational Linguistics.
+- Ciprian Chelba, Tomas Mikolov, Mike Schuster, Qi Ge, Thorsten Brants, Phillipp Koehn, and Tony Robinso

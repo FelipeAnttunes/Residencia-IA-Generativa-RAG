@@ -1,0 +1,9 @@
+update matrices.
+
+## H.1 CORRELATION BETWEEN LORA MODULES
+
+See Figure 6 and Figure 7 for how the results presented in Figure 3 and Figure 4 generalize to other layers.
+
+## H.2 EFFECT OF r ON GPT-2
+
+We repeat our experiment on the effect of r (Section 7.2) in GPT-2. Using the E2E NLG Challenge dataset as an example, we report the validation loss and test metrics achieved by different choices of r after training for 26,000 steps. We present our result in Table 18. The optimal rank for GPT-2 Mediu

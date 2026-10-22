@@ -1,0 +1,3 @@
+eline. Our techniques can also be applied to making models refuse certain user instructions, and we plan to explore this in subsequent iterations of this research.
+
+Getting models to do what we want i

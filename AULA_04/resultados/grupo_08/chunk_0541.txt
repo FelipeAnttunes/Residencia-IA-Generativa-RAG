@@ -1,0 +1,3 @@
+## Referências
+
+- Bai, S., Gonda, D.E. &amp; Hew, K.F. (2024) Write-curate-verify: a case study of leveraging generative AI for scenario writing in scenario-based learning.

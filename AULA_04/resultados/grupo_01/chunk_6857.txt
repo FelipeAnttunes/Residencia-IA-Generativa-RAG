@@ -1,0 +1,5 @@
+a function of training step.
+
+<!-- image -->
+
+Figure 21 In addition to the averaged loss, individual tokens within the 1024-token context also improve smoothly as model size increases. Training runs

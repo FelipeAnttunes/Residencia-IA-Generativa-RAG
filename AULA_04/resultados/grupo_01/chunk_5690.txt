@@ -1,0 +1,1 @@
+t-target pairs: Z = { ( x i , y i ) } i =1 ,..,N , where both x i and y i are sequences of tokens. For example, in NL2SQL, x i is a natural language query and y i its corresponding SQL command; for su

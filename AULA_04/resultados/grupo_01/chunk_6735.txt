@@ -1,0 +1,3 @@
+(see Appendix B.4).
+
+By definition C min ≡ 6 NB crit S , and so we can use N ( C min ) to extract further results. In particular, since prior fits show B ∝ L -4 . 8 and L ∝ C -0 . 05 min , we can conc

@@ -1,0 +1,4 @@
+| Social Science        | 33.0      | 43.0      | 38.6         | 23.7 27.2           | 35.1      | 40.4      | 52.6      |
+| Electrical Engineering              | STEM                  | 50.0      | 60.0      | 62.1         | 26.9 40.7           | 49.7      | 53.8      | 60.7      |
+| Elementary Mathematics              | STEM                  | 30.0      | 33.6      | 41.5         | 24.3 24.9           | 36.0      | 37.8      | 42.9      |
+| Formal Logic                        | Humaniti

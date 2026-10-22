@@ -1,0 +1,7 @@
+Dataset features
+
+- 1,500 French / English pairs.
+- In the few-shot setting, there are 15 additional French / English pairs.
+- Translations are evaluated using the BLEU metric.
+
+Figure 25: WMT Fr → En

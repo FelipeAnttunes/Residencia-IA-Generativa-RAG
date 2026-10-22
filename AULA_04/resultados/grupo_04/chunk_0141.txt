@@ -1,0 +1,16 @@
+e [SPP + 19]
+
+| Setting         | CoQA   | DROP   | QuAC   | SQuADv2   | RACE-h   | RACE-m   |
+|-----------------|--------|--------|--------|-----------|----------|----------|
+| Fine-tuned SOTA | 90.7 a | 89.1 b | 74.4 c | 93.0 d    | 90.0 e   | 93.1 e   |
+| GPT-3 Zero-Shot | 81.5   | 23.6   | 41.5   | 59.5      | 45.5     | 58.4     |
+| GPT-3 One-Shot  | 84.0   | 34.3   | 43.3   | 65.4      | 45.9     | 57.4     |
+| GPT-3 Few-Shot  | 85.0   | 36.5   | 44.3   | 69.8      | 46.8     | 58.1     |
+
+ARC [CCE + 18] is a dataset of multiple-choice questions collected from 3rd to 9th grade science exams. On the 'Challenge' version of the dataset which has been filtered to questions which simple statistical or information retrieval methods are unable to correctly answer, GPT-3 achieves 51.4% accuracy in the zero-shot setting, 53.2% in the one-shot setting, and 51.5% in the few-shot setting. This is approaching the performance of a fine-tuned RoBERTa baseline (55.9%) from UnifiedQA [KKS + 20]. On the 'Easy' version of the dataset (questions which either of the mentioned baseline approaches answered correctly), GPT-3 achieves 68.8%, 71.2%, and 70.1% which slightly exceeds a fine-tuned RoBERTa baseline from [KKS + 20]. However, both of these results are still much worse than the overall SOTAs achieved by the UnifiedQA which exceeds GPT-3's few-shot results by 27% on the challenge set and 22% on the easy set.
+
+On OpenBookQA [MCKS18], GPT-3 improves significantly from zero to few shot settings but is still over 20 points short of the overall SOTA. GPT-3's few-shot performance is similar to a fine-tuned BERT Large baseline on the leaderboard.
+
+Overall, in-context learning with GPT-3 shows mixed results on commonsense reasoning tasks, with only small and inconsistent gains observed in the one and few-shot learning settings for both PIQA and ARC, but a significant improvement is observed on OpenBookQA. GPT-3 sets SOTA on the new PIQA dataset in all evaluation settings.
+
+## 3.6 Rea

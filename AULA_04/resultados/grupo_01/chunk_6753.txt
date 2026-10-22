@@ -1,0 +1,5 @@
+ver re-use data during training, we find that data usage grows with compute as
+
+<!-- formula-not-decoded -->
+
+This is the maximum rate at which the dataset size can productively grow with compute, sin

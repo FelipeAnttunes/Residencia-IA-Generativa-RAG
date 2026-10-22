@@ -1,0 +1,1 @@
+- [JN20] Zheng Junyuan and Gamma Lab NYC. Numeric transformer - albert, March 2020. - [JVS + 16] Rafal Jozefowicz, Oriol Vinyals, Mike Schuster, Noam Shazeer, and Yonghui Wu.

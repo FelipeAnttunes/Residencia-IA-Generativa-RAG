@@ -1,0 +1,2 @@
+lara Vania, Rasika Bhalerao, and Samuel R. Bowman. 2020. CrowS-pairs: A challenge dataset for measuring social biases in masked language models. In EMNLP 2020 .
+- Erik Nijkamp, Bo Pang, Hiroaki Hayash

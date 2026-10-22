@@ -1,0 +1,1 @@
+Our approach to deployment balances minimizing risk from deployment, enabling positive use cases, and learning from deployment. GPT models are often trained in two stages. First, they are trained, using a large dataset of text from the Internet, to predict the next word.

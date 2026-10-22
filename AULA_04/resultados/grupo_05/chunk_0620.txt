@@ -1,0 +1,5 @@
+0 F1 (to 69.8) compared to a zero-shot setting. This allows it to slightly outperform the best fine-tuned result in the original paper. On RACE [LXL + 17], a multiple choice dataset of middle school and high school english examinations, GPT-3 performs relatively weakly and is only competitive with the earliest work utilizing contextual representations and is still 45% behind SOTA.
+
+## 3.7 SuperGLUE
+
+In order to better aggregate results on NLP tasks and compare to popular models such as BERT and

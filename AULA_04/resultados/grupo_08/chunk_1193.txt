@@ -1,0 +1,1 @@
+A constructive prediction of the generalization error across scales, 2019. - [RRS20] Adam Roberts, Colin Raffel, and Noam Shazeer. How much knowledge can you pack into the parameters of a language model?

@@ -1,0 +1,3 @@
+d Tom Brown. Ai and efficiency, May 2020.
+- [HBFC19] Ari Holtzman, Jan Buys, Maxwell Forbes, and Yejin Choi. The curious case of neural text degeneration. CoRR , abs/1904.09751, 2019.
+- [HLW + 20] Dan

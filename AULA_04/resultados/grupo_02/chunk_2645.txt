@@ -1,0 +1,5 @@
+annotators. Two annotators did not perform well on these examples and their annotations were removed from the results.
+
+## C Training setup Details
+
+We train all RAG models and BART baselines using Fairseq [45]. 2 We train with mixed precision floating point arithmetic [40], distributing training across 8, 32GB NVIDIA V100 GPUs, though training and inference can be run on one GPU. We find that doing Maximum Inner Product Search with FAISS is sufficiently fast on CPU, so we store document index v

@@ -1,0 +1,1 @@
+stions in 57 subjects (professional &academic) | 5-shot                     | 5-shot                       | 5-shot U-PaLM [50]                            | 5-shot Flan-PaLM [51]

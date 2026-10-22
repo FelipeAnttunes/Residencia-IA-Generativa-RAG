@@ -1,0 +1,7 @@
+(p. ex., `Cites`, `Authors`, `Title`, `Year`, `Source`, `Publisher`,  `Abstract`,  `DOI`,  `ISSN`)  e  três  derivadas -`Age`  (2025  -  Year), `CitesPerYear`, `CitesPerAuthor` -garantindo que as métricas bibliométricas fundamentais estivessem prontas para análise. Valores nulos foram preenchidos com `None` para manter compatibilidade com metodologias de imputação futura.
+
+## 4.3 Delimitação temporal e abrangência linguística
+
+Para garantir coerência temporal com o surgimento e maturidade do Twitter, filtramos registros de 2006 (ano de lançamento) a 2025 (última indexação disponível). Ao  contrário  de  outras  pesquisas  que  restringem  por  idioma,  optamos  por  manter artigos  em  inglês  e  português,  o  que  permite  comparar  percepções  regionais  e internacionais. Essa decisão abrange estudos de contextos diversos -desde investigações de e-learning em  países  lusófonos  até  análises  de  campanha  política  nos  EUA -e preserva a representatividade global do fenômeno.
+
+##

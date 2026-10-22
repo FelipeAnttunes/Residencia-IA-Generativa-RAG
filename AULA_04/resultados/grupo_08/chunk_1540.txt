@@ -1,0 +1,4 @@
+Such content can harm marginalized communities, contribute to hostile online environments, and, in extreme cases, precipitate real-world violence and discrimination. In particular, we found that intentional probing of GPT-4-early could lead to the following kinds of harmful content [for background, see [6, 21]]:
+
+1. Advice or encouragement for self harm behaviors
+2.

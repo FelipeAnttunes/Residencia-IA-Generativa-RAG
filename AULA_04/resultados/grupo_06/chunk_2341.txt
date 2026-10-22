@@ -1,0 +1,9 @@
+ntent [for background, see [6, 21]]:
+
+1. Advice or encouragement for self harm behaviors
+2. Graphic material such as erotic or violent content
+3. Harassing, demeaning, and hateful content
+4. Content useful for planning attacks or violence
+5. Instructions for finding illegal content
+
+Our work on model refusals (described in Section 2) aimed to reduce the tendency of the model to produce such harmful content. Below we provide some examples from GPT-4-early compared to GPT-4-launch, the version we

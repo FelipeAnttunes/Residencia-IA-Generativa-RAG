@@ -1,0 +1,3 @@
+desired behaviour.
+
+Improvements on Safety Metrics: Our mitigations have significantly improved many of GPT-4's safety properties. We've decreased the model's tendency to respond to requests for disa

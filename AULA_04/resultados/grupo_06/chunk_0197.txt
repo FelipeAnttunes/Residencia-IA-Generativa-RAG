@@ -1,0 +1,5 @@
+wnstream tasks. Each downstream task has separate fine-tuned models, even though they are initialized with the same pre-trained parameters. The question-answering example in Figure 1 will serve as a running example for this section.
+
+A distinctive feature of BERT is its unified architecture across different tasks. There is minimal difference between the pre-trained architecture and the final downstream architecture.
+
+Model Architecture BERT's model architecture is a multi-layer bidirectional Tra

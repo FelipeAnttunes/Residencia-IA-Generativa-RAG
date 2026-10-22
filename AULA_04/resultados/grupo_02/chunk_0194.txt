@@ -1,0 +1,4 @@
+nce of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies . Association for Computational Linguistics.
+- Jeremy Howard and Sebastian Ruder. 2018. Universal language model fine-tuning for text classification. In ACL . Association for Computational Linguistics.
+- Minghao Hu, Yuxing Peng, Zhen Huang, Xipeng Qiu, Furu Wei, and Ming Zhou. 2018. Reinforced mnemonic reader for machine reading comprehension. In IJCAI .
+- Yacine Jernite, Samuel R. Bow

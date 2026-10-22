@@ -1,0 +1,3 @@
+nerative Pre-Training. pp. 12, a.
+- Alec Radford, Jeffrey Wu, Rewon Child, David Luan, Dario Amodei, and Ilya Sutskever. Language Models are Unsupervised Multitask Learners. pp. 24, b.
+- Pranav Rajpur

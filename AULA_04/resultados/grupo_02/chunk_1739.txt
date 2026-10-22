@@ -1,0 +1,3 @@
+our labelers, and our main metric is labeler preference ratings. However, since our labelers are not the users who generated the prompts, there could be a divergence between what a user actually intended and what the labeler thought was intended from only reading the prompt.
+
+It is unclear how to measure honesty in purely generative models; this requires comparing the model's actual output to its 'belief' about the correct output, and since the model is a big black box, we can't infer its belief

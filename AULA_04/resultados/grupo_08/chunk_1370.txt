@@ -1,0 +1,1 @@
+- [45] Jason Wei, Najoung Kim, Yi Tay, and Quoc V. Le. Inverse scaling can become U-shaped.

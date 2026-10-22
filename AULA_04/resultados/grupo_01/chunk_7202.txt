@@ -1,0 +1,1 @@
+por `Year` para derivar duas séries temporais: N ₜ (quantidade total de publicações em cada ano) e M ₜ (quantidade de publicações com `mentions\_public = 1`). A proporção anual P ₜ = (M ₜ / N ₜ ) × 1

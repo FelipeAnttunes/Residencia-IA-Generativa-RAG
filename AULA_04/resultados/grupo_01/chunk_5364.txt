@@ -1,0 +1,1 @@
+penly, and competitive with state-of-the-art foundation models. Most notably, LLaMA-13B outperforms GPT-3 while being more than 10 × smaller, and LLaMA-65B is competitive with Chinchilla-70B and PaLM-

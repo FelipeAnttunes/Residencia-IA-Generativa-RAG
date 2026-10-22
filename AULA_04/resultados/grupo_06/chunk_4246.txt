@@ -1,0 +1,5 @@
+d two generated questions, one from BART and one from RAG. They are then asked to pick one of four options-quuestion A is better, question B is better, both are good, or neither is good.
+
+## 3.4 Fact Verification
+
+FEVER [56] requires classifying whether a natural language claim is supported or refuted by Wikipedia, or whether there is not enough information to decide. The task requires retrieving evidence from Wikipedia relating to the claim and then reasoning over this evidence to classify whet

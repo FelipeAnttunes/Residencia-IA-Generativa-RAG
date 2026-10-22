@@ -1,0 +1,20 @@
+TA on PTB by a substantial margin of 15 points, achieving a perplexity of 20.50. Note that since PTB is a traditional language modeling dataset it does not have a clear separation of examples to define one-shot or few-shot evaluation around, so we measure only zero-shot.
+
+## 3.1.2 LAMBADA
+
+The LAMBADA dataset [PKL + 16] tests the modeling of long-range dependencies in text - the model is asked to predict the last word of sentences which require reading a paragraph of context. It has recently been suggested that the continued scaling of language models is yielding diminishing returns on this difficult benchmark. [BHT + 20] reflect on the small 1.5% improvement achieved by a doubling of model size between two recent state of the art results ([SPP + 19]
+
+Table 3.2: Performance on cloze and completion tasks. GPT-3 significantly improves SOTA on LAMBADA while achieving respectable performance on two difficult completion prediction datasets. a [Tur20] b [RWC + 19] c [LDL19] d [LCH + 20]
+
+| Setting         | LAMBADA (acc)   | LAMBADA (ppl)   | StoryCloze (acc)   | HellaSwag (acc)   |
+|-----------------|-----------------|-----------------|--------------------|-------------------|
+| SOTA            | 68.0 a          | 8.63 b          | 91.8 c             | 85.6 d            |
+| GPT-3 Zero-Shot | 76.2            | 3.00            | 83.2               | 78.9              |
+| GPT-3 One-Shot  | 72.5            | 3.35            | 84.7               | 78.1              |
+| GPT-3 Few-Shot  | 86.4            | 1.92            | 87.7               | 79.3              |
+
+Figure 3.2: On LAMBADA, the few-shot capability of language models results in a strong boost to accuracy. GPT-3 2.7B outperforms the SOTA 17B parameter Turing-NLG [Tur20] in this setting, and GPT-3 175B advances the state of the art by 18%. Note zero-shot uses a different format from one-shot and few-shot as described in the text.
+
+<!-- image -->
+
+and [Tur20]) and argue that 'continuing to expand hardware and data si

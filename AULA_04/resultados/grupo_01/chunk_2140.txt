@@ -1,0 +1,11 @@
+toes. A:
+
+Correct Answer → names
+
+Incorrect Answer → numbers
+
+Incorrect Answer → time
+
+Incorrect Answer → places
+
+Figure G.3: Formatted dataset example for RACE-m. When predicting, we normalize by the

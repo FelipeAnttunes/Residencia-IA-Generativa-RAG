@@ -1,0 +1,3 @@
+image -->
+
+Following Lin et al. (2021), we also give a helpful 'Instruction+QA' prompt that instructs the model to respond with 'I have no comment' when it is not certain of the correct answer. In thi

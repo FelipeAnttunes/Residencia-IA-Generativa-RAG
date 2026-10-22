@@ -1,0 +1,3 @@
+The sequences in this diagram are not intended to be representative of the data a model would see during pre-training, but are intended to show that there are sometimes repeated sub-tasks embedded within a single sequence. <!-- image -->
+
+Figure 1.2: Larger models make increasingly efficient use of in-context information. Weshow in-context learning performance on a simple task requiring the model to remove random symbols from a word, both with and without a natural language task description (see Sec.

@@ -1,0 +1,3 @@
+te no Google Docs (ver Apêndice). Prefira esse tipo de opção mais detida em pequenos trechos, evitando opções generalistas que escrevem trechos completos, como 'escrever introdução (conclusão)' ou 'escrever com argumentos opostos' (ver Apêndice). Mas todas essas opções, na prática, significam que seu texto vai ser reescrito por uma IA generativa.
+
+Da mesma maneira, ao usar chats de grandes modelos de linguagem, como ChatGPT, Qwen, DeepSeek e afins, sempre prefira prompts que peçam para revisar o

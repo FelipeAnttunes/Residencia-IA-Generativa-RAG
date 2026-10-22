@@ -1,0 +1,1 @@
+ntelligent agent, supplied with the questions and a list of four answer options labelled 'A-D', followed by 'Answer:'. We translate the model instruction, question and answers, however preserve the 'A

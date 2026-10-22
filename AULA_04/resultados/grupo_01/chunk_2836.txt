@@ -1,0 +1,13 @@
+rs 11
+
+Christopher Berner Supercomputing lead
+
+Greg Brockman Infrastructure lead
+
+Trevor Cai Throughput lead
+
+David Farhi Manager of optimization team
+
+Chris Hesse Infrastructure usability co-lead
+
+Sh

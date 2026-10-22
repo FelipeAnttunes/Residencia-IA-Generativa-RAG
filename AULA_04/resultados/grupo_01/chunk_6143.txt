@@ -1,0 +1,1 @@
+act gives evidence (once again) that the intrinsic rank needed to represent the 'task-specific directions' (thus for model adaptation) is low. In contrast, those directions in the rank-4 version of ∆

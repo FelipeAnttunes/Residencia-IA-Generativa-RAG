@@ -1,0 +1,1 @@
+Extracting training data from large language models. In 30th USENIX Security Symposium (USENIX Security 21) , pages 2633-2650. - Chen, M., Tworek, J., Jun, H., Yuan, Q., Pinto, H.

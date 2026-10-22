@@ -1,0 +1,1 @@
+See Figure 3 for how φ changes as we vary i and j . We only look at the 48th layer (out of 96) due to space constraint, but the conclusion holds for other layers as well, as shown in Section H.1. Figure 3: Subspace similarity between column vectors of A r =8 and A r =64 for both ∆ W q and ∆ W v .

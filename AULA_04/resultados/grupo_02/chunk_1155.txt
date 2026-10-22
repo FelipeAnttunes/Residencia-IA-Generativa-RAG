@@ -1,0 +1,7 @@
+customized within some broad bounds, and get public input on what those bounds should be. See OpenAI [68] for more details.
+
+## 6 Risks &amp; mitigations
+
+We invested significant effort towards improving the safety and alignment of GPT-4. Here we highlight our use of domain experts for adversarial testing and red-teaming, and our model-assisted safety pipeline [69] and the improvement in safety metrics over prior models.
+
+Adversarial Testing via Domain Experts: GPT-4 poses similar risks as smal

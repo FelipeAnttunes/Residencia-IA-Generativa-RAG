@@ -1,0 +1,5 @@
+'Answer:' as context: P ( completion | context ) /P ( completion | ' Answer :') .
+
+Table 4: NaturalQuestions. Exact match performance.
+
+|                | 0-shot         |   1-shot | 5-shot   |

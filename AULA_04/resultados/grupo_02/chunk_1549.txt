@@ -1,0 +1,6 @@
+, L. Zheng, K. Zhou, and P. Liang, 'On the Opportunities and Risks of Foundation Models,' Aug. 2021.
+- [47] S. U. Noble, Algorithms of Oppression . NYU Press, Feb. 2018.
+- [48] R. Richardson, J. Schultz, and K. Crawford, 'Dirty Data, Bad Predictions: How Civil Rights Violations Impact Police Data, Predictive Policing Systems, and Justice,' Feb. 2019.
+
+- [49] W. MacAskill, What We Owe The Future . Basic Books, Aug. 2022.
+- [50] OpenAI, 'GPT-2: 1.5B release.' https://openai.com/research/gpt-2-1-5b

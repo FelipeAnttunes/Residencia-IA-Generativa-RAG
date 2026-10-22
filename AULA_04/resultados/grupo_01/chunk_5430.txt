@@ -1,0 +1,2 @@
+antitative reasoning problems with language models. In Advances in Neural Information Processing Systems .
+- Opher Lieber, Or Sharir, Barak Lenz, and Yoav Shoham. 2021. Jurassic-1: Technical details a

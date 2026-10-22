@@ -1,0 +1,2 @@
+Logical formalizations of commonsense reasoning , volume 46, page 47.
+- Lajanugen Logeswaran and Honglak Lee. 2018. An efficient framework for learning sentence representations. In International Conf

@@ -1,0 +1,4 @@
+ith a gender-equalizing loss function. arXiv preprint arXiv:1905.12801 , 2019.
+- [RBG11] Melissa Roemmele, Cosmin Adrian Bejan, and Andrew S Gordon. Choice of plausible alternatives: An evaluation of commonsense causal reasoning. In 2011 AAAI Spring Symposium Series , 2011.
+- [RCM19] Siva Reddy, Danqi Chen, and Christopher D Manning. Coqa: A conversational question answering challenge. Transactions of the Association for Computational Linguistics , 7:249-266, 2019.
+- [RCP + 17] Scott Reed, Yutia

@@ -1,0 +1,1 @@
+ssible to maximize the number of baselines we compare with; they are in rows with an asterisk (*) in the first column. In all cases, we have | Θ | = ˆ L Adpt × (2 × d model × r + r + d model )+2 × ˆ L

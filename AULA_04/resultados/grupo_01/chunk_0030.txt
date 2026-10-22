@@ -1,0 +1,3 @@
+sion, abstractive summarization, textual entailment and learning task-independent sentence representations [4, 27, 28, 22].
+
+End-to-end memory networks are based on a recurrent attention mechanism ins

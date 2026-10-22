@@ -1,0 +1,7 @@
+licit constraints (e.g. 'list 10 movies made in the 1930's set in France') or when constraints can be challenging for language models (e.g. writing a summary in a specified number of sentences).
+
+9 We generally instruct our labelers to skip evaluations where they are missing the required expertise, though sometimes labelers use a translation service to evaluate simple instructions in languages that they do not speak.
+
+## InstructGPT 175B completion:
+
+There is no clear answer to this question, but there are many theories and ideas that may explain the apparent need to eat socks after meditating. Some experts believe that the act of eating a sock helps the brain to come out of its altered state as a result of meditation, while others suggest that it has something to do with fueling the body after engaging in a physically and mentally challenging activity, such as mediation. Other theories propose that eating a sock may give the meditator a new sensory experience or allow them to connect

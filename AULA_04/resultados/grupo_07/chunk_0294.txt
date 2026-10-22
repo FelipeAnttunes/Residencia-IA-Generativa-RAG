@@ -1,0 +1,1 @@
+The GLUE benchmark includes the following datasets, the descriptions of which were originally summarized in Wang et al. (2018a):

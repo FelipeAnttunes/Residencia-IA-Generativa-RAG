@@ -1,0 +1,3 @@
+ect based on training small models to convergence, with data requirements growing very slowly as D ∼ C 0 . 27 with training compute. (Section 6)
+
+Optimal batch size: The ideal batch size for training

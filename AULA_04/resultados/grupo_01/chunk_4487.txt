@@ -1,0 +1,2 @@
+entiment bias in language models via counterfactual evaluation. arXiv preprint arXiv:1911.03064 .
+- Ibarz, B., Leike, J., Pohlen, T., Irving, G., Legg, S., and Amodei, D. (2018). Reward learning from

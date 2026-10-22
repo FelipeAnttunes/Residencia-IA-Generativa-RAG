@@ -1,0 +1,1 @@
+works [VBL + 16], RL2 [DSC + 16], learning to optimize [RL16, ADG + 16, LM17] and MAML [FAL17]. Our approach of stuffing the model's context with previous examples is most structurally similar to RL2

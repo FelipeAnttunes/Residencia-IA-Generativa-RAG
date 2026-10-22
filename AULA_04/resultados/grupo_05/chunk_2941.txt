@@ -1,0 +1,7 @@
+lso compress the document index using FAISS's compression tools, reducing the CPU memory requirement to 36GB. Scripts to run experiments with RAG can be found at https://github.com/huggingface/transformers/ blob/master/examples/rag/README.md and an interactive demo of a RAG model can be found at https://huggingface.co/rag/
+
+[2 https://github.com/pytorch/fairseq](https://github.com/pytorch/fairseq)
+
+[3 https://github.com/huggingface/transformers](https://github.com/huggingface/transformers)
+
+## D

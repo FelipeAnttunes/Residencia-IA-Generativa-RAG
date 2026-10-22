@@ -1,0 +1,3 @@
+This problem gets worse when we need to shard the model as done in Shoeybi et al. (2020); Lepikhin et al. (2020), because the additional depth requires more synchronous GPU operations such as AllReduce and Broadcast , unless we store the adapter parameters redundantly many times.
+
+Directly Optimizing the Prompt is Hard The other direction, as exemplified by prefix tuning (Li &amp; Liang, 2021), faces a different challenge. We observe that prefix tuning is difficult to optimize and that its per

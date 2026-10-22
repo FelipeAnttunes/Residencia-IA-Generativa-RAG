@@ -1,0 +1,5 @@
+|
+
+## C.2 Details of RM training
+
+We trained a single 6B reward model which we used for all PPO models of all sizes. Larger 175B RMs had the potential to

@@ -1,0 +1,3 @@
+has de segurança, vazamento  de  dados  ou  decisões  sistêmicas enviesadas  minam  a  confiança  da  sociedade nos  sistemas  de  saúde.  A  não  maleficência, aqui,  deve  ir  além  da  dimensão  individual e  considerar  os  impactos  éticos  sistêmicos  e institucionais da automação.
+
+A fim de mitigar esses riscos, é essencial incorpo -rar medidas de robustez, rastreabilidade e auditoria contínua 23 . Transparência, capacidade de revisão e a possibilidade de ' override humano' (capacidade de

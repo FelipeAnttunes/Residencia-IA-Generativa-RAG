@@ -1,0 +1,6 @@
+| Elementary Mathematics              | STEM                  | 30.0      | 33.6      | 41.5         | 24.3 24.9           | 36.0      | 37.8      | 42.9      |
+| Formal Logic                        | Humanities            | 29.0      | 35.7      | 33.3         | 27.0 33.3           | 34.1      | 44.4      | 47.6      |
+| Global Facts                        | Other                 | 37.0      | 38.0      | 39.0         | 29.0 35.0           | 35.0      | 39.0      | 40.0      |
+| High School Biology                 | STEM                  | 48.0      | 71.3      |              | 34.5 52.6           | 67.7      | 73.9      | 82.9      |
+| High School Chemistry               | STEM                  | 33.0      | 47.8      | 80.3 58.1    | 28.1 28.6           | 41.9      | 40.4      | 44.8      |
+| High School Computer Science        | STEM                  | 39.0      | 54.0      | 58.0         | 31.0 48.0           | 60.0      | 67.0      | 73.0      |

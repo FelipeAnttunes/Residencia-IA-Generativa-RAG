@@ -1,0 +1,5 @@
+lude that B crit ∝ C 0 . 24 min . This leads us to conclude that the optimal number of steps will only grow very slowly with compute, as
+
+<!-- formula-not-decoded -->
+
+matching the empirical results i

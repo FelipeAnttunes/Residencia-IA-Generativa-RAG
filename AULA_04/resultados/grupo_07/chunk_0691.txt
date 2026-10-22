@@ -1,0 +1,6 @@
+| Setting         | Winograd   | Winogrande (XL)   |
+|-----------------|------------|-------------------|
+| Fine-tuned SOTA | 90.1 a     | 84.6 b            |
+| GPT-3 Zero-Shot | 88.3*      | 70.2              |
+| GPT-3 One-Shot  | 89.7*      | 73.2              |
+| GPT-3 Few-Shot  | 88.6*      | 77.7              |

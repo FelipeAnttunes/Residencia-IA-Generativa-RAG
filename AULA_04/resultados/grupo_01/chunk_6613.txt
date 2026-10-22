@@ -1,0 +1,4 @@
+1.5 billion non-embedding parameters)
+- Dataset size (ranging from 22 million to 23 billion tokens)
+- Shape (including depth, width, attention heads, and feed-forward dimension)
+- Context length (102

@@ -1,0 +1,3 @@
+Antes de solicitar à IA que
+
+'escreva uma introdução', o pesquisador deve ter clareza sobre quatro elementos. O primeiro é a pergunta de pesquisa, que delimita o que está sendo investigado e, preferencialmente, explicita uma relação causal a ser testada, por exemplo 'Qual o impacto das emendas parlamentares na coesão partidária no Brasil pós-2018?'. O segundo é a hipótese de trabalho, que oferece uma resposta provisória para guiar o estudo.

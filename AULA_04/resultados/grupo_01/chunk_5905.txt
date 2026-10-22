@@ -1,0 +1,1 @@
+e already in W . Second, instead of repeating the top singular directions of W , ∆ W only amplifies directions that are not emphasized in W . Third, the amplification factor is rather huge: 21 . 5 ≈ 6

@@ -1,0 +1,8 @@
+```
+Question: Which age group had the second most people? Answer: [target completion: '25 to 44']
+```
+
+## Dataset features
+
+- 9,536 examples
+- In the few-shot setting, there are 4 additional passages and associated questions. - Evaluation metric is the f1 score from the sample to the target completion.

@@ -1,0 +1,5 @@
+. This is the same French example as the top of Figure 8, but contains the full InstructGPT sample.
+
+## Prompt:
+
+Skriv en kort berättelse om en groda som reser tillbaka i tiden till antikens Grekland.

@@ -1,0 +1,6 @@
+s as high as 12,288, making LoRA both storage- and compute-efficient.
+
+LoRA possesses several key advantages.
+
+- A pre-trained model can be shared and used to build many small LoRA modules for different tasks. We can freeze the shared model and efficiently switch tasks by replacing the matrices A and B in Figure 1, reducing the storage requirement and task-switching overhead significantly.
+- LoRA makes training more efficient and lowers the hardware barrier to entry by up to 3 times when using a

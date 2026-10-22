@@ -1,0 +1,3 @@
+x E for details.
+
+Table 3.11: Human accuracy in identifying whether short ( ∼ 200 word) news articles are model generated . We find that human accuracy (measured by the ratio of correct assignments to non-neutral assignments) ranges from 86% on the control model to 52% on GPT-3 175B. This table compares mean accuracy between five different models, and shows the results of a two-sample T-Test for the difference in mean accuracy between each model and the control model (an unconditional GPT-3 Smal

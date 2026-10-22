@@ -1,0 +1,4 @@
+human preferences and demonstrations in atari. In Advances in neural information processing systems , pages 8011-8023.
+- Irving, G., Christiano, P., and Amodei, D. (2018). AI safety via debate. arXiv preprint arXiv:1805.00899 .
+- Jaques, N., Ghandeharioun, A., Shen, J. H., Ferguson, C., Lapedriza, A., Jones, N., Gu, S., and Picard, R. (2019). Way off-policy batch deep reinforcement learning of implicit human preferences in dialog. arXiv preprint arXiv:1907.00456 .
+- Kenton, Z., Everitt, T., Weid

@@ -1,0 +1,1 @@
+) . During training, W 0 is frozen and does not receive gradient updates, while A and B contain trainable parameters. Note both W 0 and ∆ W = BA are multiplied with the same input, and their respecti

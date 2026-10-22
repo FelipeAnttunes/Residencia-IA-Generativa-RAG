@@ -1,0 +1,1 @@
+Example: s.u!c/c!e.s s i/o/n = succession. - Reversed words (RW) - The model is given a word spelled backwards, and must output the original word. Example: stcejbo → objects.

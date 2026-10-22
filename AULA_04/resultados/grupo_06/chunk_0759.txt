@@ -1,0 +1,3 @@
+parameters of the model, it is plausible that in-context learning abilities might show similarly strong gains with scale.
+
+1 In the context of language models this has sometimes been called 'zero-shot transfer', but this term is potentially ambiguous: the method is 'zero-shot' in the sense that no gradient updates are performed, but it often involves providing inference-time demonstrations to the model, so is not truly learning from zero examples. To avoid this confusion, we use the term 'meta-l

@@ -1,0 +1,7 @@
+reductions in toxic output generation while having minimal performance regressions on public NLP datasets.
+
+The authors conclude that fine-tuning with human feedback is a promising direction for aligning language models with human intent.
+
+- User Could you explain the process described in Figure 2?
+- GPT-4 Figure 2 in the InstructGPT paper illustrates the three steps of their method:
+1. Supervised fine-tuning (SFT): They collect demonstration data, which consists of labeler-written prompts and

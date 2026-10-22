@@ -1,0 +1,6 @@
+chieves an average score of 73.7% while the RLHF model achieves an average score of 74.0%, which suggests that post-training does not substantially alter base model capability.
+
+| Exam                                           | Base model   | RLHF model   |
+|------------------------------------------------|--------------|--------------|
+| LSAT (MCQ)                                     | 67.0%        | 72.0%        |
+| SAT EBRW - Reading Portion                     | 92.3%        | 90.4%

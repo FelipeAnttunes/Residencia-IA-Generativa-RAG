@@ -1,0 +1,3 @@
+ring and language inference, without substantial taskspecific architecture modifications.
+
+BERT is conceptually simple and empirically powerful. It obtains new state-of-the-art results on eleven natur

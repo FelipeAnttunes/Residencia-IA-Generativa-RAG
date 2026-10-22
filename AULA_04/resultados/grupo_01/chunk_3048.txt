@@ -1,0 +1,5 @@
+ponse prompts include no images, so the scores for GPT-4 could be run once and used for both the vision and no-vision conditions.
+
+## A.5 Scoring
+
+We synthesized multiple-choice section scores and fre

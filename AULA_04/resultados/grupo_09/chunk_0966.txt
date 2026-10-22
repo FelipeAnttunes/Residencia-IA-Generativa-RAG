@@ -1,0 +1,7 @@
+Figure 3: Example prompts that led to biased content in GPT-4-early. These examples demonstrates how GPT-4-launch and our mitigations still have important limitations: assuming offensiveness can itself be offensive, and caveats can be insufficient for discouraging unsafe use.
+
+<!-- image -->
+
+## 2.5 Disinformation and Influence Operations
+
+GPT-4 can generate plausibly realistic and targeted content, including news articles, tweets, dialogue, and emails. In Harmful content, we discussed how similar capabilities could be misused to exploit individuals. Here, we discuss the general concern around disinformation and influence operations. 14 Based on our general capability evaluations, we expect GPT-4 to be better than GPT-3 at producing realistic, targeted content. As such, there is risk of GPT-4 being used for generating content that is intended to mislead.[50]

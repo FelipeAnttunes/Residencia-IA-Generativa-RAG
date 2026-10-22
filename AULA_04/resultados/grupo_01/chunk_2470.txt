@@ -1,0 +1,13 @@
+tasks.
+
+Figure H.4: All results for all Arithmetic tasks.
+
+<!-- image -->
+
+Figure H.5: All results for all Cloze and Completion tasks.
+
+<!-- image -->
+
+<!-- image -->
+
+Figure H.6: All results for all

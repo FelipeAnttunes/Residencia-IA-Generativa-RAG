@@ -1,0 +1,5 @@
+rent adaptation methods in Table 15. The focus is on identifying the trade-off between performance and the number of trainable parameters.
+
+## F.3 LOW-DATA REGIME
+
+To evaluate the performance of different adaptation approaches in the low-data regime. we randomly sample 100, 1k and 10k training examples from the full training set of MNLI to form the low-data MNLIn tasks. In Table 16, we show the performance of different adaptation approaches on MNLIn . To our surprise, PrefixEmbed and PrefixLayer

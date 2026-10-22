@@ -1,0 +1,5 @@
+ntamination Studies
+
+In section 4 we gave a high level overview of test set contamination studies. In this section we provide details on methodology and results.
+
+Initial training set filtering We attempted to remove text occurring in benchmarks from training data by searching for 13 -gram overlaps between all test/development sets used in this work and our training data, and we removed the colliding 13 -gram as well as a 200 character window around it, splitting the original document into piece

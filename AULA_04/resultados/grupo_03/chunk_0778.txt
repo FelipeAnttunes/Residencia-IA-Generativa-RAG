@@ -1,0 +1,5 @@
+ng, and K.-W. Chang, 'On Measures of Biases and Harms in NLP,' in Findings of the Association for Computational Linguistics: AACL-IJCNLP 2022 , (Online only), pp. 246-267, Association for Computational Linguistics, Nov. 2022.
+- [42] T. Bolukbasi, K.-W. Chang, J. Zou, V. Saligrama, and A. Kalai, 'Man is to Computer Programmer as Woman is to Homemaker? Debiasing Word Embeddings,' July 2016.
+- [43] H. Gonen and Y. Goldberg, 'Lipstick on a Pig: Debiasing Methods Cover up Systematic Gender Biases in Word Embeddings But do not Remove Them,' in Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Volume 1 (Long and Short Papers) , (Minneapolis, Minnesota), pp. 609-614, Association for Computational Linguistics, June 2019.
+- [44] K. Webster, M. Recasens, V. Axelrod, and J. Baldridge, 'Mind the GAP: A Balanced Corpus of Gendered Ambiguous Pronouns,' Oct. 2018.
+- [45] E. M. Bender, T. Gebru, A. McMillan-Ma

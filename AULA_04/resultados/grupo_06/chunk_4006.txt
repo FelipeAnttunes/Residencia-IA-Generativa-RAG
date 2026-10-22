@@ -1,0 +1,7 @@
+ace spanned by top j singular vectors of U A r =64 (for 1 ≤ j ≤ 64 )? We measure this quantity with a normalized subspace similarity based on the Grassmann distance (See Appendix G for a more formal discussion)
+
+<!-- formula-not-decoded -->
+
+where U i A r =8 represents the columns of U A r =8 corresponding to the topi singular vectors.
+
+φ ( · ) has a range of [0 , 1] , where 1 represents a complete overlap of subspaces and 0 a complete separation. See Figure 3 for how φ changes as we vary i and

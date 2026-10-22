@@ -1,0 +1,3 @@
+10.1145/1390156.1390177 .
+- Misha Denil, Babak Shakibi, Laurent Dinh, Marc'Aurelio Ranzato, and Nando de Freitas. Predicting parameters in deep learning, 2014.
+- Jacob Devlin, Ming-Wei Chang, Kenton L

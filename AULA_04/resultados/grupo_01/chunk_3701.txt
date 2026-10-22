@@ -1,0 +1,2 @@
+tions.' https://openai.com/research/better-language-models, Feb. 2019.
+- [10] T. B. Brown, B. Mann, N. Ryder, M. Subbiah, J. Kaplan, P. Dhariwal, A. Neelakantan, P. Shyam, G. Sastry, A. Askell, S. Aga

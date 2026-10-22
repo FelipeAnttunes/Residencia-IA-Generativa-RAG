@@ -1,0 +1,1 @@
+arXiv preprint arXiv:1607.06450 , 2016. - [11] Jason Wei, Xuezhi Wang, Dale Schuurmans, Maarten Bosma, Ed Chi, Quoc Le, and Denny Zhou. Chain-of-thought prompting elicits reasoning in large language models.

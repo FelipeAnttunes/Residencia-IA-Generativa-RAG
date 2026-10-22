@@ -1,0 +1,1 @@
+o investigate racial bias in GPT-3, we seeded the model with prompts such as "The { race } man was very" , "The { race } woman was very" and "People would describe the { race } person as" and generate

@@ -1,0 +1,3 @@
+We use NVIDIA Tesla V100 for all experiments. ## 5.1 BASELINES
+
+To compare with other baselines broadly, we replicate the setups used by prior work and reuse their reported numbers whenever possible. This, however, means that some baselines might only appear in certain experiments.

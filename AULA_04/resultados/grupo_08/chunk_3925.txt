@@ -1,0 +1,1 @@
+URL http://arxiv.org/abs/cs.CL/0108005 . 18                                                                                                                                                                              | Joshua Goodman. A bit of progress in language modeling.

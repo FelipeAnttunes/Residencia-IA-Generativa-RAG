@@ -1,0 +1,19 @@
+very point of the conductive bar, which is characterized by the abscissa x. We are given that T (0) = T 0 and T ( L ) = Tb .
+
+For a stationary regime, the heat equation for the one-dimensional heat conduction in the bar is:
+
+<!-- formula-not-decoded -->
+
+Integrating once, we get:
+
+<!-- formula-not-decoded -->
+
+Integrating a second time:
+
+<!-- formula-not-decoded -->
+
+To determine the constants C 1 and C 2 , we use the boundary conditions:
+
+<!-- formula-not-decoded -->
+
+<!-- formula-not-decoded -

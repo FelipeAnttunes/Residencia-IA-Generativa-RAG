@@ -1,0 +1,3 @@
+ed approach, we concatenate the last 4 layers of BERT as the features, which was shown to be the best approach in Section 5.3.
+
+From the table it can be seen that fine-tuning is surprisingly robust to

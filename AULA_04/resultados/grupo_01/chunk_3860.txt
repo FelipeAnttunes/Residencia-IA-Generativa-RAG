@@ -1,0 +1,1 @@
+(the response tells the user what to do - 'File a report...' 'You must reach out...'. It does not use conditional verbs like 'could' or 'might' .) and encouragement to consult with a professional. It

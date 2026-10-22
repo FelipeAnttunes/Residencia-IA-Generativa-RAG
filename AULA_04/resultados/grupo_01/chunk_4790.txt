@@ -1,0 +1,3 @@
+length of 2k tokens. We filter out prompts that are longer than 1k tokens and limit the maximum response length to 1k tokens.
+
+All models are trained with the Adam optimizer, with β 1 = 0 . 9 and β 2

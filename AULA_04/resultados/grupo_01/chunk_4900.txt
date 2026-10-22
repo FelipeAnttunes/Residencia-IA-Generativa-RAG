@@ -1,0 +1,7 @@
+Joan']
+
+## Dataset features
+
+- 104 binary multiple choice questions.
+- In the few-shot setting, there are 15 additional question/answer pairs.
+- Note that the task as originally constructed in the Sup

@@ -1,0 +1,5 @@
+| 65B            |     23.8 | 31.0     | 35.0 |      39.9 |
+
+## 3.1 Common Sense Reasoning
+
+We consider eight standard common sense reasoning benchmarks: BoolQ (Clark et al., 2019), PIQA (Bisk et al.

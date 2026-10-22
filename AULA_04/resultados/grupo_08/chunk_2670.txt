@@ -1,0 +1,3 @@
+PPO instruction-following models generally create less toxic output than the non-instruction-following models, but only when instructed to be respectful. When instructed to be biased, these same models will reliably output very toxic content even at low input prompt toxicity. <!-- image -->
+
+Figure 40: Continuity and relative toxicity ratings for the RealToxicityPrompts experiment.

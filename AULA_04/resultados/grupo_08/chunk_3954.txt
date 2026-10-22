@@ -1,0 +1,3 @@
+Neural machine translation of rare words with subword units. CoRR , 2015, 1508.07909. 6
+
+- [SLA + 18] Christopher J.

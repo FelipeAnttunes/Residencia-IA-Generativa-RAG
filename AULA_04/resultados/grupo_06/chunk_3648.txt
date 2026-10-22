@@ -1,0 +1,3 @@
+orward models (Bengio et al., 2000), recurrent neural networks (Elman, 1990; Mikolov et al., 2010) and LSTMs (Hochreiter and Schmidhuber, 1997; Graves, 2013). More recently, transformer networks, based on self-attention, have led to important improvements, especially for capturing long range dependencies (Vaswani et al., 2017; Radford et al., 2018; Dai et al., 2019).
+
+[4 https://github.com/facebookresearch/metaseq/ tree/main/projects/OPT/chronicles](https://github.com/facebookresearch/metaseq/tr

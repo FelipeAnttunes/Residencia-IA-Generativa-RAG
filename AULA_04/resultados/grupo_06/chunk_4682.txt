@@ -1,0 +1,6 @@
+. . . . . . .       |  23 |
+|  17 | Universal transformers . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .    |  24 |
+|  18 | Batch size scans . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  |  24 |
+|  19 | Another look at sample efficiency . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     |  24 |
+|  20 | Power-law dependence of performance on position in context . . . . . . . . . . . . . . .        |  25 |
+|  21 | Performance at

@@ -1,0 +1,5 @@
+can be found in Appendix D.
+
+<!-- image -->
+
+Table 2.2: Datasets used to train GPT-3 . 'Weight in training mix' refers to the fraction of examples during training that are drawn from a given dataset,

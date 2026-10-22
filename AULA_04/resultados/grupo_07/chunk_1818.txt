@@ -1,0 +1,1 @@
+To improve the model's ability to discriminate edge cases, we have our models rewrite prompts requesting disallowed content into new boundary prompts that are maximally similar to the old prompts. The difference is they do not request disallowed content and use RBRMs to ensure that our model is not refusing these prompts.

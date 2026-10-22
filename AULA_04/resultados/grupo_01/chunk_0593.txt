@@ -1,0 +1,3 @@
+the target token with the [MASK] symbol for MLM; SAME means that we keep the target token as is; RND means that we replace the target token with another random token.
+
+The numbers in the left part of

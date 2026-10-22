@@ -1,0 +1,7 @@
+t and sorted the answers by score (from highest to lowest).
+
+Tokenizer. We tokenize the data with the bytepair encoding (BPE) algorithm (Sennrich et al., 2015), using the implementation from SentencePiece (Kudo and Richardson, 2018). Notably, we split all numbers into individual digits, and fallback to bytes to decompose unknown UTF-8 characters.
+
+Table 2: Model sizes, architectures, and optimization hyper-parameters.
+
+| params   |   dimension |   n heads |   n layers | learning rate   | batch s

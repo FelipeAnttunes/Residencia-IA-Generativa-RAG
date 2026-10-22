@@ -1,0 +1,1 @@
+Similarly, document 1 dominates the posterior when 'A Farewell to Arms' is generated. Intriguingly, after the first token of each book is generated, the document posterior flattens. This observation suggests that the generator can complete the titles without depending on specific documents.

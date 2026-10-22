@@ -1,0 +1,5 @@
+with multiple panels which GPT-4 is able to answer.
+
+## 5 Limitations
+
+Despite its capabilities, GPT-4 has similar limitations as earlier GPT models. Most importantly, it still is not fully reliable (it 'hallucinates' facts and makes reasoning errors). Great care should be taken when using language model outputs, particularly in high-stakes contexts, with the exact protocol (such as human review, grounding with additional context, or avoiding high-stakes uses altogether) matching the needs of sp

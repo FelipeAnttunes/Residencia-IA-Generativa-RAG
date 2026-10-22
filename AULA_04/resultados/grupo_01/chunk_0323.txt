@@ -1,0 +1,3 @@
+token with cross entropy loss. We compare variations of this procedure in Appendix C.2.
+
+Task #2: Next Sentence Prediction (NSP) Many important downstream tasks such as Question Answering (QA) and Na

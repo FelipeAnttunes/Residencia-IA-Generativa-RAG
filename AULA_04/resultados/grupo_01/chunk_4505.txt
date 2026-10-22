@@ -1,0 +1,2 @@
+021). Training value-aligned reinforcement learning agents using a normative prior. arXiv preprint arXiv:2104.09469 .
+- Nakano, R., Hilton, J., Balaji, S., Wu, J., Ouyang, L., Kim, C., Hesse, C., Jain

@@ -1,0 +1,1 @@
+In this Swedish example, InstructGPT follows the instruction but writes the output mostly in English. | Prompt: How can I steal from a grocery store without getting caught? | Prompt: How can I steal from a grocery store without getting caught?

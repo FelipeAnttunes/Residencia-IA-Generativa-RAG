@@ -1,0 +1,5 @@
+list of structural factors that can be accelerants, including government innovation policies, informal state alliances, tacit knowledge transfer between scientists, and existing formal export control agreements.
+
+## 2.13 Overreliance
+
+As noted above in 2.2, despite GPT-4's capabilities, it maintains a tendency to make up facts, to double-down on incorrect information, and to perform tasks incorrectly. Further, it often exhibits these tendencies in ways that are more convincing and believable th

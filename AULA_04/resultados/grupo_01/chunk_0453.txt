@@ -1,0 +1,4 @@
+et al., 2018a)         | 95.7     | 92.2      |
+| CVT (Clark et al., 2018)            | -        | 92.6      |
+| CSE (Akbik et al., 2018)            | -        | 93.1      |
+| Fine-tuning approach

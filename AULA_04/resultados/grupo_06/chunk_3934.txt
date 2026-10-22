@@ -1,0 +1,3 @@
+021).
+
+Prefix-embedding tuning (PreEmbed) inserts special tokens among the input tokens. These special tokens have trainable word embeddings and are generally not in the model's vocabulary. Where to place such tokens can have an impact on performance. We focus on 'prefixing', which prepends such tokens to the prompt, and 'infixing', which appends to the prompt; both are discussed in Li &amp; Liang (2021). We use l p (resp. l i ) denote the number of prefix (resp. infix) tokens. The number of tra

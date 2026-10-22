@@ -1,0 +1,5 @@
+| D e = 2 · 10 10 tokens    |
+
+## B Empirical Model of Compute-Efficient Frontier
+
+Throughout this appendix all values of C, S, and α C are adjusted for training at the critical batch size B crit . W

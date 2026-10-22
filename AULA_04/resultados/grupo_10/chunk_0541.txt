@@ -1,0 +1,5 @@
+## The same thing, using fetch  
+Here's an example of how to make a GET request using the Fetch API:  
+```
+1 fetch('/url/to/resource') 2 .then(response => response.json()) 3 .then(data => console.log(data));
+```

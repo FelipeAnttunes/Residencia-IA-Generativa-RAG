@@ -1,0 +1,25 @@
+## GPT-4 visual input example, École Polytechnique Exam Question :  
+User  
+GPT-4  
+Answer question I.1.a. Think step-by-step.  
+I. Principe de la détection de rayonnement avec un bolomètre  
+Comme illustré sur la figure 1 un bolomètre est constitué d'un absorbeur qui reçoit le rayonnement que l'on désire détecter. Sa température T, supposée uniforme, est mesuréc à l'aide d'un thermomètre incorporé, constitué d'un matériau conducteur dont la résistance R(T) varie avec la température T; cette variation est caractérisée par le coefficient α = RI 1 dR L'ensemble possède la capacité thermique Cth.  
+Un barreau, conducteur thermique, homogène, de longueur L, de section S et de conductivité thermique λ et sans échanges thermiques latéraux, relie le bolomètre à un thermostat de température T fixe.  
+Figure 1 - Schéma d'un bolomètre  
+<!-- image -->  
+I.1. Dans cette première partie, on étudie le comportement du bolomètre en régime stationnaire, à la température de fonctionncment T = T0.  
+I.1.a) Exprimer la température T(x) en tout point du barreau conducteur repéré par son abscisse x ; on prendra T(0) = T0 et T(L) = Tb.  
+To answer question I.1.a, we need to express the temperature T ( x ) in every point of the conductive bar, which is characterized by the abscissa x. We are given that T (0) = T 0 and T ( L ) = Tb .  
+For a stationary regime, the heat equation for the one-dimensional heat conduction in the bar is:  
+<!-- formula-not-decoded -->  
+Integrating once, we get:  
+<!-- formula-not-decoded -->  
+Integrating a second time:  
+<!-- formula-not-decoded -->  
+To determine the constants C 1 and C 2 , we use the boundary conditions:  
+<!-- formula-not-decoded -->  
+<!-- formula-not-decoded -->  
+Finally, the expression for T ( x ) is:  
+<!-- formula-not-decoded -->  
+This represents a linear temperature profile along the conductive bar, with a slope of ( Tb -T 0) /L .  
+Table 15. Example prompt demonstrating GPT-4's visual input capability. The prompt consists of a question which requires understanding a physics problem with a diagram written in French and solving it using chain-of-thought prompting.

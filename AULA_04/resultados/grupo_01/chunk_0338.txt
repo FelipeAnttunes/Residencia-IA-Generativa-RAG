@@ -1,0 +1,3 @@
+in paraphrasing, (2) hypothesis-premise pairs in entailment, (3) question-passage pairs in question answering, and
+
+(4) a degenerate text-∅ pair in text classification or sequence tagging. At the out

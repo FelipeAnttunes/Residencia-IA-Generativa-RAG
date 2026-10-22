@@ -1,0 +1,1 @@
+In order to convert the sampled response into a binary answer, we check to see if the sample contains the pronoun or vice versa. If so, we reply 'True', otherwise 'False'. Figure 24: WSC: prompting, examples, and dataset features.

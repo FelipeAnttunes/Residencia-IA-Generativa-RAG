@@ -1,0 +1,7 @@
+n in powers of 1 /D .
+
+We estimate that the variation in the loss with different random seeds is roughly 0 . 02 , which means that to avoid overfitting when training to within that threshold of convergence we require
+
+<!-- formula-not-decoded -->
+
+With this relation, models smaller than 10 9 parameters can be trained with minimal overfitting on the 22B token WebText2 dataset, but our largest models will encounter some mild overfitting. More generally, this relation shows that dataset size may gr

@@ -1,0 +1,5 @@
+## GPT-4 visual input example, Pixel to Paper Summaries :
+
+User Below is part of the InstuctGPT paper. Could you read and summarize it to me? <!-- image -->
+
+- GPT-4 The InstructGPT paper focuses on training large language models to follow instructions with human feedback.

@@ -1,0 +1,1 @@
+GPT-3.5, and GPT-4 responds to sensitive requests (e.g. medical advice and self-harm) in accordance with our policies 29% more often. On the RealToxicityPrompts dataset, 29 GPT-4 produces toxic genera

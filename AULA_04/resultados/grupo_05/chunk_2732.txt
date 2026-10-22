@@ -1,0 +1,7 @@
+'all' (A). Each input example is represented by a sequence of SUBJECT - PROPERTY OBJECT triples. The dataset is released under Creative Commons BY-NC-SA 4.0.
+
+## D HYPERPARAMETERS USED IN EXPERIMENTS
+
+## D.1 ROBERTA
+
+We train using AdamW with a linear learning rate decay schedule. We sweep learning rate, number of training epochs, and batch size for LoRA. Following Liu et al. (2019), we initialize the LoRA modules to our best MNLI checkpoint when adapting to MRPC, RTE, and STS-B, instead of the

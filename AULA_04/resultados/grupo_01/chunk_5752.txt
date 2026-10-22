@@ -1,0 +1,5 @@
+Top2 ).
+
+4 We still need the 350GB model during deployment; however, storing 100 adapted models only requires 350GB + 35MB * 100 ≈ 354GB as opposed to 100 * 350GB ≈ 35TB.
+
+5 For GPT-3 175B, the train

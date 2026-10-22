@@ -1,0 +1,3 @@
+enchmarks with GPT-3 and Chinchilla, despite being 5-10 × smaller. This model runs on a single V100 GPU during inference.
+
+Table 5: TriviaQA. Zero-shot and few-shot exact match performance on the filt

@@ -1,0 +1,5 @@
+0.8                                     | 88.5                                     | -                                        | -                                        |
+| BERT LARGE (Single)                      | 84.1                                     | 90.9                                     | -                                        | -                                        |
+| BERT LARGE (Ensemble)                    | 85.8                                     | 91.8                                     | -                                        | -                                        |
+| BERT LARGE (Sgl.+TriviaQA)               | 84.2                                     | 91.1                                     | 85.1                                     | 91.8                                     |
+| BERT LARGE (Ens.+TriviaQA)               | 86.2                                     | 92.2                                     | 87.4                                     | 93.2

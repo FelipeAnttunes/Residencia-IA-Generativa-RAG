@@ -1,0 +1,1 @@
+In Proceedings of EMNLP , 2019. - [RNLVD18] Rachel Rudinger, Jason Naradowsky, Brian Leonard, and Benjamin Van Durme. Gender bias in coreference resolution.

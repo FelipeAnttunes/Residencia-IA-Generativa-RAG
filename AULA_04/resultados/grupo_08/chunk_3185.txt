@@ -1,0 +1,1 @@
+- Mikhail Khodak, Neil Tenenholtz, Lester Mackey, and Nicol` o Fusi. Initialization and regularization of factorized neural layers, 2021. - Diederik P.

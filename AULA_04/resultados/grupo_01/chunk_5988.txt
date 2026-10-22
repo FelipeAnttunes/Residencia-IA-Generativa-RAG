@@ -1,0 +1,1 @@
+es added in a parallel manner. Consequently, adapter layers must be computed in addition to the base model, inevitably introducing additional latency. While as pointed out in R¨ uckl´ e et al. (2020),

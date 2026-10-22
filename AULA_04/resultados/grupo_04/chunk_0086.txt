@@ -1,0 +1,14 @@
+otics.aan6080
+25. Dastin J. Amazon scraps secret AI recruiting tool that showed bias against women. Reuters [Internet]. 10 out 2018 [acesso 2 jul 2025]; Disponível: https://bit.ly/4rhewTv
+26. Shortliffe EH, Sepúlveda MJ. Clinical decision support in the era of artificial intelligence. JAMA [Internet]. 2018 [acesso 6 jun 2025];320(21):2199-200. DOI: 10.1001/jama.2018.17163
+27. Harari YN. Homo Deus: a brief history of tomorrow. New York: Harper; 2017.
+28. Silva AG, Oliveira TC, Lima MADS. Artificial intelligence in Brazilian health care: a viewpoint. JMIR Med Inform [Internet]. 2020 [acesso 7 jun 2025];8(10):e23557. DOI: 10.2196/23557
+
+29. Whitelaw  S,  Mamas  MA,  Topol  E,  Van  Spall  HGC.  Applications  of  digital  technology  in  COVID-19 pandemic planning and response. Lancet Digit Health [Internet]. 2020 [acesso 7 jun 2025];2(8):e435-40. DOI: 10.1016/S2589-7500(20)30142-4
+30. Goodman B. The algorithmic governance of health: a case study of the United States. Health Care Anal [Internet]. 2021 [acesso 8 jun 2025];29(1):39-57. DOI: 10.1007/s10728-019-00385-0
+31. Eubanks  V.  Automating  inequality:  how  high-tech  tools  profile,  police,  and  punish  the  poor. New York: Picador; 2019.
+32. Zuboff S. The age of surveillance capitalism. New York: PublicAffairs; 2019.
+33. Nemitz P. Constitutional democracy and technology in the age of artificial intelligence. Philos Trans A Math Phys Eng Sci [Internet]. 2018 [acesso 7 jun 2025];376(2133):20180089. DOI: 10.1098/rsta.2018.0089
+34. Zhang B, Dafoe A. Artificial intelligence: American attitudes and trends [Internet]. Oxford: University of Oxford; 2019 [acesso 8 jun 2025]. DOI: 10.2139/ssrn.3312874
+35. Sadan  T.  Toward  participatory  design  of  ethical  AI.  Philos  Technol  [Internet].  2020  [acesso  8  jun 2025];33(2):167-88. DOI: 10.1007/s13347-019-00371-1
+36. Dove ES, Townend D, Meslin EM, Bobrow M, Littler K, Nicol D et al .  Ethics review for international data-intensive  research.  Science  [Internet].  2016

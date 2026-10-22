@@ -1,0 +1,1 @@
+) = ‖ U i ⊤ A U B ‖ 2 F min { i,j } to measure the subspace similarity between two column orthonormal matrices U i A ∈ R d × i and U j B ∈ R d × j , obtained by taking columns of the left singular mat

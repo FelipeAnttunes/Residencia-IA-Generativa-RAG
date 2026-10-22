@@ -1,0 +1,5 @@
+r =64 from two random seeds, for both ∆ W q and ∆ W v in the 48-th layer. Right: the same heat-map between the column vectors of two random Gaussian matrices. See Section H.1 for other layers.
+
+<!-- image -->
+
+To answer these questions, we project W onto the r -dimensional subspace of ∆ W by computing U ⊤ WV ⊤ , with U / V being the left/right singular-vector matrix of ∆ W . Then, we compare the Frobenius norm between ‖ U ⊤ WV ⊤ ‖ F and ‖ W ‖ F . As a comparison, we also compute ‖ U ⊤ WV ⊤ ‖ F

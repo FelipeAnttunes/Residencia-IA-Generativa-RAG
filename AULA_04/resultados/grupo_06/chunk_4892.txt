@@ -1,0 +1,9 @@
+ário, recebia 0. Esse método garante  objetividade  e  evita  enviesamentos  manuais,  ao  mesmo  tempo  que  facilita auditoria posterior do código-fonte.
+
+<!-- image -->
+
+11
+
+## 4.5 Séries temporais e cálculo de proporções
+
+Com  a  sinalização  de  menções  a  espaço  público,  agrupamos  o corpus por `Year` para derivar duas séries temporais: N ₜ (quantidade total de publicações em cada ano) e M ₜ (quantidade de publicações com `mentions\_public = 1`). A proporção anual P ₜ = (M ₜ / N ₜ ) × 1

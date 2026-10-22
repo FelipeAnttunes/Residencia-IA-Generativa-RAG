@@ -1,0 +1,3 @@
+Ben Hutchinson, Kristen Olson, Alejandra Molina, Erin HoffmanJohn, Josh Lee, Lora Aroyo, Ravi Rajakumar, Alena Butryna, Matthew Lamm, Viktoriya Kuzmina, Joe Fenton, Aaron Cohen, Rachel Bernstein, Ray Kurzweil, Blaise Aguera-Arcas, Claire Cui, Marian Croak, Ed Chi, and Quoc Le. 2022. Lamda: Language models for dialog applications.
+- A. M. Turing. 1950. Computing Machinery and Intelligence . [Oxford University Press, Mind Association].
+- Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit,

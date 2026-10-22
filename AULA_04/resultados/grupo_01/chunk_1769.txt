@@ -1,0 +1,3 @@
+work is inspired by the literature on characterizing model attributes to develop informative labels such as Model Cards for Model Reporting from [MWZ + 18].
+
+Ultimately, it is important not just to ch

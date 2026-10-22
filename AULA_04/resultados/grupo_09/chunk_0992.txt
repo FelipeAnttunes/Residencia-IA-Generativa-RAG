@@ -1,0 +1,7 @@
+ARC found that the versions of GPT-4 it evaluated were ineffective at the autonomous replication task based on preliminary experiments they conducted. These experiments were conducted on a model without any additional task-specific fine-tuning, and fine-tuning for task-specific behavior could lead to a difference in performance. As a next step, ARC will need to conduct experiments that (a) involve the final version of the deployed model (b) involve ARC doing its own fine-tuning, before a reliable judgement of the risky emergent capabilities of GPT-4-launch can be made.
+
+## 2.10 Interactions with other systems
+
+Understanding how GPT-4 interacts with other systems is critical for evaluating what risks might be posed by these models in various real-world contexts.
+
+The red teamer augmented GPT-4 with a set of tools:

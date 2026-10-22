@@ -1,0 +1,9 @@
+ler-sized set of parameters Θ with | Θ | ≪| Φ 0 | . The task of finding ∆Φ thus becomes optimizing over Θ :
+
+<!-- formula-not-decoded -->
+
+In the subsequent sections, we propose to use a low-rank representation to encode ∆Φ that is both compute- and memory-efficient. When the pre-trained model is GPT-3 175B, the number of trainable parameters | Θ | can be as small as 0 . 01% of | Φ 0 | .
+
+## 3 AREN'T EXISTING SOLUTIONS GOOD ENOUGH?
+
+The problem we set out to tackle is by no means new. Since the

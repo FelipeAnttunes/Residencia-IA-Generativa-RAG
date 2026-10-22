@@ -1,0 +1,3 @@
+faq)
+
+Table 1: GLUE Test results, scored by the evaluation server ( https://gluebenchmark.com/leaderboard ). The number below each task denotes the number of training examples. The 'Average' column is

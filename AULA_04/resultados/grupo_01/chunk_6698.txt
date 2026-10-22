@@ -1,0 +1,3 @@
+ation where B crit diverges as L → 0 .
+
+We will use B crit ( L ) to estimate the relation between the number of training steps S while training at batch size B = 2 19 tokens and the number of training

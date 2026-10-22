@@ -1,0 +1,3 @@
+mber of optimization steps (parameter updates) estimated using Equation (5.4).
+
+When training within a fixed compute budget C , but with no other constraints, Equation (1.6) leads to the prediction th

@@ -1,0 +1,12 @@
+| AP Chemistry (MCQ)                             | 58.3%        | 71.7%        |
+| AP English Language and Composition (MCQ)      | 55.6%        | 51.1%        |
+| AP English Literature and Composition (MCQ)    | 63.6%        | 69.1%        |
+| AP Environmental Science (MCQ)                 | 72.5%        | 67.5%        |
+| AP Macroeconomics (MCQ)                        | 83.3%        | 76.7%        |
+| AP Microeconomics (MCQ)                        | 90.0%        | 76.7%        |
+| AP Physics 2 (MCQ)                             | 62.2%        | 71.1%        |
+| AP Psychology (MCQ)                            | 98.0%        | 96.0%        |
+| AP Statistics (MCQ)                            | 60.0%        | 62.5%        |
+| AP US Government (MCQ)                         | 85.5%        | 83.6%        |
+| AP US History (MCQ)                            | 89.1%        | 87.3%        |
+| AP World History (MCQ)                         | 94.5%        | 98.2%        |

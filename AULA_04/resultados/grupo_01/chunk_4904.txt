@@ -1,0 +1,3 @@
+---------------------------------------------------------------------|
+| Prompt format [Reddit post] | Prompt format [Reddit post]                                                                   |
+|

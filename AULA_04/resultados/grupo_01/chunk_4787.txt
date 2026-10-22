@@ -1,0 +1,6 @@
+| 36.8%                             |
+| Doctorate degree                                  | 0%                                |
+
+## C Additional model details
+
+All model architectures use the GPT-3

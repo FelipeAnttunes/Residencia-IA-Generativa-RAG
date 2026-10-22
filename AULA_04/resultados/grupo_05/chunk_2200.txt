@@ -1,0 +1,6 @@
+| 0%                                                              |
+| Strongly disagree                                               | 0%                                                              |
+
+## C.2 Details of RM training
+
+We trained a single 6B reward model which we used for all PPO models of all sizes. Larger 175B RMs had the potential to achieve lower validation loss, but (1) their training was more unstable which made them less suitab

@@ -1,0 +1,3 @@
+estions                                | 5-shot chain-of-thought    | 5-shot                       | 8-shot Minerva [61]                           | Chinchilla + SFT+ORM-RL, ORMreranking [62]                   |
+
+Many existing ML benchmarks are written in English. To gain an initial understanding of GPT-4's capabilities in other languages, we translated the MMLU benchmark [35, 36] - a suite of multiplechoice problems spanning 57 subjects - into a variety of languages using Azure Translate (see A

@@ -1,0 +1,2 @@
+P., and Grefenstette, E. (2018). Learning to understand goal specifications by modelling reward. arXiv preprint arXiv:1806.01946 .
+- Bender, E. M., Gebru, T., McMillan-Major, A., and Shmitchell, S. (2

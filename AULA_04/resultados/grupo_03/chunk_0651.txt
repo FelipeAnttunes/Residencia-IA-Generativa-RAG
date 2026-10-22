@@ -1,0 +1,14 @@
+|
+| AP Microeconomics (MCQ)                        | 90.0%        | 76.7%        |
+| AP Physics 2 (MCQ)                             | 62.2%        | 71.1%        |
+| AP Psychology (MCQ)                            | 98.0%        | 96.0%        |
+| AP Statistics (MCQ)                            | 60.0%        | 62.5%        |
+| AP US Government (MCQ)                         | 85.5%        | 83.6%        |
+| AP US History (MCQ)                            | 89.1%        | 87.3%        |
+| AP World History (MCQ)                         | 94.5%        | 98.2%        |
+| MKSAP Questions (MCQ)                          | 77.9%        | 74.7%        |
+| AMC10                                          | 28.0%        | 24.0%        |
+| AMC12                                          | 20.0%        | 32.0%        |
+| Introductory Sommelier (theory knowledge)      | 90.5%        | 92.2%        |
+| Certified Sommelier (theory knowledge)         | 83.2%        | 86.2%        |
+| Advanced Sommelier (t

@@ -1,0 +1,1 @@
+em lote dos  arquivos  XML,  extraindo  `&lt;article-meta&gt;`  e  componentes  de  `&lt;article-title&gt;`, `&lt;abstract&gt;` e metadados associados (ISSN, DOI, palavras-chave). A combinação dessas

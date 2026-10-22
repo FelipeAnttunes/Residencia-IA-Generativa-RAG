@@ -1,0 +1,4 @@
+52.1 |         85.8 |        88.9 |       66.4 |        79.6 |
+| BERT LARGE       | 86.7/85.9          |       72.1 |        92.7 |        94.9 |        60.5 |         86.5 |        89.3 |       70.1 |        82.1 |
+
+We use a batch size of 32 and fine-tune for 3 epochs over the data for all GLUE tasks. For each task, we selected the best fine-tuning learning rate (among 5e-5, 4e-5, 3e-5, and 2e-5) on the Dev set. Additionally, for BERTLARGE we found that finetuning was sometimes unstable on s

@@ -1,0 +1,3 @@
+ad labelers write instructions with a user interface that asked them to give an overarching template instruction as well as few-shot examples for that instruction. We synthetically constructed multiple SFT datapoints from the same instruction by sampling different sets of few-shot examples.
+
+For the RM, recall that for every prompt, we collected rankings for K outputs (ranging from 4 to 9) and trained the model on all ( K 2 ) , so the number of ranked pairs we trained the model on is an order of

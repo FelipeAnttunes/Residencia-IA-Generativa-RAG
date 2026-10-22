@@ -1,0 +1,3 @@
+data once and then run many experiments with cheaper models on top of this representation.
+
+In this section, we compare the two approaches by applying BERT to the CoNLL-2003 Named Entity Recognition

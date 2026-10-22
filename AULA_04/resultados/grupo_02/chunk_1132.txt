@@ -1,0 +1,3 @@
+| 5-shot U-PaLM [50]                            | 5-shot Flan-PaLM [51]                                        |
+| HellaSwag [52]                                                    | 95.3%                      | 85.5%                        | 84.2%                                         | 85.6                                                         |
+| Commonsense reasoning around everyday events                      | 10-shot                    | 10-shot                      | LLaMA (va

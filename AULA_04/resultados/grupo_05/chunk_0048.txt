@@ -1,0 +1,9 @@
+100,000 steps or 12 hours. For our big models,(described on the bottom line of table 3), step time was 1.0 seconds. The big models were trained for 300,000 steps (3.5 days).
+
+## 5.3 Optimizer
+
+We used the Adam optimizer [20] with β 1 = 0 . 9 , β 2 = 0 . 98 and ϵ = 10 -9 . We varied the learning rate over the course of training, according to the formula:
+
+<!-- formula-not-decoded -->
+
+This corresponds to increasing the learning rate linearly for the first warmup \_ steps training steps, and decr

@@ -1,0 +1,3 @@
+d 'cheap' in a way that alters meaning).
+
+Figure 4.1: GPT-3 Training Curves We measure model performance during training on a deduplicated validation split of our training distribution. Though there i

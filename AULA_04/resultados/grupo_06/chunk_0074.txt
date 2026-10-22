@@ -1,0 +1,6 @@
+than previous state-of-the-art models on the English-to-German and English-to-French newstest2014 tests at a fraction of the training cost.
+
+| Model                           | BLEU   | BLEU   | Training Cost (FLOPs)   | Training Cost (FLOPs)   |
+|---------------------------------|--------|--------|-------------------------|-------------------------|
+|                                 | EN-DE  | EN-FR  | EN-DE                   | EN-FR                   |
+| ByteNet [18]                    | 23.7

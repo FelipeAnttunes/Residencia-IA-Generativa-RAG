@@ -1,0 +1,3 @@
+imes, and report the average equilibrium ELO rating across all contests.
+
+Roughly 50% of simulations have 0 problems solved, which results in an equilibrium ELO rating of 0. As a result the final aver

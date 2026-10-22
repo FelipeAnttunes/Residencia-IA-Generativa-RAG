@@ -1,0 +1,9 @@
+abilidade integral pelo trabalho e declarar transparentemente o uso de IA.                  |
+
+Fonte: elaborado pelo autor (2025).
+
+## II.1. Fase 1: planejamento humano para o uso de IA
+
+A proteção de dados sensíveis que possam identificar participantes de uma pesquisa é uma consideração central ao utilizar inteligência artificial. A inserção de qualquer informação confidencial, como relatos pessoais ou dados que permitam a identificação de indivíduos, deve ser evitada em plataformas públicas de IA. O manejo inadequado dessas informações pode levar a violações de privacidade e ao descumprimento de regulamentações de proteção de dados (Trindade &amp; Oliveira, 2024). A anonimização completa dos dados, removendo quaisquer identificadores pessoais antes da interação com ferramentas de IA, é recomendada para salvaguardar a confidencialidade dos participantes.
+
+Outra dimensão de cuidado refere-se à preservação do ineditismo e do capital intelectual da pesquisa. Pesquisadores manifestam apre

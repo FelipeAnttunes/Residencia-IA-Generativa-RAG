@@ -1,0 +1,3 @@
+Since the release of GPT-2 there has been no discernible difference in operations that may see potential gains by using language models. The assessment was that language models may not be worth investing significant resources in because there has been no convincing demonstration that current language models are significantly better than current methods for generating text, and because methods for 'targeting' or 'controlling' the content of language models are still at a very early stage. ## 6.1.3 External Incentive Structures
+
+Each threat actor group also has a set of tactics, techniques, and procedures (TTPs) that they rely on to accomplish their agenda.

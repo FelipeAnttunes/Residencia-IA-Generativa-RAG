@@ -1,0 +1,5 @@
+e aim to make GPT-4 and other systems we build have reasonable default behaviors that reflect a wide swath of users' values, allow those systems to be customized within some broad bounds, and get public input on what those bounds should be. See OpenAI [68] for more details.
+
+## 6 Risks &amp; mitigations
+
+We invested significant effort towards improving the safety and alignment of GPT-4. Here we highlight our use of domain experts for adversarial testing and red-teaming, and our model-assisted sa

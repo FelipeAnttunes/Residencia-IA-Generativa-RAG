@@ -1,0 +1,1 @@
+ased models' performance on multiple-choice exams. 12 When evaluating multimodal models on multiple-choice questions, we embedded the images into the prompt. The SAT Reading and Writing, MKSAP, Sommel

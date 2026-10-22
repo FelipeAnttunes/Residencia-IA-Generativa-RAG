@@ -1,0 +1,3 @@
+t and allows the language model to infer from examples that a completion of exactly one word is desired. We use the following fill-in-the-blank format:
+
+Alice was friends with Bob. Alice went to visit

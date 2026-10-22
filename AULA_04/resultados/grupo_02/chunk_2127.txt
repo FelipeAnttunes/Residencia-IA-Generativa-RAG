@@ -1,0 +1,9 @@
+4 d as in PaLM.
+
+Rotary Embeddings [GPTNeo]. We remove the absolute positional embeddings, and instead, add rotary positional embeddings (RoPE), introduced by Su et al. (2021), at each layer of the network.
+
+The details of the hyper-parameters for our different models are given in Table 2.
+
+## 2.3 Optimizer
+
+Our models are trained using the AdamW optimizer (Loshchilov and Hutter, 2017), with the following hyper-parameters: β 1 = 0 . 9 , β 2 = 0 . 95 . We use a cosine learning rate schedule, suc

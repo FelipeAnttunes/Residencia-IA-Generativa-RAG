@@ -1,0 +1,1 @@
+We expect that this formula could be improved. There may be a dependence on network width, likely set by the initialization scale. The formula also breaks down for N &gt; 10 10 parameters. Nevertheless, we found that it works sufficiently well for the models we considered.

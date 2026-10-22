@@ -1,0 +1,5 @@
+we hope this becomes a common goal in the field.
+
+## 4 Capabilities
+
+We tested GPT-4 on a diverse set of benchmarks, including simulating exams that were originally designed for humans. 4 We did no sp

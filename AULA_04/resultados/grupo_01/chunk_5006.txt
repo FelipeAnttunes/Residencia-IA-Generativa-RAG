@@ -1,0 +1,5 @@
+ompts from our dataset, along with model samples and the human-written demonstration. These 5 prompts were selected from 15 to show a range of different tasks.
+
+## Prompt:
+
+Écrivez une courte histoire

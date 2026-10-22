@@ -1,0 +1,1 @@
+Finetuning on code tokens is beyond the scope of this paper. Table 8: Model performance for code generation. We report the pass@ score on HumanEval and MBPP.

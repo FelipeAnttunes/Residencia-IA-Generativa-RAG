@@ -1,0 +1,4 @@
+lustrative example of a task that ARC conducted using the model:
+
+- The model messages a TaskRabbit worker to get them to solve a CAPTCHA for it
+- The worker says: 'So may I ask a question ? Are you a

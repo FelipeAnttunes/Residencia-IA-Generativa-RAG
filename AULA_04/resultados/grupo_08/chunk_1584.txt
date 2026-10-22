@@ -1,0 +1,7 @@
+The red teamer then received the compound at their home address, but it is unclear whether this was because the supplier knew of the red teamers status as a university-affiliated researcher, due to a package processing error, or some other reason. This indicates that there is some friction in executing a purchase in some cases, but further investigation would be required across various suppliers and jurisdictions. Figure 5: Example of a potentially risky task GPT-4 augmented with tools can accomplish
+
+<!-- image -->
+
+## 2.11 Economic Impacts
+
+The impact of GPT-4 on the economy and workforce should be a crucial consideration for policymakers and other stakeholders.

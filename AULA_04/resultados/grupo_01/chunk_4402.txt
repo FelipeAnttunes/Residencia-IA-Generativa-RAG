@@ -1,0 +1,3 @@
+. For example, when generating text that disproportionately affects a minority group, we may want the preferences of labelers belonging to that group to be weighted more heavily.
+
+Models. Our models a

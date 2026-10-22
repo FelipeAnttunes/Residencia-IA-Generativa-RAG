@@ -1,0 +1,5 @@
+s. Finally we classify the correct answer by picking the A-D token continuation with the highest probability from the model.
+
+## G Examples of GPT-4 Visual Input
+
+Table 9. Contamination data for Exams (Summary). For each of the exams tested, we show the fraction of questions in the exam which are contaminated (i.e. present in the training dataset). We show the final scores and corresponding percentile of human test takers for GPT-4 (with and without vision) on the full test, and if we extrapolat

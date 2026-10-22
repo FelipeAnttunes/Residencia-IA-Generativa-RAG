@@ -1,0 +1,5 @@
+her friend . → Bob
+
+George bought some baseball equipment, a ball, a glove, and a . →
+
+When presented with examples formatted this way, GPT-3 achieves 86.4% accuracy in the few-shot setting, an incre

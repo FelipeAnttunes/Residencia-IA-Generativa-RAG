@@ -1,0 +1,2 @@
+Lisa Ferro, Danilo Giampiccolo, Bernardo Magnini, and Idan Szpektor. The second PASCAL recognising textual entailment challenge. 2006.
+- [BHT + 20] Yonatan Bisk, Ari Holtzman, Jesse Thomason, Jacob An

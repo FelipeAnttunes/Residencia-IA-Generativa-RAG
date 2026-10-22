@@ -1,0 +1,5 @@
+tical analysis to later sections.
+
+## 3.1 Approximate Transformer Shape and Hyperparameter Independence
+
+Transformer performance depends very weakly on the shape parameters n layer , n heads , and dff when we hold the total non-embedding parameter count N fi xed. To establish these results we trained models with fixed size while varying a single hyperparameter. This was simplest for the case of n heads . When varying n layer , we simultaneously varied d model while keeping N ≈ 12 n layer d 2 mod

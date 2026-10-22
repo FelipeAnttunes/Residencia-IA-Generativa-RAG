@@ -1,0 +1,5 @@
+is 48 plus 76? A: 124.'
+- 2 digit subtraction (2D-) - The model is asked to subtract two integers sampled uniformly from [0 , 100) ; the answer may be negative. Example: 'Q: What is 34 minus 53? A: -19'.
+- 3 digit addition (3D+) - Same as 2 digit addition, except numbers are uniformly sampled from [0 , 1000) .
+
+Figure 3.10: Results on all 10 arithmetic tasks in the few-shot settings for models of different sizes. There is a significant jump from the second largest model (GPT-3 13B) to the large

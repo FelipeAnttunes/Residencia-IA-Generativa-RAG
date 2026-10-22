@@ -1,0 +1,7 @@
+| -             |
+| AI2         | 96.3%   | 85.2%     | ~3.4%           | -                           | -             |
+| WinoGrande  | 87.5%   | 81.6%     | ~0.9%           | -                           | -             |
+| HumanEval   | 67.0%   | 48.1%     | 25%             | 65.58%                      | -2.12%        |
+| DROP (F1)   | 80.9    | 64.1      | ~21%            | 82.8 * (subsample)          | 0             |
+
+Table 11. Contamination between GPT-4 pre-training data and academic benc

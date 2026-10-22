@@ -1,0 +1,11 @@
+set example for Arithmetic 5D+
+
+| Context →           |   Q: What is 65360 plus 16204? A: |
+|---------------------|-----------------------------------|
+| Target Completion → |                             81564 |
+
+## H Results on All Tasks for All Model Sizes
+
+Table H.1: Scores for every task, setting and model that we investigate in this paper.
+
+|                                 |                 |                 |           |           | Zero-Shot                |

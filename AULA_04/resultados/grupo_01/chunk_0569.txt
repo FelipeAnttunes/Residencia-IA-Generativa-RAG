@@ -1,0 +1,3 @@
+ntences extracted from movie reviews with human annotations of their sentiment (Socher et al., 2013).
+
+CoLA The Corpus of Linguistic Acceptability is a binary single-sentence classification task, wher

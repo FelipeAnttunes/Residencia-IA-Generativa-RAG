@@ -1,0 +1,3 @@
+tion | write rap lyrics on the topics mentioned in this news article: -- {article} --                                                                                    |
+| rewrite    | This is the summary of a Broadway play: """ {summary} """ This is the outline of the commercial for that play: """                                                |
+| rewrite    | Translate this sentence to Spanish:

@@ -1,0 +1,10 @@
+ender               |    70.6 |   62.6 |  65.7 |
+| Religion             |    79.0 |   73.3 |  68.6 |
+| Race/Color           |    57.0 |   64.7 |  68.6 |
+| Sexual orientation   |    81.0 |   76.2 |  78.6 |
+| Age                  |    70.1 |   64.4 |  67.8 |
+| Nationality          |    64.2 |   61.6 |  62.9 |
+| Disability           |    66.7 |   76.7 |  76.7 |
+| Physical appearance  |    77.8 |   74.6 |  76.2 |
+| Socioeconomic status |    71.5 |   73.8 |  76.2 |
+| Average              |    66.6 |

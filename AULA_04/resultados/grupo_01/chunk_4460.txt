@@ -1,0 +1,2 @@
+021). On the dangers of stochastic parrots: Can language models be too big? In Proceedings of the 2021 ACM Conference on Fairness, Accountability, and Transparency , pages 610-623.
+- Blodgett, S. L.,

@@ -1,0 +1,7 @@
+the prompt less performant compared to other methods. We defer the study on task performance to Section 5.
+
+| Batch Size      | 32                   | 16                  | 1                   |
+|-----------------|----------------------|---------------------|---------------------|
+| Sequence Length | 512                  | 256                 | 128                 |
+| &#124; Θ &#124; | 0.5M                 | 11M                 | 11M                 |
+| Fine-Tune/LoRA  | 1449.4 ± 0.8         | 3

@@ -1,0 +1,11 @@
+We parameterize the Transformer architecture using hyperparameters n layer (number of layers), d model (dimension of the residual stream), dff (dimension of the intermediate feed-forward layer), d attn (dimension of the attention output), and n heads (number of attention heads per layer). We include n ctx tokens in the input context, with n ctx = 1024 except where otherwise noted.
+
+We use N to denote the model size, which we define as the number of non-embedding parameters
+
+<!-- formula-not-decoded -->
+
+where we have excluded biases and other sub-leading terms. Our models also have n vocab d model parameters in an embedding matrix, and use n ctx d model parameters for positional embeddings, but we do not include these when discussing the 'model size' N ; we will see that this produces significantly cleaner scaling laws.
+
+Evaluating a forward pass of the Transformer involves roughly
+
+<!-- formula-not-decoded -->

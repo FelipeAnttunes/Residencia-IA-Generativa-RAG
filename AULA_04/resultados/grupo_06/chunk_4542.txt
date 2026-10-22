@@ -1,0 +1,5 @@
+nts for the fact that most of our models have not been trained at an optimal batch size. Then we will demonstrate that we can fit the model size and training time dependence of the loss using Equation (1.6). Later we will use these results to predict the optimal allocation of training compute between model size and training time, and then confirm that prediction.
+
+## 5.1 Adjustment for Training at B crit ( L )
+
+A simple empirical theory for the batch size dependence of training was developed in

@@ -1,0 +1,3 @@
+ndesired preferences of the RM. We also mix synthetic demonstration data into the SFT process that exhibits the desired refusal style to facilitate exploration during PPO.
+
+To improve the model's robu

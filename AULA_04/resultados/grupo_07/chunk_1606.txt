@@ -1,0 +1,1 @@
+I.1.a) Exprimer la température T(x) en tout point du barreau conducteur repéré par son abscisse x ; on prendra T(0) = T0 et T(L) = Tb.

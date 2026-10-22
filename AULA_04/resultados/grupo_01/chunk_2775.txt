@@ -1,0 +1,1 @@
+ving the safety and alignment of GPT-4. Here we highlight our use of domain experts for adversarial testing and red-teaming, and our model-assisted safety pipeline [69] and the improvement in safety m

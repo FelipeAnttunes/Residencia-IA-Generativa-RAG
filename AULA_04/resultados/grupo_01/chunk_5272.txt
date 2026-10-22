@@ -1,0 +1,5 @@
+LLaMA      | 65B  |         61.8 |   51.7 |              72.9 |    67.4 |      63.4 |
+
+## 4 Instruction Finetuning
+
+In this section, we show that briefly finetuning on instructions data rapidly leads

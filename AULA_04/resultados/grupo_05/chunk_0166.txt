@@ -1,0 +1,7 @@
+F1 score. Without TriviaQA finetuning data, we only lose 0.1-0.4 F1, still outperforming all existing systems by a wide margin. 12
+
+11 QANet is described in Yu et al. (2018), but the system has improved substantially after publication.
+
+Table 2: SQuAD 1.1 results. The BERT ensemble is 7x systems which use different pre-training checkpoints and fine-tuning seeds.
+
+| System                                   | Dev                                      | Dev                                      | Te

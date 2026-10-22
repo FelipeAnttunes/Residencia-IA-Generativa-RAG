@@ -1,0 +1,3 @@
+articles decreases as our models become larger. We have also found that the average time spent for a given set of questions increases as the model size increases, as shown in Figure E.1. Lower accuracy scores despite increased time investment from participants supports the finding that larger models generate harder-to-distinguish news articles.
+
+Table E.2: Participant details and article lengths for the experiments investigating human detection of ∼ 500 word model generated news articles. Parti

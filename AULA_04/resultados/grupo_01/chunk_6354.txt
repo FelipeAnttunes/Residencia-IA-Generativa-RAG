@@ -1,0 +1,1 @@
+. Modeling of the question answering task in the yodaqa system. In International Conference of the Cross-Language Evaluation Forum for European Languages , pages 222-228. Springer, 2015. URL https://l

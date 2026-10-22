@@ -1,0 +1,1 @@
+or training; for B up to B crit the batch size can be increased with very minimal degradation in compute-efficiency, whereas for B &gt; B crit increases in B result in diminishing returns. It was also

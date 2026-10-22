@@ -1,0 +1,2 @@
+Jingfei Du, Mandar Joshi, Danqi Chen, Omer Levy, Mike Lewis, Luke Zettlemoyer, and Veselin Stoyanov. Roberta: A robustly optimized bert pretraining approach, 2019.
+- Ilya Loshchilov and Frank Hutter.

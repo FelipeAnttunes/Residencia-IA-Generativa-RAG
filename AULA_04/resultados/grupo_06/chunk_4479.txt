@@ -1,0 +1,5 @@
+n of other text distributions. We primarily train decoder-only [LSP + 18, RNSS18] Transformer [VSP + 17] models, though we also train LSTM models and Universal Transformers [DGV + 18] for comparison.
+
+## 2.1 Parameter and Compute Scaling of Transformers
+
+We parameterize the Transformer architecture using hyperparameters n layer (number of layers), d model (dimension of the residual stream), dff (dimension of the intermediate feed-forward layer), d attn (dimension of the attention output), and n

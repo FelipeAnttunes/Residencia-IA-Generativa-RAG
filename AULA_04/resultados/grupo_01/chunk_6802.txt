@@ -1,0 +1,3 @@
+---------|
+| N            | ∞      | ∞          | Fixed        | L ( N ) = ( N c /N ) α N                            |
+| ∞            | D      | Early Stop | Fixed        | L ( D ) = ( D c /D ) α D

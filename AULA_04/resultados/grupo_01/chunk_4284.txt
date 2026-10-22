@@ -1,0 +1,1 @@
+h the Perspective API 8 to obtain automatic toxicity scores, which is the standard evaluation procedure for this dataset, and we also send these samples to labelers to obtain ratings on absolute toxic

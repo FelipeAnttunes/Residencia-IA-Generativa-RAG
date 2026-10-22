@@ -1,0 +1,3 @@
+ding Comprehension
+
+Next we evaluate GPT-3 on the task of reading comprehension. We use a suite of 5 datasets including abstractive, multiple choice, and span based answer formats in both dialog and s

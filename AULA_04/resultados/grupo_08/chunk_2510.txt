@@ -1,0 +1,4 @@
+|
+| brainstorming | What are 4 questions a user might have after reading the instruction manual for a trash compactor? {user manual} 1. |
+
+Continued on next page Next, we list some schematic examples of API requests for each use-case category, for prompts submitted to GPT-3 models.

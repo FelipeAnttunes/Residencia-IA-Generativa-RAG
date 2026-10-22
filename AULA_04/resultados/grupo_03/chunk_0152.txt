@@ -1,0 +1,7 @@
+s sistemas e na rastreabilidade  das  decisões.  Isso  implica,  por exemplo,  que  todo  sistema  de  IA  utilizado  em saúde deve manter registros acessíveis dos dados que foram utilizados, dos modelos que foram apli -cados e das recomendações que foram emitidas, dos contextos em que o foram e por quem  5 .
+
+Na prática clínica, é essencial que o médico man -tenha autonomia crítica diante dos sistemas auto -matizados e os utilize como ferramentas de apoio, e  não  como  substitutos  do  julgamento  clínico.
+
+A  IA  deve  ser  uma  'inteligência  aumentada' 2 , e  não  autoridade  autônoma.  Retomar  a  cen -tralidade  do  médico  como  guardião  do  julga -mento clínico, mesmo em contextos tecnológicos avançados, pode ser um caminho para reequili -brar o princípio hipocrático da prudência com a inovação. Nesse sentido, preservar a centralidade ética do médico no processo decisório é medida de proteção tanto à segurança do paciente quanto à integridade da profissão médica.
+
+## Crise da

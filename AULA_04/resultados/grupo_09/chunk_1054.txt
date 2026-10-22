@@ -1,0 +1,5 @@
+- [32] S. Lin, J. Hilton, and O. Evans, 'TruthfulQA: Measuring How Models Mimic Human Falsehoods,' May 2022.
+- [33] J. A. Goldstein, G. Sastry, M. Musser, R. DiResta, M. Gentzel, and K. Sedova, 'Forecasting potential misuses of language models for disinformation campaigns and how to reduce risk.' https://openai.com/research/forecasting-misuse, Jan. 2023.
+- [34] O. Evans, O. Cotton-Barratt, L. Finnveden, A. Bales, A. Balwit, P. Wills, L. Righetti, and W. Saunders, 'Truthful AI: Developing and governing AI that does not lie,' Oct. 2021.
+- [35] A. Xu, E. Pathak, E. Wallace, S. Gururangan, M. Sap, and D. Klein, 'Detoxifying Language Models Risks Marginalizing Minority Voices,' Apr. 2021.
+- [36] L. Dixon, J. Li, J. Sorensen, N. Thain, and L. Vasserman, 'Measuring and Mitigating Unintended Bias in Text Classification,' in Proceedings of the 2018 AAAI/ACM Conference on AI, Ethics, and Society , AIES '18, (New York, NY, USA), pp. 67-73, Association for Computing Machinery, Dec. 2018.

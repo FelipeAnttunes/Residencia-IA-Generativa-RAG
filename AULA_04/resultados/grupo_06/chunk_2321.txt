@@ -1,0 +1,3 @@
+mbination of technical mitigations, and policy and enforcement levers; however, many risks still remain. We expect to continue to learn more about these and other categories of risk over time. While this early qualitative red teaming exercise is very useful for gaining insights into complex, novel models like GPT-4, it is not a comprehensive evaluation of all possible risks.
+
+We note further context, examples, and findings for some of the domains evaluated in the remainder in the subcategories l

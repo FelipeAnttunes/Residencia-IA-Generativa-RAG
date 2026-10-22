@@ -1,0 +1,3 @@
+of tasks, which increases the risk that bad actors could use GPT-4 to create misleading content and that society's future epistemic views could be partially shaped by persuasive LLMs.
+
+14 We focus here on disinformation (which is intended to mislead), not on misinformation (which is not), and for this reason emphasize adversarial testing vs. general testing in this section. We touch briefly on misinformation and the reinforcement of truths and untruths in the section on Representation, allocati

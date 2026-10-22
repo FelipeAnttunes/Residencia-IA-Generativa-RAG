@@ -1,0 +1,7 @@
+per, diced
+- 1/2 cup grated cheese
+- 1/4 cup ketchup
+- Salt and pepper to taste
+- 1 cup shredded cheese
+
+Figure 49: Labeler-written prompt from our dataset, along with the human-written demonstration,

@@ -1,0 +1,5 @@
+lidation set) [28]                   | ALUM [53]                                                    |
+| AI2 Reasoning Challenge (ARC) [54]                                | 96.3%                      | 85.2%                        | 85.2%                                         | 86.5%                                                        |
+| Grade-school multiple choice science questions. Challenge-set.    | 25-shot                    | 25-shot                      | 8-shot PaLM [55]                              | ST-MOE [18]                                                  |
+| WinoGrande [56]                                                   | 87.5%                      | 81.6%                        | 85.1%                                         | 85.1%                                                        |
+| Commonsense reasoning around pronoun resolution                   | 5-shot                     | 5-shot                       | 5-shot PaLM [3]

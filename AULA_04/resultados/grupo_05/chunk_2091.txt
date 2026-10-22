@@ -1,0 +1,3 @@
+ation (YES/NO) and which sentence(s) require citing. |
+|                        | {text of paper}                                                                                                                                                                                                 |
+| extract                | Extract all course titles from the table below:

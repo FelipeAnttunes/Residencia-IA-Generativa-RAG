@@ -1,0 +1,3 @@
+training data was held back, so each individual training example may or may not have been seen by GPT-4 during training.
+
+We conducted contamination checking to verify the test set for GSM-8K is not i

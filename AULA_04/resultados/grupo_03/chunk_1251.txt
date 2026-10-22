@@ -1,0 +1,7 @@
+| U            | S            | A            | U            | S            | A            |
+|                   | GPT-2 Medium | GPT-2 Medium | GPT-2 Medium | GPT-2 Medium | GPT-2 Medium | GPT-2 Medium | GPT-2 Medium | GPT-2 Medium | GPT-2 Medium |
+| Fine-Tune (354M)  | 27.7         | 64.2         | 46.5         | .30          | .45          | .38          | .76          | .33          | .53          |
+| Adapter L (0.37M) | 45.1         | 54.5         | 50.2         | .36          | .39          | .38          | .46          | .40          | .43          |
+| Adapter L (11M)   | 48.3         | 60.4         | 54.9         | .38          | .43          | .41          | .45          | .35          | .39          |
+| FT Top2 (24M)     | 18.9         | 53.6         | 36.0         | .23          | .38          | .31          | .99          | .49          | .72          |
+| Prefix (0.35M)    | 45.6         | 62.9         | 55.1         | .38          | .44          | .41          |

@@ -1,0 +1,5 @@
+|  40 |
+| A                | Details of Common Crawl Filtering                   | Details of Common Crawl Filtering                    |  43 |
+| B                | Details of Model Training                           | Details of Model Training                            |  43 |
+| C                | Details of Test Set Contamination Studies           | Details of Test Set Contamination Studies            |  43 |
+| D                | Total Compute Used to Train Language Models         | T

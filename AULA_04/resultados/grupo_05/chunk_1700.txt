@@ -1,0 +1,4 @@
+. Wang, 'Release Strategies and the Social Impacts of Language Models,' Nov. 2019.
+- [8] A. Radford, 'Improving language understanding with unsupervised learning.' https://openai.com/research/language-unsupervised, June 2018.
+- [9] A. Radford, J. Wu, D. Amodei, D. Amodei, J. Clark, M. Brundage, I. Sutskever, A. Askell, D. Lansky, D. Hernandez, and D. Luan, 'Better language models and their implications.' https://openai.com/research/better-language-models, Feb. 2019.
+- [10] T. B. Brown, B. Mann,

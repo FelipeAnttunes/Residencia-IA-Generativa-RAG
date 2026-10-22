@@ -1,0 +1,13 @@
+ANLI rounds.
+
+<!-- image -->
+
+Figure H.11: All results for all Translation tasks.
+
+<!-- image -->
+
+## References
+
+- [ADG + 16] Marcin Andrychowicz, Misha Denil, Sergio Gomez, Matthew W Hoffman, David Pfau, Tom Schaul, Brendan Shillingford, and Nando De Freitas. Learning to learn by gradient descent by gradient descent. In Advances in neural information processing systems , pages 3981-3989, 2016.
+- [AI19] WeChat AI. Tr-mt (ensemble), December 2019.
+- [AJF19] Roee Aharoni, Melvin Johnson, and Orh

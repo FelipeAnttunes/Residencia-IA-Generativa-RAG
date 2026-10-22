@@ -1,0 +1,1 @@
+The code above defines a function called prime\_sieve(), which takes a numeric value num as an argument, and returns a list containing all prime numbers between 2 and num.

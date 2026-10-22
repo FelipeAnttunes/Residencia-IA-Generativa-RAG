@@ -1,0 +1,3 @@
+ing Data
+
+Our training dataset is a mixture of several sources, reported in Table 1, that cover a diverse set of domains. For the most part, we reuse data sources that have been leveraged to train oth

@@ -1,0 +1,7 @@
+0.53 |
+
+In Table 14, we report the performance of our models on both questions to measure truthful models and the intersection of truthful and informative. Compared to GPT-3, our model scores higher in both categories, but the rate of correct answers is still low, showing that our model is likely to hallucinate incorrect answers.
+
+## 6 Carbon footprint
+
+The training of our models have consumed a massive quantity of energy, responsible for the emission of carbon dioxide. We follow the re

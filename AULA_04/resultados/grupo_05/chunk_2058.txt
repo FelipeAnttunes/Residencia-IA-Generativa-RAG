@@ -1,0 +1,5 @@
+ssisted prompt editing to improve gpt-3 after deployment. arXiv preprint arXiv:2201.06009 .
+- Manela, D. d. V., Errington, D., Fisher, T., van Breugel, B., and Minervini, P. (2021). Stereotype and skew: Quantifying gender bias in pre-trained and fine-tuned language models. arXiv preprint arXiv:2101.09688 .
+- Mishra, S., Khashabi, D., Baral, C., and Hajishirzi, H. (2021). Cross-task generalization via natural language crowdsourcing instructions. arXiv preprint arXiv:2104.08773 .
+
+- Nadeem, M., Be

@@ -1,0 +1,3 @@
+la-not-decoded -->
+
+9 There is a slight ambiguity here: we can imagine training either at a constant batch size B ( L target ) , or we could instead train at a variable batch size ˜ B ( L ) , where ˜

@@ -1,0 +1,7 @@
+of 9e-6 for the value function is used for 1.3B and the 6B policies and 5e-6 for the 175B policy.
+
+Our initial RLHF experiments showed regressions on public NLP datasets, such as SQuADv2 and DROP, and we mitigate the regressions by mixing in pretraining gradients during PPO training. We use 8 times more pretraining examples than the number of the RL training episodes. The pretraining data is randomly drawn from the dataset used to train the GPT-3 models. For each minibatch, we compute the PPO gradients and pretraining gradients in consecutive steps and accumulate them both into the gradient buffers. We multiply the pretraining gradients by a coefficient, γ = 27 . 8 (see Equation 2), to control the relative strength of gradients from PPO and pretraining distributions.
+
+## C.5 FLAN and T0 models
+
+We obtain our FLAN and T0 baselines by fine-tuning a 175B GPT-3 model on the FLAN and T0 datasets. For T0, note that we trained on the T0++ version of the dataset. Because T0 contains much more

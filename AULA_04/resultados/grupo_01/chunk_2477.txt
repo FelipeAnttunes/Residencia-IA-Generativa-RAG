@@ -1,0 +1,2 @@
+Liang. Semantic parsing on freebase from question-answer pairs. In Proceedings of the 2013 conference on empirical methods in natural language processing , pages 1533-1544, 2013.
+- [BDD + 09] Luisa B

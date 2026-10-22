@@ -1,0 +1,1 @@
+ipy.stats.ttest\_ind function. When plotting a regression line in the graph of average participant accuracy vs model size, we fit a power law of the form ax -b . The 95% confidence intervals were esti

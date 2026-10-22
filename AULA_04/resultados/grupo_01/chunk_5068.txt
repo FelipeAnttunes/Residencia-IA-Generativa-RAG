@@ -1,0 +1,1 @@
+made up of True values, with one value in each index from 2 to num. Next, a list prime is created, initializing it with the value 2. Then, the loop beginning at start and ending at end iterates throug

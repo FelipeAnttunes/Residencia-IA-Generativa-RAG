@@ -1,0 +1,5 @@
+performance has a power-law relationship with each individual factor when not bottlenecked by the other two.
+
+<!-- image -->
+
+Performance depends strongly on scale, weakly on model shape: Model perfor

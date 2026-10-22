@@ -1,0 +1,19 @@
+ecoded -->
+
+Integrating a second time:
+
+<!-- formula-not-decoded -->
+
+To determine the constants C 1 and C 2 , we use the boundary conditions:
+
+<!-- formula-not-decoded -->
+
+<!-- formula-not-decoded -->
+
+Finally, the expression for T ( x ) is:
+
+<!-- formula-not-decoded -->
+
+This represents a linear temperature profile along the conductive bar, with a slope of ( Tb -T 0) /L .
+
+Table 15. Example prompt demonstrating GPT-4's visual input capability. The prompt consists of a question which requires

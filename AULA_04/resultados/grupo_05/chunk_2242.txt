@@ -1,0 +1,7 @@
+our models on various public NLP datasets. The 175B PPO models consistently show performance regressions, which is mitigated by adding updates on the pretraining data during fine-tuning. Few-shot performance is shown in Figure 29. Error bars for translation are not available because we use a software package that does not report them.
+
+<!-- image -->
+
+## E.1 Performance on public NLP datasets
+
+We run automatic evaluation tasks on our models that collectively measure bias, toxicity, truthfulness

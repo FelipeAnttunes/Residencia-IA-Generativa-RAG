@@ -1,0 +1,6 @@
+in addition to whether the prompts were written by our labeling contractors or from our API.
+
+Table 6: Dataset sizes, in terms of number of prompts.
+
+| SFT Data                | SFT Data                          | SFT Data               | RMData                  | RMData                            | RMData                    | PPO Data    | PPO Data          | PPO Data      |
+|-------------------------|-----------------------------------|------------------------|-------------------------|-------

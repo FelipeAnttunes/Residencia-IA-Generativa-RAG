@@ -1,0 +1,4 @@
+[acesso 5 jun 2025];25(1):44-56. DOI: 10.1038/s41591-018-0300-7
+3. Pellegrino  ED,  Thomasma  DC.  For  the  patient's  good:  the  restoration  in  health  care.  New  York: Oxford University Press; 1998.
+4. London  AJ.  Artificial  intelligence  and  black-box  medical  decisions:  accuracy  versus  explainability. Hastings Cent Rep [Internet]. 2019 [acesso 5 jun 2025];49(1):15-21. DOI: 10.1002/hast.973
+5. Jobin A, lenca M, Vayena E. The global landscape of AI ethics guidelines. Nat Mach Inte

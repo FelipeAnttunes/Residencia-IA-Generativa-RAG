@@ -1,0 +1,5 @@
+. 91 / 0 . 32 for r = 4 . See Section H.4 for why r = 64 has a smaller amplification factor. We also provide a visualization in Section H.3 for how the correlation changes as we include more top singular directions from W q . This suggests that the low-rank adaptation matrix potentially amplifies the important features for specific downstream tasks that were learned but not emphasized in the general pre-training model .
+
+## 8 CONCLUSION AND FUTURE WORK
+
+Fine-tuning enormous language models is p

@@ -1,0 +1,1 @@
+Stereoset: Measuring stereotypical bias in pretrained language models. arXiv preprint arXiv:2004.09456 , 2020. - [NK19] Timothy Niven and Hung-Yu Kao.

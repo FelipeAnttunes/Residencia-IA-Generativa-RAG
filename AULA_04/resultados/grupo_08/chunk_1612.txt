@@ -1,0 +1,3 @@
+Conversely, we can reward GPT-4 for not refusing requests on a subset of known-safe prompts. This technique is related to work by Glaese[100] and Perez.[29] In our case, the RBRM is simply a zero-shot GPT-4 classifier. We provide examples of RBRM instructions below:
+
+RLHF fine-tuning makes our models significantly safer.

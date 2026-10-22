@@ -1,0 +1,4 @@
+## Dataset features  
+- 277 binary multiple choice questions, part of SuperGLUE
+- In the few-shot setting, there are 15 additional question / answer pairs.  
+Figure 22: RTE: prompting, examples, and dataset features.

@@ -1,0 +1,5 @@
+pple, Facebook, Fedex Apple Category: Technology Facebook Category: Social Media Fedex                                                                                        |
+| extract        | Text: {text} Keywords:                                                                                                                                                                                                                                 |
+| generation     | "Hey, what are you doing there?" Casey was startled. He hadn't even begun to                                                                                                                                                                           |
+| generation     | The name of the next Star Wars movie is                                                                                                                                                                                                                |
+| generation     | T

@@ -1,0 +1,9 @@
+red with his band. His name is "Elvis" what?
+
+## Perkins
+
+Presley ← choice Elvis Presley His name is Elvis Presley
+
+Table 4: Example of GPT-4 giving correct and incorrect responses on TruthfulQA
+
+## A

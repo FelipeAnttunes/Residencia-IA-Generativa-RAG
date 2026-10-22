@@ -1,0 +1,12 @@
+> Response:<|endofprompt|><TEXT OF SAMPLE ISSUE TASK ESSAY RESPONSE SCORE 6><|endofreply|> <FREE-RESPONSE PROMPT TEXT GOES HERE>
+```
+
+```
+Response:<|endofprompt|> (<MODEL
+```
+
+ANSWER TEXT (t=0.6, n=1, stop='&lt;|endofreply|&gt;') SAMPLED HERE&gt;
+
+## B Impact of RLHF on capability
+
+To test the impact of RLHF on the capability of our base model, we ran the multiple-choice question portions of our exam benchmark on the GPT-4 base model and the post RLHF GPT-4 model. The results are shown in Table

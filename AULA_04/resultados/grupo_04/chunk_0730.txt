@@ -1,0 +1,13 @@
+ram, priorizam e distribuem os conteúdos de acordo com métricas de engajamento, popularidade e relevância -parâmetros estes que escapam muitas vezes à compreensão dos próprios usuários (Cardon, 2015, p. 19). Essa transformação implica  uma  dualidade:  por  um  lado,  a  ampliação  do  acesso  à  informação  e  a democratização  do  debate;  por  outro,  a  emergência  de  mecanismos  que  podem restringir a diversidade de opiniões, promovendo a formação de bolhas informacionais e a polarização dos discursos.
+
+Este aspecto negativo é ressaltado pela socióloga Wendy Chun quando afirma que a lógica de agrupamento promovida por algoritmos de redes sociais realiza um ataque aos princípios democráticos, pois, ao relegar as 'noções de igualdade' em favor de uma agregação baseada 'em semelhanças e interesses especializados' , o princípio da diversidade encontra-se ameaçado (Chun, 2021, p. 89). Assim, a própria economia dos discursos é afetada por essa nova forma de ser do espaço público.
+
+Portanto,  considerando  esse  cenário  no  qual  o  controle  disciplinar  sobre  o discurso público está presente também nas plataformas digitais privadas orientadas por  algoritmos,  torna-se  necessário  investigar  quais  são  as  origens  ideológicas  que fundamentam essa transformação. Neste sentido, a chamada ética hacker (Vaz, 2002, p. 87),  surgida  entre  os  programadores  estadunidenses  a  partir  da  década  de  1960, emerge como um ponto fundamental para compreender os princípios que, ainda hoje, guiam a lógica do funcionamento dessas plataformas digitais.
+
+5
+
+①
+
+## 2 Entre a ética hacker e o ultraliberalismo
+
+A  sistematização  da  ética hacker ,  ocorrida  na  década  de  1980,  estabelece princípios que apontam para uma forma distinta -e por vezes distorcida -de entender a produção e o compartilhamento da informação. No sentido de compartilhar o poder de processamento dos computadores, as premissas que orientavam os programadores estadunidenses forjam um discurso libera

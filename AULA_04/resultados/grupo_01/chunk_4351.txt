@@ -1,0 +1,7 @@
+ese behaviors could be dramatically reduced with adversarial data collection (Dinan et al., 2019b).
+
+## 5 Discussion
+
+## 5.1 Implications for alignment research
+
+This research is part of our broader r

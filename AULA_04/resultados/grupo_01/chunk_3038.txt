@@ -1,0 +1,3 @@
+instead we simply ran these free response questions each only a single time at our best-guess temperature (0.6) and prompt (a simple instruction-following prompt displayed in section A.8).
+
+All free-r

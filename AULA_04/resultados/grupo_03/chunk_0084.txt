@@ -1,0 +1,11 @@
+5.7       | 91.6        | 84.9       |
+
+## 5.1 Effect of Pre-training Tasks
+
+We demonstrate the importance of the deep bidirectionality of BERT by evaluating two pretraining objectives using exactly the same pretraining data, fine-tuning scheme, and hyperparameters as BERTBASE:
+
+No NSP : A bidirectional model which is trained using the 'masked LM' (MLM) but without the 'next sentence prediction' (NSP) task.
+
+LTR&amp;NoNSP : A left-context-only model which is trained using a standard Left-to-Right (LTR) LM, rather than an MLM. The left-only constraint was also applied at fine-tuning, because removing it introduced a pre-train/fine-tune mismatch that degraded downstream performance. Additionally, this model was pre-trained without the NSP task. This is directly comparable to OpenAI GPT, but using our larger training dataset, our input representation, and our fine-tuning scheme.
+
+Wefirst examine the impact brought by the NSP task. In Table 5, we show that removing NSP hurts performance si

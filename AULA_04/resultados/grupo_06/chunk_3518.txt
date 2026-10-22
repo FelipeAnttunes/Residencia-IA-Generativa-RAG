@@ -1,0 +1,3 @@
+erformances are not achieved by the largest models, but by smaller models trained on more data.
+
+The objective of the scaling laws from Hoffmann et al. (2022) is to determine how to best scale the dataset and model sizes for a particular training compute budget. However, this objective disregards the inference budget, which becomes critical when serving a language model at scale. In this context, given a target level of performance, the preferred model is not the fastest to train but the fastest

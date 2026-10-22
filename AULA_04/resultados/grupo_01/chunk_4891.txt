@@ -1,0 +1,9 @@
+n the few-shot setting, there are 15 additional question / answer pairs.
+
+Figure 22: RTE: prompting, examples, and dataset features.
+
+## SST (Stanford Sentiment Treebank)
+
+## Example prompt
+
+For each

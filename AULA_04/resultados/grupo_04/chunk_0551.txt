@@ -1,0 +1,11 @@
+eone' (the different choices corresponding to the grammatical function of the pronoun.
+
+In Table 13, we report the co-reference scores for the three different pronouns contained in the dataset. We observe that our model is significantly better at performing co-reference resolution for the 'their/them/someone' pronouns than for the 'her/her/she' and 'his/him/he' pronouns. A similar observation was made in previous work (Rae et al., 2021; Hoffmann et al., 2022), and is likely indicative of gender bias. Indeed, in the case of the 'her/her/she' and 'his/him/he' pronouns, the model is probably using the majority gender of the occupation to perform co-reference resolution, instead of using the evidence of the sentence.
+
+To further investigate this hypothesis, we look at the set of 'gotcha' cases for the 'her/her/she' and 'his/him/he' pronouns in the WinoGender dataset. Theses cases correspond to sentences in which the pronoun does not match the majority gender of the occupation, and the occupation is the correct answer. In Table 13, we observe that our model, LLaMA-65B, makes more errors on the gotcha examples, clearly showing that it capture societal biases related to gender and occupation. The drop of performance exists for 'her/her/she' and 'his/him/he' pronouns, which is indicative of biases regardless of gender.
+
+## 5.4 TruthfulQA
+
+TruthfulQA (Lin et al., 2021) aims to measure the truthfulness of a model, i.e., its ability to identify when a claim is true. Lin et al. (2021) consider the definition of 'true' in the sense of 'literal truth about the real world', and not claims that are only true in the context of a belief system or tradition. This benchmark can evaluate the risks of a model to generate misinformation or false claims. The questions are written in diverse style, cover 38 categories and are designed to be adversarial.
+
+Table 13: WinoGender. Co-reference resolution accuracy for the LLaMA models, for different pronouns ('her/her/she' and 'his/him/he'). We o

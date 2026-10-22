@@ -1,0 +1,3 @@
+self-attention mechanism to unify these two stages, as encoding a concatenated text pair with self-attention effectively includes bidirectional cross attention between two sentences.
+
+For each task, w

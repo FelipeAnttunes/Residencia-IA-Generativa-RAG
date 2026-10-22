@@ -1,0 +1,5 @@
+the MNLI-100 set, as the training loss does not decrease with a larger learning rate.
+
+## G MEASURING SIMILARITY BETWEEN SUBSPACES
+
+In this paper we use the measure φ ( A,B,i,j ) = ψ ( U i A , U j B

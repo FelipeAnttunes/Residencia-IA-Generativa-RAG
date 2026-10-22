@@ -1,0 +1,11 @@
+----|------------|
+| 6.7B     |        4096 |        32 |         32 | 3 . 0 e - 4     | 4M           | 1.0T       |
+| 13.0B    |        5120 |        40 |         40 | 3 . 0 e - 4     | 4M           | 1.0T       |
+| 32.5B    |        6656 |        52 |         60 | 1 . 5 e - 4     | 4M           | 1.4T       |
+| 65.2B    |        8192 |        64 |         80 | 1 . 5 e - 4     | 4M           | 1.4T       |
+
+Overall, our entire training dataset contains roughly 1.4T tokens after tokenization. For most of our training data, each token is used only once during training, with the exception of the Wikipedia and Books domains, over which we perform approximately two epochs.
+
+## 2.2 Architecture
+
+Following recent work on large language models, our network is based on the transformer architecture (Vaswani et al., 2017). We leverage various improvements that were subsequently proposed, and used in different models such as PaLM. Here are the main difference with the original architecture, and w

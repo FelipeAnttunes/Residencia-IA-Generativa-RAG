@@ -1,0 +1,5 @@
+B and LLaMA-65B have similar performance during the training.
+
+Table 9: Massive Multitask Language Understanding (MMLU). Five-shot accuracy.
+
+|            |      |   Humanities |   STEM |   Social Sci

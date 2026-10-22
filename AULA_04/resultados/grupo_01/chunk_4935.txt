@@ -1,0 +1,2 @@
+| 6b           | 175b         | XL                 | 6b                 | 175b               |
+| Winogender    | entropy     | basic         | 0.750        | 0.721        | 0.735        | 0.583

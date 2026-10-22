@@ -1,0 +1,3 @@
+W and ∆ W with varying r .
+
+Note again that ∆ W does not contain the top singular directions of W , since the similarity between the top 4 directions in ∆ W and the top-10% of those in W barely excee

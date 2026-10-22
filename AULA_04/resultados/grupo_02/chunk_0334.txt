@@ -1,0 +1,4 @@
+Métodos e técnicas de pesquisa social. 6ª ed. São Paulo: Atlas; 2008.
+20. Severino AJ. Metodologia do trabalho científico. 24ª ed. São Paulo: Cortez; 2016.
+21. Morley J, Machado C, Burr C, Cowls J, Taddeo M, Floridi L. The ethics od AI in health care: a mapping review. Soc Sci Med [Internet]. 2020 [acesso 5 jun 2025];260:113172. DOI: 10.1016/j.socscimed.2020.113172
+22. Krittanawong C, Johnson KW, Rosenson RS, Wang Z, Aydar M, Narayan SM. Deep learning for cardiovascular medicine:  a  practical

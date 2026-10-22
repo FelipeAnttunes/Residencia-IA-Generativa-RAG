@@ -1,0 +1,7 @@
+al Maini, Sam Manning, Julian Hazell, Jason Wei, and Erol Can Akbaba for valuable input on drafts.
+
+We thank Microsoft for their partnership, especially Microsoft Azure for supporting model training with infrastructure design and management, and the Microsoft Bing team and Microsoft's safety teams for their partnership on safe deployment.
+
+## References
+
+- [1] A. Tamkin, M. Brundage, J. Clark, and D. Ganguli, 'Understanding the Capabilities, Limitations, and Societal Impact of Large Language Mod

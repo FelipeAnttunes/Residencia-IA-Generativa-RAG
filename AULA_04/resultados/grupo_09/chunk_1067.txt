@@ -1,0 +1,4 @@
+- [76] E. Karpas, O. Abend, Y. Belinkov, B. Lenz, O. Lieber, N. Ratner, Y. Shoham, H. Bata, Y. Levine, K. Leyton-Brown, D. Muhlgay, N. Rozen, E. Schwartz, G. Shachaf, S. ShalevShwartz, A. Shashua, and M. Tenenholtz, 'MRKL Systems: A modular, neuro-symbolic architecture that combines large language models, external knowledge sources and discrete reasoning,' May 2022.
+- [77] T. Schick, J. Dwivedi-Yu, R. Dessì, R. Raileanu, M. Lomeli, L. Zettlemoyer, N. Cancedda, and T. Scialom, 'Toolformer: Language Models Can Teach Themselves to Use Tools,' Feb. 2023.
+- [78] G. Mialon, R. Dessì, M. Lomeli, C. Nalmpantis, R. Pasunuru, R. Raileanu, B. Rozière, T. Schick, J. Dwivedi-Yu, A. Celikyilmaz, E. Grave, Y. LeCun, and T. Scialom, 'Augmented Language Models: A Survey,' Feb. 2023.
+- [79] A. Parisi, Y. Zhao, and N. Fiedel, 'TALM: Tool Augmented Language Models,' May 2022.

@@ -1,0 +1,9 @@
+odels in English on MMLU. GPT-4 outperforms the English-language performance of existing language models [2, 3] for the vast majority of languages tested, including low-resource languages such as Latvian, Welsh, and Swahili.
+
+<!-- image -->
+
+to increase the diversity of these benchmarks over time to represent a wider set of failure modes and a harder set of tasks.
+
+## 4.1 Visual Inputs
+
+GPT-4 accepts prompts consisting of both images and text, which - parallel to the text-only setting - lets the

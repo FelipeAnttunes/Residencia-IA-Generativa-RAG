@@ -1,0 +1,5 @@
+lation quality after being trained for as little as twelve hours on eight P100 GPUs.
+
+## 2 Background
+
+The goal of reducing sequential computation also forms the foundation of the Extended Neural GPU

@@ -1,0 +1,2 @@
+2E-04       |
+| RoBERTa large Adpt P (3M) †   | Batch Size # Epochs Learning Rate Bottleneck r Max Seq. Len.        | 10 3E-05       | 20 3E-05       | 20 3E-04       | 32 20 3E-04 64 128        | 10

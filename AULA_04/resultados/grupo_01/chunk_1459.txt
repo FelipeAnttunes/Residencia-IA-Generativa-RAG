@@ -1,0 +1,4 @@
+shows significant arithmetic abilities.
+
+| Setting         |   2D+ |   2D- |   3D+ |   3D- |   4D+ |   4D- |   5D+ |   5D- |   2Dx |   1DC |
+|-----------------|-------|-------|-------|-------|-------

@@ -1,0 +1,1 @@
+location of data center in consideration, and use, instead, the US national average carbon intensity factor of 0.385 kg CO 2 eq/KWh. This leads to the following formula for the tons of carbon emissio

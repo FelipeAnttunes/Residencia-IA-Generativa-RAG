@@ -1,0 +1,4 @@
+right |
+| rewrite    | Rewrite the following text to be more light-hearted: - {very formal text} -                                                                                       |
+
+| Use Case

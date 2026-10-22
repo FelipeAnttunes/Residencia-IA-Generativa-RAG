@@ -1,0 +1,2 @@
+er, and Illia Polosukhin. Attention is all you need. In Advances in neural information processing systems , 2017.
+- [WPN + 19] Alex Wang, Yada Pruksachatkun, Nikita Nangia, Amanpreet Singh, Julian Mic

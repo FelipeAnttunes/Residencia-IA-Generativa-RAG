@@ -1,0 +1,5 @@
+ed) and prefix-layer tuning (PrefixLayer) perform worse as we increase the number of trainable parameters, while LoRA's performance stabilizes. Performance is measured in validation accuracy.
+
+| Method      | Hyperparameters                    | # Trainable Parameters   |   WikiSQL | MNLI-m    |
+|-------------|------------------------------------|--------------------------|-----------|-----------|
+| Fine-Tune   | -                                  | 175B                     |      73.8 | 89.5

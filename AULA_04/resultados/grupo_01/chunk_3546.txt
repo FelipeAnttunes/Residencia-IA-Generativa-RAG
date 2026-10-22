@@ -1,0 +1,3 @@
+iven input. For example, the model has a single answer to 'What is the best bagel place in New York?' at temperature=0.
+
+We are investing in efforts to continue to monitor the impacts of GPT-4, includ

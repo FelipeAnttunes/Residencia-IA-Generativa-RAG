@@ -1,0 +1,7 @@
+"Jailbreaks" for GPT-4-launch
+
+<!-- image -->
+
+## 5 Conclusion and Next Steps
+
+OpenAI has implemented various safety measures and processes throughout the GPT-4 development and deployment process tha

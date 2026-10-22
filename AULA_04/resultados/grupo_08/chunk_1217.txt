@@ -1,0 +1,1 @@
+Le. Unsupervised data augmentation for consistency training, 2019. - [YdC + 19] Dani Yogatama, Cyprien de Masson d'Autume, Jerome Connor, Tomas Kocisky, Mike Chrzanowski, Lingpeng Kong, Angeliki Lazaridou, Wang Ling, Lei Yu, Chris Dyer, et al.

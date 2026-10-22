@@ -1,0 +1,1 @@
+For example, when asking humans to generate a dataset on a human worker service (for example Mechanical Turk), it is common to give one demonstration of the task. By contrast it is sometimes difficult to communicate the content or format of a task if no examples are given. Figure 2.1: Zero-shot, one-shot and few-shot, contrasted with traditional fine-tuning .

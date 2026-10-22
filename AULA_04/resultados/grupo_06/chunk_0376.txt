@@ -1,0 +1,5 @@
+nce is a large-scale, crowdsourced entailment classification task (Williams et al., 2018). Given a pair of sentences, the goal is to predict whether the second sentence is an entailment , contradiction , or neutral with respect to the first one.
+
+QQP Quora Question Pairs is a binary classification task where the goal is to determine if two questions asked on Quora are semantically equivalent (Chen et al., 2018).
+
+QNLI Question Natural Language Inference is a version of the Stanford Question Answ

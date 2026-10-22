@@ -1,0 +1,3 @@
+. This prefix is prepended to the user-specified instruction. 6
+
+We additionally compare InstructGPT to fine-tuning 175B GPT-3 on the FLAN (Wei et al., 2021) and T0 (Sanh et al., 2021) datasets, which

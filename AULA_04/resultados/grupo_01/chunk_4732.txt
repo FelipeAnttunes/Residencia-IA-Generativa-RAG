@@ -1,0 +1,2 @@
+ternationality (e.g. 'football' shouldn't mean American football, and 'the president' doesn't necessarily mean the US president).
+- If an instruction is too confusing, asking for clarification and exp

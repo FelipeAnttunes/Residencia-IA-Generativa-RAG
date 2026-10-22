@@ -1,0 +1,2 @@
+s, speech and signal processing , pp. 66556659. IEEE, 2013.
+- Mohammad Shoeybi, Mostofa Patwary, Raul Puri, Patrick LeGresley, Jared Casper, and Bryan Catanzaro. Megatron-lm: Training multi-billion pa

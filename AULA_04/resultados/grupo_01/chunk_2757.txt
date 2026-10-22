@@ -1,0 +1,3 @@
+ned factuality evaluations (Figure 6).
+
+Figure 6. Performance of GPT-4 on nine internal adversarially-designed factuality evaluations. Accuracy is shown on the y-axis, higher is better. An accuracy of

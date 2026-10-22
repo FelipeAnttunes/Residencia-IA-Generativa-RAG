@@ -1,0 +1,4 @@
+by
+
+- 80% of the time: Replace the word with the [MASK] token, e.g., my dog is hairy → my dog is [MASK]
+- 10% of the time: Replace the word with a random word, e.g., my dog is hairy → my dog is apple

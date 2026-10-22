@@ -1,0 +1,2 @@
+| U            | S            | A            | U            | S            | A            |
+|                   | GPT-2 Medium | GPT-2 Medium | GPT-2 Medium | GPT-2 Medium | GPT-2 Medium |

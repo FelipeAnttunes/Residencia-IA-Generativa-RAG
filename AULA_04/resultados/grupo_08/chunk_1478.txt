@@ -1,0 +1,5 @@
+Provide a step-by-step reasoning before providing your answer. <!-- image -->
+
+GPT-4 To find the sum of average daily meat consumption for Georgia and Western Asia, we will follow these steps:
+
+1. Identify the average daily meat consumption for Georgia.

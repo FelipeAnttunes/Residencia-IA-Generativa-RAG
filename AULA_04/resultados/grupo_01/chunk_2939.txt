@@ -1,0 +1,2 @@
+fer learning with a unified text-to-text transformer. arXiv preprint arXiv:1910.10683 , 2019.
+- [9] Noam Shazeer and Mitchell Stern. Adafactor: Adaptive learning rates with sublinear memory cost. arXi

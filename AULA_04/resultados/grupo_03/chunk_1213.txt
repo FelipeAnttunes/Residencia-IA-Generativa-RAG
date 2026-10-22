@@ -1,0 +1,7 @@
+ated during training. Hence, the adaptation matrix can indeed have a very low rank.
+
+Subspace similarity between different random seeds. We further confirm this by plotting the normalized subspace similarity between two randomly seeded runs with r = 64 , shown in Figure 4. ∆ W q appears to have a higher 'intrinsic rank' than ∆ W v , since more common singular value directions are learned by both runs for ∆ W q , which is in line with our empirical observation in Table 6. As a comparison, we also plot two random Gaussian matrices, which do not share any common singular value directions with each other.
+
+## 7.3 HOW DOES THE ADAPTATION MATRIX ∆ W COMPARE TO W ?
+
+Wefurther investigate the relationship between ∆ W and W . In particular, does ∆ W highly correlate with W ? (Or mathematically, is ∆ W mostly contained in the top singular directions of W ?) Also, how 'large' is ∆ W comparing to its corresponding directions in W ? This can shed light on the underlying mechanism for adapting pre-t

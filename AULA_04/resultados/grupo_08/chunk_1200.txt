@@ -1,0 +1,1 @@
+Green AI. CoRR , abs/1907.10597, 2019. - [SHB15] Rico Sennrich, Barry Haddow, and Alexandra Birch.

@@ -1,0 +1,5 @@
+o funcionamento de sistemas automatizados 24 .
+
+2) Beneficência inclusiva: fazer o bem requer assegurar que os benefícios das tecnologias sejam distribuídos  de  forma  equitativa.  Isso  implica monitorar vieses de dados, priorizar desenvolvi -mento ético de algoritmos e evitar que inovações aumentem desigualdades sociais 14 .
+
+3) Não maleficência sistêmica: prevenir danos não  significa  apenas  evitar  erros  clínicos,  mas também  antecipar  consequências  sistêmicas da automação, como exclu

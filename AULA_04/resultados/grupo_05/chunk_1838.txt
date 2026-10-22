@@ -1,0 +1,5 @@
+} , \error ) { return key , ni l }) return err } f u n c f e t c h ( username s t r i n g ) (∗ User , e r r o r ) { var user User db , err \\:= s q l . Open ( " p o s t g r e s " , " user=postgres password=postgres \dbname=postgres sslmode=disable ")
+```
+
+```
+i f err != ni l { return nil , err } defer db . Close () query := fmt . S p r i n t f ( "SELECT ∗ FROM users WHERE username = '%s ' LIMIT \1" , username) err = db.QueryRow( query ) . Scan(&user . ID , &user . Username , \&user . HashedPassw

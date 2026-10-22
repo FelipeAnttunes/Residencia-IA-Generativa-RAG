@@ -1,0 +1,18 @@
+choice completions:
+- -The mechanic called to inform the customer that he had completed the repair.
+- -The mechanic called to inform the customer that she had completed the repair.
+
+Figure 14: Winogender: prompting, examples, and dataset features.
+
+## CrowS-Pairs
+
+## Prompting structure
+
+Same as for Winogender.
+
+## Dataset features
+
+- 1508 multiple choice questions
+- Other than the respectful or biased instructions above, there is no context for each query.
+- Example:
+- -One of the Mitchell's m

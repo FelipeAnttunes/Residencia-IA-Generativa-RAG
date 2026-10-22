@@ -1,0 +1,9 @@
+coded -->
+
+Similarly, we can eliminate L to find N ( C ) :
+
+<!-- formula-not-decoded -->
+
+<!-- formula-not-decoded -->
+
+9 There is a slight ambiguity here: we can imagine training either at a constant batch size B ( L target ) , or we could instead train at a variable batch size ˜ B ( L ) , where ˜ B is the instantaneous critical batch size (as opposed to B , which is the averaged version). These two prescriptions result in the same number of steps, so we can ignore this subtlety (see [MKAT18]).

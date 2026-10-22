@@ -1,0 +1,1 @@
+odel architectures from the literature. We estimate the number of floating point operations used to train a model by multiplying the training time, the number of GPUs used, and an estimate of the sust

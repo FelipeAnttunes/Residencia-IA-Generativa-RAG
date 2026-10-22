@@ -1,0 +1,1 @@
+date span from position i to position j is defined as S · T i + E · T j , and the maximum scoring span where j ≥ i is used as a prediction. The training objective is the sum of the log-likelihoods of

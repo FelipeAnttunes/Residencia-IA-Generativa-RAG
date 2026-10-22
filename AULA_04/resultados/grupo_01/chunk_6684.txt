@@ -1,0 +1,3 @@
+(1.6). Later we will use these results to predict the optimal allocation of training compute between model size and training time, and then confirm that prediction.
+
+## 5.1 Adjustment for Training at

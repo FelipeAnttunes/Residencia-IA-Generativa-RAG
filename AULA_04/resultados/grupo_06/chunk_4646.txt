@@ -1,0 +1,3 @@
+act on trade-offs between data parallelism and the number of serial training steps required, which would have a major impact on training time.
+- We did not thoroughly investigate the small data regime, and our fits for L ( N,D ) were poor for the smallest values of D (where an epoch corresponded to only 40 steps). Furthermore, we did not experiment with regularization and data augmentation. Improvements in these could alter our results, quantitatively or qualitatively.
+- We used the estimated tr

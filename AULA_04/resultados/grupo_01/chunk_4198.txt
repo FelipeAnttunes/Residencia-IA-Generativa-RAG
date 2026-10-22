@@ -1,0 +1,1 @@
+ward model to overfit. 5 Instead, we train on all ( K 2 ) comparisons from each prompt as a single batch element. This is much more computationally efficient because it only requires a single forward

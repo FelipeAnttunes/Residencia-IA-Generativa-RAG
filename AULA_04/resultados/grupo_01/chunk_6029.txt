@@ -1,0 +1,2 @@
+tleneck r Max Seq. Len.        | 10 3E-05       | 5 3E-04        | 10 3E-04       | 32 10 3E-04 64 128        | 5 3E-04              | 20 3E-04       | 20 3E-04       | 10 3E-04       |
+| RoBERTa larg

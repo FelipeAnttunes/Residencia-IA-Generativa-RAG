@@ -1,0 +1,1 @@
+pends on the location of the data center used to train the network. For instance, BLOOM uses a grid that emits 0.057 kg CO 2 eq/KWh leading to 27 tCO 2 eq and OPT a grid that emits 0.231 kg CO 2 eq/KW

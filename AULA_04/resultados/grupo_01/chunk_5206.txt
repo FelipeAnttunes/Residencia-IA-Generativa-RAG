@@ -1,0 +1,3 @@
+example. The model takes this text as input and generates the answer or ranks different options.
+
+Wecompare LLaMA with other foundation models, namely the non-publicly available language models GPT-3

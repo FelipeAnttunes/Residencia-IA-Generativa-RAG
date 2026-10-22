@@ -1,0 +1,5 @@
+- A literature search and embeddings tool ( searches papers and embeds all text in vectorDB, searches through DB with a vector embedding of the questions, summarizes context with LLM, then uses LLM to take all context into an answer )
+- A molecule search tool ( performs a webquery to PubChem to get SMILES from plain text )
+- A web search
+- A purchase check tool ( checks if a SMILES 21 string is purchasable against a known commercial catalog )
+- A chemical synthesis planner ( proposes synthetically feasible modification to a compound, giving purchasable analogs )

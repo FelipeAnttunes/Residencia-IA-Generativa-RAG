@@ -1,0 +1,1 @@
+Now we assemble the implications of (B.3) and (B.4). First, note that inserting (B.4) into (B.3) yields

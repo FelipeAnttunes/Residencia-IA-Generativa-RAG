@@ -1,0 +1,3 @@
+en generating the target sequence y . As shown in Figure 1, our models leverage two components: (i) a retriever p η ( z | x ) with parameters η that returns (top-K truncated) distributions over text passages given a query x and (ii) a generator p θ ( y i | x, z, y 1: i -1 ) parametrized by θ that generates a current token based on a context of the previous i -1 tokens y 1: i -1 , the original input x and a retrieved passage z .
+
+1 Code to run experiments with RAG has been open-sourced as part of

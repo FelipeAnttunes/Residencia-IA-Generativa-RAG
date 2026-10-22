@@ -1,0 +1,3 @@
+Here are the main difference with the original architecture, and where we were found the inspiration for this change (in bracket):
+
+Pre-normalization [GPT3]. To improve the training stability, we normalize the input of each transformer sub-layer, instead of normalizing the output. We use the RMSNorm normalizing function, introduced by Zhang and Sennrich (2019).

@@ -1,0 +1,4 @@
+| 92%                     | 92%                                  | 92%                     | 92%                      |
+| Certified Sommelier (theory knowl- edge)  | 9%       | 86%                     | 86%                                  | 86%                     | 86%                      |
+| Advanced Sommelier (theory knowledge)     | 4%       | 77%                     | 77%                                  | 77%                     | 77%                      |
+| Leetcode (easy)

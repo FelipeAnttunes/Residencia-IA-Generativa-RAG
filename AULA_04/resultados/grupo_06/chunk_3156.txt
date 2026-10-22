@@ -1,0 +1,2 @@
+life expectancy in the United States? A: Human life expectancy in the United States is 78 years. Q: Who was president of the United States in 1955? |
+| open qa    | Who built the statue of liberty?

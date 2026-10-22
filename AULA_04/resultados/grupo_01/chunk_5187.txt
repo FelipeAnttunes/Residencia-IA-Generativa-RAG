@@ -1,0 +1,1 @@
+h that the final learning rate is equal to 10% of the maximal learning rate. We use a weight decay of 0 . 1 and gradient clipping of 1 . 0 . We use 2 , 000 warmup steps, and vary the learning rate and

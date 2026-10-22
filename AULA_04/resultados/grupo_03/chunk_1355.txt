@@ -1,0 +1,11 @@
+tion. A more detailed per-operation parameter and compute count is included in Table 1.
+
+Table 1 Parameter counts and compute (forward pass) estimates for a Transformer model. Sub-leading terms such as nonlinearities, biases, and layer normalization are omitted.
+
+| Operation             | Parameters                               | FLOPs per Token                         |
+|-----------------------|------------------------------------------|-----------------------------------------|
+| Embed                 | ( n vocab + n ctx ) d model              | 4 d model                               |
+| Attention: QKV        | n layer d model 3 d attn                 | 2 n layer d model 3 d attn              |
+| Attention: Mask       | -                                        | 2 n layer n ctx d attn                  |
+| Attention: Project    | n layer d attn d model                   | 2 n layer d attn d embd                 |
+| Feedforward           | n layer 2 d model d ff                   | 2

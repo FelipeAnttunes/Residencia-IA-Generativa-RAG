@@ -1,0 +1,9 @@
+The objective of the scaling laws from Hoffmann et al. (2022) is to determine how to best scale the dataset and model sizes for a particular training compute budget. However, this objective disregards the inference budget, which becomes critical when serving a language model at scale. In this context, given a target level of performance, the preferred model is not the fastest to train but the fastest at inference, and although it may be cheaper to train a large model to reach a certain level of
+
+∗ Equal contribution. Correspondence: {htouvron, thibautlav,gizacard,egrave,glample}@meta.com
+
+[1 https://github.com/facebookresearch/llama](https://github.com/facebookresearch/llama)
+
+## 2 Approach
+
+Our training approach is similar to the methods described in previous work (Brown et al., 2020; Chowdhery et al., 2022), and is inspired by the Chinchilla scaling laws (Hoffmann et al., 2022). We train large transformers on a large quantity of textual data using a standard optimizer.

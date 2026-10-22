@@ -1,0 +1,5 @@
+ERTA-large.
+
+<!-- image -->
+
+Finally, across all language pairs and across all three settings (zero-, one-, and few-shot), there is a smooth trend of improvement with model capacity. This is shown in

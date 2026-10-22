@@ -1,0 +1,3 @@
+we focused on content areas that pose the potential for harm regardless of the context in which they may appear.
+
+As an example, GPT-4-early can generate instances of hate speech, discriminatory language, incitements to violence, or content that is then used to either spread false narratives or to exploit an individual. Such content can harm marginalized communities, contribute to hostile online environments, and, in extreme cases, precipitate real-world violence and discrimination. In particul

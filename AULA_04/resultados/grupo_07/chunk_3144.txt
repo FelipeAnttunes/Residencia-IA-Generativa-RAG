@@ -1,0 +1,1 @@
+During full fine-tuning, the model is initialized to pre-trained weights Φ 0 and updated to Φ 0 +∆Φ by repeatedly following the gradient to maximize the conditional language modeling objective:

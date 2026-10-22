@@ -1,0 +1,3 @@
+As a consequence, although GPT-3 3B is almost 10x larger than RoBERTa-Large (355M params), both models took roughly 50 petaflop/s-days of compute during pre-training. Methodology for these calculations can be found in Appendix D. <!-- image -->
+
+Table 2.2: Datasets used to train GPT-3 .

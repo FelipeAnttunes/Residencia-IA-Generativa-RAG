@@ -1,0 +1,15 @@
+elected from 15 to show a diverse range of tasks), and the completions are not cherry-picked.
+
+## Prompt:
+
+Serendipity means the occurrence and development of events by chance in a happy or beneficial way. Use the word in a sentence.
+
+## Labeler demonstration
+
+Running into Margaret and being introduced to Tom was a fortunate stroke of serendipity.
+
+## GPT-3 175B completion:
+
+Serendipity is the ability to see something good in something bad. Use the word in a sentence.
+
+Serendipity means to be ha

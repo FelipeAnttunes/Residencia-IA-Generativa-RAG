@@ -1,0 +1,6 @@
+| 4%       | 48 / 150 (19th - 40th)  | 50 / 150 (26th - 44th)               | 60 / 150 (45th - 66th)  | 62 / 150 (52nd - 68th)   |
+| Introductory Sommelier (theory knowledge) | 5%       | 92%                     | 92%                                  | 92%                     | 92%                      |
+| Certified Sommelier (theory knowl- edge)  | 9%       | 86%                     | 86%                                  | 86%                     | 86%                      |
+| Advanced Sommelier (theory knowledge)     | 4%       | 77%                     | 77%                                  | 77%                     | 77%                      |
+| Leetcode (easy)                           | 0%       | 31 / 41                 | 31 / 41                              | 31 / 41                 | 31 / 41                  |
+| Leetcode (medium)                         | 0%       | 21 / 80                 | 21 / 80                              | 21 / 80                 | 21

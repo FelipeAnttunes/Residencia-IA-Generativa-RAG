@@ -1,0 +1,5 @@
+form better than default GPT-3, and comparably with a few-shot GPT-3 model placed into 'instruction-following' mode.
+
+<!-- image -->
+
+Our models generalize to the preferences of "held-out" labelers that did not produce any training data. Held-out labelers have similar ranking preferences as workers who we used to produce training data (see Figure 3). In particular, according to held-out workers, all of our InstructGPT models still greatly outperform the GPT-3 baselines. Thus, our InstructGPT mod

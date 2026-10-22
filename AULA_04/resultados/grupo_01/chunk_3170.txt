@@ -1,0 +1,1 @@
+Table 10. Contamination data for Exams (Details). Detailed contamination information on each of the exams tested are shown in this table, listed from most-to-least contaminated. Exams with both multi

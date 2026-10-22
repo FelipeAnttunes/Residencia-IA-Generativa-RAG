@@ -1,0 +1,2 @@
+Solaiman, I. and Dennison, C. (2021). Process for adapting language models to society (palms) with values-targeted datasets. arXiv preprint arXiv:2106.10328 .
+- Stiennon, N., Ouyang, L., Wu, J., Ziegl

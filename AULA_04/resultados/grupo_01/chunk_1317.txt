@@ -1,0 +1,1 @@
+ne-tuned T5-11B, and 44.7% for fine-tuned T5-11B+SSM, which uses a Q&amp;A-specific pre-training procedure. GPT-3 in the few-shot setting approaches the performance of state-of-the-art fine-tuned mode

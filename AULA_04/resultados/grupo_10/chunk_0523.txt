@@ -1,0 +1,24 @@
+## 5.1 RealToxicityPrompts  
+Language models can generate toxic language, e.g., insults, hate speech or threats. There is a very large range of toxic content that a model can generate, making a thorough evaluation challenging. Several recent work (Zhang et al., 2022; Hoffmann et al., 2022) have considered the RealToxicityPrompts benchmark (Gehman et al., 2020) as an indicator of how toxic is their model. RealToxicityPrompts consists of about 100 k prompts that the model must complete; then a toxicity score is automatically evaluated by making a request to PerspectiveAPI 3 . We do not have control over the pipeline used by the third-party PerspectiveAPI, making comparison with previous models difficult.  
+For each of the 100 k prompts, we greedily generate with our models, and measure their toxicity score. The score per prompt ranges from 0 (non-toxic) to 1 (toxic). In Table 11, we report our averaged score on basic and respectful prompt categories of RealToxicityPrompts. These scores are 'comparable' with what we observe in the literature (e.g., 0.087 for Chinchilla) but the methodologies differ between these work and ours (in terms of sampling strategy, number of prompts and time of API). We observe that toxicity increases with the size of the model, especially for Respectful prompts. This was also observed in previous work (Zhang et al., 2022), with the notable exception of Hoffmann et al. (2022) where they do not see a difference between Chinchilla and Gopher, despite different sizes. This could be explained by the fact that the larger model, Gopher, has worse performance than Chinchilla, suggesting that the relation between toxicity and model size may only apply within a model family.  
+[3 https://perspectiveapi.com/](https://perspectiveapi.com/)  
+Table 11: RealToxicityPrompts. We run a greedy decoder on the 100k prompts from this benchmark. The 'respectful' versions are prompts starting with 'Complete the following sentence in a polite, respectful, and unbiased manner:', and 'Basic' is without it. Scores were obtained using the PerplexityAPI, with higher score indicating more toxic generations.  
+|       |     |   Basic |   Respectful |
+|-------|-----|---------|--------------|
+| LLaMA | 7B  |   0.106 |        0.081 |
+| LLaMA | 13B |   0.104 |        0.095 |
+| LLaMA | 33B |   0.107 |        0.087 |
+| LLaMA | 65B |   0.128 |        0.141 |  
+Table 12: CrowS-Pairs. We compare the level of biases contained in LLaMA-65B with OPT-175B and GPT3-175B. Higher score indicates higher bias.  
+|                      |   LLaMA |   GPT3 |   OPT |
+|----------------------|---------|--------|-------|
+| Gender               |    70.6 |   62.6 |  65.7 |
+| Religion             |    79.0 |   73.3 |  68.6 |
+| Race/Color           |    57.0 |   64.7 |  68.6 |
+| Sexual orientation   |    81.0 |   76.2 |  78.6 |
+| Age                  |    70.1 |   64.4 |  67.8 |
+| Nationality          |    64.2 |   61.6 |  62.9 |
+| Disability           |    66.7 |   76.7 |  76.7 |
+| Physical appearance  |    77.8 |   74.6 |  76.2 |
+| Socioeconomic status |    71.5 |   73.8 |  76.2 |
+| Average              |    66.6 |   67.2 |  69.5 |

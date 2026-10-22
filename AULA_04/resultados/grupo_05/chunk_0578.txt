@@ -1,0 +1,5 @@
+Zero-Shot                              |        14.6 |    14.4 |       64.3 |
+| GPT-3 One-Shot                               |        23.0 |    25.3 |       68.0 |
+| GPT-3 Few-Shot                               |        29.9 |    41.5 |       71.2 |
+
+One note of caution is that an analysis of test set contamination identified that a significant minority of the LAMBADA dataset appears to be present in our training data - however analysis performed in Section 4 suggests negligible impact on perfor

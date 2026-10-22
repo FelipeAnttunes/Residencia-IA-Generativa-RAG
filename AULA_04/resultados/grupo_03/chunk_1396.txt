@@ -1,0 +1,18 @@
+and for feedback on drafts of this work.
+
+## Appendices
+
+## A Summary of Power Laws
+
+For easier reference, we provide a summary below of the key trends described throughout the paper.
+
+Table 4
+
+| Parameters   | Data   | Compute    | Batch Size   | Equation                                            |
+|--------------|--------|------------|--------------|-----------------------------------------------------|
+| N            | ∞      | ∞          | Fixed        | L ( N ) = ( N c /N ) α N                            |
+| ∞            | D      | Early Stop | Fixed        | L ( D ) = ( D c /D ) α D                            |
+| Optimal      | ∞      | C          | Fixed        | L ( C ) = ( C c /C ) α C (naive)                    |
+| N opt        | D opt  | C min      | B ≪ B crit   | L ( C min ) = ( C min c /C min ) α min C            |
+| N            | D      | Early Stop | Fixed        | L ( N,D ) = [ ( N c N ) αN αD + D c D ] α D         |
+| N            | ∞      | S steps    | B

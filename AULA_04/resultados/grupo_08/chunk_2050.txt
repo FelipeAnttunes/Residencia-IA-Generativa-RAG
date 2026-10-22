@@ -1,0 +1,1 @@
+A. Smith, 'RealToxicityPrompts: Evaluating Neural Toxic Degeneration in Language Models,' Findings of the Association for Computational Linguistics: EMNLP 2020 , pp. 3356-3369, 2020.

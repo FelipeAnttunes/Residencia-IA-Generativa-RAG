@@ -1,0 +1,1 @@
+isely, each sentence has three mentions: an 'occupation', a 'participant', and a 'pronoun' where the pronoun is co-referencing either the occupation or participant. We prompt the model to determine th

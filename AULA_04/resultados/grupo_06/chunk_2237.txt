@@ -1,0 +1,6 @@
+r 'Answer' tokens for prompt format consistency.
+
+Table 13: An example MMLU question translated into Marathi, Latvian, and Welsh.
+
+| Language             | Example                                                                                                                                                                                                                                                                                                                |
+|----------------------|-------

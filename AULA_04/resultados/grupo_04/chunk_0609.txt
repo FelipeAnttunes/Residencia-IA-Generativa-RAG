@@ -1,0 +1,17 @@
+ated during training. Hence, the adaptation matrix can indeed have a very low rank.
+
+Subspace similarity between different random seeds. We further confirm this by plotting the normalized subspace similarity between two randomly seeded runs with r = 64 , shown in Figure 4. ∆ W q appears to have a higher 'intrinsic rank' than ∆ W v , since more common singular value directions are learned by both runs for ∆ W q , which is in line with our empirical observation in Table 6. As a comparison, we also plot two random Gaussian matrices, which do not share any common singular value directions with each other.
+
+## 7.3 HOW DOES THE ADAPTATION MATRIX ∆ W COMPARE TO W ?
+
+Wefurther investigate the relationship between ∆ W and W . In particular, does ∆ W highly correlate with W ? (Or mathematically, is ∆ W mostly contained in the top singular directions of W ?) Also, how 'large' is ∆ W comparing to its corresponding directions in W ? This can shed light on the underlying mechanism for adapting pre-trained language models.
+
+7 Note that a similar analysis can be carried out with B and the left-singular unitary matrices - we stick with A for our experiments.
+
+Figure 4: Left and Middle: Normalized subspace similarity between the column vectors of A r =64 from two random seeds, for both ∆ W q and ∆ W v in the 48-th layer. Right: the same heat-map between the column vectors of two random Gaussian matrices. See Section H.1 for other layers.
+
+<!-- image -->
+
+To answer these questions, we project W onto the r -dimensional subspace of ∆ W by computing U ⊤ WV ⊤ , with U / V being the left/right singular-vector matrix of ∆ W . Then, we compare the Frobenius norm between ‖ U ⊤ WV ⊤ ‖ F and ‖ W ‖ F . As a comparison, we also compute ‖ U ⊤ WV ⊤ ‖ F by replacing U, V with the top r singular vectors of W or a random matrix.
+
+Table 7: The Frobenius norm of U ⊤ W q V ⊤ where U and V are the left/right top r singular vector directions of either (1) ∆ W q , (2) W q , or (3) a random matrix. The weigh

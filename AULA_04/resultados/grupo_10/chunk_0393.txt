@@ -1,0 +1,5 @@
+## GPT-3 175B completion:  
+```
+A. to store the value of C[0] B. to store the value of C[1] C. to store the value of C[i]
+```  
+D. to store the value of C[i - 1]

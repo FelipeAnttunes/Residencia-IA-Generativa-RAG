@@ -1,0 +1,19 @@
+ndrew Mayne, Jake McNeil, Vinnie Monaco, Joe Palermo, Joel Parish, Boris Power, Bob Rotsted, Ted Sanders
+
+## Vision evaluations 11
+
+Shixiang Shane Gu, Shengli Hu, Jamie Kiros, Hyeonwoo Noh, Raul Puri, Rowan Zellers
+
+## Economic impact evaluation 11
+
+Tyna Eloundou, Sam Manning, Aalok Mehta, Pamela Mishkin
+
+## Non-proliferation, international humanitarian law &amp; national security red teaming 11
+
+Sarah Shoker
+
+## Overreliance analysis 11
+
+Miles Brundage, Michael Lampe, Pamela Mishkin
+
+## Privacy

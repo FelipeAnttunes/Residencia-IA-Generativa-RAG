@@ -1,0 +1,9 @@
+and other Apple devices) at the end.
+
+The humor in this image comes from the absurdity of plugging a large, outdated VGA connector into a small, modern smartphone charging port.
+
+Table 3. Example prompt demonstrating GPT-4's visual input capability. The prompt consists of a question about an image with multiple panels which GPT-4 is able to answer.
+
+## 5 Limitations
+
+Despite its capabilities, GPT-4 has similar limitations as earlier GPT models. Most importantly, it still is not fully reliable (

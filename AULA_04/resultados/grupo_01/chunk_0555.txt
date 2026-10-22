@@ -1,0 +1,2 @@
+(2,500M words).
+- GPT uses a sentence separator ( [SEP] ) and classifier token ( [CLS] ) which are only introduced at fine-tuning time; BERT learns [SEP] , [CLS] and sentence A / B embeddings during p

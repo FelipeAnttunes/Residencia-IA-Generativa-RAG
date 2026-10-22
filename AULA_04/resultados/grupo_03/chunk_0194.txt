@@ -1,0 +1,5 @@
+'alma ao texto', já que textos de IA usualmente soam muito genéricos, técnicos e justamente sem o toque humano. A leitura do texto em voz alta é uma técnica profícua para identificar dissonâncias e garantir que o resultado soe coeso, com as 'costuras' que revelem a origem mecânica de certas passagens.
+
+Aqui, é preciso cuidado especial com o que Floridi (2025) chama de dataprint , ou seja, as marcas deixadas pelos dados de treinamento e técnicas de desenvolvimento dos grandes modelos de linguagem. Como já sabemos, as IAs foram treinadas nos dados disponíveis na internet, o que significa que reproduzem todos os vieses ali presentes, como a maior presença de textos em língua inglesa e de países do norte global.
+
+Sem o cuidado devido, todos esses vieses irão diretamente para o seu texto e os 'vícios de linguagem das máquinas' se transformarão nos seus próprios, como pode ser visto nos atuais usos abusivos de certas palavras ('crucial', 'essencial'); expressões (' insights valiosos'); trad

@@ -1,0 +1,13 @@
+).
+
+<!-- image -->
+
+Model
+
+Figure 8: Performance of GPT-4 on TruthfulQA. Accuracy is shown on the y-axis, higher is better. We compare GPT-4 under zero-shot prompting, few-shot prompting, and after RLHF fine-tuning. GPT-4 significantly outperforms both GPT-3.5 and Askell et al [101].fixes to plot legend and title
+
+## 4 System Safety
+
+## 4.1 Usage Policies and Monitoring
+
+OpenAI disallows the use of our models and tools for certain activities and content, as outlined in our usage policies. These

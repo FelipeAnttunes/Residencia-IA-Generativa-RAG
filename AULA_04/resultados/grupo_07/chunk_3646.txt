@@ -1,0 +1,1 @@
+## 5.2 Results for L ( N,S min ) and Performance with Model Size and Compute

@@ -1,0 +1,5 @@
+(RLHF), to produce outputs that are preferred by human labelers.[10, 12, 13] Training language models on large text datasets has given rise to capabilities such as few-shot learning[10] and the ability to carry out a wide range of natural language tasks spanning different domains, including question answering, arithmetic, and classification. Fine-tuning has made these models more controllable and useful.
+
+## 1.1 Overview of findings and mitigations
+
+In this system card, 1 we outline the safety challenges that arise from GPT-4, and explain the interventions we implemented to mitigate potential harms from its deployment. We focus on safety challenges not because they necessarily outweigh the potential benefits, 2 but because we wish to motivate further work in safety measurement, mitigation, and assurance. The scope of this system card is narrower than the potential scope of abilities GPT-4 can be used to unlock; notably, both custom fine-tuning and image capabilities are explicitly out

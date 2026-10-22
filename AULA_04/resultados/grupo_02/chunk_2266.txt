@@ -1,0 +1,4 @@
+| 65.7      | 71.4      |
+| Public Relations                    | Social Science        | 48.0      | 71.8      | 73.6         | 40.9                | 67.3      | 73.6      | 74.6      |
+| Security Studies                    | Social Science        | 52.0      | 64.9      | 75.9         | 60.9 53.9 61.2      | 65.3      | 71.8      | 77.6      |
+| Sociology                           | Social Science        | 53.0      | 84.1      | 91.0         | 31.8 46.8           | 78.6      |           | 88.

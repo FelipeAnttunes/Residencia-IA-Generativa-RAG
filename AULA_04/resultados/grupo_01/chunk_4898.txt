@@ -1,0 +1,9 @@
+dataset features.
+
+## WSC(Winograd Schema Challenge)
+
+## Example prompt
+
+Final Exam with Answer Key
+
+Instructions: Please carefully read the following passages. For each passage, you must identify wh

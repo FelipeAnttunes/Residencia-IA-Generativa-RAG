@@ -1,0 +1,7 @@
+let, Amin Tootoonchian, Chelsea Voss, Ben Wang, Tao Xu, Qiming Yuan
+
+## Long context
+
+## Core contributors 11
+
+Gabriel Goh Long context co-lead Łukasz Kaiser Long context lead Ben Wang Attention archi

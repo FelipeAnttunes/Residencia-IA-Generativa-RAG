@@ -1,0 +1,5 @@
+tical analysis to later sections.
+
+## 3.1 Approximate Transformer Shape and Hyperparameter Independence
+
+Transformer performance depends very weakly on the shape parameters n layer , n heads , and dff

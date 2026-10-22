@@ -1,0 +1,2 @@
+uoc Le, Geoffrey Hinton, and Jeff Dean. Outrageously large neural networks: The sparsely-gated mixture-of-experts layer. arXiv preprint arXiv:1701.06538 , 2017.
+- [33] Nitish Srivastava, Geoffrey E Hi

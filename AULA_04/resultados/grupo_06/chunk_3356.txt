@@ -1,0 +1,6 @@
+| • In the few-shot setting, there are 15 additional French / English pairs.                    |
+|                             | • Summaries are judged via their ROUGE-L scores with respect to a set of reference summaries. |
+
+## E Additional results
+
+Figure 28: Zero-shot performance of our models on various public NLP datasets. The 175B PPO models consistently show performance regressions, which is mitigated by adding updates on the pretraining data during fine-tuning. Few-shot per

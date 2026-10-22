@@ -1,0 +1,2 @@
+papers and embeds all text in vectorDB, searches through DB with a vector embedding of the questions, summarizes context with LLM, then uses LLM to take all context into an answer )
+- A molecule sear

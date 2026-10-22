@@ -1,0 +1,5 @@
+bability from the model.
+
+## G Examples of GPT-4 Visual Input
+
+Table 9. Contamination data for Exams (Summary). For each of the exams tested, we show the fraction of questions in the exam which are co

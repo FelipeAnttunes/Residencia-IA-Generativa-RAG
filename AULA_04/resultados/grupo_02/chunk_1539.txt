@@ -1,0 +1,3 @@
+ger, E. Tran-Johnson, D. Amodei, T. Brown, N. Joseph, S. McCandlish, C. Olah, J. Kaplan, and J. Clark, 'Red Teaming Language Models to Reduce Harms: Methods, Scaling Behaviors, and Lessons Learned,' Nov. 2022.
+- [29] E. Perez, S. Huang, F. Song, T. Cai, R. Ring, J. Aslanides, A. Glaese, N. McAleese, and G. Irving, 'Red Teaming Language Models with Language Models,' Feb. 2022.
+- [30] H. Khlaaf, P. Mishkin, J. Achiam, G. Krueger, and M. Brundage, 'A Hazard Analysis Framework for Code Synthesis Lar

@@ -1,0 +1,3 @@
+. Apesar de suas diferenças, há um elo unificador entre as diferentes formas de  cálculo  apresentadas  por  cada  uma  destas  famílias:  todas  são  alimentadas  por dados produzidos por usuários da web .
+
+A partir deste quadro, a problemática da privacidade dos dados produzidos pelos usuários é pautada a partir da seguinte perspectiva: a consciência da ascensão do big  data como  a  forma  primordial  de  funcionamento  dos  algoritmos  conduz  à reflexão  de  que  métricas  sociais  importa

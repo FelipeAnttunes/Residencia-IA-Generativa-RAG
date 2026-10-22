@@ -1,0 +1,27 @@
+Igor Babuschkin, Mo Bavarian, Adrien Ecoffet, David Farhi, Jesse Han, Ingmar Kanitscheider, Daniel Levy, Jakub Pachocki, Alex Paino, Mikhail Pavlov, Nick Ryder, Szymon Sidor, Jie Tang, Jerry Tworek, Tao Xu
+
+## Training run babysitting 11
+
+Suchir Balaji, Mo Bavarian, Greg Brockman, Trevor Cai, Chris Hesse, Shantanu Jain, Roger Jiang, Yongjik Kim, Kyle Kosic, Mateusz Litwin, Jakub Pachocki, Alex Paino, Mikhail Pavlov, Michael Petrov, Nick Ryder, Szymon Sidor, Nikolas Tezak, Madeleine Thompson, Phil Tillet, Amin Tootoonchian, Chelsea Voss, Ben Wang, Tao Xu, Qiming Yuan
+
+## Long context
+
+## Core contributors 11
+
+Gabriel Goh Long context co-lead Łukasz Kaiser Long context lead Ben Wang Attention architecture lead
+
+Clemens Winter Long context co-lead
+
+## Long context research 11
+
+Mo Bavarian, Gabriel Goh, Heewoo Jun, Łukasz Kaiser, Chak Ming Li, Ben Wang, Clemens Winter
+
+## Long context kernels 11
+
+Phil Tillet
+
+## Core contributors 11
+
+## Vision
+
+Trevor Cai Execution lead

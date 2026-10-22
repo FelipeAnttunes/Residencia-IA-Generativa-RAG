@@ -1,0 +1,2 @@
+obs: - It's important to spend some time                                                  |
+| generation | write rap lyrics on the topics mentioned in this news article: -- {article} --

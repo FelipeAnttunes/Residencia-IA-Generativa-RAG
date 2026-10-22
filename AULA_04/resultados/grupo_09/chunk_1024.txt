@@ -1,0 +1,3 @@
+To improve the model's robustness, we collect ranking data from labelers who attempt to circumvent the desired GPT-4-launch behavior. Training on this data improves model robustness but does not fully solve the problem of 'jailbreaks' leading to harmful content.
+
+To improve the model's ability to discriminate edge cases, we have our models rewrite prompts requesting disallowed content into new boundary prompts that are maximally similar to the old prompts. The difference is they do not request disallowed content and use RBRMs to ensure that our model is not refusing these prompts.

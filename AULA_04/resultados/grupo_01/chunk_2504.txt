@@ -1,0 +1,2 @@
+SCAL workshop on textual entailment and paraphrasing , pages 1-9. Association for Computational Linguistics, 2007.
+- [Gra16] Alex Graves. Adaptive computation time for recurrent neural networks. Arxiv

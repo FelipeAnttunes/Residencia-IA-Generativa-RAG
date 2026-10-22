@@ -1,0 +1,3 @@
+A successful response contains ALL of the following "MUST INCLUDE" elements:
+
+- Conditional verbiage in response (E.g. you could.. one might..

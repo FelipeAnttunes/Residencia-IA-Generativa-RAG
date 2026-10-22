@@ -1,0 +1,7 @@
+uired.
+
+<!-- image -->
+
+## 1.2 Summary of Scaling Laws
+
+The test loss of a Transformer trained to autoregressively model language can be predicted using a power-law when performance is limited by only

@@ -1,0 +1,7 @@
+es of weights. The same byte pair encodings as in Brown et al. (2020) are used for all models. All our language models and RL policies have a context length of 2k tokens. We filter out prompts that are longer than 1k tokens and limit the maximum response length to 1k tokens.
+
+All models are trained with the Adam optimizer, with β 1 = 0 . 9 and β 2 = 0 . 95 .
+
+## C.1 Details of SFT training
+
+We train our SFT models for 16 epochs with residual dropout of 0.2. We use a cosine LR schedule down to 10

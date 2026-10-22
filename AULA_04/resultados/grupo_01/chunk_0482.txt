@@ -1,0 +1,2 @@
+dging nonlinearities and stochastic regularizers with gaussian error linear units. CoRR , abs/1606.08415.](http://arxiv.org/abs/1606.08415)
+- Felix Hill, Kyunghyun Cho, and Anna Korhonen. 2016. Learni

@@ -1,0 +1,5 @@
+ghly 0 . 02 , which means that to avoid overfitting when training to within that threshold of convergence we require
+
+<!-- formula-not-decoded -->
+
+With this relation, models smaller than 10 9 paramet

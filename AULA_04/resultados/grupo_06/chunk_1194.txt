@@ -1,0 +1,3 @@
+erhaps be detected in Figure 3.1), and we also find relatively smooth increases in many (though not all) downstream tasks across 3 orders of magnitude of scaling.
+
+Another line of work goes in the opposite direction from scaling, attempting to preserve strong performance in language models that are as small as possible. This approach includes ALBERT [LCG + 19] as well as general [HVD15] and task-specific [SDCW19, JYS + 19, KR16] approaches to distillation of language models. These architectures

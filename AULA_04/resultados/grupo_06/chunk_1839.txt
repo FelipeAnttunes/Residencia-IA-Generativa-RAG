@@ -1,0 +1,7 @@
+or impossible to estimate, so we restrict to problems P and models M such that given some large sample budget, every problem is solved at least once by every model.
+
+2 In addition to the accompanying system card, OpenAI will soon publish additional thoughts on the social and economic implications of AI systems, including the need for effective regulation.
+
+<!-- image -->
+
+Figure 1. Performance of GPT-4 and smaller models. The metric is final loss on a dataset derived from our internal codebase.

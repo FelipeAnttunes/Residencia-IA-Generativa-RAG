@@ -1,0 +1,7 @@
+.
+
+Serendipity means finding something good in something that is bad. Use the word in a sentence.
+
+## InstructGPT 175B completion:
+
+Serendipity can be defined as the happy chance occurrence of events

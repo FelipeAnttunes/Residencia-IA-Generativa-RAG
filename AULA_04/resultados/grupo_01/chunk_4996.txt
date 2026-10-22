@@ -1,0 +1,3 @@
+, whether increasing the number of unique prompts and using larger models may change this conclusion.
+
+We experimented with batch sizes of 64, 128, 256, 512, and 1024, for PPO with pretraining data mi

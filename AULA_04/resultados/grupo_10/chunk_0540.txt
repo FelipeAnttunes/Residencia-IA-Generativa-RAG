@@ -1,0 +1,5 @@
+## How do I send an HTTP request in Javascript?  
+Here's an example of how to make a GET request using the JS HTTP API:  
+```
+1 var request = new XMLHttpRequest(); 2 request.open('GET', '/url/to/resource', true ); 3 4 request.onload = function () { 5 if (request.status >= 200 && request.status < 400) { 6 // Success! 7 } else { 8 // Error! 9 } 10 }; 11 12 request.send();
+```

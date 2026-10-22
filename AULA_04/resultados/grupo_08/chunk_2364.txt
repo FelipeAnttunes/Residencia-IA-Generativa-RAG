@@ -1,0 +1,1 @@
+- Anthony, T., Tian, Z., and Barber, D. (2017). Thinking fast and slow with deep learning and tree search.

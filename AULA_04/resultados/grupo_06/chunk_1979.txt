@@ -1,0 +1,15 @@
+ion co-lead, engineering lead
+
+Amin Tootoonchian Model distribution, systems &amp; networking lead
+
+## Architecture research 11
+
+Casey Chu, Jamie Kiros, Christine McLeavey, Hyeonwoo Noh, Raul Puri, Alec Radford, Aditya Ramesh
+
+## Compute cluster scaling 11
+
+Andrew Cann, Rory Carmichael, Christian Gibson, Henri Roussez, Akila Welihinda
+
+## Distributed training infrastructure 11
+
+Trevor Cai, Yunxing Dai, Chris Hesse, Brandon Houghton, Yongjik Kim, Łukasz Kondraciuk, Hyeonwoo Noh, Mikhail Pavlov, R

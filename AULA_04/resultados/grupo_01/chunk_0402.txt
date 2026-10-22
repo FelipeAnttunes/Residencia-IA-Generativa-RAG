@@ -1,0 +1,5 @@
+| 59.1  | 59.2   |
+| OpenAI GPT              | -     | 78.0   |
+| BERT BASE               | 81.6  | -      |
+| BERT LARGE              | 86.6  | 86.3   |
+| Human (expert) †        | -

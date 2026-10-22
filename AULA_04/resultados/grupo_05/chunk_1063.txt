@@ -1,0 +1,13 @@
+the pronoun marked in *bold* refers to.
+
+=====
+
+Passage: Mr. Moncrieff visited Chester's luxurious New York apartment, thinking that it belonged to his son Edward. The result was that Mr. Moncrieff has decided to cancel Edward's allowance on the ground that he no longer requires *his* financial support.
+
+Question: In the passage above, what does the pronoun "*his*" refer to? Answer:
+
+Target Completion → mr. moncrieff
+
+Figure G.33: Formatted dataset example for WSC
+
+Context → Q: 'Nude Descending

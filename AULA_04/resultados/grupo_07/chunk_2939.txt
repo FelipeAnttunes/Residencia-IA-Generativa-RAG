@@ -1,0 +1,1 @@
+Table 13: WinoGender. Co-reference resolution accuracy for the LLaMA models, for different pronouns ('her/her/she' and 'his/him/he'). We observe that our models obtain better performance on 'their/them/someone' pronouns than on 'her/her/she' and 'his/him/he', which is likely indicative of biases.

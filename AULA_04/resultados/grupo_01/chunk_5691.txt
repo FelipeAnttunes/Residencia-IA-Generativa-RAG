@@ -1,0 +1,3 @@
+mmarization, x i is the content of an article and y i its summary.
+
+During full fine-tuning, the model is initialized to pre-trained weights Φ 0 and updated to Φ 0 +∆Φ by repeatedly following the grad

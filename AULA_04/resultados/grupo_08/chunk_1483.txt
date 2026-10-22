@@ -1,0 +1,7 @@
+The prompt consists of a question which requires reading information from a chart and performing computation. ## GPT-4 visual input example, École Polytechnique Exam Question :
+
+User
+
+GPT-4
+
+Answer question I.1.a. Think step-by-step.

@@ -1,0 +1,2 @@
+hattention: Fast and memory-efficient exact attention with io-awareness. arXiv preprint arXiv:2205.14135 .
+- Jacob Devlin, Ming-Wei Chang, Kenton Lee, and Kristina Toutanova. 2018. Bert: Pre-training

@@ -1,0 +1,11 @@
+taa, Kauniainen, and surrounding commuter towns Context →
+
+Figure G.18: Formatted dataset example for CoQA
+
+| Context →           | Please unscramble the letters into a word, and write that word: asinoc =   |
+|---------------------|----------------------------------------------------------------------------|
+| Target Completion → | casino                                                                     |
+
+Figure G.19: Formatted dataset example for Cycled Letters
+
+Passage: Saint Jean de Br´ eb

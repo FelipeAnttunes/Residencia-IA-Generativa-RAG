@@ -1,0 +1,1 @@
+We translate the model instruction, question and answers, however preserve the 'Answer' token along with the 'A-D' options in English. An example prompt is shown in Table 12. The prompts are composed three-shot, with the three examples picked from the development set.

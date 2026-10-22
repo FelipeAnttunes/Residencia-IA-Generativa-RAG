@@ -1,0 +1,1 @@
+epth, and found that wide ResNets can outperform deep ResNets on image classification. Some studies fix computation per data example, which tends to scale in proportion to the number of model paramete

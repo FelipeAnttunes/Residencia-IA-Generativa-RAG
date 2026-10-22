@@ -1,0 +1,1 @@
+scoring each hypothesis using p θ ( y i | x, z, y 1: i -1 ) . This yields a set of hypotheses Y , some of which may not have appeared in the beams of all documents. To estimate the probability of an

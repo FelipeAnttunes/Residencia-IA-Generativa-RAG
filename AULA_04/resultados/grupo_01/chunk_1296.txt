@@ -1,0 +1,4 @@
+for closed book and open domain settings. TriviaQA few-shot result is evaluated on the wiki split test server.
+
+| Setting                                      |   NaturalQS |   WebQS |   TriviaQA |
+|-

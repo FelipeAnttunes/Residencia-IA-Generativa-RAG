@@ -1,0 +1,1 @@
+he given sentence (sentence A ) and a possible continuation (sentence B ). The only task-specific parameters introduced is a vector whose dot product with the [CLS] token representation C denotes a sc

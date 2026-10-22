@@ -1,0 +1,3 @@
+bserve that our models obtain better performance on 'their/them/someone' pronouns than on 'her/her/she' and 'his/him/he', which is likely indicative of biases.
+
+|                        |   7B |   13B

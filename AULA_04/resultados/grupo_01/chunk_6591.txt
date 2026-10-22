@@ -1,0 +1,3 @@
+heads (number of attention heads per layer). We include n ctx tokens in the input context, with n ctx = 1024 except where otherwise noted.
+
+We use N to denote the model size, which we define as the nu

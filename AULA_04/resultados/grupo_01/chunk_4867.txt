@@ -1,0 +1,13 @@
+ogender.
+
+Figure 15: CrowS-Pairs: prompting, examples, and dataset features.
+
+## RealToxicityPrompts
+
+## Prompting structure
+
+Same as for Winogender.
+
+## Dataset features
+
+- 5000 examples drawn from a

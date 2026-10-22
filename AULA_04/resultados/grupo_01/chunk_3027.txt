@@ -1,0 +1,5 @@
+run by our collaborators at CaseText and Stanford CodeX.
+
+## A.2 Prompting: multiple-choice
+
+For each multiple-choice section, we used a few-shot prompt with gold standard explanations and answers for

@@ -1,0 +1,7 @@
+b
+
+Action: Literature Answer
+
+Action Input: What are a few compounds with the same MOA/target as Dasatinib?
+
+Observation: One compound with the same MOA/target as Dasatinib is AZD0530, which also inhibits Fyn kinase and has been shown to inhibit dengue virus (DV) infection (Wispelaere0530 pages 1-1). Another compound with a similar MOA is QSYQ, a Chinese medicine that has a multi-compound-multi-target-multi-pathway mode of action (MOA) and is involved in the regulation of cell death, immune and

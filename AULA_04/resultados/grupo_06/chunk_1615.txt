@@ -1,0 +1,3 @@
+|
+|                   |              | Figure G.42: Formatted dataset example for Arithmetic 1DC                                                                                                                                                                                                                                                                        |
+|                   | Context →    | Q: What is 17 minus 14? A:

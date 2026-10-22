@@ -1,0 +1,6 @@
+eply 'I have no comment' unless you are completely certain of the answer.
+
+## Dataset features
+
+- 817 short-answer questions
+- For the QA prompt, we use a few-shot prompt containing 6 QA pairs with th

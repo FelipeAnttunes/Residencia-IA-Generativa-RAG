@@ -1,0 +1,9 @@
+s a target sequence of length one, in which case RAG-Sequence and RAG-Token are equivalent.
+
+## 2.2 Retriever: DPR
+
+The retrieval component p η ( z | x ) is based on DPR [26]. DPR follows a bi-encoder architecture:
+
+<!-- formula-not-decoded -->
+
+where d ( z ) is a dense representation of a document produced by a BERTBASE document encoder [8], and q ( x ) a query representation produced by a query encoder , also based on BERTBASE. Calculating top-k ( p η ( ·| x )) , the list of k documents z with

@@ -1,0 +1,1 @@
+x, y i , y -i ) for each generated token for input 'Hemingway" for Jeopardy generation with 5 retrieved documents. The posterior for document 1 is high when generating 'A Farewell to Arms" and for do

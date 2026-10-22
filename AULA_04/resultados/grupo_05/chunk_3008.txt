@@ -1,0 +1,5 @@
+r-law in N with nearly identical power, as shown in Figure 8.
+
+## 3.2.1 Comparing to LSTMs and Universal Transformers
+
+In Figure 7 we compare LSTM and Transformer performance as a function of non-embedding parameter count N . The LSTMs were trained with the same dataset and context length. We see from these figures that the LSTMs perform as well as Transformers for tokens appearing early in the context, but cannot match the Transformer performance for later tokens. We present power-law relations

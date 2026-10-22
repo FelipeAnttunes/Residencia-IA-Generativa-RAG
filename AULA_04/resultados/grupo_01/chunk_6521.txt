@@ -1,0 +1,5 @@
+latively modest amount of data and stopping significantly before convergence.
+
+∗ Equal contribution.
+
+Contributions: Jared Kaplan and Sam McCandlish led the research. Tom Henighan contributed the LSTM

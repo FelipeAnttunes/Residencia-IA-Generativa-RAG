@@ -1,0 +1,1 @@
+weight matrices in these layers typically have full-rank. When adapting to a specific task, Aghajanyan et al. (2020) shows that the pre-trained language models have a low 'instrisic dimension' and ca

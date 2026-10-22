@@ -1,0 +1,3 @@
+model, we asked contractors to write prompts themselves. We asked labelers to write three kinds of prompts:
+
+- Plain: We simply ask the labelers to come up with an arbitrary task, while ensuring dive

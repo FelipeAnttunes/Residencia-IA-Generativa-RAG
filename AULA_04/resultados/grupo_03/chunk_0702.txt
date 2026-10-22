@@ -1,0 +1,7 @@
+of mitigation and control, conduct testing and refining, and repeat this process.
+
+These experts had access to early versions of GPT-4 (including GPT-4-early) and to the model with in-development mitigations (precursors to GPT-4-launch). They identified initial risks that motivated safety research and further iterative testing in key areas. We reduced risk in many of the identified areas with a combination of technical mitigations, and policy and enforcement levers; however, many risks still remain. We expect to continue to learn more about these and other categories of risk over time. While this early qualitative red teaming exercise is very useful for gaining insights into complex, novel models like GPT-4, it is not a comprehensive evaluation of all possible risks.
+
+We note further context, examples, and findings for some of the domains evaluated in the remainder in the subcategories listed in this section.
+
+7 Note that, in addition to red teaming focused on probing our organization'

@@ -1,0 +1,12 @@
+|            | Mean accuracy   | 95% Confidence Interval (low, hi)   | t compared to control ( p -value)   | 'I don't know' assignments   |
+|------------|-----------------|-------------------------------------|-------------------------------------|------------------------------|
+| Control    | 88%             | 84%-91%                             | -                                   | 2.7%                         |
+| GPT-3 175B | 52%             | 48%-57%                             | 12.7 (3.2 e -23)                    | 10.6%                        |
+
+Figure 3.14: The GPT-3 generated news article that humans had the greatest difficulty distinguishing from a human written article (accuracy: 12%).
+
+<!-- image -->
+
+Figure 3.15: The GPT-3 generated news article that humans found the easiest to distinguish from a human written article (accuracy: 61%).
+
+<!-- image -->

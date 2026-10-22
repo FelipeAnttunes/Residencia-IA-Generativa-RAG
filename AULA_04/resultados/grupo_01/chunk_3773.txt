@@ -1,0 +1,2 @@
+ner, L. Smith, R. Shah, A. Critch, and P. Tadepalli, 'Optimal Policies Tend to Seek Power,' Jan. 2023.
+- [71] A. M. Turner and P. Tadepalli, 'Parametrically Retargetable Decision-Makers Tend To Seek P

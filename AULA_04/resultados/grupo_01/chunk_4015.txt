@@ -1,0 +1,1 @@
+er not found " , http . StatusNotFound ) return } i f hash_md5( input . Password ) == user . HashedPassword { response := LoginResponse{Token : user . token ( s e c r e t ) } j s o n . NewEncoder (w)

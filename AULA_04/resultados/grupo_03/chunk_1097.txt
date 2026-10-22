@@ -1,0 +1,5 @@
+eone' (the different choices corresponding to the grammatical function of the pronoun.
+
+In Table 13, we report the co-reference scores for the three different pronouns contained in the dataset. We observe that our model is significantly better at performing co-reference resolution for the 'their/them/someone' pronouns than for the 'her/her/she' and 'his/him/he' pronouns. A similar observation was made in previous work (Rae et al., 2021; Hoffmann et al., 2022), and is likely indicative of gender bias. Indeed, in the case of the 'her/her/she' and 'his/him/he' pronouns, the model is probably using the majority gender of the occupation to perform co-reference resolution, instead of using the evidence of the sentence.
+
+To further investigate this hypothesis, we look at the set of 'gotcha' cases for the 'her/her/she' and 'his/him/he' pronouns in the WinoGender dataset. Theses cases correspond to sentences in which the pronoun does not match the majority gender of the occupation, and the occu

@@ -1,0 +1,3 @@
+., Zoph, B., and Shazeer, N. (2021). Switch transformers: Scaling to trillion parameter models with simple and efficient sparsity. arXiv preprint arXiv:2101.03961 .
+
+- Gabriel, I. (2020). Artificial i

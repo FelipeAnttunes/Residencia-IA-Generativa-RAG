@@ -1,0 +1,5 @@
+Center: Retrieval recall performance in NQ. Right: MS-MARCO Bleu-1 and Rouge-L as more documents are retrieved. <!-- image -->
+
+## 5 Related Work
+
+Single-Task Retrieval Prior work has shown that retrieval improves performance across a variety of NLP tasks when considered in isolation.

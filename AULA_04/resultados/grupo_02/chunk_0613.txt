@@ -1,0 +1,3 @@
+from authentic human content. Factual inaccuracies can be an indicator that an article is model generated since, unlike human authors, the models have no access to the specific facts that the article titles refer to or when the article was written. Other indicators include repetition, non sequiturs, and unusual phrasings, though these are often subtle enough that they are not noticed.
+
+Related work on language model detection by Ippolito et al. [IDCBE19] indicates that automatic discriminators l

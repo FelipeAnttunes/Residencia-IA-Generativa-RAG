@@ -1,0 +1,3 @@
+mount of text - where fine-tuning on task-specific data after pretraining on general domain data provides a significant performance gain compared to training on task-specific data directly. Training larger Transformers generally results in better performance and remains an active research direction. GPT-3 (Brown et al., 2020) is the largest single Transformer language model trained to-date with 175B parameters.
+
+Prompt Engineering and Fine-Tuning. While GPT-3 175B can adapt its behavior with jus

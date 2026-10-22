@@ -1,0 +1,1 @@
+5. Lack of HTTPS: The server is listening on HTTP, which means that the communication between the client and the server is not encrypted. To ensure secure communication, use HTTPS instead.

@@ -1,0 +1,5 @@
+PT-4 was used for help with wording, formatting, and styling throughout this work.
+
+## References
+
+- [1] Tom Brown, Benjamin Mann, Nick Ryder, Melanie Subbiah, Jared D. Kaplan, Prafulla Dhariwal, Arvi

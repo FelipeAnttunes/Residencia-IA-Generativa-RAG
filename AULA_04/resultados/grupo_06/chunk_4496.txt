@@ -1,0 +1,10 @@
+4 for most runs, though we also experiment with shorter contexts)
+- Batch size ( 2 19 for most runs, but we also vary it to measure the critical batch size)
+
+<!-- image -->
+
+50M Parameters
+
+25M Parameters
+
+Figure 5 Performance depends very mildly on model shape when the total number of non-embedding parameters N is held fixed. The loss varies only a few percent over a wide range of shapes. Small differences in parameter counts are compensated for by using the fit to L ( N ) as a baseline. Aspect

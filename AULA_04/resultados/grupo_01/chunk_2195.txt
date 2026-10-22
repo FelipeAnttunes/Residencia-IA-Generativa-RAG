@@ -1,0 +1,3 @@
+matted dataset example for Winogrande. The 'partial' evaluation method we use compares the probability of the completion given a correct and incorrect context.
+
+| Correct Context →   | Johnny likes fr

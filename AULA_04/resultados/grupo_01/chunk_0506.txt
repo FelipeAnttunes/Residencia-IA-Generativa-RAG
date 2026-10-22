@@ -1,0 +1,2 @@
+dent named entity recognition. In CoNLL .
+- Joseph Turian, Lev Ratinov, and Yoshua Bengio. 2010. Word representations: A simple and general method for semi-supervised learning. In Proceedings of the 4

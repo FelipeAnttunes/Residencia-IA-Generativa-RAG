@@ -1,0 +1,1 @@
+tory generation [11], the retrieval component would 'collapse' and learn to retrieve the same documents regardless of the input. In these cases, once retrieval had collapsed, the generator would learn

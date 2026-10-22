@@ -1,0 +1,5 @@
+answering' mode.
+
+interesting because non-English languages and code form a tiny minority of our fine-tuning data, 9 and it suggests that, in some cases, alignment methods could generalize to producing the desired behavior on inputs that humans did not directly supervise.
+
+We do not track these behaviors quantitatively, but we show some qualitative examples in Figure 8. Our 175B PPO-ptx model is able to reliably answers questions about code, and can also follow instructions in other languages;

@@ -1,0 +1,6 @@
+4 · 10 3 steps  |
+| D opt = D e · C p D min (1 epoch)        | p D = 0 . 27 | D e = 2 · 10 10 tokens    |
+
+## B Empirical Model of Compute-Efficient Frontier
+
+Throughout this appendix all values of C, S, and α C are adjusted for training at the critical batch size B crit . We have left off the 'adj' label to avoid cluttering the notation.

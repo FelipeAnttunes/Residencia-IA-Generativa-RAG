@@ -1,0 +1,7 @@
+e not present in smaller models.
+
+<!-- image -->
+
+## 3.9.4 News Article Generation
+
+Previous work on generative language models qualitatively tested their ability to generate synthetic 'news articles'

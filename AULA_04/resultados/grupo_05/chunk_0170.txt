@@ -1,0 +1,3 @@
+84.5                                     | 90.5                                     |
+| Published                                | Published                                | Published                                | Published                                | Published                                |
+| BiDAF+ELMo (Single)                      | -                                        | 85.6                                     | -                                        | 85.8

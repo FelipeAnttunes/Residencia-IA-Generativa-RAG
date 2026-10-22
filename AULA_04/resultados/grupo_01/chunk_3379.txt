@@ -1,0 +1,3 @@
+her reduce veracity of and trust in freely available information.[33]
+
+GPT-4 was trained to reduce the model's tendency to hallucinate by leveraging data from prior models such as ChatGPT. On internal

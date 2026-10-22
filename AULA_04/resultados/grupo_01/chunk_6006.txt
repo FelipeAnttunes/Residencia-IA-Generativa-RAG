@@ -1,0 +1,1 @@
+n et al. (2020). DART inputs are structured as sequences of ENTITY - RELATION - ENTITY triples. With 82 K examples in total, DART is a significantly larger and more complex data-to-text task compared

@@ -1,0 +1,3 @@
+. Schiefer, and J. Kaplan, 'Discovering Language Model Behaviors with Model-Written Evaluations,' Dec. 2022.
+- [20] B. P. Kehoe, Zen and the Art of the Internet . Project Gutenberg, June 1992.
+- [21]

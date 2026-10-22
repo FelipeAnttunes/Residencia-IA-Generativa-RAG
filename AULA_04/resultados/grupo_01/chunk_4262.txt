@@ -1,0 +1,5 @@
+following' mode.
+
+<!-- image -->
+
+Our models generalize to the preferences of "held-out" labelers that did not produce any training data. Held-out labelers have similar ranking preferences as workers

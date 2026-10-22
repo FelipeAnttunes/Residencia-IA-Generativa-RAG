@@ -1,0 +1,9 @@
+eLU non-linearity by the SwiGLU activation function, introduced by Shazeer (2020) to improve the performance. We use a dimension of 2 3 4 d instead of 4 d as in PaLM.
+
+Rotary Embeddings [GPTNeo]. We remove the absolute positional embeddings, and instead, add rotary positional embeddings (RoPE), introduced by Su et al. (2021), at each layer of the network.
+
+The details of the hyper-parameters for our different models are given in Table 2.
+
+## 2.3 Optimizer
+
+Our models are trained using the AdamW

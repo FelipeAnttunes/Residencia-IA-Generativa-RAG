@@ -1,0 +1,1 @@
+- [PFB18] Jason Phang, Thibault F´ evry, and Samuel R. Bowman. Sentence encoders on STILTs: Supplementary training on intermediate labeled-data tasks.

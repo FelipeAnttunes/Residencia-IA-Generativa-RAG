@@ -1,0 +1,5 @@
+ly uses less than 10% of the total compute for the models we are analyzing.
+
+Calculations can be seen in Table D.1 and are explained within the table caption.
+
+| Model         |   Total train compute

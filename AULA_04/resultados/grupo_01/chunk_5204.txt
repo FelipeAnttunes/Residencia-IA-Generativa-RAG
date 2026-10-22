@@ -1,0 +1,5 @@
+results
+
+Following previous work (Brown et al., 2020), we consider zero-shot and few-shot tasks, and report results on a total of 20 benchmarks:
+
+- Zero-shot. We provide a textual description of the

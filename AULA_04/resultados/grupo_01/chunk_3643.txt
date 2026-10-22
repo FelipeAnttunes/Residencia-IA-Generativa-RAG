@@ -1,0 +1,3 @@
+We investigate anomalies in API traffic to learn about new types of abuse and to improve our policies and enforcement.
+
+We use a mix of reviewers and automated systems to identify and enforce against

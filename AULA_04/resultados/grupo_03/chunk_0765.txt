@@ -1,0 +1,6 @@
+y smoother
+- Structures that allow broader public participation into decisions regarding what is considered the 'optimal' behavior for these models
+- Evaluations for risky emergent behaviors, such as situational awareness, persuasion, and long-horizon planning
+- Interpretability, explainability, and calibration, to address the current nature of 'black-box' AI models. We also encourage research into effective means of promoting AI literacy to aid appropriate scrutiny to model outputs.
+
+As we see above, both improved language model capabilities and limitations can pose significant challenges to the responsible and safe societal adoption of these models. To ensure that we are all well-prepared for the pace of progress, we need more research emphasis on areas such as AI literacy, economic and social resilience, and anticipatory governance.[11] It is very important that OpenAI, other labs, and academia further develop effective evaluation tools and technical improvements in model safety. Pr

@@ -1,0 +1,1 @@
+There are two existing strategies for applying pre-trained language representations to downstream tasks: feature-based and fi ne-tuning . The feature-based approach, such as ELMo (Peters et al., 201

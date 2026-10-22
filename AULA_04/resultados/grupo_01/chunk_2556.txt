@@ -1,0 +1,2 @@
+learning as question answering. arXiv preprint arXiv:1806.08730 , 2018.
+- [MPL19] R Thomas McCoy, Ellie Pavlick, and Tal Linzen. Right for the wrong reasons: Diagnosing syntactic heuristics in natura

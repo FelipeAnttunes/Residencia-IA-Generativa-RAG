@@ -1,0 +1,13 @@
+mmarization, x i is the content of an article and y i its summary.
+
+During full fine-tuning, the model is initialized to pre-trained weights Φ 0 and updated to Φ 0 +∆Φ by repeatedly following the gradient to maximize the conditional language modeling objective:
+
+<!-- formula-not-decoded -->
+
+One of the main drawbacks for full fine-tuning is that for each downstream task, we learn a different set of parameters ∆Φ whose dimension | ∆Φ | equals | Φ 0 | . Thus, if the pre-trained model is large (such as GPT-3 with | Φ 0 | ≈ 175 Billion), storing and deploying many independent instances of fine-tuned models can be challenging, if at all feasible.
+
+In this paper, we adopt a more parameter-efficient approach, where the task-specific parameter increment ∆Φ = ∆Φ(Θ) is further encoded by a much smaller-sized set of parameters Θ with | Θ | ≪| Φ 0 | . The task of finding ∆Φ thus becomes optimizing over Θ :
+
+<!-- formula-not-decoded -->
+
+In the subsequent sections, we propose to use a low-rank repr

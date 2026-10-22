@@ -1,0 +1,4 @@
+hattention: Fast and memory-efficient exact attention with io-awareness. arXiv preprint arXiv:2205.14135 .
+- Jacob Devlin, Ming-Wei Chang, Kenton Lee, and Kristina Toutanova. 2018. Bert: Pre-training of deep bidirectional transformers for language understanding. arXiv preprint arXiv:1810.04805 .
+- Jeffrey L Elman. 1990. Finding structure in time. Cognitive science , 14(2):179-211.
+- Daniel Fried, Armen Aghajanyan, Jessy Lin, Sida Wang, Eric Wallace, Freda Shi, Ruiqi Zhong, Wentau Yih, Luke Zettl

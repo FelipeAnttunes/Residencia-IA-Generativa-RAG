@@ -1,0 +1,3 @@
+and more straightforward to iterate and build applications that may have been possible with GPT-3.5 but weren't explored because of barriers to iterating with a more 'sensitive' model.
+
+The training data has a cutoff point, meaning its knowledge of the world is locked in a certain state. The primary method of direct deployment (ChatGPT) only shows one response per 'query'; this means the model has the power to entrench existing players and firms when there is little variation in outputs for a g

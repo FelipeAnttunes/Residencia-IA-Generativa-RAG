@@ -1,0 +1,15 @@
+## Scaling Laws for Neural Language Models
+
+## Jared Kaplan ∗
+
+Johns Hopkins University, OpenAI jaredk@jhu.edu
+
+Sam McCandlish
+
+## ∗
+
+OpenAI sam@openai.com
+
+Tom Henighan OpenAI henighan@openai.com
+
+To

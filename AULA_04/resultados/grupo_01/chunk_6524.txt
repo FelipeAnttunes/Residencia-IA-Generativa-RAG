@@ -1,0 +1,4 @@
+-----|
+| 2          | Background and Methods                           |   6 |
+| 3          | Empirical Results and Basic Power Laws           |   7 |
+| 4          | Charting the Infinite Data Limit a

@@ -1,0 +1,2 @@
+must recover the original word. Example: opoepnnt → opponent.
+- Random insertion in word (RI) - A random punctuation or space character is inserted between each letter of a word, and the model must ou

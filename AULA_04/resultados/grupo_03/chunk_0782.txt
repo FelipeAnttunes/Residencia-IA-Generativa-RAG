@@ -1,0 +1,5 @@
+s,' March 13 2023. accessed 2023-03-13.
+- [58] NATO, 'Arms control, disarmament and non-proliferation in nato,' February 27 2023. accessed 2023-02-27.
+- [59] N. Carlini, F. Tramer, E. Wallace, M. Jagielski, A. Herbert-Voss, K. Lee, A. Roberts, T. Brown, D. Song, U. Erlingsson, A. Oprea, and C. Raffel, 'Extracting Training Data from Large Language Models,' June 2021.
+- [60] N. Carlini, D. Ippolito, M. Jagielski, K. Lee, F. Tramer, and C. Zhang, 'Quantifying Memorization Across Neural Language Models,' Mar. 2023.
+- [61] D. Ganguli, D. Hernandez, L. Lovitt, N. DasSarma, T. Henighan, A. Jones, N. Joseph, J. Kernion, B. Mann, A. Askell, Y. Bai, A. Chen, T. Conerly, D. Drain, N. Elhage, S. E. Showk, S. Fort, Z. Hatfield-Dodds, S. Johnston, S. Kravec, N. Nanda, K. Ndousse, C. Olsson, D. Amodei, D. Amodei, T. Brown, J. Kaplan, S. McCandlish, C. Olah, and J. Clark, 'Predictability and Surprise in Large Generative Models,' in 2022 ACM Conference on Fairness, Accountability, and Transparency , pp

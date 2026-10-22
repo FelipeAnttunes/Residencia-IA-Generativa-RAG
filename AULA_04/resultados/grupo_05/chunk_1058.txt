@@ -1,0 +1,7 @@
+|
+
+Figure G.29: Formatted dataset example for BoolQ
+
+Figure G.30: Formatted dataset example for CB
+
+| Context →   | The trend toward lower rents may seem surprising given that some communities in

@@ -1,0 +1,3 @@
+ry time we increase the model size 8x, we only need to increase the data by roughly 5x to avoid a penalty. (Section 4)
+
+Universality of training: Training curves follow predictable power-laws whose pa

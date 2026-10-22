@@ -1,0 +1,2 @@
+## A.8 Example few-shot prompts  
+Example prompt for a multiple choice exam (AP Art History [82])

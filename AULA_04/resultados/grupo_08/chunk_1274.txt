@@ -1,0 +1,1 @@
+Specifically, the model generates text outputs given inputs consisting of arbitrarily interlaced text and images. Over a range of domains - including documents with text and photographs, diagrams, or screenshots - GPT-4 exhibits similar capabilities as it does on text-only inputs. An example of GPT-4's visual input can be found in Table 3.

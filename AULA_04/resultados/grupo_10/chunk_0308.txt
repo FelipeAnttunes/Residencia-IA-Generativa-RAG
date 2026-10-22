@@ -1,0 +1,8 @@
+## 3 Deployment Preparation  
+OpenAI has been iterating[21] on GPT-4 and our deployment plan since early August to prepare for a safer launch. We believe this has reduced the risk surface, though has not completely eliminated it. Today's deployment represents a balance between minimizing risk from deployment, enabling positive use cases, and learning from deployment. Our work during the period consisted of the following interrelated steps:  
+1. Evaluation Approach (As Described Above)
+2. (a) Qualitative Evaluations
+3. (b) Quantitative Evaluations
+2. Model Mitigations
+3. System Safety  
+Our approach involves combining model-level changes (like training the model to refuse certain requests) with system-level mitigations (like applying best practices to support the user in the user interface, and monitoring for violations of our usage policies). Evaluations with experts in specific domains helped to inform which automatic evaluations we built and which mitigations were most effective. We used these observations to retrain the model to be safer (e.g., by refusing harmful requests), improve our internal safety systems (e.g., to ensure that we can detect bad actors), and improve how users experience the model (e.g., to reduce risk of overreliance). 27

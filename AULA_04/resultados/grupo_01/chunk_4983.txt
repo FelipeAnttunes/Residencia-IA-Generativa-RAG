@@ -1,0 +1,3 @@
+ic NLP datasets as a function of training episodes
+
+Figure 36: Likert scores as a function of KL reward coefficient. The blue line indicates the reward value when the coefficient is zero (not shown on

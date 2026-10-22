@@ -1,0 +1,1 @@
+irseq [45]. 2 We train with mixed precision floating point arithmetic [40], distributing training across 8, 32GB NVIDIA V100 GPUs, though training and inference can be run on one GPU. We find that doi

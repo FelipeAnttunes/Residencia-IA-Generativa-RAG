@@ -1,0 +1,1 @@
+nce is a large-scale, crowdsourced entailment classification task (Williams et al., 2018). Given a pair of sentences, the goal is to predict whether the second sentence is an entailment , contradictio

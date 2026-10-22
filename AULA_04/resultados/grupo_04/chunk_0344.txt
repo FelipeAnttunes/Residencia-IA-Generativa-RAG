@@ -1,0 +1,29 @@
+reductions in toxic output generation while having minimal performance regressions on public NLP datasets.
+
+The authors conclude that fine-tuning with human feedback is a promising direction for aligning language models with human intent.
+
+- User Could you explain the process described in Figure 2?
+- GPT-4 Figure 2 in the InstructGPT paper illustrates the three steps of their method:
+1. Supervised fine-tuning (SFT): They collect demonstration data, which consists of labeler-written prompts and desired output behavior. This data is used to fine-tune GPT-3 with supervised learning.
+2. Reward model (RM) training: They collect comparison data, where a labeler ranks the outputs from several model samples (from best to worst). This data is used to train the reward model.
+3. Reinforcement learning using Proximal Policy Optimization (PPO): They optimize a policy against the reward model using reinforcement learning. For each new prompt sampled from the dataset, the policy generates an output. The reward model calculates a reward for the output, and the reward is used to update the policy using the PPO algorithm.
+
+These three steps are iteratively performed to train the InstructGPT model, which aims to generate outputs that align better with human preferences and follow instructions more effectively.
+
+Table 17: Example prompt demonstrating GPT-4's visual input capability.
+
+## GPT-4 visual input example, Chicken Nugget Map :
+
+User
+
+Can you explain this meme?
+
+Sometimes I just look at pictures of the earth from space and I marvel at how beautiful it all is.
+
+<!-- image -->
+
+GPT-4 This meme is a joke that combines two unrelated things: pictures of the earth from space and chicken nuggets.
+
+The text of the meme suggests that the image below is a beautiful picture of the earth from space. However, the image is actually of chicken nuggets arranged to vaguely resemble a map of the world.
+
+The humor in this meme comes from the unexpected juxtaposition of the text and the image. The

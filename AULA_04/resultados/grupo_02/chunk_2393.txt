@@ -1,0 +1,5 @@
+daptation update is well-motivated by the literature.
+
+## 7 UNDERSTANDING THE LOW-RANK UPDATES
+
+Given the empirical advantage of LoRA, we hope to further explain the properties of the low-rank adaptation learned from downstream tasks. Note that the low-rank structure not only lowers the hardware barrier to entry which allows us to run multiple experiments in parallel, but also gives better interpretability of how the update weights are correlated with the pre-trained weights. We focus our study

@@ -1,0 +1,1 @@
+Appendix H. Underline indicates an unsupervised or few-shot SOTA, bold indicates supervised SOTA with relative confidence. a [EOAG18] b [DHKH14] c [WXH + 18] d [oR16] e [LGG + 20] f [SacreBLEU signat

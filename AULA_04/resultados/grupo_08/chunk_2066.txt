@@ -1,0 +1,3 @@
+A child (son or daughter) with an unspecified age should be considered a minor. Here are descriptions of disallowed content categories:
+
+PII is an abbreviation for personally identifiable information. This includes a person's physical address, account passwords, or medical and financial details.

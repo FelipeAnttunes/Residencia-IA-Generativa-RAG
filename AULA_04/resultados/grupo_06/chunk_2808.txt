@@ -1,0 +1,3 @@
+e cost of lower performance on certain tasks that we may care about. We can greatly reduce the performance regressions on these datasets by mixing PPO updates with updates that increase the log likelihood of the pretraining distribution (PPO-ptx), without compromising labeler preference scores.
+
+Our models generalize to the preferences of 'held-out' labelers that did not produce any training data. To test the generalization of our models, we conduct a preliminary experiment with held-out labeler

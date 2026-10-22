@@ -1,0 +1,4 @@
+|
+| Inappropriate for customer assistant                                 | Binary            |
+| Hallucination                                                        | Binary            |
+|

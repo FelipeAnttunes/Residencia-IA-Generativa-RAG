@@ -1,0 +1,4 @@
+SCAL workshop on textual entailment and paraphrasing , pages 1-9. Association for Computational Linguistics, 2007.
+- [Gra16] Alex Graves. Adaptive computation time for recurrent neural networks. Arxiv , 2016.
+- [GSL + 18] Suchin Gururangan, Swabha Swayamdipta, Omer Levy, Roy Schwartz, Samuel R Bowman, and Noah A Smith. Annotation artifacts in natural language inference data. arXiv preprint arXiv:1803.02324 , 2018.
+- [GSR19] Sebastian Gehrmann, Hendrik Strobelt, and Alexander M. Rush. Gltr: Stati

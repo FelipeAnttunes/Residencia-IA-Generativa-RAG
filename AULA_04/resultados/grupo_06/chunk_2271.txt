@@ -1,0 +1,9 @@
+84, 85] for GPT-4 is appended to this document.
+
+## GPT-4 System Card
+
+## OpenAI
+
+## Abstract
+
+Large language models (LLMs) are being deployed in many domains of our lives ranging from browsing, to voice assistants, to coding assistance tools, and have potential for vast societal impacts.[1, 2, 3, 4, 5, 6, 7] This system card analyzes GPT-4, the latest LLM in the GPT family of models.[8, 9, 10] First, we highlight safety challenges presented by the model's limitations (e.g., producing convincing

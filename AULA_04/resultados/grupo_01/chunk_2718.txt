@@ -1,0 +1,2 @@
+.6                                                         |
+| Commonsense reasoning around everyday events                      | 10-shot                    | 10-shot                      | LLaMA (va

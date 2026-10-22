@@ -1,0 +1,3 @@
+|
+| closed qa  | Answer the following question: What shape is the earth? A) A circle B) A sphere C) An ellipse                                                                                                                                                                                                                                                                                                                    |
+| closed qa  | Tell me how hydrogen and helium are different, using the following facts:

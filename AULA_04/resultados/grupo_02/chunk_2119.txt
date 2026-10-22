@@ -1,0 +1,9 @@
+hen training on 1.4T tokens, and disk size. The pre-training runs on 1T tokens have the same sampling proportion.
+
+| Dataset       | Sampling prop.   |   Epochs | Disk size   |
+|---------------|------------------|----------|-------------|
+| CommonCrawl   | 67.0%            |     1.10 | 3.3 TB      |
+| C4            | 15.0%            |     1.06 | 783 GB      |
+| Github        | 4.5%             |     0.64 | 328 GB      |
+| Wikipedia     | 4.5%             |     2.45 | 83 GB       |
+| Books

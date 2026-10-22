@@ -1,0 +1,1 @@
+Text compression as a test for artificial intelligence. AAAI/IAAI , 970. - Todor Mihaylov, Peter Clark, Tushar Khot, and Ashish Sabharwal.

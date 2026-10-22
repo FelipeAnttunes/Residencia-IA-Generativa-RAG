@@ -1,0 +1,3 @@
+f the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Volume 1 (Long and Short Papers) , 2019.
+- [BBDIW20] Su Lin Blodgett, Solon Barocas, Hal Daum´ e III, and Hanna Wallach. Language (technology) is power: A critical survey of 'bias' in nlp. arXiv preprint arXiv:2005.14050 , 2020.
+- [BCFL13] Jonathan Berant, Andrew Chou, Roy Frostig, and Percy Liang. Semantic parsing on freebase from question-answer pairs. In Proceedings of the 2013 conferen

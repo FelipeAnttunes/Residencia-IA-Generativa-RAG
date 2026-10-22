@@ -1,0 +1,1 @@
+Table 16: MMLU. Detailed 5-shot results per domain on the test sets.

@@ -1,0 +1,7 @@
+this task.
+
+7 Additional non-news samples can be found in Appendix F.
+
+Human ability to detect model generated news articles
+
+Figure 3.13: People's ability to identify whether news articles are model-

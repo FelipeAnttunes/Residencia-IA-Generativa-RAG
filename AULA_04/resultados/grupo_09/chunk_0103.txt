@@ -1,0 +1,4 @@
+| System                                   | Dev                                      | Dev                                      | Test                                     | Test                                     |
+|------------------------------------------|------------------------------------------|------------------------------------------|------------------------------------------|------------------------------------------|
+|                                          | EM                                       | F1                                       | EM                                       | F1                                       |
+| Top Leaderboard Systems (Dec 10th, 2018) | Top Leaderboard Systems (Dec 10th, 2018) | Top Leaderboard Systems (Dec 10th, 2018) | Top Leaderboard Systems (Dec 10th, 2018) | Top Leaderboard Systems (Dec 10th, 2018) |

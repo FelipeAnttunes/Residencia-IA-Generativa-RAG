@@ -1,0 +1,7 @@
+o prompts submitted to InstructGPT models (right).
+
+<!-- image -->
+
+## 4.1 Results on the API distribution
+
+Labelers significantly prefer InstructGPT outputs over outputs from GPT-3. On our test set o

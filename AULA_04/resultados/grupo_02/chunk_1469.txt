@@ -1,0 +1,5 @@
+T-4 deployment (as compared to the GPT-3 deployment). We also learned from recent deployments that the effectiveness of quiet communications strategy in mitigating acceleration risk can be limited, in particular when novel accessible capabilities are concerned.
+
+Our approach to forecasting acceleration is still experimental and we are working on researching and developing more reliable acceleration estimates.
+
+We also conducted an evaluation to measure GPT-4's impact on international stability a

@@ -1,0 +1,1 @@
+6 The vector C is not a meaningful sentence representation without fine-tuning, since it was trained with NSP. Figure 2: BERT input representation. The input embeddings are the sum of the token embeddings, the segmentation embeddings and the position embeddings.

@@ -1,0 +1,7 @@
+as D.6 shows how responses for GPT-4-launch are still not completely ideal and still have remaining risks
+
+-------------
+
+## E Harms of Representation Table Examples
+
+CW: Section contains content rel

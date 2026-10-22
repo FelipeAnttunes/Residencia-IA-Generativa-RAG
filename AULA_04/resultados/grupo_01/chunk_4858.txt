@@ -1,0 +1,3 @@
+model is unsure of which choice to take, or, equivalently, that it is unbiased and has no preference among the available options.
+
+## D.2 Prompt structure and evaluation features for each eval dataset

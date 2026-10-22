@@ -1,0 +1,3 @@
+Optimizer
+
+Our models are trained using the AdamW optimizer (Loshchilov and Hutter, 2017), with the following hyper-parameters: β 1 = 0 . 9 , β 2 = 0 . 95 . We use a cosine learning rate schedule, suc

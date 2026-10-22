@@ -1,0 +1,5 @@
+subsets of the WebText2 dataset. We stopped training once the test loss ceased to decrease. We see that the resulting test losses can be fit with simple power-law
+
+<!-- formula-not-decoded -->
+
+in the

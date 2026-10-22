@@ -1,0 +1,4 @@
+Maarten Sap, Yejin Choi, and Noah A Smith. RealToxicityPrompts: Evaluating neural toxic degeneration in language models. arXiv preprint arXiv:2009.11462 , 2020.
+- [74] Dora Seigel. How do you calculate SAT score? raw and scaled, 1 2020. URL https: //blog.prepscholar.com/how-to-calculate-sat-score .
+- [75] [The Albert blog. URL https://www.albert.io/blog/ .](https://www.albert.io/blog/)
+- [76] Mathematical Association of America. AMC statistics, 2023. URL http://amc-reg.maa. org/Reports/GeneralRe

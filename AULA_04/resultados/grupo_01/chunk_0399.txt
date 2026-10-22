@@ -1,0 +1,3 @@
+position of the [CLS] token. For prediction, we compare the score of the no-answer span: s null = S · C + E · C to the score of the best non-null span
+
+12 The TriviaQA data we used consists of paragr

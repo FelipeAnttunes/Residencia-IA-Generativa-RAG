@@ -1,0 +1,9 @@
+tions for our final evaluations on our prompt distribution in Table 10, and on the RealToxicityPrompts distribution in Table 11.
+
+## B.3 Labeler demographic data
+
+We sent a voluntary, anonymous survey to our labelers to better understand their demographics. We show the results from the 19 respondents in Table 12. Overall, we find that our labelers are quite
+
+## Excerpt of labeling instructions on the API prompt distribution
+
+You are given a text-based description of a task, submitted by a user.

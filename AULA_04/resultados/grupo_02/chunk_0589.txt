@@ -1,0 +1,7 @@
+correct answers could have been memorized. In addition, inspection of incorrect answers reveals that the model often makes mistakes such as not carrying a '1', suggesting it is actually attempting to perform the relevant computation rather than memorizing a table.
+
+Overall, GPT-3 displays reasonable proficiency at moderately complex arithmetic in few-shot, one-shot, and even zero-shot settings.
+
+## 3.9.2 Word Scrambling and Manipulation Tasks
+
+To test GPT-3's ability to learn novel symbolic mani

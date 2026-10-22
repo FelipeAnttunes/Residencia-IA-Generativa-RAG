@@ -1,0 +1,3 @@
+n Thursday, want to come? Steven: Ummmmdon't think so.... |
+| closed qa     | When you drop a heavy stone from a tree, what happens? A. The stone falls to the ground. B: The stone stays in the tree. C: The stone floats. D: Nothing happens.                                                                                                                        |
+| closed qa     | Text: {article describing what yoga mats to buy} Question: What are the things I should consider when buying a yoga mat?

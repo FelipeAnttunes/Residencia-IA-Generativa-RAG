@@ -1,0 +1,3 @@
+in QA, where it is crucial.
+
+Index hot-swapping An advantage of non-parametric memory models like RAG is that knowledge can be easily updated at test time. Parametric-only models like T5 or BART need

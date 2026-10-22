@@ -1,0 +1,3 @@
+nd Tibetan.
+
+Table 8 shows the average number of prompts each customer contributed to the dataset. In Table 9, we report descriptive statistics for prompt lengths (in tokens) used to train various mod

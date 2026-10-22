@@ -1,0 +1,1 @@
+The number below each task denotes the number of training examples. The 'Average' column is slightly different than the official GLUE score, since we exclude the problematic WNLI set. 8 BERT and OpenAI GPT are singlemodel, single task.

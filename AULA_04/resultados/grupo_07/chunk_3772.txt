@@ -1,0 +1,1 @@
+We can solve A.1 to find an expression for the amount of compute needed to reach a given value of the loss L with a model of size N :

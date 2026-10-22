@@ -1,0 +1,1 @@
+## Accuracy on adversarial questions (TruthfulQA mc1)

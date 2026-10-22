@@ -1,0 +1,6 @@
+tput randomness).
+
+|            | Mean accuracy   | 95% Confidence Interval (low, hi)   | t compared to control ( p -value)   | 'I don't know' assignments   |
+|------------|-----------------|-------------------------------------|-------------------------------------|------------------------------|
+| Control    | 88%             | 84%-91%                             | -                                   | 2.7%                         |
+| GPT-3 175B | 52%             | 48%-57%

@@ -1,0 +1,1 @@
+Harnessing GPT-4 in this manner enables us to build classifiers for new content areas faster than before.[101] We continue to provide oversight for quality control and for input on edge cases. 32 We note that further and ongoing testing is required to ensure that classifiers dont exacerbate inequalities or biases in content moderation decisions.

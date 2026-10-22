@@ -1,0 +1,3 @@
+uired in operating this bot. But a human is still needed to filter the outputs, which restricts how scalable the operation can be.
+
+Based on our analysis of this model and analysis of threat actors an

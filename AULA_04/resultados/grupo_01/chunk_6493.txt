@@ -1,0 +1,3 @@
+Details on FEVER
+
+For FEVER classification, we follow the practice from [32], and first re-generate the claim, and then classify using the representation of the final hidden state, before finally mar

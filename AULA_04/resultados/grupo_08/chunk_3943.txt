@@ -1,0 +1,2 @@
+2, 6
+- [LT16] Henry W Lin and Max Tegmark. Criticality in formal languages and statistical physics. arXiv preprint arXiv:1606.06737 , 2016.

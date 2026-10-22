@@ -1,0 +1,2 @@
+, T., Martic, M., Maini, V., and Legg, S. (2018). Scalable agent alignment via reward modeling: a research direction. arXiv preprint arXiv:1811.07871 .
+- Leike, J., Martic, M., Krakovna, V., Ortega, P

@@ -1,0 +1,3 @@
+We found that mean human accuracy at detecting the intentionally bad longer articles from the control model was ∼ 88% , while mean human accuracy at detecting the longer articles that were produced by GPT-3 175B was still barely above chance at ∼ 52% (see Table 3.12). This indicates that, for news articles that are around 500 words long, GPT-3 continues to produce articles that humans find difficult to distinguish from human written news articles. ## 3.9.5 Learning and Using Novel Words
+
+A task studied in developmental linguistics [CB78] is the ability to learn and utilize new words, for example using a word in a sentence after seeing it defined only once, or conversely inferring a word's meaning from only one usage.

@@ -1,0 +1,7 @@
+all tasks, especially those with very little training data. The effect of model size is explored more thoroughly in Section 5.2.
+
+## 4.2 SQuAD v1.1
+
+The Stanford Question Answering Dataset (SQuAD v1.1) is a collection of 100k crowdsourced question/answer pairs (Rajpurkar et al., 2016). Given a question and a passage from Wikipedia containing the answer, the task is to predict the answer text span in the passage.
+
+9 The GLUE data set distribution does not include the Test labels, and we only made

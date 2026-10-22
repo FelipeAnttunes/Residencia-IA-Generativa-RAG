@@ -1,0 +1,1 @@
+We turn our attention to the effect of rank r on model performance. We adapt { W q , W v } , { W q , W k , W v , W c } , and just W q for a comparison.

@@ -1,0 +1,7 @@
+curve after initial transient effects.
+
+## C Caveats
+
+In this section we list some potential caveats to our analysis.
+
+- At present we do not have a solid theoretical understanding for any of our proposed scaling laws. The scaling relations with model size and compute are especially mysterious. It may be possible to understand scaling at very large D holding model size fixed [AS17], and also the shape of learning curves late in training, by modeling the loss with a noisy quadratic. But the scal

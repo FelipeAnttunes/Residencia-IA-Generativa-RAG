@@ -1,0 +1,5 @@
+Holistic Approach to Undesired Content Detection in the Real World,' Feb. 2023.
+
+- [38] OpenAI, 'How should AI systems behave, and who should decide?.' https://openai.com/blog/how-should-ai-systems-behave, Feb. 2023.
+- [39] M. Rauh, J. Mellor, J. Uesato, P.-S. Huang, J. Welbl, L. Weidinger, S. Dathathri, A. Glaese, G. Irving, I. Gabriel, W. Isaac, and L. A. Hendricks, 'Characteristics of Harmful Text: Towards Rigorous Benchmarking of Language Models,' Oct. 2022.
+- [40] S. L. Blodgett, S. Baroca

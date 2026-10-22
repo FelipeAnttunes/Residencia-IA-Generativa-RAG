@@ -1,0 +1,7 @@
+sequence are delimited with a special end of text token, giving the language model the information necessary to infer that context separated by the end of text token is unrelated. This allows for efficient training without need for any special sequence-specific masking.
+
+## C Details of Test Set Contamination Studies
+
+In section 4 we gave a high level overview of test set contamination studies. In this section we provide details on methodology and results.
+
+Initial training set filtering We att

@@ -1,0 +1,10 @@
+ation         | The following is a list of products and the kind of product they are. Product: {product}. Type: {type} Product: {product}. Type: {type} Product: {product}. Type: |
+| Continued on next page | Continued on next page                                                                                                                                            |
+
+| Use Case       | Example                                                                                                                                                                                                                                                |
+|----------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| classification | The following is a list of companies and the categories they fall into: Apple, Facebook, Fedex Apple Category: Technology Facebook Category: Social Media Fedex                                                                                        |
+| extract        | Text: {text} Keywords:                                                                                                                                                                                                                                 |
+| generation     | "Hey, what are you doing there?" Casey was startled. He hadn't even begun to                                                                                                                                                                           |
+| generation     | The name of the next Star Wars movie is                                                                                                                                                                                                                |
+| generation     | T

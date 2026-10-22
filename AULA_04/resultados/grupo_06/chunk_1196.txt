@@ -1,0 +1,3 @@
+nd memory footprint of giant models.
+
+As fine-tuned language models have neared human performance on many standard benchmark tasks, considerable effort has been devoted to constructing more difficult or open-ended tasks, including question answering [KPR + 19, IBGC + 14, CCE + 18, MCKS18], reading comprehension [CHI + 18, RCM19], and adversarially constructed datasets designed to be difficult for existing language models [SBBC19, NWD + 19]. In this work we test our models on many of these datase

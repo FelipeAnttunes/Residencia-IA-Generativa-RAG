@@ -1,0 +1,1 @@
+NeurIPS , 2017. - [40] Paul F Christiano, Jan Leike, Tom Brown, Miljan Martic, Shane Legg, and Dario Amodei. Deep reinforcement learning from human preferences.

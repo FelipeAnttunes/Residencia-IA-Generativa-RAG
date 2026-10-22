@@ -1,0 +1,1 @@
+φ is the learned RL policy, π SFT is the supervised trained model, and D pretrain is the pretraining distribution. The KL reward coefficient, β , and the pretraining loss coefficient, γ , control the

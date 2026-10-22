@@ -1,0 +1,4 @@
+| Ours                                     |
+| BERT BASE (Single)                       | 80.8                                     | 88.5                                     | -                                        | -                                        |
+| BERT LARGE (Single)                      | 84.1                                     | 90.9                                     | -                                        | -                                        |
+| BERT LARGE

@@ -1,0 +1,12 @@
+N,D ) = [ ( N c N ) αN αD + D c D ] α D         |
+| N            | ∞      | S steps    | B            | L ( N,S ) = ( N c N ) α N + ( S c S min ( S,B ) ) α |
+
+The empirical fitted values for these trends are:
+
+Table 5
+
+| Power Law         | Scale (tokenization-dependent)         |
+|-------------------|----------------------------------------|
+| α N = 0 . 076     | N c = 8 . 8 × 10 13 params (non-embed) |
+| α D = 0 . 095     | D c = 5 . 4 × 10 13 tokens             |
+| α C = 0 . 057     | C c =

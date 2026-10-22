@@ -1,0 +1,3 @@
+oded -->
+
+Using A.6 and A.9, we can eliminate L in favor of N eff ( L ) , the model size which reaches L most efficiently. From there, we find an expression for the excess compute needed as a conseque

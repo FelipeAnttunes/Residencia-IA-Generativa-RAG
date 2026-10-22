@@ -1,0 +1,3 @@
+a score of 74.0%, suggesting that post-training does not substantially alter base model capability.
+
+For free-response questions, it is difficult to compare the base and RLHF models on an even footin

@@ -1,0 +1,6 @@
+prompt length |   12845 |    437 |   441 |     5 |    42 |   324 |   673 |  2048 |
+| Contractor      | demo length   |   12845 |     38 |    76 |     1 |     9 |    18 |    41 |  2048 |
+| Customer        | prompt length |    1533 |    153 |   232 |     1 |    19 |    67 |   186 |  1937 |
+| Customer        | demo length   |    1533 |     88 |   179 |     0 |    15 |    39 |    88 |  2048 |
+
+We used a lightweight classifier ( langid.py ) to classify the language of all instructions in our dataset

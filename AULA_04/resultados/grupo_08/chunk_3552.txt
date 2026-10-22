@@ -1,0 +1,15 @@
+<!-- image -->
+
+## 1.2 Summary of Scaling Laws
+
+The test loss of a Transformer trained to autoregressively model language can be predicted using a power-law when performance is limited by only either the number of non-embedding parameters N , the dataset size D , or the optimally allocated compute budget C min (see Figure 1):
+
+1. For models with a limited number of parameters, trained to convergence on sufficiently large datasets:
+
+<!-- formula-not-decoded -->
+
+2. For large models trained with a limited dataset with early stopping:
+
+<!-- formula-not-decoded -->
+
+3.

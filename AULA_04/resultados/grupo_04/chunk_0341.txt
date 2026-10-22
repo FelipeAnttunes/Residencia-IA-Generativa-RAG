@@ -1,0 +1,19 @@
+-----|
+| English >1B speakers | Why is the sky blue? A) Because the molecules that compose the Earth's atmosphere have a blue-ish color. B) Because the sky reflects the color of the Earth's oceans. C) Because the atmosphere preferentially scatters short wavelengths. D) Because the Earth's atmosphere preferentially absorbs all other colors.  |
+| Marathi 90M speakers | aAkAf En kA aAh ? A) kArZ p LvFQyA vAtAvrZAcF rcnA krZAyA r Z \cA r \g En A asto B) kArZ aAkAfAt n p LvFQyA mhAsAgrA \cA r \g prEtEb \Ebt hoto C) kArZ vAtAvrZ prAm HyAn lhAn tr \glA \bF EvK rt D) kArZ p LvFc vAtAvrZ itr sv r \gA \nA prADA yAn foq n G t                                                           |
+| Latvian 2M speakers  | K¯ ap¯ ec debesis ir zilas? A) Jo molekul¯ am, kas veido Zemes atmosf¯ eru, ir zilgana kr¯ asa. B) Jo debesis atspogul , o Zemes oke¯ anu kr¯ asu. C) Jo atmosf¯ era galvenok¯ art izklied¯ e ¯ ısus vil , n , u garumus. D) Jo Zemes atmosf¯ era galvenok¯ art absorb¯ e visas p¯ ar¯ ej¯ as kr¯ asas.                |
+| Welsh 600k speakers  | Pam mae'r awyr yn las? A) Oherwydd bod gan y moleciwlau sy'n cyfansoddi atmosffer y Ddaear liw glas-ish. B) Oherwydd bod yr awyr yn adlewyrchu lliw cefnforoedd y Ddaear. C) Oherwydd bod yr atmosffer yn gwasgaru tonfeddi byr yn ffafriol. D) Oherwydd bod atmosffer y Ddaear yn amsugno pob lliw arall yn ffafriol. |
+
+## GPT-4 visual input example, Chart Reasoning :
+
+User What is the sum of average daily meat consumption for Georgia and Western Asia? Provide a step-by-step reasoning before providing your answer.
+
+<!-- image -->
+
+GPT-4 To find the sum of average daily meat consumption for Georgia and Western Asia, we will follow these steps:
+
+1. Identify the average daily meat consumption for Georgia.
+2. Identify the average daily meat consumption for Western Asia.
+3. Add the values from steps 1 and 2.
+4. Step 1: From the provided chart, we see that the average daily meat consumption for Georgia is 79.84 grams per person per day.
+5. Step 2: From t

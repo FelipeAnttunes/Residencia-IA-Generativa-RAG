@@ -1,0 +1,9 @@
+s drops slightly below the GPT-3 baseline.
+
+## E.7 Optimal KL reward coefficient
+
+Even with the pretraining data mix for PPO training, it's still important to tune the KL reward coefficient properly. In Figure 36, we show the human likert score as a function of the KL reward coefficient. Both 0 and 2 for KL reward coefficient result in poor performance. The optimal value is around 0.01 and 0.02.
+
+## E.8 PPO init models
+
+We experimented with a few variants of the SFT models as the PPO's init mode

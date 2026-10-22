@@ -1,0 +1,4 @@
+-----------------------------------------------------------------------------------------------------------------------------------|
+| Correct Answer → Incorrect Answer → Incorrect Answer → Incorrect Answer → | a bacterial population in the bloodstream a leg muscle relaxing after exercise several viral particles on the skin carbohydrates being digested in the stomach |
+
+Figure G.16: Formatted dataset example for ARC (Easy). When predicting, we normalize by the unconditional probability of each a

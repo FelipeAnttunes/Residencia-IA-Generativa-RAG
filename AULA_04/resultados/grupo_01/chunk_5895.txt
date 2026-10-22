@@ -1,0 +1,3 @@
+of W or a random matrix.
+
+Table 7: The Frobenius norm of U ⊤ W q V ⊤ where U and V are the left/right top r singular vector directions of either (1) ∆ W q , (2) W q , or (3) a random matrix. The weigh

@@ -1,0 +1,7 @@
+le ait atteint son but ultime - la Grèce antique, son lieu de résidence ultime, et le plus beau voyage de sa vie. |
+
+Figure 42: Model samples on a prompt cherry-picked to show instruction following behavior in other languages, along with random samples from the GPT-3 175B and InstructGPT 175B models. This is the same French example as the top of Figure 8, but contains the full InstructGPT sample.
+
+## Prompt:
+
+Skriv en kort berättelse om en groda som reser tillbaka i tiden till antikens Grekland.

@@ -1,0 +1,8 @@
+> Response:<|endofprompt|><TEXT OF SAMPLE ISSUE TASK ESSAY RESPONSE SCORE 6><|endofreply|> <FREE-RESPONSE PROMPT TEXT GOES HERE>
+```
+
+```
+Response:<|endofprompt|> (<MODEL
+```
+
+ANSWER TEXT (t=0.6, n=1,

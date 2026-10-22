@@ -1,0 +1,15 @@
+they were paid fairly for their work, and shared that they appreciated the helpfulness and level of communication from the researchers. Some labelers did find the task repetitive, though others felt there was enough variation to keep things interesting and engaging.
+
+## B.5 Web interface
+
+In Figure 12, we show screenshots of our labeling interface, that all of our labelers (and researchers) use to label data.
+
+<!-- image -->
+
+(a) (a)
+
+<!-- image -->
+
+(b)
+
+Figure 12: Screenshots of our labeling i

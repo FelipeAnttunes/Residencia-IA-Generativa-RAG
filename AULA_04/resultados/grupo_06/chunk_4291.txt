@@ -1,0 +1,11 @@
+Gen   |
+|-----------|-----------|-----------------|
+| Gold      | 89.6%     | 90.0%           |
+| BART      | 70.7%     | 32.4%           |
+| RAG-Token | 77.8%     | 46.8%           |
+| RAG-Seq.  | 83.5%     | 53.8%           |
+
+Table 6: Ablations on the dev set. As FEVER is a classification task, both RAG models are equivalent.
+
+| Model               |   NQ | TQA         | WQ          |   CT | Jeopardy-QGen   | Jeopardy-QGen   | MSMarco   | MSMarco   | FVR-3          | FVR-2          |
+|-------

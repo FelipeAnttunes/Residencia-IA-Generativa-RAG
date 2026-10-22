@@ -1,0 +1,2 @@
+- [104] OpenAI, 'Openai api,' June 2020 2020. accessed 2023-03-13.
+- [105] T. Davidson, D. Bhattacharya, and I. Weber, 'Racial Bias in Hate Speech and Abusive Language Detection Datasets,' in Proceedings of the Third Workshop on Abusive Language Online , (Florence, Italy), pp. 25-35, Association for Computational Linguistics, Aug. 2019.

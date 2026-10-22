@@ -1,0 +1,4 @@
+dium |
+| Fine-Tune    | 354M                     | 46.2         | 0.39         | 0.46         |
+| Adapter L    | 0.37M                    | 42.4         | 0.36         | 0.48         |
+| Adapter L

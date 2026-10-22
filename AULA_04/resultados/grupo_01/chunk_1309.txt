@@ -1,0 +1,1 @@
+language model can perform surprisingly well directly answering the questions without conditioning on auxilliary information. They denote this more restrictive evaluation setting as 'closed-book'. The

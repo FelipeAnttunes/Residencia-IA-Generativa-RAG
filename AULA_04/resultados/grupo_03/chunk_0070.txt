@@ -1,0 +1,8 @@
+example, the BERT SQuAD model can be trained in around 30 minutes on a single Cloud TPU to achieve a Dev F1 score of 91.0%.
+
+[8 See (10) in https://gluebenchmark.com/faq .](https://gluebenchmark.com/faq)
+
+Table 1: GLUE Test results, scored by the evaluation server ( https://gluebenchmark.com/leaderboard ). The number below each task denotes the number of training examples. The 'Average' column is slightly different than the official GLUE score, since we exclude the problematic WNLI set. 8 BERT and OpenAI GPT are singlemodel, single task. F1 scores are reported for QQP and MRPC, Spearman correlations are reported for STS-B, and accuracy scores are reported for the other tasks. We exclude entries that use BERT as one of their components.
+
+| System           | MNLI-(m/mm) 392k   |   QQP 363k |   QNLI 108k |   SST-2 67k |   CoLA 8.5k |   STS-B 5.7k |   MRPC 3.5k |   RTE 2.5k |   Average - |
+|------------------|--------------------|------------|-------------|-------------|-------------|---

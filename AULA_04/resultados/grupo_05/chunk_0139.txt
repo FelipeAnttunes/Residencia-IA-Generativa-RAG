@@ -1,0 +1,7 @@
+osition embeddings. A visualization of this construction can be seen in Figure 2.
+
+## 3.1 Pre-training BERT
+
+Unlike Peters et al. (2018a) and Radford et al. (2018), we do not use traditional left-to-right or right-to-left language models to pre-train BERT. Instead, we pre-train BERT using two unsupervised tasks, described in this section. This step is presented in the left part of Figure 1.
+
+Task #1: Masked LM Intuitively, it is reasonable to believe that a deep bidirectional model is strictly m

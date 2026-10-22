@@ -1,0 +1,3 @@
+ia specifically which could be testing the limits of GPT-3's capacity and broad pretraining distribution.
+
+Overall, on one of the three datasets GPT-3's one-shot matches the open-domain fine-tuning SO

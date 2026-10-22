@@ -1,0 +1,1 @@
+See Figure 8 for the normalized subspace similarity between W and ∆ W with varying r .

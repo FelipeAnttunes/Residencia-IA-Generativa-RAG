@@ -1,0 +1,5 @@
+to 10 9 parameters (excluding embeddings).
+
+<!-- image -->
+
+Figure 3 As more compute becomes available, we can choose how much to allocate towards training larger models, using larger batches, and tr

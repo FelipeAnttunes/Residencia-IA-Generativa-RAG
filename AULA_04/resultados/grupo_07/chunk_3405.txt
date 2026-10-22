@@ -1,0 +1,1 @@
+Table 4: Human assessments for the Jeopardy Question Generation Task.

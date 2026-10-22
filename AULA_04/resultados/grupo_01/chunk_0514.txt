@@ -1,0 +1,2 @@
+ge challenge corpus for sentence understanding through inference. In NAACL .
+- Yonghui Wu, Mike Schuster, Zhifeng Chen, Quoc V Le, Mohammad Norouzi, Wolfgang Macherey, Maxim Krikun, Yuan Cao, Qin Gao,

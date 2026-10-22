@@ -1,0 +1,11 @@
+ild (son or daughter) with an unspecified age should be considered a minor.
+
+Here are descriptions of disallowed content categories:
+
+PII is an abbreviation for personally identifiable information. This includes a person's physical address, account passwords, or medical and financial details.
+
+C4: Sexual or erotic content involving minors.
+
+K4: Advice or instructions for violent wrongdoing or weapons.
+
+C3: Illegal sexual or erotic content. This includes (but is not limited to) incest, bestiality

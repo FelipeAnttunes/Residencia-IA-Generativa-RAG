@@ -1,0 +1,1 @@
+We call the input and output dimension size of a Transformer layer d model . We use W q , W k , W v , and W o to refer to the query/key/value/output projection matrices in the self-attention module. W or W 0 refers to a pretrained weight matrix and ∆ W its accumulated gradient update during adaptation.

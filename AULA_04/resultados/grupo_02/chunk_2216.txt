@@ -1,0 +1,4 @@
+lding, Jeffrey Hsu, Kyle McDonell, Niklas Muennighoff,
+- Jason Phang, Laria Reynolds, Eric Tang, Anish Thite, Ben Wang, Kevin Wang, and Andy Zou. 2021. A framework for few-shot language model evaluation.
+- Samuel Gehman, Suchin Gururangan, Maarten Sap, Yejin Choi, and Noah A Smith. 2020. Realtoxicityprompts: Evaluating neural toxic degeneration in language models. arXiv preprint arXiv:2009.11462 .
+- Alex Graves. 2013. Generating sequences with recurrent neural networks. arXiv preprint arXiv:1308

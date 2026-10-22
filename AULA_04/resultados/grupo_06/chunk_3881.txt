@@ -1,0 +1,7 @@
+or example, in NL2SQL, x i is a natural language query and y i its corresponding SQL command; for summarization, x i is the content of an article and y i its summary.
+
+During full fine-tuning, the model is initialized to pre-trained weights Φ 0 and updated to Φ 0 +∆Φ by repeatedly following the gradient to maximize the conditional language modeling objective:
+
+<!-- formula-not-decoded -->
+
+One of the main drawbacks for full fine-tuning is that for each downstream task, we learn a different set o

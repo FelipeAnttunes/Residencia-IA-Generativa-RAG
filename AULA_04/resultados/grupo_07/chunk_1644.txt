@@ -1,0 +1,1 @@
+Table 18: Example prompt demonstrating GPT-4's visual input capability.

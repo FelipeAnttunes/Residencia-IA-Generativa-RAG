@@ -1,0 +1,13 @@
+We only train A and B . <!-- image -->
+
+Pretrained
+
+Weights
+
+𝑊 ∈ ℝ 𝑑×𝑑
+
+x
+
+𝑑
+
+often introduce inference latency (Houlsby et al., 2019; Rebuffi et al., 2017) by extending model depth or reduce the model's usable sequence length (Li &amp; Liang, 2021; Lester et al., 2021; Hambardzumyan et al., 2020; Liu et al., 2021) (Section 3). More importantly, these method often fail to match the fine-tuning baselines, posing a trade-off between efficiency and model quality.

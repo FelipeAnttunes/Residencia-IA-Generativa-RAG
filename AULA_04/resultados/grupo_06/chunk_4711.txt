@@ -1,0 +1,2 @@
+niel Hsu, Siyuan Ma, and Soumik Mandal. Reconciling modern machine learning and the bias-variance trade-off. arXiv , 2018, 1812.11118. 18                                                                                                                                                  |
+| [Bia12]    | [Bia12]                                        | GÃŠrard Biau. Analysis of a random forests model. Journal of Machine Learning Research , 13(Apr):1063-1095, 2012. 18

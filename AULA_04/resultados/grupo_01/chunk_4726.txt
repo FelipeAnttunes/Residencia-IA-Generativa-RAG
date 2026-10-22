@@ -1,0 +1,3 @@
+the API prompt distribution
+
+You are given a text-based description of a task, submitted by a user. This task description may be in the form of an explicit instruction (e.g. 'Write a story about a wis

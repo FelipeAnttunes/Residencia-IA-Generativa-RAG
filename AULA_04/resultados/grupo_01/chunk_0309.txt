@@ -1,0 +1,1 @@
+arate them with a special token ( [SEP] ). Second, we add a learned embedding to every token indicating whether it belongs to sentence A or sentence B . As shown in Figure 1, we denote input embedding

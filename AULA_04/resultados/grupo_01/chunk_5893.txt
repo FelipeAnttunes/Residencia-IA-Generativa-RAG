@@ -1,0 +1,5 @@
+matrices. See Section H.1 for other layers.
+
+<!-- image -->
+
+To answer these questions, we project W onto the r -dimensional subspace of ∆ W by computing U ⊤ WV ⊤ , with U / V being the left/right sin

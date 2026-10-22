@@ -1,0 +1,1 @@
+. Nevertheless, for at least some settings zero-shot is closest to how humans perform tasks - for example, in the translation example in Figure 2.1, a human would likely know what to do from just the text instruction.

@@ -1,0 +1,3 @@
+do conhecimento
+
+Por fim, mapeamos cada registro a uma categoria temática usando um dicionário refinado  de  palavras-chave,  contemplando  13  áreas:  Comunicação,  Ciências  Sociais, Política, Saúde, Tecnologia da Informação, Economia, Psicologia, Direito, Meio Ambiente, Educação, Marketing, Segurança e Humanidades. A distribuição resultante (Figura 5) e a  proporção  de  menções  a  espaço  público  em  cada  área  (Figura  6)  revelam  maior densidade de debate público nos domínios de Direi

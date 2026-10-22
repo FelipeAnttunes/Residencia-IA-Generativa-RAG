@@ -1,0 +1,13 @@
+veries, which he returned for a total of 71 yards. In his offensive career he ran five yards for two touchdowns, and had one reception for another touchdown. Perry later attempted a comeback, playing an unremarkable 1996 season with the London Monarchs of the World League of American Football (later NFL Europa).
+
+Q:
+
+A:
+
+Target Completion → the Chicago Bears
+
+Figure G.25: Formatted dataset example for QuAC
+
+Context →
+
+Please unscramble the letters into a word, and write that word: r e!c.i p r o.

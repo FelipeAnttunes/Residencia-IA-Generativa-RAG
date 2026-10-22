@@ -1,0 +1,3 @@
+- 7.306 examples
+- In the few-shot setting, there are 2 additional paragraphs and associated questions.
+- Evaluation metric is the f1 score from the sample to the target completion.

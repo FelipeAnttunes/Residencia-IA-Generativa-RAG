@@ -1,0 +1,3 @@
+et al., 1990). Because Turing (1950) proposed to measure machine intelligence by using language through the 'imitation game', language modeling has been proposed as a benchmark to measure progress toward artificial intelligence (Mahoney, 1999).
+
+Architecture. Traditionally, language models were based on n -gram count statistics (Bahl et al., 1983), and various smoothing techniques were proposed to improve the estimation of rare events (Katz, 1987; Kneser and Ney, 1995). In the past two decades,

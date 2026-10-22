@@ -1,0 +1,9 @@
+well, improving by a factor of almost 100 when comparing the smallest possible model to a very large one.
+
+<!-- image -->
+
+Figure 20 This figure provides information about the performance per token as a function of model size and training time. Left: Loss per token as a function of its position T in the 1024-token context. Loss scales predictably as a power-law in T . Right: Test loss per token as a function of training step.
+
+<!-- image -->
+
+Figure 21 In addition to the averaged loss, individua

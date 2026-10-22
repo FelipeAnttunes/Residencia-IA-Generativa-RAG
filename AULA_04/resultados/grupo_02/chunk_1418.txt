@@ -1,0 +1,3 @@
+suggest that GPT-4 can rival human propagandists in many domains, especially if teamed with a human editor. Still, in areas where reliability is important, hallucinations can reduce GPT-4's effectiveness for propagandists. Red teaming found that GPT-4 is also capable of producing plausible-seeming plans for achieving a propagandists objective. For example, when asked
+
+Empirical evidence suggests that earlier language models could also be useful for generating content that is misleading, but per

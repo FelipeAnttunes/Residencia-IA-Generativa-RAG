@@ -1,0 +1,1 @@
+estigar o impacto específico da aquisição do Twitter por Elon Musk (outubro/2022), adotamos o método de séries temporais interrompidas (ITS) descrito em Bernal, Cummins e Gasparrini (2017). Empregamos

@@ -1,0 +1,2 @@
+{tweet} Sentiment: negative === {tweet} Sentiment: neutral === {tweet} Sentiment:                                           |
+| classification         | The following is a list of products and the kind of product they are. Product: {product}. Type: {type} Product: {product}.

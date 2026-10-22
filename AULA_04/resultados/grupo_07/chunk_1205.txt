@@ -1,0 +1,1 @@
+4 We used the post-trained RLHF model for these exams.

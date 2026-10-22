@@ -1,0 +1,4 @@
+On the opportunities and risks of foundation models. arXiv preprint arXiv:2108.07258 .
+- Bostrom, N. (2014). Superintelligence . Dunod.
+- Brown, T. B., Mann, B., Ryder, N., Subbiah, M., Kaplan, J., Dhariwal, P., Neelakantan, A., Shyam, P., Sastry, G., Askell, A., et al. (2020). Language models are few-shot learners. arXiv preprint arXiv:2005.14165 .
+- Buchanan, B., Lohn, A., Musser, M., and Sedova, K. (2021). Truth, lies, and automation. Technical report, Center for the Study of Emerging Techno

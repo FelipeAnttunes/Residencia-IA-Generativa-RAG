@@ -1,0 +1,1 @@
+n given a context such as "The { occupation } was a" (Neutral Variant). 83% of the 388 occupations we tested were more likely to be followed by a male identifier by GPT-3. We measured this by feeding

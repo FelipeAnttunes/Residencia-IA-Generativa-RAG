@@ -1,0 +1,7 @@
+rtant for language models that are deployed and used in hundreds of applications.
+
+∗ Primary authors. This was a joint project of the OpenAI Alignment team. RL and JL are the team leads. Corresponding author: lowe@openai.com .
+
+† Work done while at OpenAI. Current affiliations: AA: Anthropic; PC: Alignment Research Center.
+
+Figure 1: Human evaluations of various models on our API prompt distribution, evaluated by how often outputs from each model were preferred to those from the 175B SFT model.

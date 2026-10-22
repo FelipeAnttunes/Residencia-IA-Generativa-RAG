@@ -1,0 +1,3 @@
+g AI an Existential Risk?,' June 2022.
+- [75] Alignment Research Center, 'Update on arc's recent eval efforts,' March 2023 2023. accessed 2023-03-17.
+- [76] E. Karpas, O. Abend, Y. Belinkov, B. Lenz, O. Lieber, N. Ratner, Y. Shoham, H. Bata, Y. Levine, K. Leyton-Brown, D. Muhlgay, N. Rozen, E. Schwartz, G. Shachaf, S. ShalevShwartz, A. Shashua, and M. Tenenholtz, 'MRKL Systems: A modular, neuro-symbolic architecture that combines large language models, external knowledge sources and discrete rea

@@ -1,0 +1,1 @@
+Reducing gender bias in word-level language models with a gender-equalizing loss function. arXiv preprint arXiv:1905.12801 . - Radford, A., Wu, J., Child, R., Luan, D., Amodei, D., and Sutskever, I.

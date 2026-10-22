@@ -1,0 +1,3 @@
+hood of the pretraining distribution (PPO-ptx), without compromising labeler preference scores.
+
+Our models generalize to the preferences of 'held-out' labelers that did not produce any training data.

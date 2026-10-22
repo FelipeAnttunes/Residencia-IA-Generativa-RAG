@@ -1,0 +1,3 @@
+identical. Overall across most exams, both contamination and vision have relatively little effect.
+
+| Exam                                      | Contam   | GPT-4 (no vision)       | Non-contaminated

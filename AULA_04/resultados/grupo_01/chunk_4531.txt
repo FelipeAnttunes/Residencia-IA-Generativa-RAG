@@ -1,0 +1,2 @@
+Stein, B. (2017). Tl; dr: Mining reddit to learn automatic summarization. In Proceedings of the Workshop on New Frontiers in Summarization , pages 59-63.
+- Wang, A., Pruksachatkun, Y., Nangia, N., Si

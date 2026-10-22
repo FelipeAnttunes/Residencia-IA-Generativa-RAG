@@ -1,0 +1,3 @@
+teriza-se pela dificuldade de atribuir responsabilidade em casos de erro médico assistido por IA. Por exemplo, se um algoritmo recomenda uma conduta baseada em evi -dência estatística e o médico, ao segui-la, causa dano ao paciente, quem responde?
+
+A  literatura  propõe  o  conceito  de  'respon -sabilidade  dividida',  que  reconhece  a  mul -tiplicidade  de  agentes  envolvidos,  desde  os programadores e cientistas de dados até os fato -res hospitalares e médicos 17 . Entretanto, o simples re

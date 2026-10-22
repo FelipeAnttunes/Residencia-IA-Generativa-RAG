@@ -1,0 +1,11 @@
+ecoded -->
+
+Integrating a second time:
+
+<!-- formula-not-decoded -->
+
+To determine the constants C 1 and C 2 , we use the boundary conditions:
+
+<!-- formula-not-decoded -->
+
+<!-- formula-not-decoded -

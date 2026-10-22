@@ -1,0 +1,3 @@
+iverge, and we expect B crit to track this noise scale. We do not know L min , as we see no sign that our models are approaching it, but L min &gt; 0 since the entropy of natural language is non-zero. Since apparently L min is much smaller than the values of L we have achieved, we used a parameterization where B crit diverges as L → 0 .
+
+We will use B crit ( L ) to estimate the relation between the number of training steps S while training at batch size B = 2 19 tokens and the number of training

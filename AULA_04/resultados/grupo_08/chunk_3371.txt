@@ -1,0 +1,1 @@
+Accuracy with mismatched indices is low (12% with the 2018 index and 2016 leaders, 4% with the 2016 index and 2018 leaders). This shows we can update RAG's world knowledge by simply replacing its non-parametric memory. Table 4: Human assessments for the Jeopardy Question Generation Task.

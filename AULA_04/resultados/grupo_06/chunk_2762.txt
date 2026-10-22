@@ -1,0 +1,11 @@
+milarity and Purchase Tool Use
+
+Answer the following questions as best you can. You have access to the following tools:
+
+Molecule search: Useful to get the SMILES string of one molecule by searching the name of a molecule. Only query with a specific name.
+
+Purchase: Places an order for a compound. Give this tool only a SMILES string
+
+Patent Search: Checks if a compound is novel or patented. Give this tool only a SMILES string
+
+Modify compound: Proposes small modifications to a compound, as speci

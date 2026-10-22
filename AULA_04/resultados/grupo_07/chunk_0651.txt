@@ -1,0 +1,4 @@
+| Setting          | PTB    |
+|------------------|--------|
+| SOTA (Zero-Shot) | 35.8 a |
+| GPT-3 Zero-Shot  | 20.5   |

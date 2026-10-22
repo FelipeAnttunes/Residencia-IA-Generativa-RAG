@@ -1,0 +1,1 @@
+Table 13: GPT-2 with different adaptation methods on DART. The variances of MET and TER are less than 0 . 01 for all adaption approaches.

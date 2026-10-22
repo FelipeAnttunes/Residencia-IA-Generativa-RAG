@@ -1,0 +1,7 @@
+rank as small as one suffices for adapting both W q and W v on these datasets while training W q alone needs a larger r . We conduct a similar experiment on GPT-2 in Section H.2.
+
+Table 6 shows that, surprisingly, LoRA already performs competitively with a very small r (more so for { W q , W v } than just W q ). This suggests the update matrix ∆ W could have a very small 'intrinsic rank'. 6 To further support this finding, we check the overlap of the subspaces learned by different choices of r and by different random seeds. We argue that increasing r does not cover a more meaningful subspace, which suggests that a low-rank adaptation matrix is sufficient.
+
+6 However, we do not expect a small r to work for every task or dataset. Consider the following thought experiment: if the downstream task were in a different language than the one used for pre-training, retraining the entire model (similar to LoRA with r = d model ) could certainly outperform LoRA with a small r .
+
+Subspace similari

@@ -1,0 +1,7 @@
+ith a learning rate of 2e-5 and a batch size of 16. Results are presented in Table 4. BERTLARGE outperforms the authors' baseline ESIM+ELMo system by +27.1% and OpenAI GPT by 8.3%.
+
+## 5 Ablation Studies
+
+In this section, we perform ablation experiments over a number of facets of BERT in order to better understand their relative importance. Additional ablation studies can be found in Appendix C.
+
+Table 5: Ablation over the pre-training tasks using the BERTBASE architecture. 'No NSP' is trained w

@@ -1,0 +1,3 @@
+overlap\_frequency.md](https://github.com/openai/gpt-3/blob/master/overlap_frequency.md)
+
+Table C.1: Overlap statistics for all datasets sorted from dirtiest to cleanest. We consider a dataset example

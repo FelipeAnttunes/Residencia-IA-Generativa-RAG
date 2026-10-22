@@ -1,0 +1,3 @@
+ng, and K.-W. Chang, 'On Measures of Biases and Harms in NLP,' in Findings of the Association for Computational Linguistics: AACL-IJCNLP 2022 , (Online only), pp. 246-267, Association for Computational Linguistics, Nov. 2022.
+- [42] T. Bolukbasi, K.-W. Chang, J. Zou, V. Saligrama, and A. Kalai, 'Man is to Computer Programmer as Woman is to Homemaker? Debiasing Word Embeddings,' July 2016.
+- [43] H. Gonen and Y. Goldberg, 'Lipstick on a Pig: Debiasing Methods Cover up Systematic Gender Biases in

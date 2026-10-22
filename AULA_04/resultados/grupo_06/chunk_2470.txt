@@ -1,0 +1,3 @@
+d ranking data on outputs from our models (given an input and several outputs, rank the outputs from best to worst) from human trainers. 28 We use the
+
+At the pre-training stage, we filtered our dataset mix for GPT-4 to specifically reduce the quantity of inappropriate erotic text content. We did this via a combination of internally trained classifiers[37] and a lexicon-based approach to identify documents that were flagged as having a high likelihood of containing inappropriate erotic content.

@@ -1,0 +1,2 @@
+. MS MARCO: A Human Generated MAchine Reading COmprehension Dataset. arXiv:1611.09268 [cs] , November 2016. URL http: //arxiv.org/abs/1611.09268 . arXiv: 1611.09268.
+- [2] Petr Baudiš and Jan Šediv` y

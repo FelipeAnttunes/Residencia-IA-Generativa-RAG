@@ -1,0 +1,5 @@
+urar má conduta acadêmica e minar a credibilidade do autor.
+
+A verificação deve acontecer especialmente em termos de quatro elementos. Primeiramente, a verificação factual , na qual o pesquisador confirma datas, nomes e estatísticas em fontes primárias ou em bases de dados confiáveis. Em segundo lugar, a verificação bibliográfica , que envolve checar a existência real de cada obra citada, validando seus DOIs e autores em plataformas como Scopus, Web of Science ou Google Scholar, porém sugerimos nunca usar citações geradas por IA , e, especialmente, nunca citar textos que não foram lidos pelo autor (algo já possível com certas ferramentas, ver Apêndice).
+
+Não se trata apenas de citações inventadas ou falsas, mas a IA pode citar textos e autores que existem, mas citar incorretamente. Por exemplo, ela pode gerar uma citação correta ao clássico trabalho de 'Bowling Alone' de Robert Putnam, mas atribuir a ele uma ideia que é da literatura de cultura política, mas não presente na obra ou mes

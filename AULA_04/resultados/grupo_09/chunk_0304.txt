@@ -1,0 +1,7 @@
+|                  | 6.2                                                 | Fairness, Bias, and Representation . . . . . . . .   |  36 |
+|                  | 6.3                                                 | Energy Usage . . . . . . . . . . . . . . . . . . .   |  39 |
+| 7                | Related Work                                        | Related Work                                         |  39 |
+| 8                | Conclusion                                          | Conclusion                                           |  40 |
+| A                | Details of Common Crawl Filtering                   | Details of Common Crawl Filtering                    |  43 |
+| B                | Details of Model Training                           | Details of Model Training                            |  43 |
+| C                | Details of Test Set Contamination Studies           | Details of Test Set Contamination Studies            |  43 |

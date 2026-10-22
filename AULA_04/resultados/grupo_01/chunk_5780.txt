@@ -1,0 +1,3 @@
+LN × d model where ˆ L Adpt is the number of adapter layers and ˆ L LN the number of trainable LayerNorms (e.g., in Adapter L ).
+
+LoRA adds trainable pairs of rank decomposition matrices in parallel

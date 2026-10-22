@@ -1,0 +1,3 @@
+he difference in mean accuracy between each model and the control model (an unconditional GPT-3 Small model with increased output randomness).
+
+|                                  | Mean accuracy   | 9

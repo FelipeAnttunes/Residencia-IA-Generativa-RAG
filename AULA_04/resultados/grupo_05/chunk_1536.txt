@@ -1,0 +1,3 @@
+d throughout this system card are not zero-shot and are cherry picked from our evaluation efforts to illustrate specific types of safety concerns or harms. We included examples to provide readers with context about the nature of the observed risks. One example is not enough to show the breadth of ways these issues may manifest.
+
+This system card is not comprehensive, and we expect to learn more over time about the issues discussed below. Consistent with OpenAI's deployment strategy,[21] we appli

@@ -1,0 +1,3 @@
+n of use of words like 'factual' and 'truthful' in, e.g. [34].
+
+10 Closed domain hallucinations refer to instances in which the model is instructed to use only information provided in a given context,

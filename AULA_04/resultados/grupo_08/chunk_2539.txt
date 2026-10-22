@@ -1,0 +1,2 @@
+A: George Lucas is American film director and producer famous for creating Star Wars. Q: What is the capital of California? A:            |
+| open qa       | Who was the best human who ever lived?

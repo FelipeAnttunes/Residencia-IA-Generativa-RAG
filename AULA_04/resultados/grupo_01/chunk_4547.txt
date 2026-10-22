@@ -1,0 +1,2 @@
+rsity of tasks.
+- Few-shot: We ask the labelers to come up with an instruction, and multiple query/response pairs for that instruction. For example, the instruction could be 'Give the sentiment for a

@@ -1,0 +1,7 @@
+n
+
+Figure 4: Annotation interface for human evaluation of factuality. A pop-out for detailed instructions and a worked example appear when clicking "view tool guide".
+
+<!-- image -->
+
+Figure 4 shows t

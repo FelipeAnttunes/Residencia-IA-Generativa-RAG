@@ -1,0 +1,3 @@
+ter updates, and the factor of 6 accounts for the forward and backward passes. Thus for a given value of C we can scan over all models with various N to find the model using three principles:
+
+1. Chan

@@ -1,0 +1,3 @@
+| 67.0%                      | 48.1%                        | 26.2%                                         | 65.8%                                                        |
+| Python coding tasks                                               | 0-shot                     | 0-shot                       | 0-shot PaLM [3]                               | CodeT + GPT-3.5 [57]                                         |
+| DROP [58] (F1 score)

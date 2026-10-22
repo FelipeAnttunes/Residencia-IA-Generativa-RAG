@@ -1,0 +1,1 @@
+performed at temperature T = 0 and truncated at the first newline. Multiple choice answers are picked according to which one has the lowest average per-token log probability at T = 1 . When a prompt c

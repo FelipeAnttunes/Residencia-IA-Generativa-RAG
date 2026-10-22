@@ -1,0 +1,1 @@
+tem which not only fine-tunes but also makes use of a learned retrieval mechanism over a 15.3B parameter dense vector index of 21M documents [LPP + 20]. GPT-3's few-shot result further improves perfor

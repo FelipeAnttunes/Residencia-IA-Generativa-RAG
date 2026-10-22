@@ -1,0 +1,9 @@
+significantly cleaner scaling laws.
+
+Evaluating a forward pass of the Transformer involves roughly
+
+<!-- formula-not-decoded -->
+
+add-multiply operations, where the factor of two comes from the multiply-accumulate operation used in matrix multiplication. A more detailed per-operation parameter and compute count is included in Table 1.
+
+Table 1 Parameter counts and compute (forward pass) estimates for a Transformer model. Sub-leading terms such as nonlinearities, biases, and layer normalization

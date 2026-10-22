@@ -1,0 +1,3 @@
+portement du bolomètre en régime stationnaire, à la température de fonctionncment T = T0.
+
+I.1.a) Exprimer la température T(x) en tout point du barreau conducteur repéré par son abscisse x ; on prendr

@@ -1,0 +1,2 @@
+del (RM) training: They collect comparison data, where a labeler ranks the outputs from several model samples (from best to worst). This data is used to train the reward model.
+3. Reinforcement learni

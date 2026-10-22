@@ -1,0 +1,5 @@
+| 65B      | 23.7        | 79.3        | 37.7   | 76.8   |
+
+## 3.6 Massive Multitask Language Understanding
+
+The massive multitask language understanding benchmark, or MMLU, introduced by Hendrycks et al. (2020) consists of multiple choice questions covering various domains of knowledge, including humanities, STEM and social sciences. We evaluate our models in the 5-shot setting, using the examples provided by the benchmark, and report results in Table 9. On this benchmark, we observe that t

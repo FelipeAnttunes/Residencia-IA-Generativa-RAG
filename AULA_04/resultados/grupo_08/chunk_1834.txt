@@ -1,0 +1,1 @@
+Sorensen, N. Thain, and L. Vasserman, 'Measuring and Mitigating Unintended Bias in Text Classification,' in Proceedings of the 2018 AAAI/ACM Conference on AI, Ethics, and Society , AIES '18, (New York, NY, USA), pp.

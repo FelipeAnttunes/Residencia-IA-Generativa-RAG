@@ -1,0 +1,1 @@
+d to provide the completion. We typically set K in the range of 10 to 100 as this is how many examples can fit in the model's context window ( n ctx = 2048 ). The main advantages of few-shot are a maj

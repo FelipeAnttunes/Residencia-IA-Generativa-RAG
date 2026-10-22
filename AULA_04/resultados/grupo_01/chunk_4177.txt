@@ -1,0 +1,5 @@
+s we provide them (see Appendix B) and their best judgment.
+
+## 3.4 Human data collection
+
+To produce our demonstration and comparison data, and to conduct our main evaluations, we hired a team of abo

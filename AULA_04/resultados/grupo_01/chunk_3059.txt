@@ -1,0 +1,1 @@
+using a model snapshot from March 1, 2023, whereas the free-response questions were run and scored using a non-final model snapshot from February 23, 2023. GPT-3.5's multiple-choice questions and free

@@ -1,0 +1,5 @@
+eraged over 5 random restarts using those hyperparameters.
+
+| System                              | Dev F1   | Test F1   |
+|-------------------------------------|----------|-----------|
+| ELMo (Peters

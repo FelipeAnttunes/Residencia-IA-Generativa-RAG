@@ -1,0 +1,3 @@
+ting boilerplate.
+
+Gutenberg and Books3 [4.5%]. We include two book corpora in our training dataset: the Gutenberg Project, which contains books that are in the public domain, and the Books3 section o

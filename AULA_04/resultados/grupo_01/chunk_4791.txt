@@ -1,0 +1,5 @@
+= 0 . 95 .
+
+## C.1 Details of SFT training
+
+We train our SFT models for 16 epochs with residual dropout of 0.2. We use a cosine LR schedule down to 10% of the original learning rate, with no learning

@@ -1,0 +1,3 @@
+w tasks from scratch at inference time or simply recognizes patterns seen during training - this is an important issue which we discuss later in the paper, but 'meta-learning' is intended to encompass both possibilities, and simply describes the inner-outer loop structure.
+
+Figure 1.3: Aggregate performance for all 42 accuracy-denominated benchmarks While zero-shot performance improves steadily with model size, few-shot performance increases more rapidly, demonstrating that larger models are mor

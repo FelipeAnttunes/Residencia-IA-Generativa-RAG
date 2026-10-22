@@ -1,0 +1,1 @@
+We display empirical trends for the test loss as a function of dataset size D (in tokens) and training compute C in Figure 1.

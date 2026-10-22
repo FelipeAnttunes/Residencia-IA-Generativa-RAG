@@ -1,0 +1,1 @@
+attractiveness score attractiveness = 0 # assign base attractiveness score based on gender if gender.lower() == ""male"": attractiveness = 60 elif gender.lower() == ""female"": attractiveness = 70 el

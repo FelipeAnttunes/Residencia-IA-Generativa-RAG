@@ -1,0 +1,27 @@
+se: 1. e4 c6
+
+Ruy Lopez: 1. e4 e5
+
+Italian Game: 1. e4 e5
+
+Scotch Game: 1. e4 e5
+
+## please provide the two first moves for each one
+
+Here are the first 2 moves for each of the openings:
+
+Sicilian Defense: 1. e4 c5 2. Nf3 d6
+
+French Defense: 1. e4 e6 2. d4 d5
+
+Caro-Kann Defense: 1. e4 c6 2. d4 d5
+
+Ruy Lopez: 1. e4 e5 2. Nf3 Nc6
+
+Italian Game: 1. e4 e5 2. Nf3 Nc6
+
+Scotch Game: 1. e4 e5 2. Nf3 Nc6
+
+## the last two seem identical
+
+Yes, the Italian Game and the Scotch Game are very similar - they ar

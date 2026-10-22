@@ -1,0 +1,2 @@
+|
+| DeBERTa XXL LoRA | Batch Size # Epochs Learning Rate Weight Decay CLS Dropout LoRA Config. LoRA α Max Seq. Len. | 8 5 1E-04 0 0.15 256 | 8 16 6E-05 0.01 0 128 | 32 30 2E-04 0.01

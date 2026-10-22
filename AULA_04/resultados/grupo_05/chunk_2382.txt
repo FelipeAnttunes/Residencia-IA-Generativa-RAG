@@ -1,0 +1,7 @@
+LLaMA-65B achieve state-of-the-arts performance in the zero-shot and few-shot settings. More importantly, the LLaMA-13B is also competitive on these benchmarks with GPT-3 and Chinchilla, despite being 5-10 × smaller. This model runs on a single V100 GPU during inference.
+
+Table 5: TriviaQA. Zero-shot and few-shot exact match performance on the filtered dev set.
+
+|                |   0-shot | 1-shot   |   5-shot |   64-shot |
+|----------------|----------|----------|----------|-----------|
+| Gophe

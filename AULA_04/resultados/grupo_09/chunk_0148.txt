@@ -1,0 +1,13 @@
+Longer sequences are disproportionately expensive because attention is quadratic to the sequence length. To speed up pretraing in our experiments, we pre-train the model with sequence length of 128 for 90% of the steps. Then, we train the rest 10% of the steps of sequence of 512 to learn the positional embeddings.
+
+## A.3 Fine-tuning Procedure
+
+For fine-tuning, most model hyperparameters are the same as in pre-training, with the exception of the batch size, learning rate, and number of training epochs. The dropout probability was always kept at 0.1. The optimal hyperparameter values are task-specific, but we found the following range of possible values to work well across all tasks:
+
+- Batch size : 16, 32
+
+13 https://cloudplatform.googleblog.com/2018/06/CloudTPU-now-offers-preemptible-pricing-and-globalavailability.html
+
+- Learning rate (Adam) : 5e-5, 3e-5, 2e-5
+
+- Number of epochs : 2, 3, 4

@@ -1,0 +1,3 @@
+terances followed by a ' \ n \ n', and target as y = { summary } . The dataset is released under the non-commercial licence: Creative Commons BY-NC-ND 4.0.
+
+E2E NLG Challenge was first introduced in N

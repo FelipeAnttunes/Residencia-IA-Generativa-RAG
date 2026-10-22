@@ -1,0 +1,6 @@
+| Details of Task Phrasing and Specifications          |  50 |
+| H                | Results on All Tasks for All Model Sizes            | Results on All Tasks for All Model Sizes             |  63 |
+
+## 1 Introduction
+
+Recent years have featured a trend towards pre-trained language representations in NLP systems, applied in increasingly flexible and task-agnostic ways for downstream transfer. First, single-layer representations were learned using word vectors [MCCD13, PSM14] and fed to task

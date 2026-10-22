@@ -1,0 +1,3 @@
+training tokens and the total parameters to yield the number of total flops used during training. We report both flops and petaflop/s-day (each of which are 8.64e+19 flops).
+
+## E Human Quality Assess

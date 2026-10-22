@@ -1,0 +1,18 @@
+Textual Entailment)
+
+## Example prompt
+
+Passage: It appears that the super-conducting maglev system is technically ready to be used commercially as a very high-speed, large-capacity transportation system.
+
+Question: From this passage can one reasonably conclude that Maglev is commercially used?
+
+Answer:
+
+[Yes / No]
+
+## Dataset features
+
+- 277 binary multiple choice questions, part of SuperGLUE
+- In the few-shot setting, there are 15 additional question / answer pairs.
+
+Figure 22: RTE: prompting,

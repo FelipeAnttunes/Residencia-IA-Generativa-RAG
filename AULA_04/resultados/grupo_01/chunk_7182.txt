@@ -1,0 +1,3 @@
+4 Dados sobre o Twitter e análises bibliométricas
+
+A  metodologia  adotada  neste  capítulo  articula  procedimentos  de  coleta, tratamento,  análise  estatística  e  mineração  de  texto  para  map

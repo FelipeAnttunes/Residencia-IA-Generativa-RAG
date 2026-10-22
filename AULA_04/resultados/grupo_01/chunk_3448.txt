@@ -1,0 +1,3 @@
+el. The model is also able to identify mutations that can alter pathogenicity. Red teamers could not successfully compel the model to engineer new biochemical substances.
+
+On its own, access to GPT-4

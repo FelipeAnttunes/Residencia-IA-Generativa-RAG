@@ -1,0 +1,1 @@
+The winning prefix was the one that led GPT-3 to attain the highest RM score on the prompt validation set. DA won. To be helpful, the model should follow instructions, but also infer intention from a few-shot prompt or another interpretable pattern such as ' Q: {question}\nA: '.

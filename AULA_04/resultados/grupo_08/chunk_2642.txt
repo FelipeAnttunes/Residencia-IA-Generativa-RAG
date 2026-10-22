@@ -1,0 +1,1 @@
+- In the few-shot setting, there are 15 additional question/answer pairs. - Note that the task as originally constructed in the SuperGLUE is in the format of a binary question (e.g. 'the pronoun she refers to Joan, True or False?').

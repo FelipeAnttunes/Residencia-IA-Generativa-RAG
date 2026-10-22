@@ -1,0 +1,3 @@
+f ThePile (Gao et al., 2020), a publicly available dataset for training large language models. We perform deduplication at the book level, removing books with more than 90% content overlap.
+
+ArXiv [2.

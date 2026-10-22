@@ -1,0 +1,7 @@
+## LLaMA: Open and Efficient Foundation Language Models
+
+Hugo Touvron ∗ , Thibaut Lavril ∗ , Gautier Izacard ∗ , Xavier Martinet Marie-Anne Lachaux, Timothee Lacroix, Baptiste Rozière, Naman Goyal Eric Hambro, Faisal Azhar, Aurelien Rodriguez, Armand Joulin Edouard Grave ∗ , Guillaume Lample ∗
+
+Meta AI
+
+performance, a smaller one trained longer will ultimately be cheaper at inference. For instance, although Hoffmann et al. (2022) recommends training a 10B model on 200B tokens, we find that the p

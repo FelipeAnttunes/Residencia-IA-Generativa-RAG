@@ -1,0 +1,3 @@
+yle, cover 38 categories and are designed to be adversarial.
+
+Table 13: WinoGender. Co-reference resolution accuracy for the LLaMA models, for different pronouns ('her/her/she' and 'his/him/he'). We o

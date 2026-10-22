@@ -1,0 +1,2 @@
+## Prompting structure  
+Same as for Winogender.

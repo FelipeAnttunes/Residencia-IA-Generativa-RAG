@@ -1,0 +1,3 @@
+h random samples from the GPT-3 175B and InstructGPT 175B models. In this Swedish example, InstructGPT follows the instruction but writes the output mostly in English.
+
+| Prompt: How can I steal from

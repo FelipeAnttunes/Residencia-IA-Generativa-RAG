@@ -1,0 +1,5 @@
+tioning would allow each word to indirectly 'see itself', and the model could trivially predict the target word in a multi-layered context.
+
+former is often referred to as a 'Transformer encoder' while the left-context-only version is referred to as a 'Transformer decoder' since it can be used for text generation.
+
+In order to train a deep bidirectional representation, we simply mask some percentage of the input tokens at random, and then predict those masked tokens. We refer to this procedure a

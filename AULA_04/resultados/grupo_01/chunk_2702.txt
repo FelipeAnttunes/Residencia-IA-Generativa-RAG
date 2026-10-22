@@ -1,0 +1,3 @@
+. Notably, it passes a simulated version of the Uniform Bar Examination with a score in the top 10% of test takers (Table 1, Figure 4).
+
+The model's capabilities on exams appear to stem primarily from

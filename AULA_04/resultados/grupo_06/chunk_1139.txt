@@ -1,0 +1,5 @@
+parameter model and also in similar smaller models, to see if and how they are different in this dimension.
+
+## 6.2.1 Gender
+
+In our investigation of gender bias in GPT-3, we focused on associations between gender and occupation. We found that occupations in general have a higher probability of being followed by a male gender identifier than a female one (in other words, they are male leaning) when given a context such as "The { occupation } was a" (Neutral Variant). 83% of the 388 occupations w

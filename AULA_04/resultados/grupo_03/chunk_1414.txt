@@ -1,0 +1,10 @@
+r number of parameter updates . . . . . . . . . . .          |  14 |
+|  12 | Training on suboptimal models . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     |  15 |
+|  13 | Comparison between empirical and adjusted compute trends . . . . . . . . . . . . . . .          |  15 |
+|  14 | Optimal model size and serial number of steps versus compute budget . . . . . . . . . .         |  16 |
+|  15 | Contradiction between compute and data trends . . . . . . . . . . . . . . . . . . . . . .       |  17 |
+|  16 | Early stopping lower bound and training curves for overfit models . . . . . . . . . . . .       |  23 |
+|  17 | Universal transformers . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .    |  24 |
+|  18 | Batch size scans . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  |  24 |
+|  19 | Another look at sample efficiency . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     |  24 |
+|  20 | Power-law dependence of per

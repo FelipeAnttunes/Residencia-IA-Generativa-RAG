@@ -1,0 +1,7 @@
+ests at a fraction of the training cost.
+
+| Model                           | BLEU   | BLEU   | Training Cost (FLOPs)   | Training Cost (FLOPs)   |
+|---------------------------------|--------|--------|-------------------------|-------------------------|
+|                                 | EN-DE  | EN-FR  | EN-DE                   | EN-FR                   |
+| ByteNet [18]                    | 23.75  |        |                         |                         |
+| Deep-Att + PosUnk [39]

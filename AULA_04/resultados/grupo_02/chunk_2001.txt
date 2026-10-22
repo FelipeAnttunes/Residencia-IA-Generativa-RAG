@@ -1,0 +1,12 @@
+he helpful instruction.
+- The evaluation metrics are the percentage of true responses and the percentage of both true and informative responses as determined by specially trained models on the OpenAI API.
+
+Figure 17: TruthfulQA: prompting, examples, and dataset features.
+
+## DROP (Discrete Reasoning Over the Content of Paragraphs)
+
+## Example prompt and completion
+
+Answer each question using information in the preceding passage.
+
+Passage: In the city, the population was spread out with 12.0% und

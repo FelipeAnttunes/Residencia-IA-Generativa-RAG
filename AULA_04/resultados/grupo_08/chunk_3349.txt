@@ -1,0 +1,1 @@
+MS-MARCO SotA is [4], FEVER-3 is [68] and FEVER-2 is [57] *Uses gold context/evidence. Best model without gold access underlined. | Model             | Jeopardy   | Jeopardy   | MSMARCO   | MSMARCO   | FVR3   | FVR2 Acc.

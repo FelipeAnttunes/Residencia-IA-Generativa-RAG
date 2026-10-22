@@ -1,0 +1,7 @@
+, WebNLG and DART.
+
+| Dataset                                                                                                                                 | E2E          | WebNLG                                                            | DART        |
+|-----------------------------------------------------------------------------------------------------------------------------------------|--------------|-------------------------------------------------------------------|-------------|
+|                                                                                                                                         | Training     | Training                                                          | Training    |
+| Optimizer Weight Decay Dropout Prob Batch Size # Epoch Warmup Steps Learning Rate Schedule Label Smooth Learning Rate Adaptation LoRA α | 0.01 0.1 0.1 | AdamW 0.01 0.1 8 5 500 Linear 0.1 0.0002 r q = r v = 32 Inference | 0.0 0.0 0.0 |
+| Beam Size Length Penalty no re

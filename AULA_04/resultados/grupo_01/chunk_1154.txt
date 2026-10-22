@@ -1,0 +1,3 @@
+involve no gradient updates or fine-tuning, just increasing numbers of demonstrations given as conditioning.
+
+Broadly, on NLP tasks GPT-3 achieves promising results in the zero-shot and one-shot sett

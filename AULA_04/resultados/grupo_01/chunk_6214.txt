@@ -1,0 +1,1 @@
+hypothesis y we run an additional forward pass for each document z for which y does not appear in the beam, multiply generator probability with p η ( z | x ) and then sum the probabilities across beam

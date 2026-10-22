@@ -1,0 +1,2 @@
+ssification, and recognising textual entailment , pages 177-190. Springer, 2006.
+- [DGV + 18] Mostafa Dehghani, Stephan Gouws, Oriol Vinyals, Jakob Uszkoreit, and Lukasz Kaiser. Universal transformers

@@ -1,0 +1,3 @@
+erred completion out of the pair of y w and y l , and D is the dataset of human comparisons.
+
+5 That is, if each of the possible ( K 2 ) comparisons is treated as a separate data point, then each comp

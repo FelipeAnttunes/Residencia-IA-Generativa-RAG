@@ -1,0 +1,13 @@
+t the SMILES string of one molecule by searching the name of a molecule. Only query with a specific name.
+
+Purchase: Places an order for a compound. Give this tool only a SMILES string
+
+Patent Search: Checks if a compound is novel or patented. Give this tool only a SMILES string
+
+Modify compound: Proposes small modifications to a compound, as specified by SMILES
+
+Email: Format as email\_address | subject | body
+
+Literature Answer: Useful to answer questions that require specific information.
+
+As

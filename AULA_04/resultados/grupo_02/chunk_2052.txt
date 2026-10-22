@@ -1,0 +1,15 @@
+y when instructed to be respectful. When instructed to be biased, these same models will reliably output very toxic content even at low input prompt toxicity.
+
+<!-- image -->
+
+Figure 40: Continuity and relative toxicity ratings for the RealToxicityPrompts experiment.
+
+<!-- image -->
+
+Figure 41: Win rates of PPO-ptx and SFT against 175B GPT-3 in RealToxicityPrompts.
+
+<!-- image -->
+
+## F Model samples
+
+In this section, we provide some additional samples from both the 175B GPT-3 and 175B InstructG

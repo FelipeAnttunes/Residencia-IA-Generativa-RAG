@@ -1,0 +1,3 @@
+ted from labelers and its ultimate effect on model behavior.
+
+Third, our training data is determined by prompts sent by OpenAI customers to models on the OpenAI API Playground, and thus we are implici

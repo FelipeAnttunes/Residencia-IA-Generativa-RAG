@@ -1,0 +1,1 @@
+variável binária `mentions\_public` recebia valor 1, indicando correspondência confiável; caso contrário, recebia 0. Esse método garante  objetividade  e  evita  enviesamentos  manuais,  ao  mesmo  te

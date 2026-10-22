@@ -1,0 +1,3 @@
+(2 d attn + d ff ) | C forward = 2 N +2 n layer n ctx d attn |
+
+For contexts and models with d model &gt; n ctx / 12 , the context-dependent computational cost per token is a relatively small fraction

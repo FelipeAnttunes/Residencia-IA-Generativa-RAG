@@ -1,0 +1,2 @@
+urmans, Maarten Bosma, Ed Chi, Quoc Le, and Denny Zhou. Chain-of-thought prompting elicits reasoning in large language models. NeurIPS , 2022.
+- [12] Jiaxin Huang, Shixiang Shane Gu, Le Hou, Yuexin Wu

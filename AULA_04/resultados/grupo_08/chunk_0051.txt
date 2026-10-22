@@ -1,0 +1,9 @@
+We varied the learning rate over the course of training, according to the formula:
+
+<!-- formula-not-decoded -->
+
+This corresponds to increasing the learning rate linearly for the first warmup \_ steps training steps, and decreasing it thereafter proportionally to the inverse square root of the step number. We used warmup \_ steps = 4000 . ## 5.4 Regularization
+
+We employ three types of regularization during training:
+
+Table 2: The Transformer achieves better BLEU scores than previous state-of-the-art models on the English-to-German and English-to-French newstest2014 tests at a fraction of the training cost.

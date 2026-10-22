@@ -1,0 +1,1 @@
+d T5-11B by 14.2%, and also outperforms a version with Q&amp;A tailored span prediction during pre-training by 3.8%. The one-shot result improves by 3.7% and matches the SOTA for an open-domain QA sys

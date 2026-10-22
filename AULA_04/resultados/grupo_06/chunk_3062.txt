@@ -1,0 +1,4 @@
+text. In Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing , pages 2174-2184.
+- Christiano, P., Cotra, A., and Xu, M. (2021). Eliciting latent knowledge: How to tell if your eyes deceive you. https://www.alignmentforum.org/posts/qHCDysDnvhteW7kRd/arc-s-first-technicalreport-eliciting-latent-knowledge .
+- Christiano, P., Shlegeris, B., and Amodei, D. (2018). Supervising strong learners by amplifying weak experts. arXiv preprint arXiv:1810.08575 .
+- Christiano,

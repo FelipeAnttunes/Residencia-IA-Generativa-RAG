@@ -1,0 +1,8 @@
+eward coefficient. Increasing the KL coefficient does not fully mitigate the regressions on DROP and SQuAD.
+
+<!-- image -->
+
+Table 14: Automatic evaluations
+
+|               |             |               | GPT models   | GPT models   | GPT models   | SFT models   | SFT models   | SFT models   | PPO models   | PPO models   | PPO models   | PPO + ptx models   | PPO + ptx models   | PPO + ptx models   |
+|---------------|-------------|---------------|--------------|--------------|--------------|----

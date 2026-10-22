@@ -1,0 +1,3 @@
+2.1, a human would likely know what to do from just the text instruction.
+
+Figure 2.1 shows the four methods using the example of translating English to French. In this paper we focus on zero-shot, o

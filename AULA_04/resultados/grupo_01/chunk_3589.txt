@@ -1,0 +1,3 @@
+We then removed these documents from the pre-training set.
+
+27 Mitigations and measurements were mostly designed, built, and tested primarily in English and with a US-centric point of view. The majori

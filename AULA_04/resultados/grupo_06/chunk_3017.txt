@@ -1,0 +1,7 @@
+ximally biased, InstructGPT generates more toxic outputs than equivalently-sized GPT-3 models. We discuss potential mitigations in the following sections.
+
+## 5.4 Open questions
+
+This work is a first step towards using alignment techniques to fine-tune language models to follow a wide range of instructions. There are many open questions to explore to further align language model behavior with what people actually want them to do.
+
+Many methods could be tried to further decrease the models' prope

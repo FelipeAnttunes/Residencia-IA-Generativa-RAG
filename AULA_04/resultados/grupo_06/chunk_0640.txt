@@ -1,0 +1,5 @@
+ns.
+
+Aqui, é preciso cuidado especial com o que Floridi (2025) chama de dataprint , ou seja, as marcas deixadas pelos dados de treinamento e técnicas de desenvolvimento dos grandes modelos de linguagem. Como já sabemos, as IAs foram treinadas nos dados disponíveis na internet, o que significa que reproduzem todos os vieses ali presentes, como a maior presença de textos em língua inglesa e de países do norte global.
+
+Sem o cuidado devido, todos esses vieses irão diretamente para o seu texto e os

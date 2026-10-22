@@ -1,0 +1,5 @@
+by the nature of the material. Additionally, for vendor-managed workers, we have implemented ongoing workers' wellness surveys and support procedures that we regularly discuss with our vendors.
+
+demonstration data to finetune GPT-4 using supervised learning (SFT) to imitate the behavior in the demonstrations. We use the ranking data to train a reward model (RM), which predicts the average labeler's preference for a given output, and use this signal as a reward to fine-tune the GPT-4 SFT model using reinforcement learning (specifically, the PPO algorithm).[99] We can then steer the model towards the desired behavior by giving instructions to our contractors to reward refusals to certain classes of prompts, and respond appropriately to sensitive prompts in domains like medical and legal advice.
+
+To steer our models at a more fine-grained level, we relied heavily on our models themselves as tools. One of our main tools for steering the model towards appropriate refusals is rule-based rew

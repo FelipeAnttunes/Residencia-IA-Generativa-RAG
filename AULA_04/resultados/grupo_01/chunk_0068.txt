@@ -1,0 +1,5 @@
+o illegal connections. See Figure 2.
+
+## 3.3 Position-wise Feed-Forward Networks
+
+In addition to attention sub-layers, each of the layers in our encoder and decoder contains a fully connected feed-for

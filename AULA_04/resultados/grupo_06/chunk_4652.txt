@@ -1,0 +1,7 @@
+hese models re-use parameters, and so perform slightly better as a function of N , but slightly worse as a function of compute C . We include several different different possibilities for parameter re-use.
+
+## D.3 Batch Size
+
+We measure the critical batch size using the data displayed in figure 18. This made it possible to estimate B crit ( L ) in figure 10.
+
+Figure 17 We compare recurrent Transformers [DGV + 18], which re-use parameters, to standard Transformers. Recurrent Transformers perform

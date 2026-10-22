@@ -1,0 +1,15 @@
+liminating N yields a power-law dependence of performance on compute:
+
+<!-- formula-not-decoded -->
+
+<!-- formula-not-decoded -->
+
+<!-- formula-not-decoded -->
+
+Similarly, we can eliminate L to find N ( C ) :
+
+<!-- formula-not-decoded -->
+
+<!-- formula-not-decoded -->
+
+9 There is a slight ambiguity here: we can imagine training either at a constant batch size B ( L target ) , or we could instead train at a variable batch size ˜ B ( L ) , where ˜ B is the instantaneous critical batch size (as opp

@@ -1,0 +1,2 @@
+20. The Pile: An 800gb dataset of diverse text for language modeling. arXiv preprint arXiv:2101.00027 .
+- Leo Gao, Jonathan Tow, Stella Biderman, Sid Black, Anthony DiPofi, Charles Foster, Laurence Go

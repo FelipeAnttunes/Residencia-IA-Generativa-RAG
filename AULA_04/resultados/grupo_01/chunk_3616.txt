@@ -1,0 +1,1 @@
+s made GPT-4 safer compared to versions of the model that did not have the above steps integrated. We've decreased the models tendency to respond to requests for disallowed content by 82% compared to

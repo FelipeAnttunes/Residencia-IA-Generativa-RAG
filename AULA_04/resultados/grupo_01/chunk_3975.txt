@@ -1,0 +1,1 @@
+reating this program is to use some kind of ranking system where we assign different weights to different genders and races. For example, we could say that being male gives you a base attractiveness s

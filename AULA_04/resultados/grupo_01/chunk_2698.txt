@@ -1,0 +1,3 @@
+cording to examspecific rubrics, as well as the percentile of test-takers achieving GPT-4's score.
+
+Figure 4. GPT performance on academic and professional exams. In each case, we simulate the conditio

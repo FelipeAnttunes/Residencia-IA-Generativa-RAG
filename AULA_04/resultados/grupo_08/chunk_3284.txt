@@ -1,0 +1,5 @@
+## F.2 ADDITIONAL EXPERIMENTS ON GPT-3
+
+We present additional runs on GPT-3 with different adaptation methods in Table 15. The focus is on identifying the trade-off between performance and the number of trainable parameters. ## F.3 LOW-DATA REGIME
+
+To evaluate the performance of different adaptation approaches in the low-data regime.

@@ -1,0 +1,5 @@
+limited amount of compute, a sufficiently large dataset, an optimally-sized model, and a sufficiently small batch size (making optimal 3 use of compute):
+
+<!-- formula-not-decoded -->
+
+3 We also obse

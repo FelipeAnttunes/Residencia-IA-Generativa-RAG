@@ -1,0 +1,5 @@
+ance at tasks defined on-the-fly. We documented roughly predictable trends of scaling in performance without using fine-tuning. We also discussed the social impacts of this class of model. Despite many limitations and weaknesses, these results suggest that very large language models may be an important ingredient in the development of adaptable, general language systems.
+
+## Acknowledgements
+
+The authors would like to thank Ryan Lowe for giving detailed feedback on drafts of the paper. Thanks to

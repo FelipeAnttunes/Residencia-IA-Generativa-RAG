@@ -1,0 +1,1 @@
+| Metric          | Split Fine-tune | SOTA      | K         | Small Med                | Large XL 2.7B 6.7B 13B 175B                                      | Small Med

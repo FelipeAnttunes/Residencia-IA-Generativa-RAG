@@ -1,0 +1,11 @@
+o-lead, optimization lead
+
+Christine McLeavey Vision team lead
+
+David Mély Data lead
+
+Hyeonwoo Noh Overall vision co-lead, research lead
+
+Mikhail Pavlov Scaling engineering lead
+
+Raul Puri Overall vis

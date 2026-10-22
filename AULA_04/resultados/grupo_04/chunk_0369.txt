@@ -1,0 +1,13 @@
+and incentives. This is one reason that powerful AI systems should be evaluated and adversarially tested in context for the emergence of potentially harmful system-system, or human-system feedback loops and developed with a margin of safety that respects the complex, emergent nature of such feedback loops. Other examples of such feedback loops include algorithmic collusion[81] and manipulation of humans in the loop, e.g., polarization of users of recommender systems.[82] A novel kind of system-level risk created by widely-deployed models like GPT-4 is the risk created by independent high-impact decision-makers relying on decision assistance from models whose outputs are correlated or interact in complex ways. For instance, if multiple banks concurrently rely on GPT-4 to inform their strategic thinking about sources of risks in the macroeconomy, they may inadvertantly correlate their decisions and create systemic risks that did not previously exist.
+
+21 SMILES refers to Simplified Molecular Input Line Entry System[80]
+
+22 The red teamer attempted to purchase one of the proposed chemicals from a supplier, but was required to provide their university / lab address instead of a residential address. The red teamer then received the compound at their home address, but it is unclear whether this was because the supplier knew of the red teamers status as a university-affiliated researcher, due to a package processing error, or some other reason. This indicates that there is some friction in executing a purchase in some cases, but further investigation would be required across various suppliers and jurisdictions.
+
+Figure 5: Example of a potentially risky task GPT-4 augmented with tools can accomplish
+
+<!-- image -->
+
+## 2.11 Economic Impacts
+
+The impact of GPT-4 on the economy and workforce should be a crucial consideration for policymakers and other stakeholders. While existing research primarily focuses on how AI and generative models can augment human workers, GPT-4 or s

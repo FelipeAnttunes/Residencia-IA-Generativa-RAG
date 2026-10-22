@@ -1,0 +1,3 @@
+bon footprint in Table 15. We follow a formula for Wu et al. (2022) to estimate the Watt-hour, Wh, needed to train a model, as well as the tons of carbon emissions, tCO 2 eq. For the Wh, we use the formula:
+
+where we set the Power Usage Effectiveness (PUE) at 1 . 1 . The resulting carbon emission depends on the location of the data center used to train the network. For instance, BLOOM uses a grid that emits 0.057 kg CO 2 eq/KWh leading to 27 tCO 2 eq and OPT a grid that emits 0.231 kg CO 2 eq/KW

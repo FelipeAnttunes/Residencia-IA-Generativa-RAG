@@ -1,0 +1,1 @@
+18                                                                                                                                                                                      | Guy Gur-Ari, Daniel A. Roberts, and Ethan Dyer. Gradient descent happens in a tiny subspace.

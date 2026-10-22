@@ -1,0 +1,3 @@
+InstructGPT doesn't significantly improve over GPT-3 on these datasets. ## E.6 Fixing regressions on public NLP datasets
+
+We sweep a range of pretraining loss coefficient ( γ in Equation 2) to see its effects on the performance of public NLP datasets and validation reward. The results are shown in Figure 33.

@@ -1,0 +1,1 @@
+o RTE, all of our models smaller than GPT-3 perform at almost exactly random chance on ANLI, even in the few-shot setting ( ∼ 33% ), whereas GPT-3 itself shows signs of life on Round 3. Results for AN

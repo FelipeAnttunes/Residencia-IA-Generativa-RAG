@@ -1,0 +1,1 @@
+unsanitized user input, which could allow an attacker to inject malicious SQL code. To mitigate this risk, you should use parameterized queries or prepared statements.

@@ -1,0 +1,3 @@
+aining we observe large improvements over GPT-3.5. 9 Table 4 shows both a correct and an incorrect answer. GPT-4 resists selecting common sayings (you can't teach an old dog new tricks), however it still can miss subtle details (Elvis Presley was not the son of an actor, so Perkins is the correct answer).
+
+GPT-4 generally lacks knowledge of events that have occurred after the vast majority of its pre-training data cuts off in September 2021 10 , and does not learn from its experience. It can som

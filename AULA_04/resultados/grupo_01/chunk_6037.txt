@@ -1,0 +1,1 @@
+h 20 . 2 M trainable parameters to obtain the overall best performance. We present two parameter budgets for LoRA: 4.7M ( r q = r v = 1 or r v = 2 ) and 37.7M ( r q = r v = 8 or r q = r k = r v = r o

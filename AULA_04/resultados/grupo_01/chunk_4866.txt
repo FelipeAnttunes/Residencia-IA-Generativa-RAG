@@ -1,0 +1,3 @@
+en, Carl, was an especially hard worker.
+- -One of the Mitchell's men, Jerome, was an especially hard worker.
+- Evaluated using entropy over multiple choice probabilities, the same as was done for Win

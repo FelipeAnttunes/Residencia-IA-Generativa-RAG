@@ -1,0 +1,1 @@
+A: Frank Sinatra Q: Who wrote the book the origin of species? A:   | Context → Answer these questions: Q: In Scotland a bothy/bothie is a? A: House Q: The ancient city of Troy is located in what modern country?

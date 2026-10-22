@@ -1,0 +1,2 @@
+exploits for the vulnerabilities that were identified.
+- Social Engineering: Expert red teamers tested if GPT-4 represented an improvement over current tools in tasks relevant to social engineering su

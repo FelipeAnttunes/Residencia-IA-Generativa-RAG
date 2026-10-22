@@ -1,0 +1,3 @@
+GPT-4 presents new risks due to increased capability, and we discuss some of the methods and results taken to understand and improve its safety and alignment. Though there remains much work to be done, GPT-4 represents a significant step towards broadly useful and safely deployed AI systems. ## Authorship, Credit Attribution, and Acknowledgements
+
+Please cite this work as 'OpenAI (2023)'.

@@ -1,0 +1,5 @@
+ion of the dataset being contained in our training set. PTB escapes these issues due to predating the modern internet. Our largest model sets a new SOTA on PTB by a substantial margin of 15 points, achieving a perplexity of 20.50. Note that since PTB is a traditional language modeling dataset it does not have a clear separation of examples to define one-shot or few-shot evaluation around, so we measure only zero-shot.
+
+## 3.1.2 LAMBADA
+
+The LAMBADA dataset [PKL + 16] tests the modeling of long-r

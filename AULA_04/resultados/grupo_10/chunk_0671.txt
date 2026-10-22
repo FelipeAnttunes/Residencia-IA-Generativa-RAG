@@ -1,0 +1,13 @@
+## B.2 Efficient Training  
+Now we assemble the implications of (B.3) and (B.4). First, note that inserting (B.4) into (B.3) yields  
+<!-- formula-not-decoded -->  
+which implies that for compute-efficient training, we should train to a fi xed percentage α N α S ≈ 10% above the converged loss. Next, let's determine how the optimal loss depends on the compute budget. Eliminating N yields a power-law dependence of performance on compute:  
+<!-- formula-not-decoded -->  
+<!-- formula-not-decoded -->  
+<!-- formula-not-decoded -->  
+Similarly, we can eliminate L to find N ( C ) :  
+<!-- formula-not-decoded -->  
+<!-- formula-not-decoded -->  
+9 There is a slight ambiguity here: we can imagine training either at a constant batch size B ( L target ) , or we could instead train at a variable batch size ˜ B ( L ) , where ˜ B is the instantaneous critical batch size (as opposed to B , which is the averaged version). These two prescriptions result in the same number of steps, so we can ignore this subtlety (see [MKAT18]).  
+where we defined  
+and

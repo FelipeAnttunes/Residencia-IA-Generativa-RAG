@@ -1,0 +1,5 @@
+ter base model capability.
+
+| Exam                                           | Base model   | RLHF model   |
+|------------------------------------------------|--------------|--------------|
+| LSAT (MC

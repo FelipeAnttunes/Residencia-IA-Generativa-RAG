@@ -1,0 +1,3 @@
+esperado e aumenta a precisão das respostas (Mollick &amp; Mollick, 2024).
+
+Além de definir um papel, o prompt deve fornecer um contexto claro, incluindo a tarefa exata a ser realizada, incluindo o f

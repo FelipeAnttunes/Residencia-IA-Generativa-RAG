@@ -1,0 +1,7 @@
+AP Statistics (MCQ)                            | 60.0%        | 62.5%        |
+| AP US Government (MCQ)                         | 85.5%        | 83.6%        |
+| AP US History (MCQ)                            | 89.1%        | 87.3%        |
+| AP World History (MCQ)                         | 94.5%        | 98.2%        |
+| MKSAP Questions (MCQ)                          | 77.9%        | 74.7%        |
+| AMC10                                          | 28.0%        | 24.0%        |
+| AMC12

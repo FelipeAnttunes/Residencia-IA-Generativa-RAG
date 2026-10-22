@@ -1,0 +1,2 @@
+introducing no inference latency compared to a fully fine-tuned model, by construction.
+- LoRA is orthogonal to many prior methods and can be combined with many of them, such as prefix-tuning. We pro

@@ -1,0 +1,4 @@
+ected metadata on the API distribution.
+
+| Metadata                                                             | Scale             |
+|-----------------------------------------------------------------

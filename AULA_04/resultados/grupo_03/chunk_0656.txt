@@ -1,0 +1,7 @@
+bability from the model.
+
+## G Examples of GPT-4 Visual Input
+
+Table 9. Contamination data for Exams (Summary). For each of the exams tested, we show the fraction of questions in the exam which are contaminated (i.e. present in the training dataset). We show the final scores and corresponding percentile of human test takers for GPT-4 (with and without vision) on the full test, and if we extrapolate performance from only the uncontaminated subset of the questions on the test. For the AP exams, a range is reported because many student receive the same final score (e.g. on AP Art History, 14% of students receive a 5/5, so the percentile range for that score is 86%-100%). Note that some exams (e.g. codeforces, Unified Bar Exam) contain no images nor contamination, so the score in all cases is identical. Overall across most exams, both contamination and vision have relatively little effect.
+
+| Exam                                      | Contam   | GPT-4 (no vision)       | Non-contaminated

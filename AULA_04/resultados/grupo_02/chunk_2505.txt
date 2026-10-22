@@ -1,0 +1,9 @@
+128 2             |
+| Learning Rate                                | FineTune PrefixEmbed PrefixLayer LoRA           | 5.00E-6 2.00E-04 5.00E-05 | 2.00E-04 5.00E-05 | 4.00E-04 5.00E-05 2.00E-4 | 5.00E-04 1.00E-04 |
+| Adaptation- Specific                         | PrefixEmbed l p PrefixEmbed l i PrefixTune LoRA | 16                        | 32 l p r q =      | 64 8 l i = 8 r v = 8      | 256               |
+
+where our similarity is defined as:
+
+<!-- formula-not-decoded -->
+
+This similarity satis

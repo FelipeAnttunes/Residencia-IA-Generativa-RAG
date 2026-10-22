@@ -1,0 +1,4 @@
+r that score is 86%-100%). Note that some exams (e.g. codeforces, Unified Bar Exam) contain no images nor contamination, so the score in all cases is identical. Overall across most exams, both contamination and vision have relatively little effect.
+
+| Exam                                      | Contam   | GPT-4 (no vision)       | Non-contaminated GPT-4 (no vision)   | GPT-4                   | Non-contaminated GPT-4   |
+|-------------------------------------------|----------|-------------------

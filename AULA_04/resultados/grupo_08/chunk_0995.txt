@@ -1,0 +1,5 @@
+|
+| A: They don't want to have their good relationship with others harmed by informal conversation. |
+| A:                                                                                              |
+
+Figure G.1: Formatted dataset example for RACE-h. When predicting, we normalize by the unconditional probability of each answer as described in 2.

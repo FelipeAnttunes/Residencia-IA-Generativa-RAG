@@ -1,0 +1,1 @@
+rime, which will be our list of primes. Then we declare a variable called start, which will represent the largest prime we have found so far. We set it to 2 and pass it to the sqrt function, which ret

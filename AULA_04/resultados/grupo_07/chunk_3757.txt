@@ -1,0 +1,1 @@
+Similarly, we can eliminate L to find N ( C ) :

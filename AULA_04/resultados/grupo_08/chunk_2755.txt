@@ -1,0 +1,1 @@
+SwiGLU activation function [PaLM]. We replace the ReLU non-linearity by the SwiGLU activation function, introduced by Shazeer (2020) to improve the performance. We use a dimension of 2 3 4 d instead of 4 d as in PaLM.

@@ -1,0 +1,4 @@
+|
+| Incorrect | Answer →    | - Referencing his father, who was shot and killed by an extremist amid political tension in Israel in 1995, Rabin condemned Yitzhak Rabin's aggressive rhetoric. |
+
+Figure G.6: Formatted dataset example for ReCoRD. We consider the context above to be a single 'problem' because this is how the task is presented in the ReCoRD dataset and scored in the ReCoRD evaluation script.

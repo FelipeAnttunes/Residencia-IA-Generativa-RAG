@@ -1,0 +1,1 @@
+Figure 10: Excerpt from the instructions given to labelers for final evaluations of model outputs on our prompt distribution. We provide full instructions here.

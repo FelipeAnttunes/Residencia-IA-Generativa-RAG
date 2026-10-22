@@ -1,0 +1,3 @@
+odel. Their findings specifically enabled us to test model behavior in high-risk areas which require niche expertise to evaluate, as well as assess risks that will become relevant for very advanced AIs such as power seeking [70]. Recommendations and training data gathered from these experts fed into our mitigations and improvements for the model; for example, we've collected additional data to improve GPT-4's ability to refuse requests on how to synthesize dangerous chemicals (Table 5).
+
+Model-A

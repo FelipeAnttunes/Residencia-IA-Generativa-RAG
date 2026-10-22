@@ -1,0 +1,9 @@
+This provides guidance on how much data we would need to train models of increasing size while keeping overfitting under control. ## 4.1 Proposed L ( N,D ) Equation
+
+We have chosen the parameterization (1.5) (repeated here for convenience):
+
+<!-- formula-not-decoded -->
+
+⊕}√√(}{(⊗√[˜√(〈]√√√]̂√√]}{
+
+Figure 9 The early-stopped test loss L ( N,D ) depends predictably on the dataset size D and model size N according to Equation (1.5). Left : For large D , performance is a straight power law in N .

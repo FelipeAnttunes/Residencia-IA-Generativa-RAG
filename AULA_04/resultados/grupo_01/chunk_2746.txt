@@ -1,0 +1,1 @@
+ual input can be found in Table 3. The standard test-time techniques developed for language models (e.g. few-shot prompting, chain-ofthought, etc) are similarly effective when using both images and te

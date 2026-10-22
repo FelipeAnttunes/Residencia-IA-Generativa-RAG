@@ -1,0 +1,3 @@
+our mitigations and improvements for the model; for example, we've collected additional data to improve GPT-4's ability to refuse requests on how to synthesize dangerous chemicals (Table 5).
+
+Model-A

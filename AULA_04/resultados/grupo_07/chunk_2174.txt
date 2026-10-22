@@ -1,0 +1,1 @@
+Thought: I need to get the SMILES string of AZD0530

@@ -1,0 +1,7 @@
+nce in performance between the BERT-Large and BERT++ to be roughly equivalent to the difference between GPT-3 with one example per context versus eight examples per context.
+
+<!-- image -->
+
+and MultiRC, we sampled a new set of examples to use in the context for each problem. For WSC and MultiRC, we used the same set of randomly drawn examples from the training set as context for all of the problems we evaluated.
+
+We observe a wide range in GPT-3's performance across tasks. On COPA and ReCoRD GP

@@ -1,0 +1,2 @@
+## D Contamination on academic benchmarks  
+We measure cross-contamination between academic benchmarks and the pre-training data similarly to the methodology presented in Appendix C. Results are presented in Table 11.

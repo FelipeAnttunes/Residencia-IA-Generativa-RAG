@@ -1,0 +1,3 @@
+Percentiles are based on the most recently available score distributions for test-takers of each exam type.
+
+For percentile results on the AMC 10 and 12, since 2022 score distributions are as yet unp

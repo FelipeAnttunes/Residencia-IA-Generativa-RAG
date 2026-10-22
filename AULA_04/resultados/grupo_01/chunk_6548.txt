@@ -1,0 +1,3 @@
+data points (Figure 4).
+
+Convergence is inefficient: When working within a fixed compute budget C but without any other restrictions on the model size N or available data D , we attain optimal perfor

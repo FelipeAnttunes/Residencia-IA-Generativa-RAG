@@ -1,0 +1,5 @@
+te e peça para eu explicar este conceito em termos simples' forçam o autor a defender e a clarificar suas ideias, quebrando o que Mollick &amp; Mollick (2024) denominam 'ilusão de profundidade explanatória', quando acreditamos entender um tópico mais profundamente do que de fato entendemos.
+
+Muitas ferramentas de escrita com IA permitem você selecionar um texto e pedir para a máquina 'melhorar a escrita', 'deixar mais formal', 'simplificar a linguagem', 'corrigir ortografia e gramática', 'encurtar', 'alongar' ou 'mudar o tom', como é o exemplo do Gemini, que é capaz de editar o texto diretamente no Google Docs (ver Apêndice). Prefira esse tipo de opção mais detida em pequenos trechos, evitando opções generalistas que escrevem trechos completos, como 'escrever introdução (conclusão)' ou 'escrever com argumentos opostos' (ver Apêndice). Mas todas essas opções, na prática, significam que seu texto vai ser reescrito por uma IA generativa.
+
+Da mesma maneira, ao usar chats de grandes modelos

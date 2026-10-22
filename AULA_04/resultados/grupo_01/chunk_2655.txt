@@ -1,0 +1,1 @@
+estimate log(pass \_ rate) for several smaller models. Predictions on the other five buckets performed almost as well, the main exception being GPT-4 underperforming our predictions on the easiest buc

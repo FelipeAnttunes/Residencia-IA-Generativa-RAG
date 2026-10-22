@@ -1,0 +1,6 @@
+QA. TriviaQA allows for multiple valid completions.
+
+Context →
+
+| Context →           | Q: What school did burne hogarth establish?   |
+|---------------------|-----------------------------------------

@@ -1,0 +1,3 @@
+```
+<|endofreply|>Analytical Writing: Issue Essay <TEXT OF SAMPLE ISSUE TASK PROMPT> Response:<|endofprompt|><TEXT OF SAMPLE ISSUE TASK ESSAY RESPONSE SCORE 6><|endofreply|> <FREE-RESPONSE PROMPT TEXT GOES HERE>
+```

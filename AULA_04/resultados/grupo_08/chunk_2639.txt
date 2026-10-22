@@ -1,0 +1,13 @@
+## CNN/DM Summarization
+
+## Prompt format
+
+[news article]
+
+TL;DR:
+
+[completion]
+
+## Dataset features
+
+- 2,354 news articles to summarize. - In the few-shot setting, there are 15 additional French / English pairs. - Summaries are judged via their ROUGE-L scores with respect to a set of reference summaries.

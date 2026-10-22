@@ -1,0 +1,5 @@
+s step necessary for strong performance, and keep the document encoder (and index) fixed, only fine-tuning the query encoder BERT q and the BART generator.
+
+## 2.5 Decoding
+
+At test time, RAG-Sequence

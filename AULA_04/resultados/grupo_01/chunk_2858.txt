@@ -1,0 +1,9 @@
+ya, Mark Chen, Jamie Kiros, Rachel Lim, Reiichiro Nakano, Raul Puri, Jiayi Weng
+
+## Reinforcement Learning &amp; Alignment
+
+## Core contributors 11
+
+Greg Brockman Core infrastructure author
+
+Arka Dhar

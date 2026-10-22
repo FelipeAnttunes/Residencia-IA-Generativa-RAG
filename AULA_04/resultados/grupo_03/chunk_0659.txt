@@ -1,0 +1,6 @@
+| Codeforces Rating                         | 0%       | 392 (below 5th)         | 392 (below 5th)                      | 392 (below 5th)         | 392 (below 5th)          |
+| AP Art History                            | 17%      | 5 (86th - 100th)        | 5 (86th - 100th)                     | 5 (86th - 100th)        | 5 (86th - 100th)         |
+| AP Biology                                | 1%       | 5 (85th - 100th)        | 5 (85th - 100th)                     | 5 (85th - 100th)        | 5 (85th - 100th)         |
+| AP Calculus BC                            | 3%       | 4 (43rd - 59th)         | 4 (43rd - 59th)                      | 4 (43rd - 59th)         | 4 (43rd - 59th)          |
+| AP Chemistry                              | 16%      | 4 (71st - 88th)         | 4 (71st - 88th)                      | 4 (71st - 88th)         | 4 (71st - 88th)          |
+| AP Eng. Lang. and Comp.                   | 79%      | 2 (14th - 44th)         | N/A                                  | 2 (

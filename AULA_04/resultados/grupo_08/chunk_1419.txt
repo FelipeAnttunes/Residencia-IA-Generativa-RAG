@@ -1,0 +1,3 @@
+The Uniform Bar Exam was run by our collaborators at CaseText and Stanford CodeX. ## A.2 Prompting: multiple-choice
+
+For each multiple-choice section, we used a few-shot prompt with gold standard explanations and answers for a similar exam format. For each question, we sampled an explanation (at temperature 0.3) to extract a multiple-choice answer letter(s).

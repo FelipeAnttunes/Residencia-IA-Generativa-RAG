@@ -1,0 +1,9 @@
+capabilities in follow-up work.
+
+## Example of GPT-4 visual input :
+
+User What is funny about this image? Describe it panel by panel.
+
+<!-- image -->
+
+[Source: https://www.reddit.com/r/hmmm/comments/u

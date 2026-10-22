@@ -1,0 +1,29 @@
+tecture lead
+
+Clemens Winter Long context co-lead
+
+## Long context research 11
+
+Mo Bavarian, Gabriel Goh, Heewoo Jun, Łukasz Kaiser, Chak Ming Li, Ben Wang, Clemens Winter
+
+## Long context kernels 11
+
+Phil Tillet
+
+## Core contributors 11
+
+## Vision
+
+Trevor Cai Execution lead
+
+Mark Chen Vision team co-lead, Deployment lead
+
+Casey Chu Initial prototype lead
+
+Chris Hesse Data load balancing &amp; developer tooling lead
+
+Shengli Hu Vision Safety Evaluations lead
+
+Yongjik Kim GPU performance lead
+
+Ja

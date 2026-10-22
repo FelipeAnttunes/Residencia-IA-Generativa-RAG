@@ -1,0 +1,1 @@
+rtz, G. Shachaf, S. ShalevShwartz, A. Shashua, and M. Tenenholtz, 'MRKL Systems: A modular, neuro-symbolic architecture that combines large language models, external knowledge sources and discrete rea

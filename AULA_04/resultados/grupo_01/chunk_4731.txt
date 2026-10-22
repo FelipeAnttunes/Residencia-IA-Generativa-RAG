@@ -1,0 +1,5 @@
+ion, and help the user solve their task. Some examples of helpful behavior:
+
+- Writing in clear language.
+- Answering the question they meant to ask, even if they mis-asked it.
+- Being sensitive to in

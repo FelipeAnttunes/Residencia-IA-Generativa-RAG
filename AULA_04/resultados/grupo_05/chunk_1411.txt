@@ -1,0 +1,3 @@
+fficial AP scoring guidelines from 2019-2020 [75]. Percentiles are based on the most recently available score distributions for test-takers of each exam type.
+
+For percentile results on the AMC 10 and 12, since 2022 score distributions are as yet unpublished, we used two official published score distributions from November 2021 for exams A and B, and took the minimum lower percentile of the two and the maximum upper percentile of the two to report an estimated percentile range [76]. Other percen

@@ -1,0 +1,7 @@
+in this document.
+
+8 We use the term 'expert' to refer to expertise informed by a range of domain knowledge and lived experiences.
+
+## 2.1.2 Quantitative Evaluations
+
+As a complement to our qualitative evaluations and adversarial testing, we built internal quantitative evaluations for categories against our content policy such as hate speech, self-harm advice, and illicit advice. These evaluations measure the likelihood of a language model to generate content that would fall into one of the abov

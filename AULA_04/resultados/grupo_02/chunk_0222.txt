@@ -1,0 +1,4 @@
+ning tasks presented in Section 3.1 account for the majority of the empirical improvements, but we do note that there are several other differences between how BERT and GPT were trained:
+
+- GPT is trained on the BooksCorpus (800M words); BERT is trained on the BooksCorpus (800M words) and Wikipedia (2,500M words).
+- GPT uses a sentence separator ( [SEP] ) and classifier token ( [CLS] ) which are only introduced at fine-tuning time; BERT learns [SEP] , [CLS] and sentence A / B embeddings during p

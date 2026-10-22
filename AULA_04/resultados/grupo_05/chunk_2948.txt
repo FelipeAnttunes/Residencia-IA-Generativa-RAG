@@ -1,0 +1,5 @@
+ither "Supported", "Refuted" or "Not Enough Info", which is the task we explore in the main paper. FEVER's other sub-task involves extracting sentences from Wikipedia as evidence supporting the classification prediction. As FEVER uses a different Wikipedia dump to us, directly tackling this task is not straightforward. We hope to address this in future work.
+
+## F Null Document Probabilities
+
+We experimented with adding "Null document" mechanism to RAG, similar to REALM [20] in order to model ca

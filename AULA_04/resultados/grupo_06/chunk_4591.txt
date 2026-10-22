@@ -1,0 +1,7 @@
+min )) ∝ C -0 . 03 min once we are data-limited. Once again, we have a contradiction, as this will eventually intersect with our prediction for L ( C min ) from Figure 13, where we found a scaling L ( C min ) ∝ C -0 . 050 min .
+
+The intersection point of L ( D ( C min )) and L ( C min ) occurs at
+
+<!-- formula-not-decoded -->
+
+though the numerical values are highly uncertain, varying by an order or magnitude in either direction depending on the precise values of the exponents from the power-law

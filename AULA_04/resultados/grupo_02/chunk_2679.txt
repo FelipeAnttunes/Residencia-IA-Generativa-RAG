@@ -1,0 +1,13 @@
+limited amount of compute, a sufficiently large dataset, an optimally-sized model, and a sufficiently small batch size (making optimal 3 use of compute):
+
+<!-- formula-not-decoded -->
+
+3 We also observe an empirical power-law trend with the training compute C (Figure 1) while training at fixed batch size, but it is the trend with C min that should be used to make predictions. They are related by equation (5.5).
+
+<!-- image -->
+
+⋂}⌋˜{√(]{(〈∐√∐√˜√
+
+min
+
+Figure 4 Left : The early-stopped test loss

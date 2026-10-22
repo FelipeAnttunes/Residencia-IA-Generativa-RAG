@@ -1,0 +1,3 @@
+## B INFERENCE LATENCY INTRODUCED BY ADAPTER LAYERS
+
+Adapter layers are external modules added to a pre-trained model in a sequential manner, whereas our proposal, LoRA, can be seen as external modul

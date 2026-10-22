@@ -1,0 +1,5 @@
+ntly consistent and steerable that they will be of greater interest to malicious actors. We expect this will introduce challenges for the broader research community, and hope to work on this through a combination of mitigation research, prototyping, and coordinating with other technical developers.
+
+## 6.2 Fairness, Bias, and Representation
+
+Biases present in training data may lead models to generate stereotyped or prejudiced content. This is concerning, since model bias could harm people in the

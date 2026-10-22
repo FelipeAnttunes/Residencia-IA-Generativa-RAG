@@ -1,0 +1,1 @@
+rmance improves with the addition of a natural language task description, and with the number of examples in the model's context, K . Few-shot learning also improves dramatically with model size. Thou

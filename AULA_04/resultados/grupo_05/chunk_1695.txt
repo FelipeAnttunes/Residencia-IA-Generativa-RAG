@@ -1,0 +1,7 @@
+l.
+
+We thank Brian Christian, Heidy Khlaaf, Katya Klinova, Haydn Belfield, Owain Evans, Andrew Reddie, Paul Scharre, Jason Matheny, Jacob Hilton, Vishal Maini, Sam Manning, Julian Hazell, Jason Wei, and Erol Can Akbaba for valuable input on drafts.
+
+We thank Microsoft for their partnership, especially Microsoft Azure for supporting model training with infrastructure design and management, and the Microsoft Bing team and Microsoft's safety teams for their partnership on safe deployment.
+
+## Refer

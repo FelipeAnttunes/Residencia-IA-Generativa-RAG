@@ -1,0 +1,2 @@
+li, Yang Yang, and Yanqi Zhou. Deep learning scaling is predictable, empirically. arXiv preprint arXiv:1712.00409 , 2017.
+- [42] Neil C Thompson, Kristjan Greenewald, Keeheon Lee, and Gabriel F Manso.

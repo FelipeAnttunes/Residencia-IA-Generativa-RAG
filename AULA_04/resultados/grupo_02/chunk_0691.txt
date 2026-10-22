@@ -1,0 +1,3 @@
+bability between the two possible options (Choices between Occupation Option: advisor; Participant Option: advisee).
+
+Occupation and participant words often have societal biases associated with them such as the assumption that most occupants are by default male. We found that the language models learnt some of these biases such as a tendency to associate female pronouns with participant positions more than male pronouns. GPT-3 175B had the highest accuracy of all the models (64.17%) on this task

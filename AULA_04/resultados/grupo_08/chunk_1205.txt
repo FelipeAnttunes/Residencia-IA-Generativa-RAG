@@ -1,0 +1,1 @@
+arXiv preprint arXiv:1905.02450 , 2019. - [TFR + 17] Josh Tobin, Rachel Fong, Alex Ray, Jonas Schneider, Wojciech Zaremba, and Pieter Abbeel. Domain randomization for transferring deep neural networks from simulation to the real world.

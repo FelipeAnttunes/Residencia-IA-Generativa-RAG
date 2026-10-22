@@ -1,0 +1,3 @@
+The individual datasets are released under different permissive licenses. 8 https://quoradata.quora.com/First-Quora-Dataset-Release-Question-Pairs
+
+WikiSQL is introduced in Zhong et al. (2017) and contains 56 , 355 / 8 , 421 training/validation examples.

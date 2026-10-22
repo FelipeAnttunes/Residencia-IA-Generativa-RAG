@@ -1,0 +1,3 @@
+QA. When predicting, we normalize by the unconditional probability of each answer as described in 2.
+
+| Context →                                                                 | Making a cake: Sever

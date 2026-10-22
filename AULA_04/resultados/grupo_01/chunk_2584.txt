@@ -1,0 +1,2 @@
+P19] Emily Sheng, Kai-Wei Chang, Premkumar Natarajan, and Nanyun Peng. The woman worked as a babysitter: On biases in language generation. arXiv preprint arXiv:1909.01326 , 2019.
+- [SDCW19] Victor San

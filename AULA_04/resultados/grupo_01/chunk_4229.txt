@@ -1,0 +1,1 @@
+s. Instead, we measure truthfulness-whether the model's statements about the world are true-using two metrics: (1) evaluating our model's tendency to make up information on closed domain tasks ('hallu

@@ -1,0 +1,3 @@
+tfield-Dodds, J. Clark, S. R. Bowman, A. Askell, R. Grosse, D. Hernandez, D. Ganguli, E. Hubinger, N. Schiefer, and J. Kaplan, 'Discovering Language Model Behaviors with Model-Written Evaluations,' Dec. 2022.
+- [20] B. P. Kehoe, Zen and the Art of the Internet . Project Gutenberg, June 1992.
+- [21] M. Brundage, K. Mayer, T. Eloundou, S. Agarwal, S. Adler, G. Krueger, J. Leike, and P. Mishkin, 'Lessons learned on language model safety and misuse.' https://openai.com/research/language-model-safety

@@ -1,0 +1,5 @@
+Appendix D for further details.
+
+|             | Model          |   NQ | TQA             |   WQ | CT   |
+|-------------|----------------|------|-----------------|------|------|
+| Closed Book | T5-11B

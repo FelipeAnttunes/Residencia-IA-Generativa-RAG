@@ -1,0 +1,5 @@
+dings.
+
+## A.3 Fine-tuning Procedure
+
+For fine-tuning, most model hyperparameters are the same as in pre-training, with the exception of the batch size, learning rate, and number of training epochs. T

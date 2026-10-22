@@ -1,0 +1,5 @@
+All models are trained with a batch size of 4M tokens. <!-- image -->
+
+## 2.4 Efficient implementation
+
+Wemake several optimizations to improve the training speed of our models. First, we use an efficient implementation of the causal multi-head attention to reduce memory usage and runtime.

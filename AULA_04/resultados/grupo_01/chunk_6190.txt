@@ -1,0 +1,3 @@
+gface.co/rag/
+
+To train the retriever and generator end-to-end, we treat the retrieved document as a latent variable. We propose two models that marginalize over the latent documents in different ways

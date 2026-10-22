@@ -1,0 +1,3 @@
+ésire détecter. Sa température T, supposée uniforme, est mesuréc à l'aide d'un thermomètre incorporé, constitué d'un matériau conducteur dont la résistance R(T) varie avec la température T; cette variation est caractérisée par le coefficient α = RI 1 dR L'ensemble possède la capacité thermique Cth.
+
+Un barreau, conducteur thermique, homogène, de longueur L, de section S et de conductivité thermique λ et sans échanges thermiques latéraux, relie le bolomètre à un thermostat de température T fixe.

@@ -1,0 +1,1 @@
+7 Note that a similar analysis can be carried out with B and the left-singular unitary matrices - we stick with A for our experiments.

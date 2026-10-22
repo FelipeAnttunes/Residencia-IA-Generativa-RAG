@@ -1,0 +1,1 @@
+In Advances in neural information processing systems , 2015. - [DMST19] Marie-Catherine De Marneffe, Mandy Simons, and Judith Tonhauser. The CommitmentBank: Investigating projection in naturally occurring discourse.

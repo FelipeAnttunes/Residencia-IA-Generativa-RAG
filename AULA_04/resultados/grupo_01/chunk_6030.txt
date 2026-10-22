@@ -1,0 +1,1 @@
+e Adpt H (0.8M) † | Batch Size # Epochs Learning Rate Bottleneck r Max Seq. Len.        | 10 3E-04       | 5 3E-04        | 10 3E-04       | 32 10 3E-04 8 128         | 5 3E-04              | 20 3E-04

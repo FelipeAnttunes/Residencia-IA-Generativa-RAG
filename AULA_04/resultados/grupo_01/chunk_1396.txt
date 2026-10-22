@@ -1,0 +1,1 @@
+GPT-3 on a standardized collection of datasets, the SuperGLUE benchmark [WPN + 19] [WPN + 19] [CLC + 19] [DMST19] [RBG11] [KCR + 18] [ZLL + 18] [DGM06] [BHDD + 06] [GMDD07] [BDD + 09] [PCC18] [PHR +

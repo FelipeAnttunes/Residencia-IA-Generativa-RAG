@@ -1,0 +1,3 @@
+ex from 2 to num. Next, a list prime is created, initializing it with the value 2. Then, the loop beginning at start and ending at end iterates through the values in the sieve array, checking each value to see if it is True. If it is, the value is appended to the list prime. Finally, the value of start is incremented, and the loop reiterates until all the elements in the sieve array are checked. At that point, the list contains all of the prime numbers between 2 and num.
+
+Figure 45: Model sample

@@ -1,0 +1,1 @@
+etecting the intentionally bad longer articles from the control model was ∼ 88% , while mean human accuracy at detecting the longer articles that were produced by GPT-3 175B was still barely above cha

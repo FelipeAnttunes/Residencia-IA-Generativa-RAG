@@ -1,0 +1,1 @@
+The result is shown in Table 13. Similar to our result on E2E NLG Challenge, reported in Section 5, LoRA performs better than or at least on-par with prefix-based approaches given the same number of trainable parameters. Table 13: GPT-2 with different adaptation methods on DART.

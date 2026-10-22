@@ -1,0 +1,3 @@
+de sua versão. Registrar quando a ferramenta foi utilizada facilita a replicabilidade da pesquisa e permite que futuros leitores compreendam o contexto tecnológico em que o trabalho foi produzido.
+
+A

@@ -1,0 +1,1 @@
+ntaminated (i.e. present in the training dataset). We show the final scores and corresponding percentile of human test takers for GPT-4 (with and without vision) on the full test, and if we extrapolat

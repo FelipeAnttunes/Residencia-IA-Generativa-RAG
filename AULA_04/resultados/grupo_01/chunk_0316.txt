@@ -1,0 +1,3 @@
+e the left-context-only version is referred to as a 'Transformer decoder' since it can be used for text generation.
+
+In order to train a deep bidirectional representation, we simply mask some percenta

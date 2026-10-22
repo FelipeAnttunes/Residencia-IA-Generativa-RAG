@@ -1,0 +1,13 @@
+| 20        |           | 45.2                     |                                                                  |                               |                                                             |                               | 42.8 40.6 48.4 51.9 53.5 65.2                          |                    |
+
+Figure H.1: All results for all SuperGLUE tasks.
+
+<!-- image -->
+
+Figure H.2: Results for SAT task.
+
+<!-- image -->
+
+<!-- image -->
+
+Figure H.3: All results for all Winograd

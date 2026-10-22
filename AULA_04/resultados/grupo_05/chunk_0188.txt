@@ -1,0 +1,3 @@
+resentations by comparing 'No NSP' to 'LTR &amp; No NSP'. The LTR model performs worse than the MLM model on all tasks, with large drops on MRPC and SQuAD.
+
+For SQuAD it is intuitively clear that a LTR model will perform poorly at token predictions, since the token-level hidden states have no rightside context. In order to make a good faith attempt at strengthening the LTR system, we added a randomly initialized BiLSTM on top. This does significantly improve results on SQuAD, but the results are

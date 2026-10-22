@@ -1,0 +1,5 @@
+52%             | 49%-54%                             | 16.9 (1 e -34)                      | 7.8%                         |
+
+Mean human accuracy (the ratio of correct assignments to non-neutral assignments per participant) at detecting that the intentionally bad articles were model generated was ∼ 86% where 50% is chance level performance. By contrast, mean human accuracy at detecting articles that were produced by the 175B parameter model was barely above chance at ∼ 52% (see Table 3.11). 5 Human abilities to detect model generated text appear to decrease as model size increases: there appears to be a trend towards chance accuracy with model size, and human detection of GPT-3 is close to chance. 6 This is true despite the fact that participants spend more time on each output as model size increases (see Appendix E).
+
+Examples of synthetic articles from GPT-3 are given in Figures 3.14 and 3.15. 7 Much of the text is-as indicated by the evaluations-difficult for humans to distinguish

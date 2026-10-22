@@ -1,0 +1,3 @@
+tare -fas como interpretação de imagens radiológicas para  classificação  de  câncer  de  pele 1 e  predi -ção de eventos cardiovasculares 22 .  No  entanto, essa superioridade técnica não implica neutra -lidade  ética.  Como  advertem  alguns  autores, o  desempenho  dos  algoritmos  depende  forte -mente da qualidade, diversidade e representativi -dade dos dados utilizados em seu treinamento 21 .
+
+Diversos estudos apontam que sistemas trei -nados  com  dados  historicamente  enviesados tendem

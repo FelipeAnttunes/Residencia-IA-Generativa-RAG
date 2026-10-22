@@ -1,0 +1,1 @@
+- LoRA is orthogonal to many prior methods and can be combined with many of them, such as prefix-tuning. We provide an example in Appendix E. Terminologies and Conventions We make frequent references to the Transformer architecture and use the conventional terminologies for its dimensions.

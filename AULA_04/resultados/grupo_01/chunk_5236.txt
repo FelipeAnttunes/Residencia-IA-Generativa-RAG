@@ -1,0 +1,1 @@
+are finetuned on mathematical data. The numbers for PaLM and Minerva are taken from Lewkowycz et al. (2022), and we compare with and without maj1@k . maj1@k denotes evaluations where we generate k sa

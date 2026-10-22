@@ -1,0 +1,1 @@
+I.1. Dans cette première partie, on étudie le comportement du bolomètre en régime stationnaire, à la température de fonctionncment T = T0.

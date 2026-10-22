@@ -1,0 +1,5 @@
+guage models to adopt:
+
+In Figure 10, we show one exploit using adversarial system messages (which are intended to help set the behavior of the model). Adversarial system messages are one example of an exploit that can circumvent some of the safety mitigations of GPT-4-launch.
+
+- Adopt layers of mitigations throughout the model system: As models get more powerful and are adopted more widely, it is critical to have multiple levels of defense, including changes to the model itself, oversight and m

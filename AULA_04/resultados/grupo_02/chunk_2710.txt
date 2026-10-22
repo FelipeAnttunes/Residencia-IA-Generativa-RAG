@@ -1,0 +1,11 @@
+model depth (see Appendix D.8).
+
+## 3.3 Performance with Dataset Size and Compute
+
+We display empirical trends for the test loss as a function of dataset size D (in tokens) and training compute C in Figure 1.
+
+For the trend with D we trained a model with ( n layer , n embd ) = (36 , 1280) on fixed subsets of the WebText2 dataset. We stopped training once the test loss ceased to decrease. We see that the resulting test losses can be fit with simple power-law
+
+<!-- formula-not-decoded -->
+
+in the

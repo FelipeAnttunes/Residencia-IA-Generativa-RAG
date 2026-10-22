@@ -1,0 +1,6 @@
+y smoother
+- Structures that allow broader public participation into decisions regarding what is considered the 'optimal' behavior for these models
+- Evaluations for risky emergent behaviors, such as situational awareness, persuasion, and long-horizon planning
+- Interpretability, explainability, and calibration, to address the current nature of 'black-box' AI models. We also encourage research into effective means of promoting AI literacy to aid appropriate scrutiny to model outputs.
+
+As we see

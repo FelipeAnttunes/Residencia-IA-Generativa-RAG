@@ -1,0 +1,7 @@
+for their partnership, especially Microsoft Azure for supporting model training with infrastructure design and management, and the Microsoft Bing team and Microsoft's safety teams for their partnership on safe deployment.
+
+We are grateful to our expert adversarial testers and red teamers who helped test our models at early stages of development and informed our risk assessments as well as the System Card.
+
+11 All author lists sorted alphabetically.
+
+Participation in this red teaming process is

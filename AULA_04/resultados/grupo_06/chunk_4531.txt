@@ -1,0 +1,9 @@
+We regularize all our models with 10% dropout, and by tracking test loss and stopping once it is no longer decreasing. The results are displayed in Figure 9, including a fit to the four parameters α N , α D , N c , D c in Equation (1.5):
+
+Table 2 Fits to L ( N,D )
+
+| Parameter   | α N     | α D     | N c           | D c           |
+|-------------|---------|---------|---------------|---------------|
+| Value       | 0 . 076 | 0 . 103 | 6 . 4 × 10 13 | 1 . 8 × 10 13 |
+
+We obtain an excellent fit,

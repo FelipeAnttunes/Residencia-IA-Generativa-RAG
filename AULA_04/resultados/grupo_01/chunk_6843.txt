@@ -1,0 +1,2 @@
+rate schedules. But we may have neglected to tune some hyperparameter (e.g. intialization scale or momentum) that have an important effect on scaling.
+- The optimal choice of learning rate is sensitiv

@@ -1,0 +1,5 @@
+], may provide a useful framework for thinking about some of our scaling relations. Our results on optimization, such as the shape of learning curves, can likely be explained using a noisy quadratic model, which can provide quite accurate predictions [ZLN + 19] in realistic settings. Making this connection quantitative will require a characterization of the Hessian spectrum [Pap18, GKX19, GARD18].
+
+## 8 Discussion
+
+We have observed consistent scalings of language model log-likelihood loss with n

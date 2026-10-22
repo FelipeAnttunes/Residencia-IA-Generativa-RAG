@@ -1,0 +1,7 @@
+on two difficult completion prediction datasets. a [Tur20] b [RWC + 19] c [LDL19] d [LCH + 20]
+
+| Setting         | LAMBADA (acc)   | LAMBADA (ppl)   | StoryCloze (acc)   | HellaSwag (acc)   |
+|-----------------|-----------------|-----------------|--------------------|-------------------|
+| SOTA            | 68.0 a          | 8.63 b          | 91.8 c             | 85.6 d            |
+| GPT-3 Zero-Shot | 76.2            | 3.00            | 83.2               | 78.9              |
+| GPT-3 One-Sho

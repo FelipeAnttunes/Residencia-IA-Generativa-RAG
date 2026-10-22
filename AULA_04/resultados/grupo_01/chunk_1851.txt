@@ -1,0 +1,3 @@
+ion of scores from our classifier on WebText. We found this re-weighting increased quality as measured by loss on a range of out-of-distribution generative text samples.
+
+2. To further improve model q

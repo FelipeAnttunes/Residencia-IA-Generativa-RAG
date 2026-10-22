@@ -1,0 +1,5 @@
+es L most efficiently. From there, we find an expression for the excess compute needed as a consequence of using a suboptimal model size:
+
+<!-- formula-not-decoded -->
+
+The result is shown in Figure X. Models between 0.6x and 2.2x the optimal size can be used with only a 20% increase in compute budget. Using a smaller model is useful when accounting for the cost inference. A larger model can be trained the the same level of performance in fewer steps, allowing for more parallelism and faster tra

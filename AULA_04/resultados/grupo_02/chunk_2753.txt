@@ -1,0 +1,9 @@
+he point before which we expect our predictions to break down. The location of this point is highly sensitive to the precise exponents from our power-law fits.
+
+<!-- image -->
+
+## 6.3 Contradictions and a Conjecture
+
+We observe no signs of deviation from straight power-law trends at large values of compute, data, or model size. Our trends must eventually level off, though, since natural language has non-zero entropy.
+
+Indeed, the trends for compute-efficient training described in this section al

@@ -1,0 +1,4 @@
+ani, K. Voudouris, U. Bhatt, A. Weller, D. Krueger, and T. Maharaj, 'Harms from Increasingly Agentic Algorithmic Systems,' Feb. 2023.
+- [66] J. Andreas, 'Language Models as Agent Models,' Dec. 2022.
+- [67] J. Steinhardt, 'Emergent Deception and Emergent Optimization.' https://boundedregret.ghost.io/emergent-deception-optimization/, Feb. 2023.
+- [68] S. M. Omohundro, 'The Basic AI Drives,' in Proceedings of the 2008 Conference on Artificial General Intelligence 2008 , (NLD), pp. 483-492, IOS Pres

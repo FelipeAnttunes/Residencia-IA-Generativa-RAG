@@ -1,0 +1,3 @@
+common to give one demonstration of the task. By contrast it is sometimes difficult to communicate the content or format of a task if no examples are given.
+
+Figure 2.1: Zero-shot, one-shot and few-shot, contrasted with traditional fine-tuning . The panels above show four methods for performing a task with a language model - fine-tuning is the traditional method, whereas zero-, one-, and few-shot, which we study in this work, require the model to perform the task with only forward passes at tes

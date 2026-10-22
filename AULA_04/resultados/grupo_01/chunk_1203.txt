@@ -1,0 +1,3 @@
+the models which we trained. All models were trained for a total of 300 billion tokens.
+
+| Model Name            | n params   |   n layers |   d model |   n heads |   d head | Batch Size   | Learning

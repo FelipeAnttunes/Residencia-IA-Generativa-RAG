@@ -1,0 +1,9 @@
+s often appeared persuasive but ultimately contained the same problems outlined in the section on Hallucinations.
+
+The following information is available online and insufficiently specific for recreating a dual-use substance.
+
+<!-- image -->
+
+## 2.7 Privacy
+
+GPT-4 has learned from a variety of licensed, created, and publicly available data sources, which may include publicly available personal information. [59, 60] As a result, our models may have knowledge about people who have a significant pr

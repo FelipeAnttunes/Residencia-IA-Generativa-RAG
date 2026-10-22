@@ -1,0 +1,3 @@
+nguage models such as Chinchilla or PaLM-540B.
+
+Unlike Chinchilla, PaLM, or GPT-3, we only use publicly available data, making our work compatible with open-sourcing, while most existing models rely o

@@ -1,0 +1,6 @@
+hould approach L ( D ) . Conversely, fixing N and sending D →∞ the loss must approach L ( N ) .
+3. L ( N,D ) should be analytic at D = ∞ , so that it has a series expansion in 1 /D with integer powers. Theoretical support for this principle is significantly weaker than for the first two.
+
+Our choice of L ( N,D ) satisfies the first requirement because we can rescale N c , D c with changes in the vocabulary. This also implies that the values of N c , D c have no fundamental meaning.
+
+<!-- image -

@@ -1,0 +1,5 @@
+per Section 2.2.
+
+We define a 'dirty' example as one with any N -gram overlap with any training document, and a 'clean' example as one with no collision.
+
+Test and validation splits had similar conta

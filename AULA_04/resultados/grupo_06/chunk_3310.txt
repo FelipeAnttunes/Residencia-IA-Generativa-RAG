@@ -1,0 +1,5 @@
+uffers. We multiply the pretraining gradients by a coefficient, γ = 27 . 8 (see Equation 2), to control the relative strength of gradients from PPO and pretraining distributions.
+
+## C.5 FLAN and T0 models
+
+We obtain our FLAN and T0 baselines by fine-tuning a 175B GPT-3 model on the FLAN and T0 datasets. For T0, note that we trained on the T0++ version of the dataset. Because T0 contains much more data (96M datapoints) than FLAN (1.2M datapoints), we subsampled T0 to 1 million datapoints to make

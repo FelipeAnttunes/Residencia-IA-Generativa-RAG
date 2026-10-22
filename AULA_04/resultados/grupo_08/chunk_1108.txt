@@ -1,0 +1,1 @@
+- [Fyo00] Yaroslav Fyodorov. A natural logic inference system, 2000. - [GG19] Hila Gonen and Yoav Goldberg.

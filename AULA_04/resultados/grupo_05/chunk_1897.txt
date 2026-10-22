@@ -1,0 +1,16 @@
+e 2: Illustrative prompts from our API prompt dataset. These are fictional examples inspired by real usage-see more examples in Appendix A.2.1.
+
+| Use-case       | (%)   |
+|----------------|-------|
+| Generation     | 45.6% |
+| Open QA        | 12.4% |
+| Brainstorming  | 11.2% |
+| Chat           | 8.4%  |
+| Rewrite        | 6.6%  |
+| Summarization  | 4.2%  |
+| Classification | 3.5%  |
+| Other          | 3.5%  |
+| Closed QA      | 2.6%  |
+| Extract        | 1.9%  |
+
+| Use-case      | Prompt

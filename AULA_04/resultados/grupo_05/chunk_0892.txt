@@ -1,0 +1,5 @@
+2-question quizzes per model, each consisting of half human written and half model generated articles. Comprehension questions were added and articles were shown to participants in 3 stages at 30 second intervals to encourage closer reading. Participants were paid $12 for this task. Model generation selection methods, exclusion criteria, and statistical tests mirror those of the previous experiments.
+
+## F Additional Samples from GPT-3
+
+GPT-3 adapts well to many tasks other than the ones explore

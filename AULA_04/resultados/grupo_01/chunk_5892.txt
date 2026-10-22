@@ -1,0 +1,1 @@
+ubspace similarity between the column vectors of A r =64 from two random seeds, for both ∆ W q and ∆ W v in the 48-th layer. Right: the same heat-map between the column vectors of two random Gaussian

@@ -1,0 +1,4 @@
+oth RAG models are equivalent.
+
+| Model               |   NQ | TQA         | WQ          |   CT | Jeopardy-QGen   | Jeopardy-QGen   | MSMarco   | MSMarco   | FVR-3          | FVR-2          |
+|-------

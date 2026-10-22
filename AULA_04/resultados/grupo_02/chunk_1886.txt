@@ -1,0 +1,4 @@
+|
+| rewrite    | This is the summary of a Broadway play: """ {summary} """ This is the outline of the commercial for that play: """                                                |
+| rewrite    | Translate this sentence to Spanish:                                                                                                                               |
+| rewrite    | Create turn-by-turn navigation given this text: Go west

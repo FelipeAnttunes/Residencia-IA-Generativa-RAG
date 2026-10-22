@@ -1,0 +1,1 @@
+mbling and word manipulation tasks, in zero-, one-, and few-shot settings. CL is 'cycle letters in word', A1 is anagrams of but the first and last letters, A2 is anagrams of all but the first and last

@@ -1,0 +1,1 @@
+HumanEval generations are done in zero-shot and MBBP with 3-shot prompts similar to Austin et al. (2021). The values marked with ∗ are read from figures in Chowdhery et al.

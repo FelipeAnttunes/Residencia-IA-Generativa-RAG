@@ -1,0 +1,3 @@
+ard, we normalize the reward model using a bias so that the labeler demonstrations achieve a mean score of 0 before doing RL.
+
+Reinforcement learning (RL). Once again following Stiennon et al. (2020),

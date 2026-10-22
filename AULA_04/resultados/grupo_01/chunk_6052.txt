@@ -1,0 +1,5 @@
+|
+
+## E COMBINING LORA WITH PREFIX TUNING
+
+LoRA can be naturally combined with existing prefix-based approaches. In this section, we evaluate two combinations of LoRA and variants of prefix-tuning

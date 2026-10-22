@@ -1,0 +1,3 @@
+y smoother
+- Structures that allow broader public participation into decisions regarding what is considered the 'optimal' behavior for these models
+- Evaluations for risky emergent behaviors, such as

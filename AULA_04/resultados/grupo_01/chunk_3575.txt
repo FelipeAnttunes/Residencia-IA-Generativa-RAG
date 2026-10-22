@@ -1,0 +1,3 @@
+eing more open to requests it can safely fulfill. One objective here is to discourage users from disregarding the model's refusals.
+
+However, it's worth noting that GPT-4 still displays a tendency to

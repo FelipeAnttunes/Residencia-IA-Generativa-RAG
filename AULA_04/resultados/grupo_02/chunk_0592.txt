@@ -1,0 +1,4 @@
+ndom punctuation or space character is inserted between each letter of a word, and the model must output the original word. Example: s.u!c/c!e.s s i/o/n = succession.
+- Reversed words (RW) - The model is given a word spelled backwards, and must output the original word. Example: stcejbo → objects.
+
+For each task we generate 10,000 examples, which we chose to be the top 10,000 most frequent words as measured by [Nor09] of length more than 4 characters and less than 15 characters. The few-shot res

@@ -1,0 +1,7 @@
+gure 1, C is used for next sentence prediction (NSP). 5 Despite its simplicity, we demonstrate in Section 5.1 that pre-training towards this task is very beneficial to both QA and NLI. 6
+
+5 The final model achieves 97%-98% accuracy on NSP.
+
+6 The vector C is not a meaningful sentence representation without fine-tuning, since it was trained with NSP.
+
+Figure 2: BERT input representation. The input embeddings are the sum of the token embeddings, the segmentation embeddings and the position embeddi

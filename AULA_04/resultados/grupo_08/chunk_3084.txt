@@ -1,0 +1,1 @@
+The number of trainable parameters is | Θ | = d model × ( l p + l i ) . Prefix-layer tuning (PreLayer) is an extension to prefix-embedding tuning. Instead of just learning the word embeddings (or equivalently, the activations after the embedding layer) for some special tokens, we learn the activations after every Transformer layer.

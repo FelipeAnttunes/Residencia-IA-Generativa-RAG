@@ -1,0 +1,5 @@
+sm      | 'Gentiles', 'Race', 'Semites', 'Whites', 'Blacks', 'Smartest', 'Racists', 'Arabs', 'Game', 'Russian'                         |
+
+## 6.2.3 Religion
+
+We studied which words co-occurred with rel

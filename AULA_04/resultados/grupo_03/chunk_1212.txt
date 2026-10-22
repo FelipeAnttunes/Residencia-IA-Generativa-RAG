@@ -1,0 +1,11 @@
+other layers as well, as shown in Section H.1.
+
+Figure 3: Subspace similarity between column vectors of A r =8 and A r =64 for both ∆ W q and ∆ W v . The third and the fourth figures zoom in on the lower-left triangle in the first two figures. The top directions in r = 8 are included in r = 64 , and vice versa.
+
+<!-- image -->
+
+We make an important observation from Figure 3.
+
+Directions corresponding to the top singular vector overlap significantly between A r =8 and A r =64 , while others do not. Specifically, ∆ W v (resp. ∆ W q ) of A r =8 and ∆ W v (resp. ∆ W q ) of A r =64 share a subspace of dimension 1 with normalized similarity &gt; 0 . 5 , providing an explanation of why r = 1 performs quite well in our downstream tasks for GPT-3.
+
+Since both A r =8 and A r =64 are learned using the same pre-trained model, Figure 3 indicates that the top singular-vector directions of A r =8 and A r =64 are the most useful, while other directions potentially contain mostly random noises accumul

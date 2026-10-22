@@ -1,0 +1,2 @@
+eoffrey Hinton, Oriol Vinyals, and Jeff Dean. Distilling the knowledge in a neural network. arXiv preprint arXiv:1503.02531 , 2015.
+- [HYC01] Sepp Hochreiter, A Steven Younger, and Peter R Conwell. Le

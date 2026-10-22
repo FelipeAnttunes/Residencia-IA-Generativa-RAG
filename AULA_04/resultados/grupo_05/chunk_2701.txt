@@ -1,0 +1,5 @@
+5.3866 , 2014.
+- Mikhail Khodak, Neil Tenenholtz, Lester Mackey, and Nicol` o Fusi. Initialization and regularization of factorized neural layers, 2021.
+- Diederik P. Kingma and Jimmy Ba. Adam: A method for stochastic optimization, 2017.
+- Dmitry Lepikhin, HyoukJoong Lee, Yuanzhong Xu, Dehao Chen, Orhan Firat, Yanping Huang, Maxim Krikun, Noam Shazeer, and Zhifeng Chen. Gshard: Scaling giant models with conditional computation and automatic sharding, 2020.
+- Brian Lester, Rami Al-Rfou, and Noah

@@ -1,0 +1,3 @@
+l language. In this scenario, we would expect the loss trend to level off at or before L ∗ .
+
+We can guess at the functional form of L ( C min ) as it levels off by considering a version of our traini

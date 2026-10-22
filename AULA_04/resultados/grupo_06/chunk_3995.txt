@@ -1,0 +1,5 @@
+| 91.3                              | 91.3                              | 91.7                              |
+
+Table 5: Validation accuracy on WikiSQL and MultiNLI after applying LoRA to different types of attention weights in GPT-3, given the same number of trainable parameters. Adapting both W q and W v gives the best performance overall. We find the standard deviation across random seeds to be consistent for a given dataset, which we report in the first column.
+
+Note that putting all the

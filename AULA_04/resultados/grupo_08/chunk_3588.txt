@@ -1,0 +1,5 @@
+We see that the resulting test losses can be fit with simple power-law
+
+<!-- formula-not-decoded -->
+
+in the dataset size. The data and fit appear in Figure 1. The total amount of non-embedding compute used during training can be estimated as C = 6 NBS , where B is the batch size, S is the number of parameter updates, and the factor of 6 accounts for the forward and backward passes.

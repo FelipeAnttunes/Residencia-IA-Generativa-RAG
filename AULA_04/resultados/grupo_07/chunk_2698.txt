@@ -1,0 +1,1 @@
+Figure 38: Human evaluation metrics as a function of learning rates.

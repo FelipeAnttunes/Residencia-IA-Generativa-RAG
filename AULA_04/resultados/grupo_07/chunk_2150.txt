@@ -1,0 +1,1 @@
+Patent Search: Checks if a compound is novel or patented. Give this tool only a SMILES string

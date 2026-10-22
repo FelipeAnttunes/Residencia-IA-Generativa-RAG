@@ -1,0 +1,4 @@
+|                          90 |
+| LLaMA-65B  | A100-80GB  | 400W                    |   1,022,362 | 449MWh                    |                         173 |
+
+Scaling. There is a long history of scaling for language models, for both the model and dataset sizes. Brants et al. (2007) showed the benefits of using language models trained on 2 trillion tokens, resulting in 300 billion n -grams, on the quality of machine translation. While this work relied on a simple smoothing technique, called Stu

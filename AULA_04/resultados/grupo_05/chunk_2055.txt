@@ -1,0 +1,4 @@
+di: Generative discriminator guided sequence generation. arXiv preprint arXiv:2009.06367 .
+- Kreutzer, J., Khadivi, S., Matusov, E., and Riezler, S. (2018). Can neural machine translation be improved with user feedback? arXiv preprint arXiv:1804.05958 .
+- Lawrence, C. and Riezler, S. (2018). Improving a neural semantic parser by counterfactual learning from human bandit feedback. arXiv preprint arXiv:1805.01252 .
+- Leike, J., Krueger, D., Everitt, T., Martic, M., Maini, V., and Legg, S. (2018).

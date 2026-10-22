@@ -1,0 +1,12 @@
+| Hyperparameters                              | Adaptation                                      | MNLI-100                  | MNLI-1k           | MNLI-10K                  | MNLI-392K         |
+|----------------------------------------------|-------------------------------------------------|---------------------------|-------------------|---------------------------|-------------------|
+| Optimizer                                    | -                                               | AdamW                     | AdamW             | AdamW                     | AdamW             |
+| Warmup Tokens LR Schedule Batch Size # Epoch | - - - -                                         | 20 40                     | 20 40             | 250,000 Linear 100 4      | 128 2             |
+| Learning Rate                                | FineTune PrefixEmbed PrefixLayer LoRA           | 5.00E-6 2.00E-04 5.00E-05 | 2.00E-04 5.00E-05 | 4.00E-04 5.00E-05 2.00E-4 | 5.00E-04 1.00E-04 |
+| Adaptation- Specific                         | PrefixEmbed l p PrefixEmbed l i PrefixTune LoRA | 16                        | 32 l p r q =      | 64 8 l i = 8 r v = 8      | 256               |
+
+where our similarity is defined as:
+
+<!-- formula-not-decoded -->
+
+This similarity satisfies that if U i A and U j B share the same column span, then φ ( A,B,i,j ) = 1 . If they are completely orthogonal, then φ ( A,B,i,j ) = 0 . Otherwise, φ ( A,B,i,j ) ∈ (0 , 1) .

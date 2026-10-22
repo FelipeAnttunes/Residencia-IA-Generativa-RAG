@@ -1,0 +1,3 @@
+ends directly on model size except through the value of the loss that has been attained. These results can be used to predict how training time and compute will vary with the batch size. To utilize both training time and compute as effectively as possible, it is best to train with a batch size B ≈ B crit . Training at B ≫ B crit minimizes the number of training steps, while B ≪ B crit minimizes the use of compute.
+
+More specifically, it was demonstrated that for a wide variety of neural network

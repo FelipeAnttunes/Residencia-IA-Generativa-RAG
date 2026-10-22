@@ -1,0 +1,2 @@
+rassmann discriminant analysis: a unifying view on subspace-based learning. In ICML , pp. 376-383, 2008. URL https://doi.org/10.1145/1390156. 1390204 .
+- Karen Hambardzumyan, Hrant Khachatrian, and Jo

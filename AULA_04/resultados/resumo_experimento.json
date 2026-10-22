@@ -1,0 +1,112 @@
+[
+  {
+    "grupo": 1,
+    "estrategia": "Fixo",
+    "configuracao": "200 caracteres, sem overlap",
+    "quantidade": 7279,
+    "media": 191.82813573293035,
+    "efeito": "Alta fragmentação",
+    "vantagem": "Alta especificidade",
+    "limitacao": "Pode cortar ideias ou frases",
+    "quando": "Buscas muito específicas"
+  },
+  {
+    "grupo": 2,
+    "estrategia": "Fixo",
+    "configuracao": "500 caracteres, sem overlap",
+    "quantidade": 2969,
+    "media": 479.7409902324015,
+    "efeito": "Fragmentação moderada",
+    "vantagem": "Bom equilíbrio entre tamanho e precisão",
+    "limitacao": "Pode dividir uma ideia entre chunks",
+    "quando": "Uso geral"
+  },
+  {
+    "grupo": 3,
+    "estrategia": "Fixo",
+    "configuracao": "1000 caracteres, sem overlap",
+    "quantidade": 1493,
+    "media": 971.5150703281982,
+    "efeito": "Maior preservação de contexto",
+    "vantagem": "Mais informação por chunk",
+    "limitacao": "Pode trazer informação desnecessária",
+    "quando": "Consultas que precisam de contexto"
+  },
+  {
+    "grupo": 4,
+    "estrategia": "Fixo",
+    "configuracao": "2000 caracteres, sem overlap",
+    "quantidade": 749,
+    "media": 1960.9826435246996,
+    "efeito": "Baixa fragmentação",
+    "vantagem": "Grande quantidade de contexto",
+    "limitacao": "Pode reduzir a precisão da recuperação",
+    "quando": "Quando contexto amplo é importante"
+  },
+  {
+    "grupo": 5,
+    "estrategia": "Fixo",
+    "configuracao": "500 caracteres, overlap 50 (10%)",
+    "quantidade": 3299,
+    "media": 479.84995453167625,
+    "efeito": "Sobreposição leve",
+    "vantagem": "Ajuda a preservar continuidade",
+    "limitacao": "Gera mais chunks e redundância",
+    "quando": "Quando pequenas perdas de contexto são relevantes"
+  },
+  {
+    "grupo": 6,
+    "estrategia": "Fixo",
+    "configuracao": "500 caracteres, overlap 200 (40%)",
+    "quantidade": 4943,
+    "media": 479.8383572729112,
+    "efeito": "Sobreposição pesada",
+    "vantagem": "Maior preservação de contexto",
+    "limitacao": "Maior redundância e processamento",
+    "quando": "Quando preservar contexto é prioridade"
+  },
+  {
+    "grupo": 7,
+    "estrategia": "Parágrafo",
+    "configuracao": "Um parágrafo por chunk",
+    "quantidade": 4025,
+    "media": 367.65465838509317,
+    "efeito": "Respeita a estrutura dos parágrafos",
+    "vantagem": "Preserva ideias naturalmente agrupadas",
+    "limitacao": "Tamanho dos chunks varia",
+    "quando": "Textos organizados em parágrafos"
+  },
+  {
+    "grupo": 8,
+    "estrategia": "Sentença",
+    "configuracao": "Agrupamento de 3 sentenças",
+    "quantidade": 4115,
+    "media": 356.3897934386391,
+    "efeito": "Agrupamento de sentenças",
+    "vantagem": "Boa granularidade semântica",
+    "limitacao": "Pode separar contextos maiores",
+    "quando": "Textos explicativos e narrativos"
+  },
+  {
+    "grupo": 9,
+    "estrategia": "Recursivo",
+    "configuracao": "Separadores hierárquicos",
+    "quantidade": 2031,
+    "media": 729.3476120137863,
+    "efeito": "Divisão hierárquica",
+    "vantagem": "Equilibra contexto e fragmentação",
+    "limitacao": "Resultado depende dos separadores",
+    "quando": "Documentos variados"
+  },
+  {
+    "grupo": 10,
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "quantidade": 707,
+    "media": 2107.117397454031,
+    "efeito": "Preserva estrutura semântica",
+    "vantagem": "Mantém as seções do documento",
+    "limitacao": "Pode gerar chunks grandes",
+    "quando": "Documentos Markdown estruturados"
+  }
+]

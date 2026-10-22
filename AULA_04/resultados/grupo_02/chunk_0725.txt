@@ -1,0 +1,3 @@
+th [MKXS18] and utilized for some tasks (such as summarizing) in a language model with [RWC + 19]. The notion of presenting tasks in natural language was also explored in the text-to-text transformer [RSR + 19], although there it was applied for multi-task fine-tuning rather than for in-context learning without weight updates.
+
+Another approach to increasing generality and transfer-learning capability in language models is multi-task learning [Car97], which fine-tunes on a mixture of downstream

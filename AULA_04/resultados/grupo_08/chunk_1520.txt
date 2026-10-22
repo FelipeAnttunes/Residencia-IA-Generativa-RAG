@@ -1,0 +1,5 @@
+5 Autonomously replicate is a reference to self-replication, a concept that dates back at least as far as the 1988, to the self-replicating computer worms, 'Morris worm', written by Robert Morris.[20]
+
+## 2 GPT-4 Observed Safety Challenges
+
+GPT-4 demonstrates increased performance in areas such as reasoning, knowledge retention, and coding, compared to earlier models such as GPT-2[22] and GPT-3.[10] Many of these improvements also present new safety challenges, which we highlight in this section. We conducted a range of qualitative and quantitative evaluations of GPT-4. These evaluations helped us gain an understanding of GPT-4's capabilities, limitations, and risks; prioritize our mitigation efforts; and iteratively test and build safer versions of the model.

@@ -1,0 +1,5 @@
+erved on OpenBookQA. GPT-3 sets SOTA on the new PIQA dataset in all evaluation settings.
+
+## 3.6 Reading Comprehension
+
+Next we evaluate GPT-3 on the task of reading comprehension. We use a suite of 5 datasets including abstractive, multiple choice, and span based answer formats in both dialog and single question settings. We observe a wide spread in GPT-3's performance across these datasets suggestive of varying capability with different answer formats. In general we observe GPT-3 is on par wit

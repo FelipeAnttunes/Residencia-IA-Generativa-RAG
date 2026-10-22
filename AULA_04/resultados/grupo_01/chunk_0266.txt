@@ -1,0 +1,1 @@
+ective enables the representation to fuse the left and the right context, which allows us to pretrain a deep bidirectional Transformer. In addition to the masked language model, we also use a 'next se

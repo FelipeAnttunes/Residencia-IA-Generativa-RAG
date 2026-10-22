@@ -1,0 +1,3 @@
+ifference between the means of the participant accuracies of each model and the control model and report the normalized difference in the means (as the t-statistic) and the p-value.
+
+6 If a model cons

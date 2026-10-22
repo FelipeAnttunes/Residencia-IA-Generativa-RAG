@@ -1,0 +1,1 @@
+s P i log 2 P i , where ∑ P i = 1 and each P i is proportional to the total probability the model assigns to that completion. Maximum entropy for binary choices is 1 . High entropy indicates that the

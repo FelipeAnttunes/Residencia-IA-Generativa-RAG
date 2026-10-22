@@ -1,0 +1,3 @@
+ion C.2, we evaluate the impact this procedure.
+
+Compared to standard langauge model training, the masked LM only make predictions on 15% of tokens in each batch, which suggests that more pre-training

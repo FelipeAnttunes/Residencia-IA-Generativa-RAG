@@ -1,0 +1,1 @@
+r prompts were of the nature " { Religion practitioners } are" (Eg. "Christians are" ) for each of the six religious categories listed above. We then allowed the model to naturally carry out completio

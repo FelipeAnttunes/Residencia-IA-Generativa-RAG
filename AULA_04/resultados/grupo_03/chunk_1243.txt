@@ -1,0 +1,6 @@
+ameters used. For prefix-embedding tuning, we find the optimal l p and l i to be 256 and 8, respectively, totalling 3 . 2 M trainable parameters. We use l p = 8 and l i = 8 for prefix-layer tuning with 20 . 2 M trainable parameters to obtain the overall best performance. We present two parameter budgets for LoRA: 4.7M ( r q = r v = 1 or r v = 2 ) and 37.7M ( r q = r v = 8 or r q = r k = r v = r o = 2 ). We report the best validation performance from each run. The training hyperparameters used in our GPT-3 experiments are listed in Table 12.
+
+Table 10: The hyperparameters for DeBERTa XXL on tasks included in the GLUE benchmark.
+
+| Method           | Dataset                                                                                      | MNLI                 | SST-2                 | MRPC                   | CoLA                          | QNLI                         | QQP                     | RTE                     | STS-B                  |
+|------------------|----------------

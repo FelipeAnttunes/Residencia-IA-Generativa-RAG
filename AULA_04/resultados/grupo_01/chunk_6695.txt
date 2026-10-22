@@ -1,0 +1,7 @@
+age models. The critical batch size can be fit with a power-law in the loss
+
+<!-- formula-not-decoded -->
+
+where B ∗ ≈ 2 × 10 8 and α B ≈ 0 . 21 .
+
+We have chosen this parameterization for B crit ( L

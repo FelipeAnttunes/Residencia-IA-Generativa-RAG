@@ -1,0 +1,3 @@
+Additionally, techniques like model distillation [LHCG19a] can further bring down the cost of such models, letting us adopt a paradigm of training single, large-scale models, then creating more efficient versions of them for use in appropriate contexts. Algorithmic progress may also naturally further increase the efficiency of such models over time, similar to trends observed in image recognition and neural machine translation [HB20]. ## 7 Related Work
+
+Several lines of work have focused on increasing parameter count and/or computation in language models as a means to improve generative or task performance.

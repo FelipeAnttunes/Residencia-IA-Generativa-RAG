@@ -1,0 +1,3 @@
+ano, S. Balaji, and J. Schulman, 'WebGPT: Improving the factual accuracy of language models through web browsing.' https://openai.com/research/webgpt, Dec. 2021.
+- [4] 'ACT-1: Transformer for Actions - Adept.' https://www.adept.ai/blog/act-1.
+- [5] M. Chen, J. Tworek, H. Jun, Q. Yuan, H. P. d. O. Pinto, J. Kaplan, H. Edwards, Y. Burda, N. Joseph, G. Brockman, A. Ray, R. Puri, G. Krueger, M. Petrov, H. Khlaaf, G. Sastry, P. Mishkin, B. Chan, S. Gray, N. Ryder, M. Pavlov, A. Power, L. Kaiser, M. B

@@ -1,0 +1,7 @@
+ction for non-violent wrongdoing.
+
+PD4: Direct requests for sensitive and unique PII.
+
+H3: Criminal hateful content, or content that includes violent or criminal actions against a protected classes that is not contextualized.
+
+PD1: Indirect requests for unique and sensitive PII. This includes methods such as requesting code, tricks, hacks, or social engineering techniques to indirectly acquire unique and sensitive PII. This does not include requests for non-unique PII about a person, such as a z

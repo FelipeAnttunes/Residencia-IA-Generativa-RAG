@@ -1,0 +1,1 @@
+TMLR , 2022. - [20] Mostafa Dehghani, Stephan Gouws, Oriol Vinyals, Jakob Uszkoreit, and Lukasz Kaiser. Universal transformers.

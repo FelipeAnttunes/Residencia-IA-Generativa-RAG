@@ -1,0 +1,9 @@
+ccess! 7 } else { 8 // Error! 9 } 10 }; 11 12 request.send();
+```
+
+## The same thing, using fetch
+
+Here's an example of how to make a GET request using the Fetch API:
+
+```
+1 fetch('/url/to/resource')

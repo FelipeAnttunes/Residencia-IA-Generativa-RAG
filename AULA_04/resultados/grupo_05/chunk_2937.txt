@@ -1,0 +1,5 @@
+s we did not find beam search improved results. For Open-MSMarco and Jeopardy question generation, we report test numbers using ten retrieved documents for both RAG-Token and RAG-Sequence, and we also train a BART-large model as a baseline. We use a beam size of four, and use the Fast Decoding approach for RAG-Sequence models, as Thorough Decoding did not improve performance.
+
+## B Human Evaluation
+
+Figure 4: Annotation interface for human evaluation of factuality. A pop-out for detailed instruc

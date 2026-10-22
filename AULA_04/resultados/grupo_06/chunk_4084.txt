@@ -1,0 +1,7 @@
+equence-length scenario. We tweak the colormap for better visibility.
+
+<!-- image -->
+
+## C DATASET DETAILS
+
+GLUEBenchmark is a wide-ranging collection of natural language understanding tasks. It includes MNLI (inference, Williams et al. (2018)), SST-2 (sentiment analysis, Socher et al. (2013)), MRPC (paraphrase detection, Dolan &amp; Brockett (2005)), CoLA (linguistic acceptability, Warstadt et al. (2018)), QNLI (inference, Rajpurkar et al. (2018)), QQP 8 (question-answering), RTE (inference),

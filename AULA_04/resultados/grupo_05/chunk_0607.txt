@@ -1,0 +1,7 @@
+.5              | 65.4            |
+
+Figure 3.6: GPT-3 results on PIQA in the zero-shot, one-shot, and few-shot settings. The largest model achieves a score on the development set in all three conditions that exceeds the best recorded score on the task.
+
+<!-- image -->
+
+On Winograd we test GPT-3 on the original set of 273 Winograd schemas, using the same 'partial evaluation' method described in [RWC + 19]. Note that this setting differs slightly from the WSC task in the SuperGLUE benchmark, whic

@@ -1,0 +1,3 @@
+o explore and experiment with these new tools, but also ask that you pay attention to the potential impact of your work on others, and to act responsibly. In particular, we recommend that you be mindful of the potential for language models to be used for deceptive or malicious purposes, and avoid spreading such models without appropriate precautions and warnings.
+
+We also recommend that you consider the ethical implications of your work, and encourage you to take care to ensure that your use of

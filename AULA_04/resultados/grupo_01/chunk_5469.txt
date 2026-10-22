@@ -1,0 +1,4 @@
+lolz/ mesh-transformer-jax .
+- Xuezhi Wang, Jason Wei, Dale Schuurmans, Quoc Le, Ed Chi, Sharan Narang, Aakanksha Chowdhery,
+
+and Denny Zhou. 2022. Self-consistency improves chain of thought reasoning

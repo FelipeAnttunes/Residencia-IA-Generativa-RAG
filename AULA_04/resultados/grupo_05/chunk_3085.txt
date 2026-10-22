@@ -1,0 +1,7 @@
+|
+| Optimal      | ∞      | C          | Fixed        | L ( C ) = ( C c /C ) α C (naive)                    |
+| N opt        | D opt  | C min      | B ≪ B crit   | L ( C min ) = ( C min c /C min ) α min C            |
+| N            | D      | Early Stop | Fixed        | L ( N,D ) = [ ( N c N ) αN αD + D c D ] α D         |
+| N            | ∞      | S steps    | B            | L ( N,S ) = ( N c N ) α N + ( S c S min ( S,B ) ) α |
+
+The empirical fitted values for these tr

@@ -1,0 +1,5 @@
+| demo length   |    1533 |     88 |   179 |     0 |    15 |    39 |    88 |  2048 |
+
+We used a lightweight classifier ( langid.py ) to classify the language of all instructions in our dataset. Empirically, around 96% of our dataset (110k datapoints) is classified as English, although we estimate that the actual fraction may be 99% or higher, due to classifier inaccuracies.
+
+Besides English, a small minority of prompts were found in at least 20 other languages: Spanish, French, German, P

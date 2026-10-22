@@ -1,0 +1,3 @@
+those weights by √ d model.
+
+Table 1: Maximum path lengths, per-layer complexity and minimum number of sequential operations for different layer types. n is the sequence length, d is the representatio

@@ -1,0 +1,2 @@
+age Database. In CVPR09 .
+- William B Dolan and Chris Brockett. 2005. Automatically constructing a corpus of sentential paraphrases. In Proceedings of the Third International Workshop on Paraphrasing

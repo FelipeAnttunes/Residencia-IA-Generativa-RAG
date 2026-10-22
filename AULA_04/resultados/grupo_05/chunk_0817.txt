@@ -1,0 +1,13 @@
+amesh experimented with loss scaling strategies for pretraining.
+
+Melanie Subbiah and Arvind Neelakantan implemented, experimented with, and tested beam search.
+
+Pranav Shyam worked on SuperGLUE and assisted with connections to few-shot learning and meta-learning literature.
+
+Sandhini Agarwal conducted the fairness and representation analysis.
+
+Girish Sastry and Amanda Askell conducted the human evaluations of the model.
+
+Ariel Herbert-Voss conducted the threat analysis of malicious use.
+
+Gretch

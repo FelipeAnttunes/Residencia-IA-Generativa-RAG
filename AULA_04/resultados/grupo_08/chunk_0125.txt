@@ -1,0 +1,1 @@
+CoRR , abs/1606.04199, 2016. - [40] Muhua Zhu, Yue Zhang, Wenliang Chen, Min Zhang, and Jingbo Zhu. Fast and accurate shift-reduce constituent parsing.

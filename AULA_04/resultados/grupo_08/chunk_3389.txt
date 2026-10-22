@@ -1,0 +1,1 @@
+arXiv: 1611.09268. - [2] Petr Baudiš and Jan Šediv` y. Modeling of the question answering task in the yodaqa system.

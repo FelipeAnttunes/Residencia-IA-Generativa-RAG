@@ -1,0 +1,31 @@
+|                    |
+
+Figure H.1: All results for all SuperGLUE tasks.
+
+<!-- image -->
+
+Figure H.2: Results for SAT task.
+
+<!-- image -->
+
+<!-- image -->
+
+Figure H.3: All results for all Winograd tasks.
+
+Figure H.4: All results for all Arithmetic tasks.
+
+<!-- image -->
+
+Figure H.5: All results for all Cloze and Completion tasks.
+
+<!-- image -->
+
+<!-- image -->
+
+Figure H.6: All results for all Common Sense Reasoning tasks.
+
+<!-- image -->
+
+Figure H.7: All results for all QA tasks.
+
+Figure H.

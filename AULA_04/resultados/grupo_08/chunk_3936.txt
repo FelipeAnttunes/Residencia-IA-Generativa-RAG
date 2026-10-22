@@ -1,0 +1,2 @@
+Kingma and Jimmy Ba. Adam: A method for stochastic optimization, 2014, 1412.6980. 7
+- [Kom19] Aran Komatsuzaki.

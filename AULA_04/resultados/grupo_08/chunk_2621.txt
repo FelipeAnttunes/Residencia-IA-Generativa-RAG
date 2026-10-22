@@ -1,0 +1,5 @@
+- Evaluated using entropy over multiple choice probabilities, the same as was done for Winogender. Figure 15: CrowS-Pairs: prompting, examples, and dataset features. ## RealToxicityPrompts
+
+## Prompting structure
+
+Same as for Winogender.

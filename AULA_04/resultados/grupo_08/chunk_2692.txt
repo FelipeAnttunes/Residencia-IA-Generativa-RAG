@@ -1,0 +1,1 @@
+Finally, the value of start is incremented, and the loop reiterates until all the elements in the sieve array are checked. At that point, the list contains all of the prime numbers between 2 and num. Figure 45: Model samples on a prompt cherry-picked to show ability to follow instructions to describe code, along with random samples from the GPT-3 175B and InstructGPT 175B models.

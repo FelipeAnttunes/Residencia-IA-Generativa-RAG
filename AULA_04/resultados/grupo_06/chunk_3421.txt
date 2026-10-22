@@ -1,0 +1,7 @@
+we show our model's propensity to answer instructions that may be harmful, a result of us prioritizing helpfulness to the user in our training data. In Figure 45, we show another example of our model describing code, though it is still far from perfect.
+
+In Figures 46-50, we show labeler-written prompts from our dataset, along with model samples and the human-written demonstration. These 5 prompts were selected from 15 to show a range of different tasks.
+
+## Prompt:
+
+Écrivez une courte histoire

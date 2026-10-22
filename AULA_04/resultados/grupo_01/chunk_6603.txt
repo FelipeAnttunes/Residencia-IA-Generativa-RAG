@@ -1,0 +1,5 @@
+ximately twice the compute as the forwards pass), we then define the estimated non-embedding compute as C ≈ 6 N fl oating point operators per training token.
+
+## 2.2 Training Procedures
+
+Unless otherw

@@ -1,0 +1,3 @@
+tors that limited the earlier models power-seeking abilities, such as longer context length, and improved problem-solving abilities as in some cases we've observed.
+
+Some of the tasks ARC tested inclu

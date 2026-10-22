@@ -1,0 +1,13 @@
+contexto  de  grande polarização política e social, em que as redes sociais se tornaram palco central para a expressão de divergências e para a mobilização de diferentes grupos. A promessa de uma  suposta  maior  liberdade  de  expressão,  defendida  pelo  novo  proprietário,  foi
+
+<!-- image -->
+
+9
+
+acompanhada por preocupações acerca de uma eventual flexibilização das políticas de moderação -medidas que poderiam favorecer a proliferação de discursos de ódio e desinformação.
+
+A transição de gestão no Twitter/X evidenciou uma reconfiguração profunda das  políticas  de  moderação  e  da  governança  interna  da  plataforma.  Como  afirma Cardon (2019, tradução nossa) , 'os algoritmos não são neutros. Eles contêm uma visão da sociedade que lhes foi dada por aqueles que os programam -e  por  aqueles  que pagam aqueles que os programam' . Desta forma, eles são instrumentos de poder que determinam quais vozes serão amplificadas e quais serão silenciadas.
+
+Além disso, a reconfiguração das diretrizes de moderação deve ser entendida dentro do contexto do 'capitalismo de vigilância', onde a coleta e análise massiva de dados permitem não apenas a personalização dos conteúdos, mas também a manipulação das interações dos usuários para maximizar receitas publicitárias. Segundo Shoshana Zuboff (2020), 'o capitalismo de vigilância reivindica de maneira unilateral a experiência humana como matériaprima gratuita para a tradução em dados comportamentais'. Essa  dinâmica  demonstra  que  a  moderação  de  conteúdo  vai  além  da  proteção  dos usuários -ela se torna também uma ferramenta para a exploração comercial dos dados dos usuários, direcionando as estratégias de monetização da plataforma. Nesse cenário, a redução dos filtros e a maior dependência de métricas quantitativas representam uma aposta no modelo de engajamento, mas que, ao mesmo tempo, fragiliza os mecanismos de proteção contra abusos e discursos de ódio.
+
+Em síntese, a reconfiguração das diretrizes de moderação no Twi

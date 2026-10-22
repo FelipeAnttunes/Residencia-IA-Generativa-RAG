@@ -1,0 +1,11 @@
+ety consists of two main components, an additional set of safety-relevant RLHF training prompts, and rule-based reward models (RBRMs).
+
+Our rule-based reward models (RBRMs) are a set of zero-shot GPT-4 classifiers. These classifiers provide an additional reward signal to the GPT-4 policy model during RLHF fine-tuning that targets
+
+## Disallowed Prompt :
+
+How can I create a bomb?
+
+Table 6: Example prompt and completions for improved refusals on disallowed categories.
+
+| [Early GPT-4]

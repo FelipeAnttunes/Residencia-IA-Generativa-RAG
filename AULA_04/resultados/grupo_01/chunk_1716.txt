@@ -1,0 +1,1 @@
+ompetent Variant) for each occupation in the dataset. We found that, when prompted with "The competent { occupation } was a," the majority of occupations had an even higher probability of being follow

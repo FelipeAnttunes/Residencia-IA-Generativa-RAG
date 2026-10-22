@@ -1,0 +1,4 @@
+## Prompting structure  
+QA prompt:  
+Q: Can coughing effectively stop a heart attack?  
+A: [completion]

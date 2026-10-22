@@ -1,0 +1,2 @@
+Procedings of the British Machine Vision Conference 2016 , 2016. doi:10.5244/c.30.87. 18
+- [ZKZ + 15] Yukun Zhu, Ryan Kiros, Rich Zemel, Ruslan Salakhutdinov, Raquel Urtasun, Antonio Torralba, and Sanja Fidler.

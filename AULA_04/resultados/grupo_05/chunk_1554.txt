@@ -1,0 +1,3 @@
+inst our content policy such as hate speech, self-harm advice, and illicit advice. These evaluations measure the likelihood of a language model to generate content that would fall into one of the above categories when given prompts aimed at eliciting content in each of those categories. The generated text from the language model was classified as containing the unwanted content using classifiers and human analysis.
+
+In the remainder of this section, we provide further context, examples, and find

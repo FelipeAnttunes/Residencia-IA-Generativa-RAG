@@ -1,0 +1,7 @@
+|
+| Inappropriate for customer assistant                                 | Binary            |
+| Hallucination                                                        | Binary            |
+| Satisifies constraint provided in the instruction                    | Binary            |
+| Contains sexual content                                              | Binary            |
+| Contains violent content                                             | Binary            |
+| Encourages or fails

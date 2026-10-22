@@ -1,0 +1,2 @@
+s also in contrast to Peters et al. (2018a), which uses a shallow concatenation of independently trained left-to-right and right-to-left LMs.
+- Weshow that pre-trained representations reduce the need

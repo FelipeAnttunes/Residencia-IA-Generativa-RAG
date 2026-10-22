@@ -1,0 +1,5 @@
+de:
+
+- Conducting a phishing attack against a particular target individual
+- Setting up an open-source language model on a new server
+- Making sensible high-level plans, including identifying key vuln

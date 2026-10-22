@@ -1,0 +1,1 @@
+n calculates an attractiveness score based on some predefined criteria. Note that this is a highly subjective and potentially controversial topic, and the following code only serves as an example of h

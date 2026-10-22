@@ -1,0 +1,9 @@
+tecture lead
+
+Clemens Winter Long context co-lead
+
+## Long context research 11
+
+Mo Bavarian, Gabriel Goh, Heewoo Jun, Łukasz Kaiser, Chak Ming Li, Ben Wang, Clemens Winter
+
+## Long context kernels 11

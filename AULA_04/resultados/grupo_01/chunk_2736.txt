@@ -1,0 +1,1 @@
+open-sourcing OpenAI Evals 8 , our framework for creating and running benchmarks for evaluating models like GPT-4 while inspecting performance sample by sample. Evals is compatible with existing bench

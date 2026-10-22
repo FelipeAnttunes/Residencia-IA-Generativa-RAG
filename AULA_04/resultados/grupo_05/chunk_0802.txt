@@ -1,0 +1,3 @@
+pdating the weights, while an outer loop (in this case just language model pre-training) updates the weights, and implicitly learns the ability to adapt to or at least recognize tasks defined at inference-time. Few-shot auto-regressive density estimation was explored in [RCP + 17] and [GWC + 18] studied low-resource NMT as a few-shot learning problem.
+
+While the mechanism of our few-shot approach is different, prior work has also explored ways of using pre-trained language models in combination

@@ -1,0 +1,4 @@
+|  14.0 |   3.5 |   3.8 |  27.4 |  14.3 |
+| GPT-3 Few-shot  | 100.0 |  98.9 |  80.4 |  94.2 |  25.5 |  26.8 |   9.3 |   9.9 |  29.2 |  21.3 |
+
+Table 3.10: GPT-3 175B performance on various word unscra

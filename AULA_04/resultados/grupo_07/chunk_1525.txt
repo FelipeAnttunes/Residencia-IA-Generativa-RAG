@@ -1,0 +1,1 @@
+Our evaluations suggest RLHF does not significantly affect the base GPT-4 model's capability - see Appendix B for more discussion.

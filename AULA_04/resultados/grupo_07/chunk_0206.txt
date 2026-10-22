@@ -1,0 +1,1 @@
+11 QANet is described in Yu et al. (2018), but the system has improved substantially after publication.

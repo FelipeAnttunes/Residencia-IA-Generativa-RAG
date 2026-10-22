@@ -1,0 +1,5 @@
+Best viewed in color. <!-- image -->
+
+Input-Input Layer5
+
+Figure 4: Two attention heads, also in layer 5 of 6, apparently involved in anaphora resolution. Top: Full attentions for head 5.

@@ -1,0 +1,3 @@
+ecause whether an output is harmful depends on the context in which it's deployed; for example, it may be beneficial to use language models to generate toxic outputs as part of a data augmentation pipeline. Our techniques can also be applied to making models refuse certain user instructions, and we plan to explore this in subsequent iterations of this research.
+
+Getting models to do what we want is directly related to the steerability and controllability literature (Dathathri et al., 2019; Kraus

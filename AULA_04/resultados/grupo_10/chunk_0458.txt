@@ -1,0 +1,4 @@
+## Dataset features  
+- 872 binary multiple choice sentiment analysis questions
+- In the few-shot setting, there are 15 additional text / label pairs.  
+Figure 23: SST: prompting, examples, and dataset features.

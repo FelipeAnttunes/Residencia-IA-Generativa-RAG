@@ -1,0 +1,34 @@
+## Contents  
+| 1 Introduction   | 1 Introduction                                      | 1 Introduction                                       |   3 |
+|------------------|-----------------------------------------------------|------------------------------------------------------|-----|
+| 2                | Approach                                            | Approach                                             |   6 |
+|                  | 2.1                                                 | Model and Architectures . . . . . . . . . . . . .    |   8 |
+|                  | 2.2                                                 | Training Dataset . . . . . . . . . . . . . . . . . . |   8 |
+|                  | 2.3                                                 | Training Process . . . . . . . . . . . . . . . . .   |   9 |
+|                  | 2.4                                                 | Evaluation . . . . . . . . . . . . . . . . . . . . . |  10 |
+| 3                | Results                                             | Results                                              |  10 |
+|                  | 3.1                                                 | Language Modeling, Cloze, and Completion Tasks       |  11 |
+|                  | 3.2                                                 | Closed Book Question Answering . . . . . . . .       |  13 |
+|                  | 3.3                                                 | Translation . . . . . . . . . . . . . . . . . . . .  |  14 |
+|                  | 3.4                                                 | Winograd-Style Tasks . . . . . . . . . . . . . . .   |  16 |
+|                  | 3.5                                                 | Common Sense Reasoning . . . . . . . . . . . .       |  17 |
+|                  | 3.6                                                 | Reading Comprehension . . . . . . . . . . . . .      |  18 |
+|                  | 3.7                                                 | SuperGLUE . . . . . . . . . . . . . . . . . . . .    |  18 |
+|                  | 3.8                                                 | NLI . . . . . . . . . . . . . . . . . . . . . . . .  |  20 |
+|                  | 3.9                                                 | Synthetic and Qualitative Tasks . . . . . . . . . .  |  21 |
+| 4                | Measuring and Preventing Memorization Of Benchmarks | Measuring and Preventing Memorization Of Benchmarks  |  29 |
+| 5                | Limitations                                         | Limitations                                          |  33 |
+| 6                | Broader Impacts                                     | Broader Impacts                                      |  34 |
+|                  | 6.1                                                 | Misuse of Language Models . . . . . . . . . . .      |  35 |
+|                  | 6.2                                                 | Fairness, Bias, and Representation . . . . . . . .   |  36 |
+|                  | 6.3                                                 | Energy Usage . . . . . . . . . . . . . . . . . . .   |  39 |
+| 7                | Related Work                                        | Related Work                                         |  39 |
+| 8                | Conclusion                                          | Conclusion                                           |  40 |
+| A                | Details of Common Crawl Filtering                   | Details of Common Crawl Filtering                    |  43 |
+| B                | Details of Model Training                           | Details of Model Training                            |  43 |
+| C                | Details of Test Set Contamination Studies           | Details of Test Set Contamination Studies            |  43 |
+| D                | Total Compute Used to Train Language Models         | Total Compute Used to Train Language Models          |  46 |
+| E                | Human Quality Assessment of Synthetic News Articles | Human Quality Assessment of Synthetic News Articles  |  46 |
+| F                | Additional Samples from GPT-3                       | Additional Samples from GPT-3                        |  48 |
+| G                | Details of Task Phrasing and Specifications         | Details of Task Phrasing and Specifications          |  50 |
+| H                | Results on All Tasks for All Model Sizes            | Results on All Tasks for All Model Sizes             |  63 |

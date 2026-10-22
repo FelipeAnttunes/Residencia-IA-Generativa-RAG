@@ -1,0 +1,8 @@
+-----|
+| 2          | Background and Methods                           |   6 |
+| 3          | Empirical Results and Basic Power Laws           |   7 |
+| 4          | Charting the Infinite Data Limit and Overfitting |  10 |
+| 5          | Scaling Laws with Model Size and Training Time   |  12 |
+| 6          | Optimal Allocation of the Compute Budget         |  14 |
+| 7          | Related Work                                     |  18 |
+| 8          | Discussion

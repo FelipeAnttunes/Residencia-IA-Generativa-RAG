@@ -1,0 +1,2 @@
+|
+| extract                | Extract all course titles from the table below:

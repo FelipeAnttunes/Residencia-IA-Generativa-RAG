@@ -1,0 +1,7 @@
+tribution, and reproduction in any medium, provided the original work is properly cited.
+
+## Apêndice
+
+- Figura 1 - Opções presentes no Gemini acessado diretamente do Google Docs.
+- Figura 2 - Opções presentes no Gemini para inserir um texto corrigido abaixo ou para substituir o trecho presente na seleção original.
+- Figura 3 - Ferramenta de IA MaxAI que ao ser acionada quando selecionado um texto, apresenta todas essas opções para reformular o texto e mesmo um espaço para um prompt personalizad

@@ -1,0 +1,1 @@
+initialization for A and zero for B , so ∆ W = BA is zero at the beginning of training. We then scale ∆ Wx by α r , where α is a constant in r . When optimizing with Adam, tuning α is roughly the sam

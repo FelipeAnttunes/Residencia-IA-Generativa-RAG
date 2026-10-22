@@ -1,0 +1,1 @@
+ovides a good description for the loss as a function of model size N and training time. First we will explain how to use the results of [MKAT18] to define a universal training step S min , which accou

@@ -1,0 +1,7 @@
+additional input when generating the next.
+
+Figure 1: The Transformer - model architecture.
+
+<!-- image -->
+
+The Transformer follows this overall architecture using stacked self-attention and point-w

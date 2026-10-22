@@ -1,0 +1,5 @@
+our models that get ranked by labelers. See Section 3 for more details on our method.
+
+<!-- image -->
+
+Labelers significantly prefer InstructGPT outputs over outputs from GPT-3. On our test set, outp

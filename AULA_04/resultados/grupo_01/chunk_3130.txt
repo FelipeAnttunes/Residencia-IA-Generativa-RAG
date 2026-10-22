@@ -1,0 +1,3 @@
+ore some translations preserve proper nouns in English, as per translation conventions, which may aid performance.
+
+We incorporated the same MMLU prompt as [4], the model is instructed that it is an i

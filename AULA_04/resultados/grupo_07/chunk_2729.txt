@@ -1,0 +1,1 @@
+Please describe what the following code does and (if applicable how it works): import math

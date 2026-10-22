@@ -1,0 +1,3 @@
+ry span of contiguous text, rather than an actual linguistic sentence. A 'sequence' refers to the input token sequence to BERT, which may be a single sentence or two sentences packed together.
+
+We use

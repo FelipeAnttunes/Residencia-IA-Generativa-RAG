@@ -1,0 +1,2 @@
+slow reinforcement learning. ArXiv , abs/1611.02779, 2016.
+- [DWD + 19] Dheeru Dua, Yizhong Wang, Pradeep Dasigi, Gabriel Stanovsky, Sameer Singh, and Matt Gardner. Drop: A reading comprehension benc

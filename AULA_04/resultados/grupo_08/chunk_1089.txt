@@ -1,0 +1,1 @@
+ArXiv , abs/1803.05457, 2018. - [CGRS19] Rewon Child, Scott Gray, Alec Radford, and Ilya Sutskever. Generating long sequences with sparse transformers, 2019.

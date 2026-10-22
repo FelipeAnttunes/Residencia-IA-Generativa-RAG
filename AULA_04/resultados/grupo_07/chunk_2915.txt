@@ -1,0 +1,12 @@
+| OPT            | 30B   |   26.1 |
+|----------------|-------|--------|
+| GLM            | 120B  |   44.8 |
+| PaLM           | 62B   |   55.1 |
+| PaLM-cont      | 62B   |   62.8 |
+| Chinchilla     | 70B   |   67.5 |
+| LLaMA          | 65B   |   63.4 |
+| OPT-IML-Max    | 30B   |   43.2 |
+| Flan-T5-XXL    | 11B   |   55.1 |
+| Flan-PaLM      | 62B   |   59.6 |
+| Flan-PaLM-cont | 62B   |   66.1 |
+| LLaMA-I        | 65B   |   68.9 |

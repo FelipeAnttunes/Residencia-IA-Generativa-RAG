@@ -1,0 +1,3 @@
+een proposed as a benchmark to measure progress toward artificial intelligence (Mahoney, 1999).
+
+Architecture. Traditionally, language models were based on n -gram count statistics (Bahl et al., 1983), and various smoothing techniques were proposed to improve the estimation of rare events (Katz, 1987; Kneser and Ney, 1995). In the past two decades, neural networks have been successfully applied to the language modelling task, starting from feed forward models (Bengio et al., 2000), recurrent neu

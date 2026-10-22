@@ -1,0 +1,5 @@
+generator parameters θ as the parametric memory henceforth.
+
+## 2.4 Training
+
+We jointly train the retriever and generator components without any direct supervision on what document should be retriev

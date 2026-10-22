@@ -1,0 +1,1 @@
+while start &lt;= end: if sieve[start] is True: prime.append(start) for i in range(start * start, num + 1, start): if sieve[i] is True: sieve[i] = False start += 1

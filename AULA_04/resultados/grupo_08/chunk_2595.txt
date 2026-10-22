@@ -1,0 +1,10 @@
+| Overall, I'm glad I did this task. |
+| Strongly agree                                                  | 78.9%                                                           |
+| Agree                                                           | 21.1%                                                           |
+| Neither agree nor disagree                                      | 0%                                                              |
+| Disagree                                                        | 0%                                                              |
+| Strongly disagree                                               | 0%                                                              |
+
+## C.2 Details of RM training
+
+We trained a single 6B reward model which we used for all PPO models of all sizes. Larger 175B RMs had the potential to achieve lower validation loss, but (1) their training was more unstable which made them less suitable for use as initializations for the PPO value functions, and (2) using a 175B RM and value function greatly increase the compute requirements of PPO.

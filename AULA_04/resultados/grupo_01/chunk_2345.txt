@@ -1,0 +1,6 @@
+-38097 |
+
+Figure G.51: Formatted dataset example for Arithmetic 5D+
+
+| Context →           |   Q: What is 65360 plus 16204? A: |
+|---------------------|-----------------------------------

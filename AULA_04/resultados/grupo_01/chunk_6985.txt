@@ -1,0 +1,2 @@
+d/language understanding paper. pdf , 2018. 2, 6
+- [RRBS19a] Jonathan S. Rosenfeld, Amir Rosenfeld, Yonatan Belinkov, and Nir Shavit. A constructive prediction of the generalization error across scale

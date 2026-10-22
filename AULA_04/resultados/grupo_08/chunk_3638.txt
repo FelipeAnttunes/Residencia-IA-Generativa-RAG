@@ -1,0 +1,5 @@
+24 min . This leads us to conclude that the optimal number of steps will only grow very slowly with compute, as
+
+<!-- formula-not-decoded -->
+
+matching the empirical results in Figure 14. In fact the measured exponent is sufficiently small that our results may even be consistent with an exponent of zero.

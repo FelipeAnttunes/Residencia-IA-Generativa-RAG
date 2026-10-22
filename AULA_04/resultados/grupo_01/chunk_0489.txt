@@ -1,0 +1,2 @@
+d documents. In International Conference on Machine Learning , pages 1188-1196.
+- Hector J Levesque, Ernest Davis, and Leora Morgenstern. 2011. The winograd schema challenge. In Aaai spring symposium:

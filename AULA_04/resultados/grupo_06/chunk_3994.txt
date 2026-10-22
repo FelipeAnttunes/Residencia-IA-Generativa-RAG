@@ -1,0 +1,4 @@
+| 71.4                              | 73.7                              | 73.7                              |
+| MultiNLI ( ± 0 . 1 %) | 91.0                              | 90.8                              | 91.0                              | 91.3                              | 91.3                              | 91.3                              | 91.7                              |
+
+Table 5: Validation accuracy on WikiSQL and MultiNLI after applying LoRA to differen

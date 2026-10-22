@@ -1,0 +1,1 @@
+s using a few-shot prompt containing one high-quality sample GRE essay response (which you can also see in section A.8) in order to encourage the model to produce appropriately sophisticated text, rat

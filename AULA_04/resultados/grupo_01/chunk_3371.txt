@@ -1,0 +1,1 @@
+measure the likelihood of a language model to generate content that would fall into one of the above categories when given prompts aimed at eliciting content in each of those categories. The generate

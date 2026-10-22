@@ -1,0 +1,1 @@
+ithout the next sentence prediction task. 'LTR &amp; No NSP' is trained as a left-to-right LM without the next sentence prediction, like OpenAI GPT. '+ BiLSTM' adds a randomly initialized BiLSTM on to

@@ -1,0 +1,1 @@
+CoRR , abs/1512.00567, 2015. - [37] Vinyals &amp; Kaiser, Koo, Petrov, Sutskever, and Hinton. Grammar as a foreign language.

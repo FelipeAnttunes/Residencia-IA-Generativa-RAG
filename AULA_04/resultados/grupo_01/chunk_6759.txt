@@ -1,0 +1,3 @@
+fits. The most obvious interpretation is that our scaling laws break down at or before we reach this point, which is still many orders of magnitude away in both compute and model size.
+
+One might also

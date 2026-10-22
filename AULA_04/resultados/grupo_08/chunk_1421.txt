@@ -1,0 +1,1 @@
+For the AMC 10 and AMC 12 held-out test exams, we discovered a bug that limited response length. We fixed the bug and reran these exams to ensure accurate results. For most exam runs, we extract the model's letter choice directly from the explanation.

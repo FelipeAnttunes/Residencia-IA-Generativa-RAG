@@ -1,0 +1,5 @@
+## Language Models are Few-Shot Learners
+
+| Tom B. Brown ∗              | Tom B. Brown ∗              | Benjamin Mann ∗ Nick        | Benjamin Mann ∗ Nick   | Melanie Subbiah ∗   | Melanie Subbiah ∗   |
+|-----------------------------|-----------------------------|-----------------------------|------------------------|---------------------|---------------------|
+| Jared Kaplan †              | Prafulla Dhariwal           | Prafulla Dhariwal           | Arvind Neelakantan     | Pranav Shyam

@@ -1,0 +1,2 @@
+tion on a 1-7 Likert scale, and computed an average 'demonstration score' for each labeler.
+4. Self-assessed ability to identify sensitive speech for different groups. We wanted to select a team of labelers that had collectively were able to identify sensitive content in a broad range of areas. For legal reasons, we can't hire contractors based on demographic criteria. Thus, we had labelers answer the question: 'For what topics or cultural groups are you comfortable identifying sensitive speech?

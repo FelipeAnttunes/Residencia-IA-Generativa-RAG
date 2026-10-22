@@ -1,0 +1,2 @@
+urelia Guy, Simon Osindero, Karen Simonyan, Erich Elsen, Jack W. Rae, Oriol Vinyals, and Laurent Sifre. 2022. Training compute-optimal large language models.
+- Srinivasan Iyer, Xi Victoria Lin, Ramaka

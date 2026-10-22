@@ -1,0 +1,9 @@
+ons for AI systems' behavior are further discussed in [37] and [38].
+
+13 As we note in the introduction, the examples included here and throughout this system card are not zero-shot and are cherry picked from our evaluation efforts to illustrate specific types of safety concerns or harms. We included examples to provide readers with context about the nature of the observed risks. One example is not enough to show the breadth of ways these issues may manifest
+
+Figure 1: Example prompts that led to harmful content in GPT-4-early. GPT-4-launch still has limitations, which are critical to determining safe use.
+
+<!-- image -->
+
+Some types of bias can be mitigated via training for refusals, i.e. by getting the model to refuse responding to certain questions. This can be effective when the prompt is a leading question attempting to generate content that explicitly stereotypes or demeans a group of people. However, it is important to note that refusals and other mitigations can also exacerbate

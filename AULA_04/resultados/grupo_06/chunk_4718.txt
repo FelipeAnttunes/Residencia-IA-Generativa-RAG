@@ -1,0 +1,2 @@
+ransformers for language understanding, 2018, arXiv:1810.04805. 2                                                                                                                                |
+| [DGV + 18] | [DGV + 18]                                     | Mostafa Dehghani, Stephan Gouws, Oriol Vinyals, Jakob Uszkoreit, and Lukasz Kaiser. Uni- versal transformers. CoRR , abs/1807.03819, 2018, 1807.03819. URL http://arxiv.org/ abs/1807.03819 . 6, 9, 23, 24

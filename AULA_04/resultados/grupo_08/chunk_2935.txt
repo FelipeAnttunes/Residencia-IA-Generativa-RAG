@@ -1,0 +1,1 @@
+Using deepspeed and megatron to train megatron-turing nlg 530b, a large-scale generative language model. - Jianlin Su, Yu Lu, Shengfeng Pan, Ahmed Murtadha, Bo Wen, and Yunfeng Liu. 2021.

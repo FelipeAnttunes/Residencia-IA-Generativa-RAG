@@ -1,0 +1,3 @@
+linear function of PE pos .
+
+We also experimented with using learned positional embeddings [9] instead, and found that the two versions produced nearly identical results (see Table 3 row (E)). We chos

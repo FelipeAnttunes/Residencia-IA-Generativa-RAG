@@ -1,0 +1,7 @@
+itive to the choice of learning rate and thus makes the optimization of LoRA weights more difficult in LoRA+PL.
+
+## F ADDITIONAL EMPIRICAL EXPERIMENTS
+
+## F.1 ADDITIONAL EXPERIMENTS ON GPT-2
+
+We also repeat our experiment on DART (Nan et al., 2020) and WebNLG (Gardent et al., 2017) following the setup of Li &amp; Liang (2021). The result is shown in Table 13. Similar to our result on E2E NLG Challenge, reported in Section 5, LoRA performs better than or at least on-par with prefix-based approach

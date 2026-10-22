@@ -1,0 +1,3 @@
+ccords with the scaling law of Equation (1.5). This provides guidance on how much data we would need to train models of increasing size while keeping overfitting under control.
+
+## 4.1 Proposed L ( N,

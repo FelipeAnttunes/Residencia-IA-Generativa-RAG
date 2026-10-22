@@ -1,0 +1,2 @@
+text. In Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing , pages 2174-2184.
+- Christiano, P., Cotra, A., and Xu, M. (2021). Eliciting latent knowledge: How to te

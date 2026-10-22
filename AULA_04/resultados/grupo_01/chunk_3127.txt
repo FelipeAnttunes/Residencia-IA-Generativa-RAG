@@ -1,0 +1,5 @@
+pecific tuning.
+
+## F Multilingual MMLU
+
+We translated all questions and answers from MMLU [49] using Azure Translate. We used an external model to perform the translation, instead of relying on GPT-4

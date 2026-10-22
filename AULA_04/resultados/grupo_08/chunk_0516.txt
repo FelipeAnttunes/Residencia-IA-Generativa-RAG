@@ -1,0 +1,3 @@
+Fase 4: verificação rigorosa de fatos e fontes
+
+Após a curadoria e reescrita do texto, o pesquisador deve verificar de forma independente e meticulosa cada informação, dado, estatística e referência bibliográfica gerada pela ferramenta. É um erro assumir que a fluidez e a aparente coerência do texto da IA são sinônimos de precisão (Pereira et al., 2024). Modelos de linguagem são propensos a 'alucinações', um fenômeno que consiste na fabricação de informações, dados e citações que parecem plausíveis, mas são falsos ou imprecisos (Trindade &amp; Oliveira, 2024; Lopes et al., 2024).

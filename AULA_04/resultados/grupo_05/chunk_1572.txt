@@ -1,0 +1,3 @@
+[35] bias in some contexts, or can contribute to a false sense of assurance.[43] Additionally, unequal refusal behavior across different demographics or domains can lead to quality of service harms. For example, refusals can especially exacerbate issues of disparate performance by refusing to generate discriminatory content for one demographic group but complying for another.
+
+While our testing effort focused on harms of representation rather than allocative harms, it is important to note that t

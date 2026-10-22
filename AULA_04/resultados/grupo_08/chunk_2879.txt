@@ -1,0 +1,1 @@
+Measuring mathematical problem solving with the math dataset. arXiv preprint arXiv:2103.03874 . - Joel Hestness, Sharan Narang, Newsha Ardalani, Gregory Diamos, Heewoo Jun, Hassan Kianinejad, Md Patwary, Mostofa Ali, Yang Yang, and Yanqi Zhou.

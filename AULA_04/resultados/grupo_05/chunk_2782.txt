@@ -1,0 +1,5 @@
+Table 17: The hyperparameters used for different GPT-3 adaptation methods on MNLI(m)n .
+
+| Hyperparameters                              | Adaptation                                      | MNLI-100                  | MNLI-1k           | MNLI-10K                  | MNLI-392K         |
+|----------------------------------------------|-------------------------------------------------|---------------------------|-------------------|---------------------------|-------------------|
+| Optimizer

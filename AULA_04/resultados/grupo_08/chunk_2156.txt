@@ -1,0 +1,1 @@
+SigningMethodHS256 , jwt . MapClaims{ " sub " : u. Username , }) tokenString , _ := token .

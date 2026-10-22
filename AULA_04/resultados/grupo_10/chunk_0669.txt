@@ -1,0 +1,2 @@
+## B Empirical Model of Compute-Efficient Frontier  
+Throughout this appendix all values of C, S, and α C are adjusted for training at the critical batch size B crit . We have left off the 'adj' label to avoid cluttering the notation.

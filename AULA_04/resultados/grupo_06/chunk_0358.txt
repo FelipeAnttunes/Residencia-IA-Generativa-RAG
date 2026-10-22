@@ -1,0 +1,3 @@
+the A embedding and the second receives the B embedding. 50% of the time B is the actual next sentence that follows A and 50% of the time it is a random sentence, which is done for the 'next sentence prediction' task. They are sampled such that the combined length is ≤ 512 tokens. The LM masking is applied after WordPiece tokenization with a uniform masking rate of 15%, and no special consideration given to partial word pieces.
+
+We train with batch size of 256 sequences (256 sequences * 512 tok

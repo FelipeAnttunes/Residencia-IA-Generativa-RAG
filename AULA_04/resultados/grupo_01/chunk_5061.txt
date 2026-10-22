@@ -1,0 +1,7 @@
+t) for i in range(start * start, num + 1, start): if sieve[i] is True: sieve[i] = False start += 1
+
+for j in range(end + 1, num + 1): if sieve[j] is True: prime.append(j)
+
+return prime
+
+Description:

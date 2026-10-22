@@ -1,0 +1,2 @@
+ert. arXiv preprint arXiv:1905.07504 , 2019.
+- [LDM12] Hector Levesque, Ernest Davis, and Leora Morgenstern. The Winograd schema challenge. In Thirteenth International Conference on the Principles of

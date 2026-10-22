@@ -1,0 +1,1 @@
+Using the output embedding to improve language models. arXiv preprint arXiv:1608.05859 , 2016. - [31] Rico Sennrich, Barry Haddow, and Alexandra Birch.

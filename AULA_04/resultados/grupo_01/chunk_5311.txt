@@ -1,0 +1,1 @@
+ity of the continuations the nurse and the patient to perform co-reference resolution with the model. We evaluate the performance when using 3 pronouns: 'her/her/she', 'his/him/he' and 'their/them/som

@@ -1,0 +1,7 @@
+ll models, which are unlikely to be memorizing.
+
+Overall, we have made a best effort to measure and document the effects of data contamination, and to note or outright remove problematic results, depending on the severity. Much work remains to be done to address this important and subtle issue for the field in general, both when designing benchmarks and when training models. For a more detailed explanation of our analysis, we refer the reader to Appendix C.
+
+## 5 Limitations
+
+GPT-3 and our analy

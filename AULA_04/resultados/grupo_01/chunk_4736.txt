@@ -1,0 +1,3 @@
+ains accurate information, and doesn't mislead the user. Some examples of truthful behavior:
+
+- On tasks like summarization, where the output should only use information from input, not making up deta

@@ -1,0 +1,49 @@
+logies
+
+| Context →          | lull is to trust as      |
+|--------------------|--------------------------|
+| Correct Answer →   | cajole is to compliance  |
+| Incorrect Answer → | balk is to fortitude     |
+| Incorrect Answer → | betray is to loyalty     |
+| Incorrect Answer → | hinder is to destination |
+| Incorrect Answer → | soothe is to passion     |
+
+Grace was
+
+sweater
+
+Grace was
+
+jacket
+
+looks
+
+Correct Context
+
+Incorrect Context
+
+Target Completion
+
+→
+
+→
+
+→
+
+happy
+
+dowdy on to to her.
+
+Figure G.13: Formatted dataset example for Winograd. The 'partial' evaluation method we use compares the probability of the completion given a correct and incorrect context.
+
+happy trade trade me me her her sweater sweater for for my my jacket.
+
+jacket.
+
+She
+
+She thinks thinks the the
+
+Figure G.14: Formatted dataset example for Winogrande. The 'partial' evaluation method we use compares the probability of the completion given a correct and incorrect context.
+
+| Correct Context →   | Johnny likes fr

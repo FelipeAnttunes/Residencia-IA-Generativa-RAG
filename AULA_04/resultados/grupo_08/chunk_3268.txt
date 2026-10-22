@@ -1,0 +1,5 @@
+Len. | 10 3E-04       | 5 3E-04        | 10 3E-04       | 32 10 3E-04 8 128         | 5 3E-04              | 20 3E-04       | 20 3E-04       | 10 3E-04       |
+
+## D.3 GPT-2
+
+We train all of our GPT-2 models using AdamW (Loshchilov &amp; Hutter, 2017) with a linear learning rate schedule for 5 epochs. We use the batch size, learning rate, and beam search beam size described in Li &amp; Liang (2021).

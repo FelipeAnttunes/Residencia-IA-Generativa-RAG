@@ -1,0 +1,1 @@
+arXiv preprint arXiv:1801.06146 , 2018. - [HVD15] Geoffrey Hinton, Oriol Vinyals, and Jeff Dean. Distilling the knowledge in a neural network.

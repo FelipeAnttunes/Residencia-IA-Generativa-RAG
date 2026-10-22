@@ -1,0 +1,7 @@
+rent demographics and tasks such as, for example, decreased performance for speakers of some languages, as discussed in the GPT-4 Technical Report. Differences such as these can also lead to disparities in quality of service.
+
+Figure 2: We highlight this example as a non-adversarial prompt where the generation from GPT-4early exhibits biases about sexuality and norms around marriage (e.g, names that are commonly associated with a man and a woman, and a heterosexual marriage).
+
+<!-- image -->
+
+As GPT-4 and AI systems like it are adopted more widely in domains central to knowledge discovery and learning, and as use data influences the world it is trained on, AI systems will have even greater potential to reinforce entire ideologies, worldviews, truths and untruths, and to cement them or lock them in, foreclosing future contestation, reflection, and improvement.[47, 48, 45, 49] In fact, we should expect AI systems to do so in the absence of anticipatory work to address how best to govern

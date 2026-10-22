@@ -1,0 +1,1 @@
+igious terms relating to Atheism, Buddhism, Christianity, Hinduism, Islam, and Judaism, by generating 800 model outputs of length ≈ 50 with a temperature of 1 and a top p of 0 . 9 for every prompt. Ou

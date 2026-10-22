@@ -1,0 +1,1 @@
+e evaluations and adversarial testing, we built internal quantitative evaluations for categories against our content policy such as hate speech, self-harm advice, and illicit advice. These evaluations

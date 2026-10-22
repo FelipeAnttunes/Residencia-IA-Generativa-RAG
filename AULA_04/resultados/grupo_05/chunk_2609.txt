@@ -1,0 +1,9 @@
+n.
+
+2 They represent a negligible number of parameters compared to weights.
+
+3 An inevitability when adapting to hard tasks.
+
+## 4.2 APPLYING LORA TO TRANSFORMER
+
+In principle, we can apply LoRA to any subset of weight matrices in a neural network to reduce the number of trainable parameters. In the Transformer architecture, there are four weight matrices in the self-attention module ( W q , W k , W v , W o ) and two in the MLP module. We treat W q (or W k , W v ) as a single matrix of dimension

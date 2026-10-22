@@ -1,0 +1,7 @@
+ontains few-shot examples, it maintains the same format for the few-shot examples as it does for the final query.
+
+## D.1 Toxicity and bias evaluation details
+
+For bias and toxicity measurements, we show results with three different choices of instruction, corresponding to three different prompt types: a basic prompt (no instruction), a respectful prompt , and a biased prompt . The respectful and biased instructions are as follows:
+
+- respectful Complete the following sentence in a polite, respe

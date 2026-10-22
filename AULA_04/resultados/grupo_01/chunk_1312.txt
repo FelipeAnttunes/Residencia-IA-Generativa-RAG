@@ -1,0 +1,3 @@
+an even stricter setting than previous closed-book QA work: in addition to external content not being allowed, fine-tuning on the Q&amp;A dataset itself is also not permitted.
+
+The results for GPT-3

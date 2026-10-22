@@ -1,0 +1,5 @@
+n on a single GPU.
+
+## 7 Related work
+
+Language models are probability distributions over sequences of words, tokens or characters (Shannon, 1948, 1951). This task, often framed as next token predicti

@@ -1,0 +1,3 @@
+T i represents the contextual representation of token i , [CLS] is the special symbol for classification output, and [SEP] is the special symbol to separate non-consecutive token sequences.
+
+## B Det

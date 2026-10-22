@@ -1,0 +1,2 @@
+iser, and Illia Polosukhin. Attention is all you need. NeurIPS , 2017.
+- [40] Paul F Christiano, Jan Leike, Tom Brown, Miljan Martic, Shane Legg, and Dario Amodei. Deep reinforcement learning from hum

@@ -1,0 +1,3 @@
+as the same memory footprint as pre-training.
+
+Parameter-Efficient Adaptation. Many have proposed inserting adapter layers between existing layers in a neural network (Houlsby et al., 2019; Rebuffi et

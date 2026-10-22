@@ -1,0 +1,1 @@
+to existing weight matrices. As mentioned in Section 4.2, we only apply LoRA to W q and W v in most experiments for simplicity. The number of trainable parameters is determined by the rank r and the s

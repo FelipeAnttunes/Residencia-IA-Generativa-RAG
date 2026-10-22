@@ -1,0 +1,1 @@
+adapter layers have to be processed sequentially. This makes a difference in the online inference setting where the batch size is typically as small as one. In a generic scenario without model paralle

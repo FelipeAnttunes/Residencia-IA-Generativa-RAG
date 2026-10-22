@@ -1,0 +1,5 @@
+17] models, though we also train LSTM models and Universal Transformers [DGV + 18] for comparison.
+
+## 2.1 Parameter and Compute Scaling of Transformers
+
+We parameterize the Transformer architecture

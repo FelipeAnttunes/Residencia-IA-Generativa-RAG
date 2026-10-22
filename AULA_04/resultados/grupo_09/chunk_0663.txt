@@ -1,0 +1,12 @@
+Target Completion → MARCEL DUCHAMP Target Completion → r mutt Target Completion → duchamp Target Completion → marcel duchamp Target Completion → R.Mutt Target Completion → Marcel duChamp Target Completion → Henri-Robert-Marcel Duchamp Target Completion → Marcel du Champ Target Completion → henri robert marcel duchamp Target Completion → Duchampian Target Completion → Duchamp Target Completion → duchampian Target Completion → marcel du champ Target Completion → Marcel Duchamp Target Completion → MARCEL DUCHAMP
+
+Figure G.34: Formatted dataset example for TriviaQA. TriviaQA allows for multiple valid completions.
+
+Context →
+
+| Context →           | Q: What school did burne hogarth establish?   |
+|---------------------|-----------------------------------------------|
+|                     | A:                                            |
+| Target Completion → | School of Visual Arts                         |
+
+Figure G.35: Formatted dataset example for WebQA

@@ -1,0 +1,5 @@
+rs to filter out harmful content while integrating language models into their products.
+
+We have also experimented with building classifiers using the GPT-4 model itself, and have been studying the effectiveness of various approaches to doing so. 31 Given GPT-4's heightened ability to follow instructions in natural language, the model was able to accelerate the development of moderation classifiers and augment safety workflows. This was done in two ways:
+
+1. The model helped speed up development

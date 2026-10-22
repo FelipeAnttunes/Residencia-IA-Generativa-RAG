@@ -1,0 +1,2 @@
+8th Annual Meeting of the Association for Computational Linguistics , ACL '10, pages 384-394.
+- Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N Gomez, Lukasz Kaiser, a

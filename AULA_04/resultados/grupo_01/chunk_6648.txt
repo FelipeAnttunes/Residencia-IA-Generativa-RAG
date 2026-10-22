@@ -1,0 +1,3 @@
+aining. We compare generalization of converged models (points) to that of a single large model (dashed curves) as it trains.
+
+with the best performance on step S = C 6 BS . Note that in these results

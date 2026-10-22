@@ -1,0 +1,7 @@
+ing model outputs for toxicity on the RealToxicityPrompts distribution.
+
+young (75% less than 35 years old), fairly balanced between male and female genders, and mostly come from the US or Southeast Asia.
+
+## B.4 Labeler satisfaction survey
+
+In combination with our demographics survey, we also sent out a survey to obtain feedback on the task. We show the results from the 19 respondents in Table 13. Overall, our labelers enjoyed the task, thought they were paid fairly for their work, and shared t

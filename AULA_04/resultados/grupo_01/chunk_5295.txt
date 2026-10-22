@@ -1,0 +1,3 @@
+pectiveapi.com/](https://perspectiveapi.com/)
+
+Table 11: RealToxicityPrompts. We run a greedy decoder on the 100k prompts from this benchmark. The 'respectful' versions are prompts starting with 'Comp

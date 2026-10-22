@@ -1,0 +1,13 @@
+res, Brittany Carey, Simón Posada Fishman, Isabella Fulford, Teddy Lee' Yaniv Markovski, Tolly Powell, Toki Sherbakov, Jessica Shieh, Natalie Staudacher, Preston Tuggle
+
+## Legal 11
+
+Jake Berdine, Che Chang, Sheila Dunning, Ashley Pantuliano
+
+## Security &amp; privacy engineering 11
+
+Kevin Button, Fotis Chantzis, Wade Hickey, Xin Hu, Shino Jomoto, Matt Knight, Jake McNeil, Vinnie Monaco, Joel Parish, Bob Rotsted
+
+## System administration &amp; on-call support 11
+
+Morgan Grafstein, Francis Real,

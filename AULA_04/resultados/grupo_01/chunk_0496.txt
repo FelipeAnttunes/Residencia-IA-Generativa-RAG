@@ -1,0 +1,2 @@
+ichard Socher, and Christopher D. Manning. 2014. Glove: Global vectors for word representation. In Empirical Methods in Natural Language Processing (EMNLP) , pages 15321543.
+- Matthew Peters, Waleed A

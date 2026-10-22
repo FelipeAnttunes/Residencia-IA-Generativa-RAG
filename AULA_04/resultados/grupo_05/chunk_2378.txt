@@ -1,0 +1,10 @@
+| -    |      27.6 |
+|                | 540B           |     21.2 | 29.3     | -    |      39.6 |
+| LLaMA          | 7B             |     16.8 | 18.7     | 22.0 |      26.1 |
+|                | 13B            |     20.1 | 23.4     | 28.1 |      31.9 |
+|                | 33B            |     24.9 | 28.3     | 32.9 |      36.0 |
+|                | 65B            |     23.8 | 31.0     | 35.0 |      39.9 |
+
+## 3.1 Common Sense Reasoning
+
+We consider eight standard common sense reasoning benchma

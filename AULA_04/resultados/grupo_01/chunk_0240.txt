@@ -1,0 +1,5 @@
+edings of the 51st Annual Meeting of the ACL (Volume 1: Long Papers) , pages 434-443. ACL, August 2013.
+
+## Attention Visualizations Input-Input Layer5
+
+Figure 3: An example of the attention mechanism

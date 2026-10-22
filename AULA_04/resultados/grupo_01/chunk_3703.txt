@@ -1,0 +1,2 @@
+Radford, I. Sutskever, and D. Amodei, 'Language Models are Few-Shot Learners,' July 2020.
+- [11] S. Altman, 'Planning for AGI and beyond.' https://openai.com/blog/planning-for-agi-andbeyond, Feb. 202

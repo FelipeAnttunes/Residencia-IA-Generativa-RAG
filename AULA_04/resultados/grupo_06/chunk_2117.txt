@@ -1,0 +1,9 @@
+-response questions were all run using a standard ChatGPT snapshot. We ran the USABO semifinal exam using an earlier GPT-4 snapshot from December 16, 2022.
+
+Our evaluations suggest RLHF does not significantly affect the base GPT-4 model's capability - see Appendix B for more discussion.
+
+12 For example, on the AP Statistics exam, a common failure response was 'Since there is no graph provided, we cannot determine the correct answer for this problem."
+
+## A.8 Example few-shot prompts
+
+Example pro

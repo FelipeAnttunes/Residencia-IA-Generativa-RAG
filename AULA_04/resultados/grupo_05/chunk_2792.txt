@@ -1,0 +1,7 @@
+h larger factor 20.
+
+<!-- image -->
+
+Figure 7: Normalized subspace similarity between the column vectors of A r =64 from two randomly seeded runs, for both ∆ W q and ∆ W v from the 1st, 32nd, 64th, and 96th layers in a 96-layer Transformer.
+
+Table 18: Validation loss and test set metrics on E2E NLG Challenge achieved by LoRA with different rank r using GPT-2 Medium. Unlike on GPT-3 where r = 1 suffices for many tasks, here the performance peaks at r = 16 for validation loss and r = 4 for BLEU, s

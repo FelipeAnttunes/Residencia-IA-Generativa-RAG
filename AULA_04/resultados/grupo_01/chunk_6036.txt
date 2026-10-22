@@ -1,0 +1,1 @@
+ameters used. For prefix-embedding tuning, we find the optimal l p and l i to be 256 and 8, respectively, totalling 3 . 2 M trainable parameters. We use l p = 8 and l i = 8 for prefix-layer tuning wit

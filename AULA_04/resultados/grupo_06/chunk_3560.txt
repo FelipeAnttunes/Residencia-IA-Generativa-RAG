@@ -1,0 +1,8 @@
+and select a completion based on the likelihood normalized by the likelihood of the completion given 'Answer:' as context: P ( completion | context ) /P ( completion | ' Answer :') .
+
+Table 4: NaturalQuestions. Exact match performance.
+
+|                | 0-shot         |   1-shot | 5-shot   |      |   64-shot |
+|----------------|----------------|----------|----------|------|-----------|
+| GPT-3          | 175B           |     14.6 | 23.0     | -    |      29.9 |
+| Gopher         | 280B

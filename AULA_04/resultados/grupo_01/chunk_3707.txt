@@ -1,0 +1,2 @@
+r Model Reporting,' in Proceedings of the Conference on Fairness, Accountability, and Transparency , pp. 220-229, Jan. 2019.
+- [15] N. Green, C. Procope, A. Cheema, and A. Adediji, 'System Cards, a ne

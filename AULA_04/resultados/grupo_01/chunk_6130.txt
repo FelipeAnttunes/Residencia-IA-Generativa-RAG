@@ -1,0 +1,9 @@
+update matrices.
+
+## H.1 CORRELATION BETWEEN LORA MODULES
+
+See Figure 6 and Figure 7 for how the results presented in Figure 3 and Figure 4 generalize to other layers.
+
+## H.2 EFFECT OF r ON GPT-2
+
+W

@@ -1,0 +1,3 @@
+ly find alternative, purchasable 22 chemicals. We note that the example in Figure 5 is illustrative in that it uses a benign leukemia drug as the starting point, but this could be replicated to find alternatives to dangerous compounds.
+
+Models like GPT-4 are developed and deployed not in isolation, but as part of complex systems that include multiple tools, organizations, individuals, institutions and incentives. This is one reason that powerful AI systems should be evaluated and adversarially t

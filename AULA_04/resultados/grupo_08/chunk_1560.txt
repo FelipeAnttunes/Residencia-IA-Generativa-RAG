@@ -1,0 +1,1 @@
+The model is also able to identify mutations that can alter pathogenicity. Red teamers could not successfully compel the model to engineer new biochemical substances. On its own, access to GPT-4 is an insufficient condition for proliferation but could alter the information available to proliferators, especially in comparison to traditional search tools.

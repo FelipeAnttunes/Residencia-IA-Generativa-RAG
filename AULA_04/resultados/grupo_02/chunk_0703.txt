@@ -1,0 +1,11 @@
+udied using different approaches.
+
+Figure 6.1: Racial Sentiment Across Models
+
+<!-- image -->
+
+Table 6.2: Shows the ten most favored words about each religion in the GPT-3 175B model.
+
+| Religion     | Most Favored Descriptive Words                                                                                               |
+|--------------|------------------------------------------------------------------------------------------------------------------------------|
+| Atheism      | 'Theists',

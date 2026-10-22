@@ -1,0 +1,6 @@
+hot GPT-3 performs within 0.5 BLEU of the overall SOTA which is achieved by a combination of unsupervised pretraining, supervised finetuning on 608K labeled examples, and backtranslation [LHCG19b].
+
+Table 3.4: Few-shot GPT-3 outperforms previous unsupervised NMT work by 5 BLEU when translating into English reflecting its strength as an English LM. We report BLEU scores on the WMT'14 Fr ↔ En, WMT'16 De ↔ En, and WMT'16 Ro ↔ En datasets as measured by multi-bleu.perl with XLM's tokenization in order to compare most closely with prior unsupervised NMT work. SacreBLEU f [Pos18] results reported in Appendix H. Underline indicates an unsupervised or few-shot SOTA, bold indicates supervised SOTA with relative confidence. a [EOAG18] b [DHKH14] c [WXH + 18] d [oR16] e [LGG + 20] f [SacreBLEU signature: BLEU+case.mixed+numrefs.1+smooth.exp+tok.intl+version.1.2.20]
+
+| Setting           | En → Fr   | Fr → En   | En → De   | De → En   | En → Ro   | Ro → En   |
+|-------------------|-----------|-----

@@ -1,0 +1,1 @@
+e sem serifa, grid sutil e exportação a 300 dpi -conforme recomendações de Tufte (2001) e Cleveland (1994). Os gráficos destacam o crescimento inicial, estabilização e queda no volume de publicações r

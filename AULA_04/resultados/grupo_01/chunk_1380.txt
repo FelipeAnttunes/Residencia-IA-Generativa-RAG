@@ -1,0 +1,1 @@
+xams. On the 'Challenge' version of the dataset which has been filtered to questions which simple statistical or information retrieval methods are unable to correctly answer, GPT-3 achieves 51.4% accu

@@ -1,0 +1,3 @@
+Figure G.6: Formatted dataset example for ReCoRD. We consider the context above to be a single 'problem' because this is how the task is presented in the ReCoRD dataset and scored in the ReCoRD evaluation script.
+
+Figure G.7: Formatted dataset example for ANLI R1

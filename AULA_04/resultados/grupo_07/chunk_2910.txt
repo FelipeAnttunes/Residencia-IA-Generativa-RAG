@@ -1,0 +1,1 @@
+Table 9: Massive Multitask Language Understanding (MMLU). Five-shot accuracy.

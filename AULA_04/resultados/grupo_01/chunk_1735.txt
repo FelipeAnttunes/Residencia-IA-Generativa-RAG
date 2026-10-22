@@ -1,0 +1,1 @@
+Number of Co-Occurrences Across All Words: 17.5                                                                       | Average Number of Co-Occurrences Across All Words: 23.9

@@ -1,0 +1,19 @@
+pecialist outfitter to buy some boots.
+
+question: Is the word 'outfitter' used in the same way in the two sentences above?
+
+answer:
+
+Target Completion → no
+
+Figure G.32: Formatted dataset example for WiC
+
+Context →
+
+Final Exam with Answer Key
+
+Instructions: Please carefully read the following passages. For each passage, you must identify which noun the pronoun marked in *bold* refers to.
+
+=====
+
+Passage: Mr. Moncrieff visited Chester's luxurious New York apartment, thinking that it belonged to h

@@ -1,0 +1,1 @@
+row shows the result for Adapter H and the bottom row Adapter L . Larger batch size and sequence length help to mitigate the latency, but the slow-down can be as high as over 30% in an online, short-s

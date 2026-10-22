@@ -1,0 +1,4 @@
+Alfred 2. Theo 3. |
+| brainstorming          | Tell me a list of topics related to: - interior design - sustainable ecosystems - fake plants                                                                     |
+| brainstorming          | Name some rare gems                                                                                                                                               |
+| classification         | This is a tweet sentiment classifier.

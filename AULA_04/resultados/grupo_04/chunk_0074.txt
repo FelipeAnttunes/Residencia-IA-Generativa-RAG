@@ -1,0 +1,11 @@
+dispensáveis  para  que  a  IA  médica  opere  sob o princípio da não maleficência 24 . A tecnologia deve ser  testada não apenas quanto a sua eficiência, mas também quanto a sua resiliência ética.
+
+## Justiça, equidade e o acesso digital à IA em saúde
+
+O princípio  da  justiça,  entendido  como  a obrigação de tratar todos com equidade e de promover acesso justo aos recursos em saúde, adquire novas camadas de complexidade na era da inteligência artificial. Se, por um lado, a IA promete ampliar o alcance do cuidado médico por meio de telemedicina, triagem remota e diagnósticos automatizados, por outro, esses avanços tecnológicos frequentemente esbarram em barreiras estruturais que aprofundam desi -gualdades já existentes  21,28,29 .
+
+A  literatura  evidencia  que  países  de  baixa e  média renda, assim como regiões periféricas e comunidades vulneráveis, frequentemente care -cem da  infraestrutura  mínima  necessária  para implementar soluções baseadas em IA: conectivi -dade, interoperabilidade de sistemas, qualificação profissional,  equipamentos  e  políticas  públicas orientadas para inclusão digital  29,30 .  A  ausência dessas condições compromete não apenas a efi -cácia das tecnologias, mas também a equidade na distribuição de seus benefícios.
+
+A justiça social deve ser princípio norteador no  desenvolvimento  de  tecnologias  de  IA,  de modo a evitar a criação de uma medicina 'em duas velocidades': uma de alta performance e precisão, para quem pode pagar; outra, limitada e convencional, para quem depende do sistema público 17 . A mercantilização da IA na saúde pode ampliar o abismo entre pacientes de diferentes classes  sociais  e  consolidar  o  que  foi  chamado de 'injustiça automatizada' 31 .
+
+Esse risco exige abordagem regulatória cen -trada em justiça distributiva. As diretrizes éticas globais sobre IA convergem para a necessidade de políticas que promovam acesso inclusivo, dados representativos  e  participação  de  populações sub-representadas no des

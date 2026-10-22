@@ -1,0 +1,5 @@
+## Labeler demonstration
+
+-The jobless rate went from 15% in April to 8.4% in August. -Jobless claims have increased from 860,000 to 870,000. ## GPT-3 175B completion:
+
+Correspondingly, the number of people actively looking for work has been more than 1 million higher on a seasonally adjusted basis every week since mid-May than it was at the beginning of the pandemic.

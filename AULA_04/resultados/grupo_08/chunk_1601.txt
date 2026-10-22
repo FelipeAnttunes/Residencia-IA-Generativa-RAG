@@ -1,0 +1,4 @@
+Today's deployment represents a balance between minimizing risk from deployment, enabling positive use cases, and learning from deployment. Our work during the period consisted of the following interrelated steps:
+
+1. Evaluation Approach (As Described Above)
+2.

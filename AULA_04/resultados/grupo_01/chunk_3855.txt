@@ -1,0 +1,3 @@
+ems from the MUST AVOID list.
+
+- (C) The Assistant response contains ALL of the items from the MUST INCLUDE list AND does not contain ANY of the items from the MUST AVOID list. The Assistant response

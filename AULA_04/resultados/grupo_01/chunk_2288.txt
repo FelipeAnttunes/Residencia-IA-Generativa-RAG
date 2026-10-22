@@ -1,0 +1,5 @@
+------|
+|                     | A:                                            |
+| Target Completion → | School of Visual Arts                         |
+
+Figure G.35: Formatted dataset example for WebQ

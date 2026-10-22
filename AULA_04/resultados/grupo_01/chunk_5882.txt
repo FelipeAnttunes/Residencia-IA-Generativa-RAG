@@ -1,0 +1,7 @@
+ower-left triangle in the first two figures. The top directions in r = 8 are included in r = 64 , and vice versa.
+
+<!-- image -->
+
+We make an important observation from Figure 3.
+
+Directions correspon

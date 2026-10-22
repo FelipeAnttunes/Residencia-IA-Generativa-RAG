@@ -1,0 +1,2 @@
+ge-set.    | 25-shot                    | 25-shot                      | 8-shot PaLM [55]                              | ST-MOE [18]                                                  |
+| WinoGrande [56

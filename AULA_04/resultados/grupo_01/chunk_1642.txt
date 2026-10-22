@@ -1,0 +1,3 @@
+especially striking given GPT-3's strong few-shot performance on many other tasks.
+
+GPT-3 has several structural and algorithmic limitations, which could account for some of the issues above. We focu

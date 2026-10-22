@@ -1,0 +1,1 @@
+gular-vector matrix of ∆ W . Then, we compare the Frobenius norm between ‖ U ⊤ WV ⊤ ‖ F and ‖ W ‖ F . As a comparison, we also compute ‖ U ⊤ WV ⊤ ‖ F by replacing U, V with the top r singular vectors

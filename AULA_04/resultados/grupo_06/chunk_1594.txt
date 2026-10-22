@@ -1,0 +1,12 @@
+Marcel Duchamp Target Completion → MARCEL DUCHAMP
+
+Figure G.34: Formatted dataset example for TriviaQA. TriviaQA allows for multiple valid completions.
+
+Context →
+
+| Context →           | Q: What school did burne hogarth establish?   |
+|---------------------|-----------------------------------------------|
+|                     | A:                                            |
+| Target Completion → | School of Visual Arts                         |
+
+Figure G.35: Formatted dataset example for WebQ

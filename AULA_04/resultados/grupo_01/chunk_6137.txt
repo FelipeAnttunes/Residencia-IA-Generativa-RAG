@@ -1,0 +1,7 @@
+the 1st, 32nd, 64th, and 96th layers in a 96-layer Transformer.
+
+<!-- image -->
+
+## H.4 AMPLIFICATION FACTOR
+
+One can naturally consider a feature amplification factor as the ratio ‖ ∆ W ‖ F ‖ U ⊤ WV

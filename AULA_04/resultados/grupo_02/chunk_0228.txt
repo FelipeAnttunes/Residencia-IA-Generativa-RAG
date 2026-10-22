@@ -1,0 +1,5 @@
+T-2 The Stanford Sentiment Treebank is a binary single-sentence classification task consisting of sentences extracted from movie reviews with human annotations of their sentiment (Socher et al., 2013).
+
+CoLA The Corpus of Linguistic Acceptability is a binary single-sentence classification task, where the goal is to predict whether an English sentence is linguistically 'acceptable' or not (Warstadt et al., 2018).
+
+STS-B The Semantic Textual Similarity Benchmark is a collection of sentence pairs d

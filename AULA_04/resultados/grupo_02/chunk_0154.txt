@@ -1,0 +1,4 @@
+|
+| R.M. Reader (Ensemble)                   | 81.2                                     | 87.9                                     | 82.3                                     | 88.5                                     |
+| Ours                                     | Ours                                     | Ours                                     | Ours                                     | Ours                                     |
+| BERT BASE (Single)                       | 8

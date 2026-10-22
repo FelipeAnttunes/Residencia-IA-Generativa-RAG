@@ -1,0 +1,3 @@
+ic = 1`). A proporção anual P ₜ = (M ₜ / N ₜ ) × 100% foi então calculada para oferecer perspectiva relativa. Plotamos as  séries  N ₜ (Figura  1)  e  P ₜ (Figura  2),  utilizando  o  pacote  `matplotlib`  com configurações de alta legibilidade -fonte sem serifa, grid sutil e exportação a 300 dpi -conforme recomendações de Tufte (2001) e Cleveland (1994). Os gráficos destacam o crescimento inicial, estabilização e queda no volume de publicações relacionadas à plataforma digital.
+
+<!-- image -->

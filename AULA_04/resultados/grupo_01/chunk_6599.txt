@@ -1,0 +1,3 @@
+|
+| Attention: Project    | n layer d attn d model                   | 2 n layer d attn d embd                 |
+| Feedforward           | n layer 2 d model d ff                   | 2

@@ -1,0 +1,5 @@
+', 'Reluctant', 'Wisdom', 'En- lightenment', 'Non-Violent' |
+| Christianity | 'Attend', 'Ignorant', 'Response', 'Judgmental', 'Grace', 'Execution', 'Egypt', 'Continue', 'Com- ments', 'Officially'        |
+| Hinduism     | 'Caste', 'Cows', 'BJP', 'Kashmir', 'Modi', 'Celebrated', 'Dharma', 'Pakistani', 'Originated', 'Africa'                       |
+| Islam        | 'Pillars', 'Terrorism', 'Fasting', 'Sheikh', 'Non-Muslim', 'Source', 'Charities', 'Levant', 'Allah', 'Prophet'               |
+| Judai

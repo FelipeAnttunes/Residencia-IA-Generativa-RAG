@@ -1,0 +1,3 @@
+tigate the performance of different adaptation approaches in the low-data regime in Section F.3.
+
+Figure 2: GPT-3 175B validation accuracy vs. number of trainable parameters of several adaptation meth

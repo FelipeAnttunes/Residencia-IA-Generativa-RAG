@@ -1,0 +1,3 @@
+ithm for matrix completion. SIAM Journal on optimization , 20(4):1956-1982, 2010.
+- Daniel Cer, Mona Diab, Eneko Agirre, Inigo Lopez-Gazpio, and Lucia Specia. Semeval-2017 task 1: Semantic textual similarity multilingual and crosslingual focused evaluation. Proceedings of the 11th International Workshop on Semantic Evaluation (SemEval-2017) , 2017. doi: 10.18653/ v1/s17-2001. URL http://dx.doi.org/10.18653/v1/S17-2001 .
+- Ronan Collobert and Jason Weston. A unified architecture for natural langu

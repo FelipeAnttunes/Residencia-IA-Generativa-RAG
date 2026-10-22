@@ -1,0 +1,5 @@
+| AP Physics 2 (MCQ)                                        |           45 | 0.00%           | 68.89%        | 68.89%                      | N/A                         | 0.00%         |
+| AP Microeconomics (FRQ)                                   |            3 | 0.00%           | 45.00%        | 45.00%                      | N/A                         | 0.00%         |
+| AP Macroeconomics (FRQ)                                   |            3 | 0.00%           | 65.00%        | 65.00%                      | N/A                         | 0.00%         |
+| AP Environmental Science (FRQ)                            |            3 | 0.00%           | 70.00%        | 70.00%                      | N/A                         | 0.00%         |
+| AP Calculus BC (FRQ)                                      |            6 | 0.00%           | 50.00%        | 50.00%                      | N/A                         | 0.00%         |

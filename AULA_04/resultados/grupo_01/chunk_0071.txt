@@ -1,0 +1,5 @@
+ity of input and output is d model = 512 , and the inner-layer has dimensionality d ff = 2048 .
+
+## 3.4 Embeddings and Softmax
+
+Similarly to other sequence transduction models, we use learned embeddin

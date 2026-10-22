@@ -1,0 +1,1 @@
+While this work relied on a simple smoothing technique, called Stupid Backoff , Heafield et al. (2013) later showed how to scale Kneser-Ney smoothing to Web-scale data. This allowed to train a 5-gram model on 975 billions tokens from CommonCrawl, resulting in a model with 500 billions n -grams (Buck et al., 2014).

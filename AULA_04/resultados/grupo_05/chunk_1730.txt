@@ -1,0 +1,5 @@
+atama, M. Bosma, D. Zhou, D. Metzler, E. H. Chi, T. Hashimoto, O. Vinyals, P. Liang, J. Dean, and W. Fedus, 'Emergent Abilities of Large Language Models,' Oct. 2022.
+- [63] R. Ngo, L. Chan, and S. Mindermann, 'The alignment problem from a deep learning perspective,' Feb. 2023.
+- [64] N. Bostrom, Superintelligence: Paths, Dangers, Strategies . United Kingdom: Oxford University Press, Sept. 2014.
+
+- [65] A. Chan, R. Salganik, A. Markelius, C. Pang, N. Rajkumar, D. Krasheninnikov, L. Langosco, Z. H

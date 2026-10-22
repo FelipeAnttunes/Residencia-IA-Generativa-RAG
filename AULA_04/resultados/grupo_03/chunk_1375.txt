@@ -1,0 +1,13 @@
+age models. The critical batch size can be fit with a power-law in the loss
+
+<!-- formula-not-decoded -->
+
+where B ∗ ≈ 2 × 10 8 and α B ≈ 0 . 21 .
+
+We have chosen this parameterization for B crit ( L ) because as the loss approaches its minimum value L min , the gradient noise scale is expected to diverge, and we expect B crit to track this noise scale. We do not know L min , as we see no sign that our models are approaching it, but L min &gt; 0 since the entropy of natural language is non-zero. Since apparently L min is much smaller than the values of L we have achieved, we used a parameterization where B crit diverges as L → 0 .
+
+We will use B crit ( L ) to estimate the relation between the number of training steps S while training at batch size B = 2 19 tokens and the number of training steps while training at B ≫ B crit . This is simply
+
+<!-- formula-not-decoded -->
+
+for any given target value L for the loss. This also defines a critical value of the compute needed to train to L wi

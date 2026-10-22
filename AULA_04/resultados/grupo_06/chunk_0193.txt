@@ -1,0 +1,7 @@
+e-tuning. The same pre-trained model parameters are used to initialize models for different down-stream tasks. During fine-tuning, all parameters are fine-tuned. [CLS] is a special symbol added in front of every input example, and [SEP] is a special separator token (e.g. separating questions/answers).
+
+<!-- image -->
+
+## 2.3 Transfer Learning from Supervised Data
+
+There has also been work showing effective transfer from supervised tasks with large datasets, such as natural language inference (Co

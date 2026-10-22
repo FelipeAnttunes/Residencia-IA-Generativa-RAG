@@ -1,0 +1,9 @@
+ons/17208)
+
+## B MMLU
+
+Table 16: MMLU. Detailed 5-shot results per domain on the test sets.
+
+|                                     |                       | GPT-3     | Gopher    | Chinchilla   | LLaMA               | LLaMA     | LLaMA     | LLaMA-I   |
+|-------------------------------------|-----------------------|-----------|-----------|--------------|---------------------|-----------|-----------|-----------|
+|                                     |                       | 175B      | 280B

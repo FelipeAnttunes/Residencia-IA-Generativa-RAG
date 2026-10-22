@@ -1,0 +1,4 @@
+.35M)    | 45.6         | 62.9         | 55.1         | .38          | .44          | .41          | .49          | .35          | .40          |
+| LoRA (0.35M)      | 46.7 ± .4    | 62.1 ± .2    | 55.3 ± .2    | .38          | .44          | .41          | .46          | .33          | .39          |
+|                   | GPT-2 Large  | GPT-2 Large  | GPT-2 Large  | GPT-2 Large  | GPT-2 Large  | GPT-2 Large  | GPT-2 Large  | GPT-2 Large  | GPT-2 Large  |
+| Fine-Tune (774M)  | 43.1         | 65.

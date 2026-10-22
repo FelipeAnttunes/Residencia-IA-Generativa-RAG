@@ -1,0 +1,3 @@
+or of widely shared values. It can also generate code that is compromised or vulnerable. The additional capabilities of GPT-4 also lead to new risk surfaces.
+
+We focus on analyzing two versions of the model: an early version fine-tuned for instruction following ('GPT-4-early'); and a version fine-tuned for increased helpfulness and harmlessness[18] that reflects the further mitigations outlined in this system card ('GPT-4-launch'). 3 When we discuss the risks of GPT-4 we will often refer to the

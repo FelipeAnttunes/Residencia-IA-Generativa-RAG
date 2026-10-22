@@ -1,0 +1,4 @@
+## E.3 Metadata results as a function of model size  
+In Figure 30, we show metadata results as a function of model size.  
+Figure 30: Metadata ratings as a function of model type and model size  
+<!-- image -->

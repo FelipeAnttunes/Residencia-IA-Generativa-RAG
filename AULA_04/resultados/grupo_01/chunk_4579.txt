@@ -1,0 +1,2 @@
+&#124; &#124; Art History &#124; Paz &#124; Hall A &#124;                                                        |
+| extract                | Extract all place names from the article below:

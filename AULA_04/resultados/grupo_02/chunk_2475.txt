@@ -1,0 +1,7 @@
+peat ngram size                                                                                           | 0.9          | 10 0.8 4                                                          | 0.8         |
+
+## E COMBINING LORA WITH PREFIX TUNING
+
+LoRA can be naturally combined with existing prefix-based approaches. In this section, we evaluate two combinations of LoRA and variants of prefix-tuning on WikiSQL and MNLI.
+
+LoRA+PrefixEmbed (LoRA+PE) combines LoRA with prefix-embedding tuning, where w

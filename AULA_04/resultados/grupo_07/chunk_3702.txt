@@ -1,0 +1,1 @@
+where we have used the compute-efficient N ( C min ) from Figure 14.

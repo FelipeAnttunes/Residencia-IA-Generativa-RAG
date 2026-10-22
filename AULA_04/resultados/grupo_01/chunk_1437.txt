@@ -1,0 +1,5 @@
+anguage models.
+
+## 3.9.1 Arithmetic
+
+To test GPT-3's ability to perform simple arithmetic operations without task-specific training, we developed a small battery of 10 tests that involve asking GPT-3

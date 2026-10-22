@@ -1,0 +1,3 @@
+aining.
+
+Despite its capabilities, GPT-4 has similar limitations to earlier GPT models [1, 37, 38]: it is not fully reliable (e.g. can suffer from 'hallucinations'), has a limited context window, and

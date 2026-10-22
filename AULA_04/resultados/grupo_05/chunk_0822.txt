@@ -1,0 +1,5 @@
+lity. The classifier is trained using logistic regression classifier with features from Spark's standard tokenizer and HashingTF 10 . For the positive examples, we used a collection of curated datasets such as WebText, Wikiedia, and our web books corpus as the positive examples, and for the negative examples, we used unfiltered Common Crawl. We used this classifier to score Common Crawl documents. We kept each document in our dataset iff
+
+<!-- formula-not-decoded -->
+
+Wechose α = 9 in order to t

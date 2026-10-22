@@ -1,0 +1,3 @@
+'s characteristics in this regard.
+
+The remainder of this paper is organized as follows. In Section 2, we describe our approach and methods for training GPT-3 and evaluating it. Section 3 presents res

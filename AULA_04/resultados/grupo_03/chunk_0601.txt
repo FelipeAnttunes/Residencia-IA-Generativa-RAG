@@ -1,0 +1,17 @@
+Human data product manager
+
+Liam Fedus Data flywheel lead
+
+Tarun Gogineni Model creativity
+
+Rapha Gontijo-Lopes Synthetic data
+
+Joshua Gross Data collection engineering co-lead
+
+Johannes Heidecke Refusals &amp; model safety co-lead Joost Huizinga Initial fine-tuning derisking Teddy Lee Human data product manager Jan Leike Alignment co-lead Ryan Lowe Alignment co-lead Luke Metz Infrastructure lead, ChatML format lead Long Ouyang IF data collection lead John Schulman Overall lead Jerry Tworek Code lead Carroll Wainwright IF data infrastructure lead Jonathan Ward Data collection engineering co-lead Jiayi Weng RL Infrastructure author Sarah Yoo Human data operations manager Wojciech Zaremba Human data lead Chong Zhang Refusals &amp; model safety co-lead Shengjia Zhao Reward model lead
+
+Barret Zoph Overall training lead
+
+## Dataset contributions 11
+
+Diogo Almeida, Mo Bavarian, Juan Felipe Cerón Uribe, Tyna Eloundou, Liam Fedus, Tarun Gogineni, Rapha Gontijo-Lopes, Jonathan Gordon, Joost Hu

@@ -1,0 +1,2 @@
+| Published                                | Published                                |
+| BiDAF+ELMo (Single)                      | -                                        | 85.6

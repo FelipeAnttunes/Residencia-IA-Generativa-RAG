@@ -1,0 +1,3 @@
+experiments.
+
+Fine-Tuning (FT) is a common approach for adaptation. During fine-tuning, the model is initialized to the pre-trained weights and biases, and all model parameters undergo gradient updat

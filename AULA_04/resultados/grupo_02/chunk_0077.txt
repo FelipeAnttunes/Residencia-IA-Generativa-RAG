@@ -1,0 +1,9 @@
+of WSJ)
+
+| Parser                             | Training                 |   WSJ 23 F1 |
+|------------------------------------|--------------------------|-------------|
+| Vinyals &Kaiser el al. (2014) [37] | WSJ only, discriminative |        88.3 |
+| Petrov et al. (2006) [29]          | WSJ only, discriminative |        90.4 |
+| Zhu et al. (2013) [40]             | WSJ only, discriminative |        90.4 |
+| Dyer et al. (2016) [8]             | WSJ only, discriminative |        91.7 |
+| Transform

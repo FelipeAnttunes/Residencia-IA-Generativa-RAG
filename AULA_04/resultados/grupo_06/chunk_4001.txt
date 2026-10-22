@@ -1,0 +1,5 @@
+|
+
+Table 6: Validation accuracy on WikiSQL and MultiNLI with different rank r . To our surprise, a rank as small as one suffices for adapting both W q and W v on these datasets while training W q alone needs a larger r . We conduct a similar experiment on GPT-2 in Section H.2.
+
+Table 6 shows that, surprisingly, LoRA already performs competitively with a very small r (more so for { W q , W v } than just W q ). This suggests the update matrix ∆ W could have a very small 'intrinsic rank'. 6 To fur

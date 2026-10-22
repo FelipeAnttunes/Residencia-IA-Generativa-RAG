@@ -1,0 +1,3 @@
+l seeds for this waitlist were OpenAI employees, biasing the ultimate group toward our own networks.
+
+Stepping back, there are many difficulties in designing an alignment process that is fair, transpa

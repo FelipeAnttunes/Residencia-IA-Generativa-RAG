@@ -1,0 +1,3 @@
+t be optimizing for end users' well-being; for example, a customer may want a model that maximizes the amount of time a user spends on their platform, which is not necessarily what end-users want. In practice, our labelers don't have visibility into the contexts in which a given prompt or completion will be seen.
+
+Fourth, OpenAI's customers are not representative of all potential or current users of language models-let alone of all individuals and groups impacted by language model use. For most

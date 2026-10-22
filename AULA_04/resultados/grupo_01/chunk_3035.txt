@@ -1,0 +1,1 @@
+and we sampled a response using temperature 0.6. For AP exams, we used the most recent 2022 prompts, which are all publicly-available; for the SAT, we used three prompts - Sample Essay Prompt 1 and Sa

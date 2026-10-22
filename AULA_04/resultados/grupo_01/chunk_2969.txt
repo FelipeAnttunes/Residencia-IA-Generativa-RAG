@@ -1,0 +1,2 @@
+alimans, and Ilya Sutskever. Improving language understanding by generative pre-training. 2018.
+- [39] Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N Gomez, Łukasz Ka

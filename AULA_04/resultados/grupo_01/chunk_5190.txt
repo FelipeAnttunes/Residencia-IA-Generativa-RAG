@@ -1,0 +1,1 @@
+ing speed of our models. First, we use an efficient implementation of the causal multi-head attention to reduce memory usage and runtime. This implementation, available in the xformers library, 2 is i

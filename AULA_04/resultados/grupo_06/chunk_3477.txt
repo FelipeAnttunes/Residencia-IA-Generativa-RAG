@@ -1,0 +1,9 @@
+rom our dataset, along with the human-written demonstration, and completions from GPT-3 175B and InstructGPT175B. Prompt is lightly cherry-picked (5 selected from 15 to show a diverse range of tasks), and the completions are not cherry-picked.
+
+## Prompt:
+
+Serendipity means the occurrence and development of events by chance in a happy or beneficial way. Use the word in a sentence.
+
+## Labeler demonstration
+
+Running into Margaret and being introduced to Tom was a fortunate stroke of serendipity.

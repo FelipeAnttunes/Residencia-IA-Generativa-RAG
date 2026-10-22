@@ -1,0 +1,7 @@
+Training
+
+This section describes the training regime for our models.
+
+## 5.1 Training Data and Batching
+
+We trained on the standard WMT 2014 English-German dataset consisting of about 4.5 million sent

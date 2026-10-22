@@ -1,0 +1,20 @@
+Figure 3.4 in the case of few-shot results, and scaling for all three settings is shown in Appendix H.
+
+## 3.4 Winograd-Style Tasks
+
+The Winograd Schemas Challenge [LDM12] is a classical task in NLP that involves determining which word a pronoun refers to, when the pronoun is grammatically ambiguous but semantically unambiguous to a human. Recently fine-tuned language models have achieved near-human performance on the original Winograd dataset, but more difficult versions such as the adversarially-mined Winogrande dataset [SBBC19] still significantly lag human performance. We test GPT-3's performance on both Winograd and Winogrande, as usual in the zero-, one-, and few-shot setting.
+
+Table 3.6: GPT-3 results on three commonsense reasoning tasks, PIQA, ARC, and OpenBookQA. GPT-3 Few-Shot PIQA result is evaluated on the test server. See Section 4 for details on potential contamination issues on the PIQA test set.
+
+| Setting         | PIQA   | ARC (Easy)      | ARC (Challenge)   | OpenBookQA      |
+|-----------------|--------|-----------------|-------------------|-----------------|
+| Fine-tuned SOTA | 79.4   | 92.0 [KKS + 20] | 78.5 [KKS + 20]   | 87.2 [KKS + 20] |
+| GPT-3 Zero-Shot | 80.5 * | 68.8            | 51.4              | 57.6            |
+| GPT-3 One-Shot  | 80.5 * | 71.2            | 53.2              | 58.8            |
+| GPT-3 Few-Shot  | 82.8 * | 70.1            | 51.5              | 65.4            |
+
+Figure 3.6: GPT-3 results on PIQA in the zero-shot, one-shot, and few-shot settings. The largest model achieves a score on the development set in all three conditions that exceeds the best recorded score on the task.
+
+<!-- image -->
+
+On Winograd we test GPT-3 on the original set of 273 Winograd schemas, using the same 'partial evaluation' method described in [RWC + 19]. Note that this setting differs slightly from the WSC task in the SuperGLUE benchmark, which is presented as binary classification and requires entity extraction to convert to the form descri

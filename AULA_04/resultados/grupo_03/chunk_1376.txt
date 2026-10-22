@@ -1,0 +1,17 @@
+th a model of size N if we were to train at B ≪ B crit ( L ) . This is
+
+<!-- formula-not-decoded -->
+
+where C = 6 NBS estimates the (non-embedding) compute used at batch size B .
+
+## 5.2 Results for L ( N,S min ) and Performance with Model Size and Compute
+
+Now we will use S min defined in Equation (5.4) to obtain a simple and universal fit for the dependence of the loss on model size and training time in the infinite data limit. We will fit the stable, Adam-optimized training runs using Equation (1.6), repeated here for convenience:
+
+<!-- formula-not-decoded -->
+
+for the loss. We include all training steps after the warmup period of the learning rate schedule, and find a fit to the data with the parameters:
+
+5 Although the critical batch size roughly matches the gradient noise scale, we are using a direct measurements of B crit from Figures 18 and 10 for all our later analyses.
+
+Figure 11 When we hold either total compute or number of training steps fixed, performance follows L ( N,S

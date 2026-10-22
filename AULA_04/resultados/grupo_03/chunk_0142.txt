@@ -1,0 +1,5 @@
+iminatórios,  corrigir  vieses  e  garantir  que os benefícios da IA sejam distribuídos de forma justa 6 . A avaliação ética deve fazer parte do pró -prio ciclo de vida do sistema, desde o design até a implementação clínica  25 .
+
+## Não maleficência e danos invisíveis
+
+A não maleficência, princípio ético expresso pela  máxima  ' primum  non  nocere '  -  ou  seja, 'primeiro, não causar dano' -, exige do profis -sional  o  compromisso  de  evitar  ou  minimizar quaisquer prejuízos à saúde e ao bem-estar do paciente durante o cuidado médico. No contexto da IA, no entanto, esse entendimento deve ser ampliado para englobar riscos não intencionais, já que os danos nem sempre são visíveis, imediatos ou diretos, o que não minimiza o potencial de prejuízos significativos à saúde, à integridade ou à dignidade dos pacientes. O uso de sistemas auto -matizados pode acarretar consequências clínicas, psicológicas  e  sociais  não  intencionais,  muitas vezes imperceptíveis no início, mas com efeito

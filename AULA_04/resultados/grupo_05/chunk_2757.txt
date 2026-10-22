@@ -1,0 +1,7 @@
+than or at least on-par with prefix-based approaches given the same number of trainable parameters.
+
+Table 13: GPT-2 with different adaptation methods on DART. The variances of MET and TER are less than 0 . 01 for all adaption approaches.
+
+| Method       | # Trainable Parameters   | BLEU ↑       | DART MET ↑   | TER ↓        |
+|--------------|--------------------------|--------------|--------------|--------------|
+| GPT-2 Medium | GPT-2 Medium             | GPT-2 Medium | GPT-2 Medium | GPT-2 Me

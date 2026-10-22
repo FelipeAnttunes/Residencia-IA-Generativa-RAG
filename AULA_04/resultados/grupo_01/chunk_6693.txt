@@ -1,0 +1,3 @@
+ptimal time/compute tradeoff, requiring 2 S min training steps and processing E = 2 E min data examples.
+
+In Figure 10 we have plotted the critical batch size and gradient noise scale 5 as a function

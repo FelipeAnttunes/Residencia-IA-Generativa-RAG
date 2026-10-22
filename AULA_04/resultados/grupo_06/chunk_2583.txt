@@ -1,0 +1,4 @@
+-release, Nov. 2019.
+- [51] S. Kreps, R. M. McCain, and M. Brundage, 'All the News That's Fit to Fabricate: AIGenerated Text as a Tool of Media Misinformation,' Journal of Experimental Political Science , vol. 9, no. 1, pp. 104-117, 2022/ed.
+- [52] B. Buchanan, A. Lohn, M. Musser, and K. Sedova, 'Truth, Lies, and Automation,' tech. rep., Center for Security and Emerging Technology, May 2021.
+- [53] A. Myers, 'AI's Powers of Political Persuasion.' https://hai.stanford.edu/news/ais-powerspolitical

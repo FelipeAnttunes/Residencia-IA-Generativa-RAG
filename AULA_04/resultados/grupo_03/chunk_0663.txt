@@ -1,0 +1,6 @@
+/ 80                  |
+| Leetcode (hard)                           | 0%       | 3 / 45                  | 3 / 45                               | 3 / 45                  | 3 / 45                   |
+
+Table 10. Contamination data for Exams (Details). Detailed contamination information on each of the exams tested are shown in this table, listed from most-to-least contaminated. Exams with both multiple choice questions (MCQ) and free-response questions (FRQ) are split into separate rows. For each set, we list the number of questions and fraction which are contaminated (appear in the training set). We then report GPT-4's performance (as percentage of max score) on the overall set, on the noncontaminated questions, and on only the contaminated set. The degradation (non-contaminated percent minus contaminated) is generally small and as often positive as negative, from which we conclude that contamination is not a substantive confounder on the overall results.
+
+| Name

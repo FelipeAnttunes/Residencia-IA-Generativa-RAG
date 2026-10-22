@@ -1,0 +1,1 @@
+nglish) prompts submitted to the OpenAI API 3 and some labeler-written prompts, and use this to train our supervised learning baselines. Next, we collect a dataset of human-labeled comparisons between

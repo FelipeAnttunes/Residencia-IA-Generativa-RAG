@@ -1,0 +1,3 @@
+## 4.1 LOW-RANK-PARAMETRIZED UPDATE MATRICES
+
+A neural network contains many dense layers which perform matrix multiplication. The weight matrices in these layers typically have full-rank. When adapting to a specific task, Aghajanyan et al.

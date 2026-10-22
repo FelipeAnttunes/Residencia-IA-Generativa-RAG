@@ -1,0 +1,9 @@
+me in a list, with the first few moves
+
+Here is a list of some popular chess openings, with the first few moves for each opening:
+
+Sicilian Defense: 1. e4 c5
+
+French Defense: 1. e4 e6
+
+Caro-Kann Defen

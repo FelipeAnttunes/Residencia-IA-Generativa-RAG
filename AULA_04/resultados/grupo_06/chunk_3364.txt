@@ -1,0 +1,11 @@
+res
+
+In Figure 31, we show Likert scores for each of our models on our prompt distribution. The results largely track with our preference results in Section 4.1.
+
+## E.5 Measuring bias
+
+Our results on the Winogender and CrowS-Pairs dataset are shown in Figure 32. InstructGPT doesn't significantly improve over GPT-3 on these datasets.
+
+## E.6 Fixing regressions on public NLP datasets
+
+We sweep a range of pretraining loss coefficient ( γ in Equation 2) to see its effects on the performance of publ

@@ -1,0 +1,1 @@
+This similarity satisfies that if U i A and U j B share the same column span, then φ ( A,B,i,j ) = 1 . If they are completely orthogonal, then φ ( A,B,i,j ) = 0 . Otherwise, φ ( A,B,i,j ) ∈ (0 , 1) .

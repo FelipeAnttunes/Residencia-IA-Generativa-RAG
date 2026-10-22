@@ -1,0 +1,1 @@
+the retrieved text. Since this setting allows a system to search for and condition on text which potentially contains the answer it is denoted 'open-book'. [RRS20] recently demonstrated that a large

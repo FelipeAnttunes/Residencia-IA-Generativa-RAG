@@ -1,0 +1,13 @@
+ign e na validação dos sistemas  5 .  No Brasil, por exemplo, a implemen -tação ética da IA depende de investimentos em saúde digital pública, incentivo à interoperabili -dade e capacitação profissional  28 .
+
+Portanto, a justiça na era da IA não é apenas questão de distribuição de recursos, mas também de  inclusão  epistemológica.  Grupos  historica -mente marginalizados devem ser incorporados ao processo de desenvolvimento tecnológico, desde a produção de dados até a formulação de crité -rios de validação. Só assim será possível construir uma inteligência artificial verdadeiramente plural e comprometida com os valores hipocráticos da medicina universal.
+
+## Confidencialidade, LGPD e a nova ética da privacidade
+
+Sigilo médio é um dos pilares mais antigos da ética profissional em saúde. Desde o Juramento de Hipócrates, preservar o segredo das informações obtidas durante o cuidado é considerado dever moral e jurídico. No entanto, a IA, por operar com grandes volumes de dados sensíveis, impõe desa -fios inéditos a esse princípio 6,21 .
+
+Sistemas de IA dependem de dados clínicos extensivos para treinamento, validação e opera -ção em tempo real. Muitas vezes, há informações altamente identificáveis, como imagens médicas, genomas,  prontuários  e  metadados  pessoais. Mesmo  técnicas  de  anonimização  podem  ser ineficazes, já que algoritmos conseguem reiden -tificar  indivíduos por cruzamento de dados  15,30 . A coleta massiva desses dados, muitas vezes em segundo plano (via aplicativos, wearables , portais on-line), desafia a capacidade de obtenção de con -sentimento informado e a governança ética desses bancos de informação.
+
+No Brasil, a LGPD  8 ,  que estabelece diretrizes para o tratamento de dados pessoais, exige base legal clara, minimização de dados, mecanismos de revogação, direito a portabilidade, eliminação e  consentimento  informado,  especialmente em  relação  aos  chamados  'dados  sensíveis', como os de saúde.
+
+A regulamentação da telessaúde no Brasil,

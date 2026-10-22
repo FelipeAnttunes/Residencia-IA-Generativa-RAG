@@ -1,0 +1,3 @@
+## 3 BERT
+
+We introduce BERT and its detailed implementation in this section. There are two steps in our framework: pre-training and fi ne-tuning . During pre-training, the model is trained on unlabeled data over different pre-training tasks. For finetuning, the BERT model is first initialized with the pre-trained parameters, and all of the parameters are fine-tuned using labeled data from the downstream tasks. Each downstream task has separate fine-tuned models, even though they are initialize

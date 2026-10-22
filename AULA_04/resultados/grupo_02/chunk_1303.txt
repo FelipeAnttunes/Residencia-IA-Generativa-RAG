@@ -1,0 +1,4 @@
+| 167 (~95th)                          | 163 (~88th)             | 169 (~97th)              |
+| SAT Evidence-Based Reading & Writing      | 12%      | 710 / 800 (~93rd)       | 710 / 800 (~93rd)                    | 710 / 800 (~93rd)       | 710 / 800 (~93rd)        |
+| SAT Math                                  | 7%       | 700 / 800 (~89th)       | 690 / 800 (~89th)                    | 710 / 800 (~91st)       | 700 / 800 (~89th)        |
+| GRE Quantitative                          | 35%

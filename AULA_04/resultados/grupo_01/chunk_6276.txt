@@ -1,0 +1,3 @@
+systems with domain-specific architectures and substantial engineering, trained using intermediate retrieval supervision, which RAG does not require.
+
+Figure 2: RAG-Token document posterior p ( z i |

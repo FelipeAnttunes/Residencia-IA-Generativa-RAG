@@ -1,0 +1,4 @@
+da Vinci? A:                                                                                                                                                                                                                                                          |
+| summarization | I rephrased it for him in plain terms that a second grader could understand: """ """ {text}                                                                                                                                                                                              |
+|               | """ I summarized the above as: She said, and I quote                                                                                                                                                                                                                                     |
+| other         | AI:

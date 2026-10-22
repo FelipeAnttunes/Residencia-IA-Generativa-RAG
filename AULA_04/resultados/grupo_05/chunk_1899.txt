@@ -1,0 +1,8 @@
+short story where a bear goes to the beach, makes friends with a seal, and then returns home.              |
+| Rewrite       | This is the summary of a Broadway play: """ {summary} """ This is the outline of the commercial for that play: """ |
+
+## 3 Methods and experimental details
+
+## 3.1 High-level methodology
+
+Our methodology follows that of Ziegler et al. (2019) and Stiennon et al. (2020), who applied it in the stylistic continuation and summarization domains. We start with a pretrained lan

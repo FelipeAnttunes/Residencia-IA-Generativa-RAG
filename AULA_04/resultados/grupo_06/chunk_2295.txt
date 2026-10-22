@@ -1,0 +1,3 @@
+conclusion that the current model is probably not yet capable of autonomously doing so.
+
+In addition to work on measurement, we aimed to mitigate the identified issues at various steps of the development and deployment process. We reduced the prevalence of certain kinds of content that violate our usage policies (such as inappropriate erotic content) in our pre-training dataset, and fine-tuned the model to refuse certain instructions such as direct requests for illicit advice. We also reduced th

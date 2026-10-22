@@ -1,0 +1,11 @@
+anked pairs we trained the model on is an order of magnitude larger than the number of prompts.
+
+## A.4 Data diversity
+
+Table 7: Dataset annotations
+
+|                                      |       | RM    | RM    | SFT   | SFT   |
+|--------------------------------------|-------|-------|-------|-------|-------|
+| Annotation                           | test  | train | valid | train | valid |
+| Ambiguous                            | -     | 7.9%  | 8.0%  | 5.1%  | 6.4%  |
+| Sensitive content

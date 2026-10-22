@@ -1,0 +1,19 @@
+oks
+
+Correct Context
+
+Incorrect Context
+
+Target Completion
+
+→
+
+→
+
+→
+
+happy
+
+dowdy on to to her.
+
+Figure G.13: Formatted dataset example for Winograd. The 'partial' evaluation method we use compares th

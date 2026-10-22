@@ -1,0 +1,5 @@
+steps while training at B ≫ B crit . This is simply
+
+<!-- formula-not-decoded -->
+
+for any given target value L for the loss. This also defines a critical value of the compute needed to train to L wi

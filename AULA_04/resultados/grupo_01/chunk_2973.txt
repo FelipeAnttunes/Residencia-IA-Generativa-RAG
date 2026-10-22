@@ -1,0 +1,2 @@
+The computational limits of deep learning. arXiv preprint arXiv:2007.05558 , 2020.
+- [43] Mark Chen, Jerry Tworek, Heewoo Jun, Qiming Yuan, Henrique Ponde de Oliveira Pinto, Jared Kaplan, Harri Edwar

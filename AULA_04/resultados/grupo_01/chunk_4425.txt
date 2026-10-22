@@ -1,0 +1,1 @@
+ral beliefs.' In our paper we align to the inferred user intention for simplicity, but more research is required in this area. Indeed, one of the biggest open questions is how to design an alignment p

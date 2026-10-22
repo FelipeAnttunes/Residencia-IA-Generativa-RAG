@@ -1,0 +1,5 @@
+regularization (eg the dropout probability) while varying dataset and model size.
+
+## 5 Scaling Laws with Model Size and Training Time
+
+In this section we will demonstrate that a simple scaling law pr

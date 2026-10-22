@@ -1,0 +1,2 @@
+Curran Associates, Inc., 2017. URL http://papers.nips.cc/paper/7181-attention-is-all-you-need.pdf . 2, 6
+- [VWB16] Andreas Veit, Michael Wilber, and Serge Belongie.

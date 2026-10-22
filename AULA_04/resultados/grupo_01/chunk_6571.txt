@@ -1,0 +1,3 @@
+erize the trained log-likelihood for other generative modeling tasks.
+
+When training a given model for a finite number of parameter update steps S in the infinite data limit, after an initial transien

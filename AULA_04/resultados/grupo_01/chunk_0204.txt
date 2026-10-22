@@ -1,0 +1,7 @@
+https://github.com/ tensorflow/tensor2tensor .
+
+Acknowledgements We are grateful to Nal Kalchbrenner and Stephan Gouws for their fruitful comments, corrections and inspiration.
+
+## References
+
+- [1]

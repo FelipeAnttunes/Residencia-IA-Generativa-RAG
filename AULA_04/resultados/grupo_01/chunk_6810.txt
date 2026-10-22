@@ -1,0 +1,3 @@
+C p B min | p B = 0 . 24 | B e = 2 . 0 · 10 6 tokens |
+| S min = S e · C p S min (lower bound)    | p S = 0 . 03 | S e = 5 . 4 · 10 3 steps  |
+| D opt = D e · C p D min (1 epoch)        | p D = 0 . 27

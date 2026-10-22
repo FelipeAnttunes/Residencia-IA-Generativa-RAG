@@ -1,0 +1,7 @@
+```
+Input = [CLS] the man went to [MASK] store [SEP] he bought a gallon [MASK] milk [SEP] Label = IsNext Input = [CLS] the man [MASK] to the store [SEP] penguin [MASK] are flight ##less birds [SEP] Label = NotNext
+```
+
+## A.2 Pre-training Procedure
+
+To generate each training input sequence, we sample two spans of text from the corpus, which we refer to as 'sentences' even though they are typically much longer than single sentences (but can be shorter also). The first sentence receives the A embedding and the second receives the B embedding. 50% of the time B is the actual next sentence that follows A and 50% of the time it is a random sentence, which is done for the 'next sentence prediction' task.

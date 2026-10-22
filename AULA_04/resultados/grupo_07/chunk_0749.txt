@@ -1,0 +1,1 @@
+To test GPT-3's ability to learn novel symbolic manipulations from a few examples, we designed a small battery of 5 'character manipulation' tasks. Each task involves giving the model a word distorted by some combination of scrambling, addition, or deletion of characters, and asking it to recover the original word. The 5 tasks are:

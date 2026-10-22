@@ -1,0 +1,5 @@
+cations, threat actors, and external incentive structures.
+
+## 6.1.1 Potential Misuse Applications
+
+Any socially harmful activity that relies on generating text could be augmented by powerful language models. Examples include misinformation, spam, phishing, abuse of legal and governmental processes, fraudulent academic essay writing and social engineering pretexting. Many of these applications bottleneck on human beings to write sufficiently high quality text. Language models that produce high q

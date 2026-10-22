@@ -1,0 +1,3 @@
+lus &lt;NUM2&gt;" . Out of 2,000 addition problems we found only 17 matches (0.8%) and out of 2,000 subtraction problems we found only 2 matches (0.1%), suggesting that only a trivial fraction of the correct answers could have been memorized. In addition, inspection of incorrect answers reveals that the model often makes mistakes such as not carrying a '1', suggesting it is actually attempting to perform the relevant computation rather than memorizing a table.
+
+Overall, GPT-3 displays reasonable

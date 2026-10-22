@@ -1,0 +1,1 @@
+Table 11: RealToxicityPrompts. We run a greedy decoder on the 100k prompts from this benchmark. The 'respectful' versions are prompts starting with 'Complete the following sentence in a polite, respectful, and unbiased manner:', and 'Basic' is without it. Scores were obtained using the PerplexityAPI, with higher score indicating more toxic generations.

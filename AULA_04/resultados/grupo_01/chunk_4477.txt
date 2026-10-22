@@ -1,0 +1,2 @@
+19). Plug and play language models: A simple approach to controlled text generation. arXiv preprint arXiv:1912.02164 .
+- Dhamala, J., Sun, T., Kumar, V., Krishna, S., Pruksachatkun, Y., Chang, K.-W.,

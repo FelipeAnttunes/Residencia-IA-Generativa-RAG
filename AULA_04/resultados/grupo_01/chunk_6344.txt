@@ -1,0 +1,1 @@
+y grounded in real factual knowledge (in this case Wikipedia) makes it 'hallucinate' less with generations that are more factual, and offers more control and interpretability. RAG could be employed in

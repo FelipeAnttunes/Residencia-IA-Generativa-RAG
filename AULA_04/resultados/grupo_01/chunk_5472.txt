@@ -1,0 +1,2 @@
+racting high quality monolingual datasets from web crawl data. In Language Resources and Evaluation Conference .
+- Carole-Jean Wu, Ramya Raghavendra, Udit Gupta, Bilge Acun, Newsha Ardalani, Kiwan Mae

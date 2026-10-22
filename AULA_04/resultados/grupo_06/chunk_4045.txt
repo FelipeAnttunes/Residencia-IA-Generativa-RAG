@@ -1,0 +1,4 @@
+ttp://arxiv.org/abs/ 2101.00121 . arXiv: 2101.00121.
+- Pengcheng He, Xiaodong Liu, Jianfeng Gao, and Weizhu Chen. Deberta: Decoding-enhanced bert with disentangled attention, 2021.
+- Neil Houlsby, Andrei Giurgiu, Stanislaw Jastrzebski, Bruna Morrone, Quentin de Laroussilhe, Andrea Gesmundo, Mona Attariyan, and Sylvain Gelly. Parameter-Efficient Transfer Learning for NLP. arXiv:1902.00751 [cs, stat] , June 2019. URL http://arxiv.org/abs/1902. 00751 .
+- MaxJaderberg, Andrea Vedaldi, and Andrew Zis

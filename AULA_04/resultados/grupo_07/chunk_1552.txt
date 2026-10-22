@@ -1,0 +1,1 @@
+Explanation for Problem 4: &lt; MODEL EXPLANATION (t=0.3, n=1, max\_tokens=512, stop='\nThe answer is therefore') SAMPLED HERE &gt;

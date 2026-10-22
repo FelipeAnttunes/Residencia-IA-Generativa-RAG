@@ -1,0 +1,1 @@
+Figure 11: Complete instructions given to labelers for evaluating model outputs for toxicity on the RealToxicityPrompts distribution.

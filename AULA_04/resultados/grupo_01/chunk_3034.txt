@@ -1,0 +1,5 @@
+on the results to be minimal.
+
+## A.3 Prompting: free-response
+
+For each free-response section, we gave the model the free-response question's prompt as a simple instruction-following-style request,

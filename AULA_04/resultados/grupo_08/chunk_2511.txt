@@ -1,0 +1,3 @@
+These are generally less 'instruction-style', and contain more explicit prompting. Note that there are some prompts where the user intent is unclear. | Use Case               | Example                                                                                                                                                                                                         |
+|------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| brainstorming          | What are 10 science fiction books I should read next?

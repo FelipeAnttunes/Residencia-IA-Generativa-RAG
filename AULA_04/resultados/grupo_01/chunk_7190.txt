@@ -1,0 +1,1 @@
+minar caracteres especiais e espaços redundantes. Para evitar duplicidades, empregamos chaves compostas por DOI e versão normalizada de título (remoção de pontuação e espaços, padronização Unicode),

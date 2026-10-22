@@ -1,0 +1,3 @@
+ies
+
+To test GPT-3 on another task that is somewhat unusual relative to the typical distribution of text, we collected a set of 374 'SAT analogy' problems [TLBS03]. Analogies are a style of multiple choice question that constituted a section of the SAT college entrance exam before 2005. A typical example is 'audacious is to boldness as (a) sanctimonious is to hypocrisy, (b) anonymous is to identity, (c) remorseful is to misdeed, (d) deleterious is to result, (e) impressionable is to temptation'.

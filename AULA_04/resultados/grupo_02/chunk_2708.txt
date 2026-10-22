@@ -1,0 +1,7 @@
+ndix D.5, where increasingly large powers for larger models suggest improved ability to quickly recognize patterns.
+
+We also compare the performance of standard Transformers to recurrent Transformers [DGV + 18] in Figure 17 in the appendix. These models re-use parameters, and so perform slightly better as a function of N , at the cost of additional compute per-parameter.
+
+## 3.2.2 Generalization Among Data Distributions
+
+We have also tested our models on a set of additional text data distributio

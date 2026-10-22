@@ -1,0 +1,1 @@
+Truthfulqa: Measuring how models mimic human falsehoods. arXiv preprint arXiv:2109.07958 . - Liu, H., Dacon, J., Fan, W., Liu, H., Liu, Z., and Tang, J.

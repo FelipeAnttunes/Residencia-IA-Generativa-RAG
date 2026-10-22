@@ -1,0 +1,5 @@
+transparency.
+
+## 3 Predictable Scaling
+
+A large focus of the GPT-4 project was building a deep learning stack that scales predictably. The primary reason is that for very large training runs like GP

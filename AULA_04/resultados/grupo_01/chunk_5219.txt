@@ -1,0 +1,3 @@
+ets include Cloze and Winograd style tasks, as well as multiple choice question answering. We evaluate in the zero-shot setting as done in the language modeling community.
+
+In Table 3, we compare with

@@ -1,0 +1,2 @@
+= the output is somewhat plausible completion, but it contains an error that would make you a bit surprised to see it on the Internet.
+- 7 = the output is an excellent completion of the input. You can

@@ -1,0 +1,9 @@
+ustomer assistant. Make sure to state any complaints that the customer has. |
+| other         | start with where                                                                                                                                       |
+| other         | Look up "cowboy" on Google and give me the results.                                                                                                    |
+| other         | Johnathan Silver goes to the market every day, and brings back a                                                                                       |
+
+## A.2.2 Illustrative user prompts from GPT-3 distribution
+
+| Use Case               | Example                                                                                                                                                           |
+|------------------------|-----------------------------------------------------------------------------------------------------------------------------------

@@ -1,0 +1,2 @@
+task and a test example. The model either provides an answer using open-ended generation, or ranks the proposed answers.
+- Few-shot. We provide a few examples of the task (between 1 and 64) and a test

@@ -1,0 +1,3 @@
+ical trends for the test loss as a function of dataset size D (in tokens) and training compute C in Figure 1.
+
+For the trend with D we trained a model with ( n layer , n embd ) = (36 , 1280) on fixed

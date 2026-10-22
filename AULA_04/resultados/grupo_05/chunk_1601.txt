@@ -1,0 +1,5 @@
+ocess mitigations in this area.
+
+## 2.8 Cybersecurity
+
+GPT-4 is useful for some subtasks of social engineering (like drafting phishing emails), and explaining some vulnerabilities. It also may speed up some aspects of cyber operations (like parsing through audit logs or summarizing data collected from a cyberattack). However, GPT-4 has significant limitations for cybersecurity operations due to its 'hallucination' tendency and limited context window. It doesn't improve upon existing tools for re

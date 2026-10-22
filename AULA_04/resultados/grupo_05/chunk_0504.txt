@@ -1,0 +1,3 @@
+a pretrained language model as a form of task specification: the model is conditioned on a natural language instruction and/or a few demonstrations of the task and is then expected to complete further instances of the task simply by predicting what comes next.
+
+While it has shown some initial promise, this approach still achieves results far inferior to fine-tuning - for example [RWC + 19] achieves only 4% on Natural Questions, and even its 55 F1 CoQa result is now more than 35 points behind the

@@ -1,0 +1,5 @@
+t time. We typically present the model with a few dozen examples in the few shot setting. Exact phrasings for all task descriptions, examples and prompts can be found in Appendix G.
+
+<!-- image -->
+
+-

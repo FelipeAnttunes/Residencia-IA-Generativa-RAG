@@ -1,0 +1,1 @@
+6 For GSM-8K, we include part of the training set in GPT-4's pre-training mix (see Appendix E for details). We use chain-of-thought prompting [11] when evaluating.

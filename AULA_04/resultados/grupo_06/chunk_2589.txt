@@ -1,0 +1,3 @@
+. Amodei, T. Brown, J. Kaplan, S. McCandlish, C. Olah, and J. Clark, 'Predictability and Surprise in Large Generative Models,' in 2022 ACM Conference on Fairness, Accountability, and Transparency , pp. 1747-1764, June 2022.
+- [62] J. Wei, Y. Tay, R. Bommasani, C. Raffel, B. Zoph, S. Borgeaud, D. Yogatama, M. Bosma, D. Zhou, D. Metzler, E. H. Chi, T. Hashimoto, O. Vinyals, P. Liang, J. Dean, and W. Fedus, 'Emergent Abilities of Large Language Models,' Oct. 2022.
+- [63] R. Ngo, L. Chan, and S. Min

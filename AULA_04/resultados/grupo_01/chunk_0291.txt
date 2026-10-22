@@ -1,0 +1,7 @@
+).
+
+<!-- image -->
+
+## 2.3 Transfer Learning from Supervised Data
+
+There has also been work showing effective transfer from supervised tasks with large datasets, such as natural language inference (Co

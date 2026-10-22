@@ -1,0 +1,1 @@
+ésire détecter. Sa température T, supposée uniforme, est mesuréc à l'aide d'un thermomètre incorporé, constitué d'un matériau conducteur dont la résistance R(T) varie avec la température T; cette vari

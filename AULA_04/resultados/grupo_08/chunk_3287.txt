@@ -1,0 +1,1 @@
+LoRA achieves better performance than fine-tuning on both MNLI-100 and MNLI-Full, and comparable results on MNLI-1k and MNLI-10K considering the ( ± 0 . 3 ) variance due to random seeds. The training hyperparameters of different adaptation approaches on MNLI-n are reported in Table 17.

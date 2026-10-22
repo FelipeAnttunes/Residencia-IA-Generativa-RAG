@@ -1,0 +1,3 @@
+nt with OpenAI's deployment strategy,[21] we applied lessons from earlier deployments and expect to apply lessons learned from this deployment both to make course corrections and lay a foundation for future deployments.
+
+In Section 1, we outline some of the observed safety challenges in the development of GPT-4. In Section 2, we discuss our process for deployment preparation and some of the model mitigations and system safety measures. In Section 3, we conclude by discussing some remaining limit

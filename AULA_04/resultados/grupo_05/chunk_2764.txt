@@ -1,0 +1,4 @@
+RA (0.35M)      | 46.7 ± .4    | 62.1 ± .2    | 55.3 ± .2    | .38          | .44          | .41          | .46          | .33          | .39          |
+|                   | GPT-2 Large  | GPT-2 Large  | GPT-2 Large  | GPT-2 Large  | GPT-2 Large  | GPT-2 Large  | GPT-2 Large  | GPT-2 Large  | GPT-2 Large  |
+| Fine-Tune (774M)  | 43.1         | 65.3         | 55.5         | .38          | .46          | .42          | .53          | .33          | .42          |
+| Adapter L (0.88M) | 49.8 ± .0

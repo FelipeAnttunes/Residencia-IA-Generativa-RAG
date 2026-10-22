@@ -1,0 +1,5 @@
+e have left off the 'adj' label to avoid cluttering the notation.
+
+## B.1 Defining Equations
+
+The power-law fit to the learning curves implies a simple prescription for compute-efficient training. In

@@ -1,0 +1,5 @@
+Un barreau, conducteur thermique, homogène, de longueur L, de section S et de conductivité thermique λ et sans échanges thermiques latéraux, relie le bolomètre à un thermostat de température T fixe. Figure 1 - Schéma d'un bolomètre
+
+<!-- image -->
+
+I.1. Dans cette première partie, on étudie le comportement du bolomètre en régime stationnaire, à la température de fonctionncment T = T0.

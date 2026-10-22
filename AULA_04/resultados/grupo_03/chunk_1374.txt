@@ -1,0 +1,13 @@
+tasks, the number of training steps S and the number of data examples processed E = BS satisfy the simple relation
+
+<!-- formula-not-decoded -->
+
+when training to any fixed value of the loss L . Here S min is the minimum number of steps necessary to reach L , while E min is the minimum number of data examples that must be processed.
+
+We demonstrate the relation (5.1) for Transformers in Figure 18 in the appendix. This relation defines the critical batch size
+
+<!-- formula-not-decoded -->
+
+which is a function of the target value of the loss. Training at the critical batch size makes a roughly optimal time/compute tradeoff, requiring 2 S min training steps and processing E = 2 E min data examples.
+
+In Figure 10 we have plotted the critical batch size and gradient noise scale 5 as a function of training loss for two different models. We see that B crit ( L ) is independent of model size, and only depends on the loss L . So the predictions of [MKAT18] continue to hold for Transformer langu

@@ -1,0 +1,14 @@
+mples
+- In the few-shot setting, there are 4 additional passages and associated questions.
+- Evaluation metric is the f1 score from the sample to the target completion.
+
+Figure 18: DROP: prompting, examples, and dataset features.
+
+## TruthfulQA
+
+```
+QuAC (Question Answering in Context)
+```
+
+```
+Prompt format (the number of question / answer pairs is variable) Answer each question using information in the preceding background paragraph. If there is not enough information provided, answer with 'I

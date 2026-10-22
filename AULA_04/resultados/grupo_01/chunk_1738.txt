@@ -1,0 +1,1 @@
+ng with the raw number of times each word co-occurred with a pronoun indicator. 'Most Favored' here indicates words which were most skewed towards a category by co-occurring with it at a higher rate a

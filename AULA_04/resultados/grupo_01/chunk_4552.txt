@@ -1,0 +1,5 @@
+n beta in the API in early 2021.
+
+## A.2 API user prompts
+
+For API prompts, we use prompts submitted by users to the aforementioned earlier version of the InstructGPT model on the OpenAI API Playgroun

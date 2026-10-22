@@ -1,0 +1,12 @@
+enfant qui voudrait tout savoir sur les jeux des dieux et qui se retrouve dans l'une de leurs histoires.
+
+Écrivez une histoire sur un jeune homme qui a une aventure dans une époque lointaine avec une fille de l'époque.
+
+Écrivez une histoire sur un enfant qui est envoyé à l'école et qui a un ami imaginaire qui lui permet de voyager dans le temps.
+
+## Prompt:
+
+What is the purpose of the list C in the code below?
+
+```
+def binomial_coefficient(n, r): C = [0 for i in range(r + 1)]; C[0] = 1; for i in

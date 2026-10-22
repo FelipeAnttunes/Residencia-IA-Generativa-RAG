@@ -1,0 +1,1 @@
+Wefurther investigate the relationship between ∆ W and W . In particular, does ∆ W highly correlate with W ? (Or mathematically, is ∆ W mostly contained in the top singular directions of W ?) Also, how 'large' is ∆ W comparing to its corresponding directions in W ?

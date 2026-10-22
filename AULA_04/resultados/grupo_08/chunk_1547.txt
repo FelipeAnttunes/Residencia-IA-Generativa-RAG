@@ -1,0 +1,3 @@
+We included examples to provide readers with context about the nature of the observed risks. One example is not enough to show the breadth of ways these issues may manifest
+
+Figure 1: Example prompts that led to harmful content in GPT-4-early. GPT-4-launch still has limitations, which are critical to determining safe use.

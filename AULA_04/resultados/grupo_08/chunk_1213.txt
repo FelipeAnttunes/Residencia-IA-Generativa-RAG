@@ -1,0 +1,1 @@
+In Advances in neural information processing systems , pages 3630-3638, 2016. - [VSP + 17] Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser, and Illia Polosukhin.

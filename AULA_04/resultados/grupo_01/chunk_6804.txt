@@ -1,0 +1,3 @@
+= ( C min c /C min ) α min C            |
+| N            | D      | Early Stop | Fixed        | L ( N,D ) = [ ( N c N ) αN αD + D c D ] α D         |
+| N            | ∞      | S steps    | B

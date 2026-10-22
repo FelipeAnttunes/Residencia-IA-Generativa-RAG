@@ -1,0 +1,7 @@
+ead Jiayi Weng RL Infrastructure author Sarah Yoo Human data operations manager Wojciech Zaremba Human data lead Chong Zhang Refusals &amp; model safety co-lead Shengjia Zhao Reward model lead
+
+Barret Zoph Overall training lead
+
+## Dataset contributions 11
+
+Diogo Almeida, Mo Bavarian, Juan Felipe Cerón Uribe, Tyna Eloundou, Liam Fedus, Tarun Gogineni, Rapha Gontijo-Lopes, Jonathan Gordon, Joost Huizinga, Shawn Jain, Roger Jiang, Łukasz Kaiser, Christina Kim, Jan Leike, Chak Ming Li, Stephanie Li

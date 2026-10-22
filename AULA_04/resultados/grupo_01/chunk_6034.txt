@@ -1,0 +1,1 @@
+experiments, we train using AdamW (Loshchilov &amp; Hutter, 2017) for 2 epochs with a batch size of 128 samples and a weight decay factor of 0.1. We use a sequence length of 384 for WikiSQL (Zhong et

@@ -1,0 +1,5 @@
+details
+
+## A.1 Labeler-written prompts
+
+We first give slightly more details on our prompt boostrapping process. As previously mentioned, for the majority of the project, we obtained prompts directly

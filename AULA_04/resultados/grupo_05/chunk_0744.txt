@@ -1,0 +1,5 @@
+the data it has been trained on. This last issue - biases in the data that may lead the model to generate stereotyped or prejudiced content - is of special concern from a societal perspective, and will be discussed along with other issues in the next section on Broader Impacts (Section 6).
+
+## 6 Broader Impacts
+
+Language models have a wide range of beneficial applications for society, including code and writing auto-completion, grammar assistance, game narrative generation, improving search engi

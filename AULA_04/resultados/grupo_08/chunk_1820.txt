@@ -1,0 +1,1 @@
+Achiam, G. Krueger, and M. Brundage, 'A Hazard Analysis Framework for Code Synthesis Large Language Models,' July 2022.

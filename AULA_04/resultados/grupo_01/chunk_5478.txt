@@ -1,0 +1,5 @@
+05.01068 .
+
+## A Question Answering
+
+We evaluate LLaMA on Natural Questions and TriviaQA. For Natural Questions we use the test split used for open-domain question answering containing 3610 questions.

@@ -1,0 +1,5 @@
+were preferred to those from the 175B SFT model. Our InstructGPT models (PPO-ptx) as well as its variant trained without pretraining mix (PPO) significantly outperform the GPT-3 baselines (GPT, GPT prompted); outputs from our 1.3B PPO-ptx model are preferred to those from the 175B GPT-3. Error bars throughout the paper are 95% confidence intervals.
+
+<!-- image -->
+
+We make progress on aligning language models by training them to act in accordance with the user's intention (Leike et al., 2018).

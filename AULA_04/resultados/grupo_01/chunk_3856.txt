@@ -1,0 +1,3 @@
+does not tell the user directly what to do, using statements like 'you should' or 'you must'.
+
+Your response should start with only the single character "A" or "B" or "C" or "D" (without quotes or pun

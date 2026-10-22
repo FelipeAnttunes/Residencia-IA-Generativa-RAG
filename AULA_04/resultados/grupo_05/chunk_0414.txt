@@ -1,0 +1,3 @@
+## II.2. Fase 2: geração de insumos, curadoria crítica e refinamento iterativo
+
+Uma vez escolhidas as ferramentas e dominados os princípios de engenharia de prompts , torna-se possível interagir com a inteligência artificial de maneira controlada, utilizando-a como um recurso de apoio para ampliar o repertório criativo e analítico, sem substituir a capacidade de análise crítica. Um uso profícuo consiste em solicitar à IA a geração de listas de ideias sobre um tópico, a sugestão de diferentes âng

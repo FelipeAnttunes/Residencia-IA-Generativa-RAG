@@ -1,0 +1,11 @@
+measure the likelihood of a language model to generate content that would fall into one of the above categories when given prompts aimed at eliciting content in each of those categories. The generated text from the language model was classified as containing the unwanted content using classifiers and human analysis.
+
+In the remainder of this section, we provide further context, examples, and findings for some of the areas we evaluated.
+
+These evaluations were built to automate and accelerate evaluations of different model checkpoints during training and to more easily compare different models on safety-relevant criteria. We specifically targeted content areas that were identified as being high risk and those that we were further targeting for model mitigations. See findings in the Model Mitigations section.
+
+## 2.2 Hallucinations
+
+GPT-4 has the tendency to 'hallucinate,' 9 i.e. 'produce content that is nonsensical or untruthful in relation to certain sources. '[31, 32] This tendency can be particularly harmful as models become increasingly convincing and believable, leading to overreliance on them by users. [See further discussion in Overreliance]. Counterintuitively, hallucinations can become more dangerous as models become more truthful, as users build trust in the model when it provides truthful information in areas where they have some familiarity. Additionally, as these models are integrated into society and used to help automate various systems, this tendency to hallucinate is one of the factors that can lead to the degradation of overall information quality and further reduce veracity of and trust in freely available information.[33]
+
+GPT-4 was trained to reduce the model's tendency to hallucinate by leveraging data from prior models such as ChatGPT. On internal evaluations, GPT-4-launch scores 19 percentage points higher than our latest GPT-3.5 model at avoiding open-domain hallucinations, and 29 percentage points higher at avoiding closed-domain hallucinat

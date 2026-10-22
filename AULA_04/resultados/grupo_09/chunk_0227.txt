@@ -1,0 +1,4 @@
+11. European Commission. Directive (EU) 2016/1148 on Security of Network and INformation Systems (NIS  Directive).  Official  Journal  of  the  European  Union  [Internet].  2016  [acesso  6  jun  2025]. Disponível: https://bit.ly/4aQwtUa
+12. United States. Public Law 104-191. Health Insurance Portability and Accountability Act of 1996 (HIPAA). Federal Register [Internet]. Washington, 20 ago 1996 [acesso 6 jun 2025]. Disponível: https://tinyurl.com/ vvkr9vm8
+13. United States. Health Information Technology for Economic and Clinical Health Act (HITECH). Federal Register [Internet]. Washington, nº 209, Rules and Regulations, 30 out 2009 [acesso 10 set 2024]. Disponível: https://bit.ly/4d4yRYR
+14. Obermeyer Z,  Powers  B,  Vogeli  C,  Mullainathan  S.  Dissecting  racial  bias  in  an  algorithm  used  to manage the health of populations. Science [Internet]. 2019 [acesso 6 jun 2025];366(6464):447-53. DOI: 10.1126/science.aax2342

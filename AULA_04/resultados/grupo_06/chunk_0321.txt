@@ -1,0 +1,3 @@
+via filling in the . arXiv preprint arXiv:1801.07736 .
+- [Dan Hendrycks and Kevin Gimpel. 2016. Bridging nonlinearities and stochastic regularizers with gaussian error linear units. CoRR , abs/1606.08415.](http://arxiv.org/abs/1606.08415)
+- Felix Hill, Kyunghyun Cho, and Anna Korhonen. 2016. Learning distributed representations of sentences from unlabelled data. In Proceedings of the 2016 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language T

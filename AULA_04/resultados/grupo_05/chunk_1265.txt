@@ -1,0 +1,3 @@
+| 3-shot                     | 3-shot                       | 1-shot PaLM [3]                               | QDGAT [59]                                                   |
+| GSM-8K [60]                                                       | 92.0% ∗                    | 57.1%                        | 58.8%                                         | 87.3%                                                        |
+| Grade-school mathematics questions                                | 5-shot ch

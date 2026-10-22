@@ -1,0 +1,1 @@
+creasing parameters; examples of this approach include adaptive computation time [Gra16] and the universal transformer [DGV + 18]. Our work focuses on the first approach (scaling compute and parameter

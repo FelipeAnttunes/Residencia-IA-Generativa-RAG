@@ -1,0 +1,5 @@
+0 . 98 and ϵ = 10 -9 . We varied the learning rate over the course of training, according to the formula:
+
+<!-- formula-not-decoded -->
+
+This corresponds to increasing the learning rate linearly for

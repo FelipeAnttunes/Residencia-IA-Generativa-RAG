@@ -1,0 +1,5 @@
+I
+
+We show a few examples of generations with LLaMA-I, i.e. LLaMA-65B fine-tuned with the protocol and instruction dataset from Chung et al. (2022).
+
+## write a conversation between the sun and pluto

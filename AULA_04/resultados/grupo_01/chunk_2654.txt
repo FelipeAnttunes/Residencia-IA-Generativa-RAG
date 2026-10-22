@@ -1,0 +1,1 @@
+f smaller models. The results on the 3 rd easiest bucket are shown in Figure 2, showing that the resulting predictions were very accurate for this subset of HumanEval problems where we can accurately

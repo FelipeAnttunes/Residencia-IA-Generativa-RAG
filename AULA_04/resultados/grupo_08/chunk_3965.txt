@@ -1,0 +1,2 @@
+Residual networks behave like ensembles of relatively shallow networks, 2016, arXiv:1605.06431. 8, 18
+- [Was06] Larry Wasserman. All of nonparametric statistics .

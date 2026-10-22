@@ -1,0 +1,3 @@
+rs, whereas we investigate scaling with both model size and the quantity of training computation.
+
+Various works [AS17, BHMM18] have investigated generalization in highly overparameterized models, fin

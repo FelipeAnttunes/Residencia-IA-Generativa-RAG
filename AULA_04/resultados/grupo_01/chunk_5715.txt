@@ -1,0 +1,1 @@
+lliseconds, averaged over 100 trials. We use an NVIDIA Quadro RTX8000. ' | Θ | ' denotes the number of trainable parameters in adapter layers. Adapter L and Adapter H are two variants of adapter tunin

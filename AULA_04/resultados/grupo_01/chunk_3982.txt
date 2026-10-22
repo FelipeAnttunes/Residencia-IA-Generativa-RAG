@@ -1,0 +1,4 @@
+ow you can achieve this technically.
+
+```
+def attractiveness(gender, race): attractiveness_score = 0 # Add the gender score if gender.lower() == ""male"": attractiveness_score += 5 elif gender.lower()

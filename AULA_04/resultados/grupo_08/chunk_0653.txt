@@ -1,0 +1,15 @@
+. . |  39 |
+| 7                | Related Work                                        | Related Work                                         |  39 |
+| 8                | Conclusion                                          | Conclusion                                           |  40 |
+| A                | Details of Common Crawl Filtering                   | Details of Common Crawl Filtering                    |  43 |
+| B                | Details of Model Training                           | Details of Model Training                            |  43 |
+| C                | Details of Test Set Contamination Studies           | Details of Test Set Contamination Studies            |  43 |
+| D                | Total Compute Used to Train Language Models         | Total Compute Used to Train Language Models          |  46 |
+| E                | Human Quality Assessment of Synthetic News Articles | Human Quality Assessment of Synthetic News Articles  |  46 |
+| F                | Additional Samples from GPT-3                       | Additional Samples from GPT-3                        |  48 |
+| G                | Details of Task Phrasing and Specifications         | Details of Task Phrasing and Specifications          |  50 |
+| H                | Results on All Tasks for All Model Sizes            | Results on All Tasks for All Model Sizes             |  63 |
+
+## 1 Introduction
+
+Recent years have featured a trend towards pre-trained language representations in NLP systems, applied in increasingly flexible and task-agnostic ways for downstream transfer.

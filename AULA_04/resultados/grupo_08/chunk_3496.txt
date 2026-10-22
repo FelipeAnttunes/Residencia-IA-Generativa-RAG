@@ -1,0 +1,1 @@
+URL http://papers.nips.cc/paper/7181-attention-is-all-you-need.pdf . - [59] Ashwin Vijayakumar, Michael Cogswell, Ramprasaath Selvaraju, Qing Sun, Stefan Lee, David Crandall, and Dhruv Batra. Diverse beam search for improved description of complex scenes.

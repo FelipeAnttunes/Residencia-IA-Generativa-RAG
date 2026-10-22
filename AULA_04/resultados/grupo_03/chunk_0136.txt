@@ -1,0 +1,5 @@
+ientar prá -ticas em ambientes tecnologizados, ou seja, nos quais as decisões não são mais tomadas exclusi -vamente por sujeitos humanos, mas por sistemas híbridos em que o médico delega ou compartilha responsabilidades com máquinas  5,21 . A medicina do futuro será, assim, além de prática humana apoiada pela técnica, uma coprodução entre humanos e algoritmos  6 .  Tal  cenário  exige  profunda  recon -figuração ética,  capaz  de  lidar  com  questões  de responsabilidade compartilhada, justiça algorítmica, transparência e governança de dados. Ao mesmo tempo, a ética hipocrática continua a oferecer refe -rencial fundamental, desde que reinterpretada à luz das novas mediações tecnológicas. Como destacam Floridi e colaboradores 17 , o desenvolvimento ético da IA deve integrar princípios humanísticos desde sua concepção, visando à construção de uma socie -dade digital justa, transparente e digna.
+
+## Autonomia e opacidade algorítmica
+
+O princípio da autonomia é central na ética médica  mo

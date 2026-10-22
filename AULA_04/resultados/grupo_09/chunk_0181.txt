@@ -1,0 +1,7 @@
+4) Análise e síntese dos resultados por meio de leitura crítica e categorização temática, com ênfase em tópicos recorrentes, como autonomia médica, responsabilidade  por  decisões  automatizadas, explicabilidade algorítmica e equidade no acesso a tecnologias baseadas em IA.
+
+A  metodologia  adotada  visa  não  apenas mapear o estado da arte dos dilemas bioéticos da IA médica, mas também contextualizá-los à luz dos princípios hipocráticos clássicos - como beneficência, não maleficência e confidencialidade - e, com isso, identificar pontos de convergência e tensão com nossos paradigmas tecnológicos. Tal abordagem contribui para o amadurecimento crítico do debate e fornece subsídios conceituais para formulação de políticas públicas e diretrizes clínicas e desenvolvi -mento de tecnologias mais sensíveis aos princípios éticos da medicina.
+
+## Discussão
+
+## A ética médica entre Hipócrates e a era digital

@@ -1,0 +1,5 @@
+ue safety: Robustness from adversarial human attack. arXiv preprint arXiv:1908.06083 .
+- Dua, D., Wang, Y., Dasigi, P., Stanovsky, G., Singh, S., and Gardner, M. (2019). Drop: A reading comprehension benchmark requiring discrete reasoning over paragraphs. arXiv preprint arXiv:1903.00161 .
+- Fedus, W., Zoph, B., and Shazeer, N. (2021). Switch transformers: Scaling to trillion parameter models with simple and efficient sparsity. arXiv preprint arXiv:2101.03961 .
+
+- Gabriel, I. (2020). Artificial i

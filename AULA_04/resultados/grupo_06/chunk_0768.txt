@@ -1,0 +1,3 @@
+mples in the model's context, K . Few-shot learning also improves dramatically with model size. Though the results in this case are particularly striking, the general trends with both model size and number of examples in-context hold for most tasks we study. We emphasize that these 'learning' curves involve no gradient updates or fine-tuning, just increasing numbers of demonstrations given as conditioning.
+
+Broadly, on NLP tasks GPT-3 achieves promising results in the zero-shot and one-shot sett

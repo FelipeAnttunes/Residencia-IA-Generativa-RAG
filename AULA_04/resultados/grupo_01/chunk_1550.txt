@@ -1,0 +1,6 @@
+3.15: The GPT-3 generated news article that humans found the easiest to distinguish from a human written article (accuracy: 61%).
+
+<!-- image -->
+
+```
+A "whatpu" is a small, furry animal native to Ta

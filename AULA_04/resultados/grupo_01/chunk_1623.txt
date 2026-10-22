@@ -1,0 +1,3 @@
+we mark our Winograd results in the main paper with an asterisk.
+
+- Language modeling: We found the 4 Wikipedia language modeling benchmarks measured in GPT-2, plus the Children's Book Test dataset,

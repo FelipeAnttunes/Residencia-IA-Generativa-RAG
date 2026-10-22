@@ -1,0 +1,1 @@
+2018. An efficient framework for learning sentence representations. In International Conference on Learning Representations .

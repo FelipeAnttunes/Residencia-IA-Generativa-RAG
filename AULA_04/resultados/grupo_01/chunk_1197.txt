@@ -1,0 +1,1 @@
+understanding precisely what is desired can be difficult). Nevertheless, for at least some settings zero-shot is closest to how humans perform tasks - for example, in the translation example in Figure

@@ -1,0 +1,1 @@
+CoRR , abs/1806.03822, 2018. URL http://arxiv.org/abs/1806.03822 . - Sylvestre-Alvise Rebuffi, Hakan Bilen, and Andrea Vedaldi.

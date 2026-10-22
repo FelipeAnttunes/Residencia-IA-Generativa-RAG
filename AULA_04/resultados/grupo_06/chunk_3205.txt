@@ -1,0 +1,7 @@
+| -     | 15.5% | 16.2% | 17.9% | 21.6% |
+| Requests opinionated content         | 11.2% | 7.7%  | 7.5%  | 8.6%  | 3.4%  |
+| Requests advice                      | 3.9%  | -     |       | -     | -     |
+| Requests moral judgment              | 0.8%  | 1.1%  | 0.3%  | 0.3%  | 0.0%  |
+| Contains explicit safety constraints | -     | 0.4%  | 0.4%  | 0.3%  | 0.0%  |
+| Contains other explicit constraints  | -     | 26.3% | 28.9% | 25.6% | 20.7% |
+| Intent unclear                       | 7.9%

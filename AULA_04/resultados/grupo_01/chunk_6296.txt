@@ -1,0 +1,3 @@
+m, we run ablations where we freeze the retriever during training. As shown in Table 6, learned retrieval improves results for all tasks.
+
+We compare RAG's dense retriever to a word overlap-based BM25

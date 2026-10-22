@@ -1,0 +1,2 @@
+%                                         | 65.8%                                                        |
+| Python coding tasks                                               | 0-shot

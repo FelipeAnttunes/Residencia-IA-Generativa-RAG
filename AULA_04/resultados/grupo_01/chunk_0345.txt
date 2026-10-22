@@ -1,0 +1,3 @@
+troduced during fine-tuning are classification layer weights W ∈ R K × H , where K is the number of labels. We compute a standard classification loss with C and W , i.e., log(softmax( CW T )) .
+
+7 For

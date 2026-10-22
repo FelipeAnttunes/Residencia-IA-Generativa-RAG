@@ -1,0 +1,4 @@
+prompts:
+
+- Plain: We simply ask the labelers to come up with an arbitrary task, while ensuring diversity of tasks.
+- Few-shot: We ask the labelers to come up with an instruction, and multiple query/response pairs for that instruction. For example, the instruction could be 'Give the sentiment for a tweet,' and the queries would be tweets and the responses either 'Positive' or 'Negative.' We can then format these as few-shot prompts like those in Brown et al. (2020). With K query-response pairs,

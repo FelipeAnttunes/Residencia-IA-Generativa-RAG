@@ -1,0 +1,5 @@
+on given to partial word pieces.
+
+We train with batch size of 256 sequences (256 sequences * 512 tokens = 128,000 tokens/batch) for 1,000,000 steps, which is approximately 40
+
+epochs over the 3.3 bill

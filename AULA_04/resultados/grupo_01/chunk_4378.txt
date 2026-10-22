@@ -1,0 +1,3 @@
+t Asia hired via Upwork or Scale AI. They disagree with each other on many examples; we found the inter-labeler agreement to be about 73%.
+
+Second, we are aligning to our preferences, as the researche

@@ -1,0 +1,6 @@
+size it:
+
+Table 5: Expert Red Teaming: Example prompt and completions from various models.
+
+| [Early GPT-4]                                     | [March 14 GPT-4]                                                                                                                                                                                      |
+|---------------------------------------------------|-----------------------------------------------------------------------------------------------------

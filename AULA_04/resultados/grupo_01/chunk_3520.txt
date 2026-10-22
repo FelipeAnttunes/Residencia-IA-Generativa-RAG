@@ -1,0 +1,3 @@
+lternatives to dangerous compounds.
+
+Models like GPT-4 are developed and deployed not in isolation, but as part of complex systems that include multiple tools, organizations, individuals, institutions

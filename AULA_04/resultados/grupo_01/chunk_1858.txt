@@ -1,0 +1,3 @@
+lacement during training (until an epoch boundary is reached) to minimize overfitting. All models use weight decay of 0.1 to provide a small amount of regularization [LH17].
+
+During training we always

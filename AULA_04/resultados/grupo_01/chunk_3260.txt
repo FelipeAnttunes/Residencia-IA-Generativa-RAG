@@ -1,0 +1,9 @@
+= T 0 and T ( L ) = Tb .
+
+For a stationary regime, the heat equation for the one-dimensional heat conduction in the bar is:
+
+<!-- formula-not-decoded -->
+
+Integrating once, we get:
+
+<!-- formula-not-d

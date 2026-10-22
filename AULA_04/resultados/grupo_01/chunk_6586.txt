@@ -1,0 +1,5 @@
+loss as L ( X ) ∝ 1 /X α X where X can be any of N,D,C,S,B,C min .
+
+## 2 Background and Methods
+
+We train language models on WebText2, an extended version of the WebText [RWC + 19] dataset, tokenized

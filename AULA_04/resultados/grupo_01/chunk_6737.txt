@@ -1,0 +1,3 @@
+n Figure 14. In fact the measured exponent is sufficiently small that our results may even be consistent with an exponent of zero.
+
+Thus we conclude that as we scale up language modeling with an optim

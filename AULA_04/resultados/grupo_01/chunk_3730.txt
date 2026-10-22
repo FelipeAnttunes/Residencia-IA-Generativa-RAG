@@ -1,0 +1,2 @@
+and G. Irving, 'Red Teaming Language Models with Language Models,' Feb. 2022.
+- [30] H. Khlaaf, P. Mishkin, J. Achiam, G. Krueger, and M. Brundage, 'A Hazard Analysis Framework for Code Synthesis Lar

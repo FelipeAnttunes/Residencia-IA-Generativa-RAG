@@ -1,0 +1,2 @@
+kshops at the Twenty-Ninth AAAI Conference on Artificial Intelligence .
+- Socher, R., Perelygin, A., Wu, J., Chuang, J., Manning, C. D., Ng, A. Y., and Potts, C. (2013). Recursive deep models for sema

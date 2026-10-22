@@ -1,0 +1,3 @@
+mpared to the compute plot of Figure 1, the new fit with C min is somewhat improved.
+
+Given L ( C min ) , it is natural to ask for the optimal model size N ( C min ) that provides the minimal loss wit

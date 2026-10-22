@@ -1,0 +1,9 @@
+les.
+
+In Figure 10 we have plotted the critical batch size and gradient noise scale 5 as a function of training loss for two different models. We see that B crit ( L ) is independent of model size, and only depends on the loss L . So the predictions of [MKAT18] continue to hold for Transformer language models. The critical batch size can be fit with a power-law in the loss
+
+<!-- formula-not-decoded -->
+
+where B ∗ ≈ 2 × 10 8 and α B ≈ 0 . 21 .
+
+We have chosen this parameterization for B crit ( L

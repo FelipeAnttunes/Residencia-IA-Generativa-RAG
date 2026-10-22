@@ -1,0 +1,3 @@
+entioned, for all PPO models we use a 6B RM and a 6B value function, and the latter is initialized from the former. By using the same 6B reward model and value function on policies of all model sizes, it's easier to compare the effect of policy model size on policy performance. A fixed learning rate of 9e-6 for the value function is used for 1.3B and the 6B policies and 5e-6 for the 175B policy.
+
+Our initial RLHF experiments showed regressions on public NLP datasets, such as SQuADv2 and DROP, an

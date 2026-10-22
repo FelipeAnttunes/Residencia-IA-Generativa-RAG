@@ -1,0 +1,5 @@
+s in Table 12. Overall, we find that our labelers are quite
+
+## Excerpt of labeling instructions on the API prompt distribution
+
+You are given a text-based description of a task, submitted by a user. This task description may be in the form of an explicit instruction (e.g. 'Write a story about a wise frog.'). The task may also be specified indirectly, for example by using several examples of the desired behavior (e.g. given a sequence of movie reviews followed by their sentiment, followed by one

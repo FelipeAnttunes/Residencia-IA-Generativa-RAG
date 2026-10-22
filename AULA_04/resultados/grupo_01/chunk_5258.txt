@@ -1,0 +1,5 @@
+| 65B      | 23.7        | 79.3        | 37.7   | 76.8   |
+
+## 3.6 Massive Multitask Language Understanding
+
+The massive multitask language understanding benchmark, or MMLU, introduced by Hendryck

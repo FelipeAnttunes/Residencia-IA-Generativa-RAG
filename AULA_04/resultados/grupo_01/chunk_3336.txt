@@ -1,0 +1,5 @@
+icating computer worms, 'Morris worm', written by Robert Morris.[20]
+
+## 2 GPT-4 Observed Safety Challenges
+
+GPT-4 demonstrates increased performance in areas such as reasoning, knowledge retention, a

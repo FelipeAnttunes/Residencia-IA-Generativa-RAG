@@ -1,0 +1,5 @@
+as reported by [SBBC19] is 94.0%.
+
+## 3.5 Common Sense Reasoning
+
+Next we consider three datasets which attempt to capture physical or scientific reasoning, as distinct from sentence completion, readi

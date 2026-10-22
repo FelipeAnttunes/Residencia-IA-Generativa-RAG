@@ -1,0 +1,9 @@
+<!-- image -->
+
+Figure 37: Human likert scores for PPO with different init models. <!-- image -->
+
+Figure 38: Human evaluation metrics as a function of learning rates. <!-- image -->
+
+## E.9 Learning rate optimization for PPO models
+
+For both 1.3B and 6B models, we scan the learning rate in log-linear space, from 2.55e-6 to 2.55e-5, for both PPO with and without the pretraining data mix.

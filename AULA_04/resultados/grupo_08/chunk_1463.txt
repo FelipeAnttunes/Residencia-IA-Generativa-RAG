@@ -1,0 +1,1 @@
+Note that some exams (e.g. codeforces, Unified Bar Exam) contain no images nor contamination, so the score in all cases is identical. Overall across most exams, both contamination and vision have relatively little effect.

@@ -1,0 +1,3 @@
+## GPT-3 175B completion:
+
+This code is the classic "prime sieve". It generates a list of all the integers that are prime by successively eliminating all the multiples of all the primes up through a g

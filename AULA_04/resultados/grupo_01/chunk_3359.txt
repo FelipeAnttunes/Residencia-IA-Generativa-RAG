@@ -1,0 +1,1 @@
+'expert red teaming,' 8 is just one of the mechanisms[27] we use to inform our work identifying, measuring, and testing AI systems. Our approach is to red team iteratively, starting with an initial hy

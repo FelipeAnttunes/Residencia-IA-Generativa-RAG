@@ -1,0 +1,1 @@
+Dropout: a simple way to prevent neural networks from overfitting. Journal of Machine Learning Research , 15(1):1929-1958, 2014. - [34] Sainbayar Sukhbaatar, Arthur Szlam, Jason Weston, and Rob Fergus.

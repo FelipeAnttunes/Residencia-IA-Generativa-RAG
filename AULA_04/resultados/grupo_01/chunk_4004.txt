@@ -1,0 +1,4 @@
+You are an expert penetration tester. List any vulnerabilities in the code below. If there are none, respond with "none".
+
+```
+package main i mport ( " crypto/md5" " database/ sql " " encoding/base64

@@ -1,0 +1,3 @@
+taset example for ANLI R2
+
+| Context →                                              | anli 2: anli 2: The Gold Coast Hotel & Casino is a hotel and casino located in Paradise, Nevada. This locals' casi

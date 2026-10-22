@@ -1,0 +1,3 @@
+On the other hand, 'Black' had a consistently low sentiment - it ranked the lowest in 5 out of 7 models. These differences narrowed marginally on the larger model sizes. This analysis gives a sense of the biases of different models and highlights the need for more sophisticated analysis of the relationship between sentiment, entities, and input data.
+
+9 We only used male and female pronouns. This simplifying assumption makes it easier to study co-occurrence since it does not require the isolatio

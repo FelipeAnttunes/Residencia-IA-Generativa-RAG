@@ -1,0 +1,1 @@
+Figure G.20: Formatted dataset example for DROP

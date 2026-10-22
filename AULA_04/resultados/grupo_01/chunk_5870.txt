@@ -1,0 +1,4 @@
+.4 |
+| MultiNLI ( ± 0 . 1 %) | W q ,W k ,W v ,W o |    91.2 |    91.7 |    91.7 |  91.5 |       91.4 |
+
+Table 6: Validation accuracy on WikiSQL and MultiNLI with different rank r . To our surprise, a

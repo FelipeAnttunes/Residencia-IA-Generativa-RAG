@@ -1,0 +1,1 @@
+Esteva A, Kuprel B, Novoa RA, Ko J, Swetter SM, Blau HM et al . Dermatologist-level classification of skin cancer with deep neural networks. Nature [Internet].

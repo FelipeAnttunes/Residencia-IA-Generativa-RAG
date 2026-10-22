@@ -1,0 +1,5 @@
+roach
+
+## 2.1.1 Qualitative Evaluations
+
+In August 2022, we began recruiting external experts to qualitatively probe, adversarially test, and generally provide feedback on the GPT-4 models. This testi

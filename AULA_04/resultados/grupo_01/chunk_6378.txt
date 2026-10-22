@@ -1,0 +1,2 @@
+ww.aaai.org/ocs/index.php/AAAI/AAAI18/paper/view/17282 .
+- [18] Jiatao Gu, Yong Wang, Kyunghyun Cho, and Victor O.K. Li. Search engine guided neural machine translation. In 32nd AAAI Conference on Art

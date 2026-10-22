@@ -1,0 +1,7 @@
+d for input on edge cases. 32 We note that further and ongoing testing is required to ensure that classifiers dont exacerbate inequalities or biases in content moderation decisions.
+
+Finally, as we discuss above in the Overreliance section product-level features and documentation such as warnings and user education documents are essential to responsible uptake of increasingly powerful language models like GPT-4.
+
+31 We will be sharing more about this work in a forthcoming publication.
+
+32 Conten

@@ -1,0 +1,5 @@
+Secondly, we notice that LoRA+PL performs slightly worse than LoRA even with more trainable parameters. We attribute this to the fact that prefix-layer tuning is very sensitive to the choice of learning rate and thus makes the optimization of LoRA weights more difficult in LoRA+PL. ## F ADDITIONAL EMPIRICAL EXPERIMENTS
+
+## F.1 ADDITIONAL EXPERIMENTS ON GPT-2
+
+We also repeat our experiment on DART (Nan et al., 2020) and WebNLG (Gardent et al., 2017) following the setup of Li &amp; Liang (2021).

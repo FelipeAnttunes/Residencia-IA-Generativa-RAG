@@ -1,0 +1,1 @@
+s for the marginals. We refer to this decoding procedure as 'Thorough Decoding.' For longer output sequences, | Y | can become large, requiring many forward passes. For more efficient decoding, we can

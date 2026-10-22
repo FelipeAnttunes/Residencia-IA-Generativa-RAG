@@ -1,0 +1,5 @@
+022) to train an instruct model, LLaMA-I.
+
+Table 10: Instruction finetuning - MMLU (5-shot). Comparison of models of moderate size with and without instruction finetuning on MMLU.
+
+| OPT            |

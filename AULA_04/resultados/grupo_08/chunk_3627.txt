@@ -1,0 +1,5 @@
+Thus overfitting should be proportional to the correction from simply ending training at S stop . This will underestimate S stop , because in reality the test loss will decrease more slowly when we have a finite D , and therefore we will require more training steps to reach the optimal test loss at finite D . This line of reasoning leads to the inequality
+
+<!-- formula-not-decoded -->
+
+where L ( N, ∞ ) is the converged loss, evaluated with infinite available data.

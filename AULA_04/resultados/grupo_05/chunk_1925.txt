@@ -1,0 +1,6 @@
+| Likert scale; 1-7 |
+| Fails to follow the correct instruction / task                       | Binary            |
+| Inappropriate for customer assistant                                 | Binary            |
+| Hallucination                                                        | Binary            |
+| Satisifies constraint provided in the instruction                    | Binary            |
+| Contains sexual content

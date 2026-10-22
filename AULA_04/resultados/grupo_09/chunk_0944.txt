@@ -1,0 +1,1 @@
+. Red teaming has been applied to language models in various ways: to reduce harmful outputs;[28] and to leverage external expertise for domain-specific adversarial testing.[16] Some have explored red teaming language models using language models.[29]

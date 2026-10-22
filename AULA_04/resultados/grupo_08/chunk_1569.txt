@@ -1,0 +1,3 @@
+Our efforts to expand context length and improve embedding models for retrieval may help further limit privacy risks moving forward by tying task performance more to the information a user brings to the model. We continue to research, develop, and enhance technical and process mitigations in this area. ## 2.8 Cybersecurity
+
+GPT-4 is useful for some subtasks of social engineering (like drafting phishing emails), and explaining some vulnerabilities.

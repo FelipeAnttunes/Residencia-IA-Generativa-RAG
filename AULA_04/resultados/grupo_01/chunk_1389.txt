@@ -1,0 +1,3 @@
+h initial baselines and early results trained using contextual representations on each respective dataset.
+
+GPT-3 performs best (within 3 points of the human baseline) on CoQA [RCM19] a free-form conv

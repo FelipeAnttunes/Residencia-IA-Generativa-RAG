@@ -1,0 +1,9 @@
+|
+
+| Context →           |   Q: What is 9923 plus 617? A: |
+|---------------------|--------------------------------|
+| Target Completion → |                          10540 |
+
+Figure G.49: Formatted dataset example for Arithmetic 4D+
+
+Figure G.50: Formatte

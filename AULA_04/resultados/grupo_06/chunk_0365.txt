@@ -1,0 +1,11 @@
+lobalavailability.html
+
+- Learning rate (Adam) : 5e-5, 3e-5, 2e-5
+
+- Number of epochs : 2, 3, 4
+
+We also observed that large data sets (e.g., 100k+ labeled training examples) were far less sensitive to hyperparameter choice than small data sets. Fine-tuning is typically very fast, so it is reasonable to simply run an exhaustive search over the above parameters and choose the model that performs best on the development set.
+
+## A.4 Comparison of BERT, ELMo ,and OpenAI GPT
+
+Here we studies the dif

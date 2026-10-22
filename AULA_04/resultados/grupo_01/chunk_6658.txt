@@ -1,0 +1,5 @@
+.3). The line is our fit to that equation.
+
+<!-- image -->
+
+Since we stop training early when the test loss ceases to improve and optimize all models in the same way, we expect that larger models shou

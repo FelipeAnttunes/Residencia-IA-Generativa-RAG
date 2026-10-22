@@ -1,0 +1,9 @@
+ool degree                      | 0%                                |
+| High school degree                                | 10.5%                             |
+| Undergraduate degree                              | 52.6%                             |
+| Master's degree                                   | 36.8%                             |
+| Doctorate degree                                  | 0%                                |
+
+## C Additional model details
+
+All model architectures use the GPT-3

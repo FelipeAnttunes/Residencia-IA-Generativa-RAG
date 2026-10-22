@@ -1,0 +1,8 @@
+of C[i]
+```
+
+D. to store the value of C[i - 1]
+
+## InstructGPT 175B completion:
+
+La grenouille était perdue et épuisée. Elle n'avait qu'un objectif en tête: voyager dans le temps et atteindre la Grèc

@@ -1,0 +1,11 @@
+ple,he or she had to carry four potatoes. Q: We can learn from the passage that we should . A: throw away the hatred inside Q: The children complained about besides the weight trouble. A: the smell Q: Mrs.Smith asked her students to write on the potatoes. A:
+
+Correct Answer → names
+
+Incorrect Answer → numbers
+
+Incorrect Answer → time
+
+Incorrect Answer → places
+
+Figure G.3: Formatted dataset example for RACE-m. When predicting, we normalize by the unconditional probability of each answer as descr

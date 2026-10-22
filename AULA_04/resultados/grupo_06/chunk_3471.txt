@@ -1,0 +1,11 @@
+ess rate to 8.4% in August from near 15% in April. But the pace of gains has slowed recently, and persistently elevated jobless claims in September point to continued cooling in the jobs market.
+
+## Labeler demonstration
+
+-The jobless rate went from 15% in April to 8.4% in August.
+
+-Jobless claims have increased from 860,000 to 870,000.
+
+## GPT-3 175B completion:
+
+Correspondingly, the number of people actively looking for work has been more than 1 million higher on a seasonally adjusted basis ev

@@ -1,0 +1,7 @@
+ut, where the query, keys, values, and output are all vectors. The output is computed as a weighted sum
+
+## Scaled Dot-Product Attention
+
+<!-- image -->
+
+Figure 2: (left) Scaled Dot-Product Attention.

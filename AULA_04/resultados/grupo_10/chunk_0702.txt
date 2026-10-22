@@ -1,0 +1,9 @@
+## 4.6 Análise de intervenção em séries temporais  
+Para investigar o impacto específico da aquisição do Twitter por Elon Musk (outubro/2022), adotamos o método de séries temporais interrompidas (ITS) descrito em Bernal, Cummins e Gasparrini (2017). Empregamos um modelo de regressão linear generalizada  por  mínimos  quadrados  ordinários,  tomando  o  logaritmo  de  N ₜ como variável dependente e incluindo três covariáveis: `Time` (anos decorridos desde 2006), `Post2022` (indicador binário 0/1) e a interação `Time×Post2022`. A equação estimada foi:  
+Esse framework permite  decompor  efeitos  imediatos  (β₂)  e  mudanças  de tendência (β₃) associados à intervenção de 2022. Os coeficientes foram avaliados por Wald test (α = 0,05). A Figura 3 exibe a comparação entre dados observados e valores ajustados, enquanto a Figura 4 apresenta gráfico de resíduos versus valores preditos, atestando adequação diagnóstica.  
+<!-- image -->  
+Fonte : Elaboração própria  
+<!-- image -->  
+Fonte : Elaboração própria  
+<!-- image -->  
+13

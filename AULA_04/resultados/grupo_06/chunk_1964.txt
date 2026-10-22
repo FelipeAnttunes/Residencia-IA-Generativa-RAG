@@ -1,0 +1,5 @@
+re for AI's effects and initial ideas for projecting AI's possible economic impacts.
+
+## 7 Conclusion
+
+We characterize GPT-4, a large multimodal model with human-level performance on certain difficult professional and academic benchmarks. GPT-4 outperforms existing large language models on a collection of NLP tasks, and exceeds the vast majority of reported state-of-the-art systems (which often include task-specific fine-tuning). We find that improved capabilities, whilst usually measured in Eng

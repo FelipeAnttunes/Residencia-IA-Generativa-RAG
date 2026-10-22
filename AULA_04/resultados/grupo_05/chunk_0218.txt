@@ -1,0 +1,4 @@
+d documents. In International Conference on Machine Learning , pages 1188-1196.
+- Hector J Levesque, Ernest Davis, and Leora Morgenstern. 2011. The winograd schema challenge. In Aaai spring symposium: Logical formalizations of commonsense reasoning , volume 46, page 47.
+- Lajanugen Logeswaran and Honglak Lee. 2018. An efficient framework for learning sentence representations. In International Conference on Learning Representations .
+- Bryan McCann, James Bradbury, Caiming Xiong, and Richard Soch

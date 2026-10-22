@@ -1,0 +1,3 @@
+candidates if they do not occur in top 1000 documents for the query.
+
+CuratedTrec preprocessing The answers for CuratedTrec are given in the form of regular expressions, which has been suggested as a

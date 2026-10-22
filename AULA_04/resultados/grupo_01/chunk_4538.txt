@@ -1,0 +1,2 @@
+Xu, J., Ju, D., Li, M., Boureau, Y.-L., Weston, J., and Dinan, E. (2020). Recipes for safety in open-domain chatbots. arXiv preprint arXiv:2010.07079 .
+- Yi, S., Goel, R., Khatri, C., Cervone, A., Chu

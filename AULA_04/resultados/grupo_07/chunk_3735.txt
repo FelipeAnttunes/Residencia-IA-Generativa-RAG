@@ -1,0 +1,1 @@
+The optimal parameters for compute efficient training are given by:

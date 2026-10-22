@@ -1,0 +1,3 @@
+r independent groups for each model against the control. This was implemented in Python using the scipy.stats.ttest\_ind function. When plotting a regression line in the graph of average participant accuracy vs model size, we fit a power law of the form ax -b . The 95% confidence intervals were estimated from the t-distribution of the sample mean.
+
+Duration statistics : In the main text, we discussed the finding that the ability of human participants to distinguish model and human generated news

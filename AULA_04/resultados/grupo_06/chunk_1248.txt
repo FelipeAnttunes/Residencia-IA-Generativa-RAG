@@ -1,0 +1,5 @@
+e of bloom filters to compute probabilistic bounds for test contamination, we used Apache Spark to compute exact collisions across all training and test sets. We compute overlaps between test sets and our full training corpus, even though we only trained on 40% of our filtered Common Crawl documents per Section 2.2.
+
+We define a 'dirty' example as one with any N -gram overlap with any training document, and a 'clean' example as one with no collision.
+
+Test and validation splits had similar conta

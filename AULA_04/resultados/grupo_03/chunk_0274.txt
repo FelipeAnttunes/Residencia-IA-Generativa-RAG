@@ -1,0 +1,9 @@
+Figure 3.4 in the case of few-shot results, and scaling for all three settings is shown in Appendix H.
+
+## 3.4 Winograd-Style Tasks
+
+The Winograd Schemas Challenge [LDM12] is a classical task in NLP that involves determining which word a pronoun refers to, when the pronoun is grammatically ambiguous but semantically unambiguous to a human. Recently fine-tuned language models have achieved near-human performance on the original Winograd dataset, but more difficult versions such as the adversarially-mined Winogrande dataset [SBBC19] still significantly lag human performance. We test GPT-3's performance on both Winograd and Winogrande, as usual in the zero-, one-, and few-shot setting.
+
+Table 3.6: GPT-3 results on three commonsense reasoning tasks, PIQA, ARC, and OpenBookQA. GPT-3 Few-Shot PIQA result is evaluated on the test server. See Section 4 for details on potential contamination issues on the PIQA test set.
+
+| Setting         | PIQA   | ARC (Easy)      | ARC (Challenge)   | OpenBoo

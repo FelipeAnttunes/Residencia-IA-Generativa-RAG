@@ -1,0 +1,5 @@
+we retrieve the top k documents for each query. We consider k ∈ { 5 , 10 } for training and set k for test time using dev data. We now discuss experimental details for each task.
+
+## 3.1 Open-domain Question Answering
+
+Open-domain question answering (QA) is an important real-world application and common testbed for knowledge-intensive tasks [20]. We treat questions and answers as input-output text pairs ( x, y ) and train RAG by directly minimizing the negative log-likelihood of answers. We comp

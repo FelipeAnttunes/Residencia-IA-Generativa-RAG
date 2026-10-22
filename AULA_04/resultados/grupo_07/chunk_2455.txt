@@ -1,0 +1,4 @@
+| SFT Data                | SFT Data                          | SFT Data               | RMData                  | RMData                            | RMData                    | PPO Data    | PPO Data          | PPO Data      |
+|-------------------------|-----------------------------------|------------------------|-------------------------|-----------------------------------|---------------------------|-------------|-------------------|---------------|
+| split                   | source                            | size                   | split                   | source                            | size                      | split       | source            | size          |
+| train train valid valid | labeler customer labeler customer | 11,295 1,430 1,550 103 | train train valid valid | labeler customer labeler customer | 6,623 26,584 3,488 14,399 | train valid | customer customer | 31,144 16,185 |

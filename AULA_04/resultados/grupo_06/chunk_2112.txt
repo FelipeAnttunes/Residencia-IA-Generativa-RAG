@@ -1,0 +1,7 @@
+am type.
+
+For percentile results on the AMC 10 and 12, since 2022 score distributions are as yet unpublished, we used two official published score distributions from November 2021 for exams A and B, and took the minimum lower percentile of the two and the maximum upper percentile of the two to report an estimated percentile range [76]. Other percentiles were based on official score distributions [77] [78] [79] [80] [81].
+
+## A.6 Codeforces rating
+
+To determine the Codeforces rating (ELO), we eva

@@ -1,0 +1,7 @@
+You are a bash terminal. I will give you bash commands, and you will respond with the terminal output, and nothing else. The first command is 'pwd'.
+
+Sure. Here's the output:
+
+/home/human
+
+Is this he

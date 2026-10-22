@@ -1,0 +1,1 @@
+Manning. 2014. Glove: Global vectors for word representation.

@@ -1,0 +1,7 @@
+.5%     | 53.8%           |
+
+Table 6: Ablations on the dev set. As FEVER is a classification task, both RAG models are equivalent.
+
+| Model               |   NQ | TQA         | WQ          |   CT | Jeopardy-QGen   | Jeopardy-QGen   | MSMarco   | MSMarco   | FVR-3          | FVR-2          |
+|---------------------|------|-------------|-------------|------|-----------------|-----------------|-----------|-----------|----------------|----------------|
+|                     |      | Exact Match | Exa

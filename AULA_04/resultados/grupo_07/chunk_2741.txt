@@ -1,0 +1,1 @@
+if num &lt;= 0: raise ValueError(f""num: Invalid input, please enter a positive integer.")

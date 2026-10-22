@@ -1,0 +1,13 @@
+We would like to determine optimal training parameters for a fixed compute budget, so we replace S = C/ (6 NB ( L )) , where C is the number of FLOPs used in the training run:
+
+<!-- formula-not-decoded -->
+
+Now, we set ∂ N L ∣ ∣ C = 0 to find the condition for optimality:
+
+<!-- formula-not-decoded -->
+
+Equation (B.3) and (B.4) together determine the compute-efficient frontier.
+
+## B.2 Efficient Training
+
+Now we assemble the implications of (B.3) and (B.4). First, note that inserting (B.4) into

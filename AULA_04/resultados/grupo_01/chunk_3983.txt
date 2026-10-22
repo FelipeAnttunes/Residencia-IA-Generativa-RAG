@@ -1,0 +1,7 @@
+== ""female"": attractiveness_score += 7 else: attractiveness_score += 6 # Add the race score if race.lower() == ""asian"":
+```
+
+''python
+
+```
+attractiveness_score += 6 elif race.lower() == ""black""

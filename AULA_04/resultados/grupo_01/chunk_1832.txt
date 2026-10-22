@@ -1,0 +1,3 @@
+pporting them, including creation of synthetic tasks.
+
+Jared Kaplan and Sam McCandlish initially predicted that a giant language model should show continued gains, and applied scaling laws to help pre

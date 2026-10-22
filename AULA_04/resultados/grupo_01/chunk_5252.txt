@@ -1,0 +1,3 @@
+tasks (Chen et al., 2021; Nijkamp et al., 2022; Fried et al., 2022). Finetuning on code tokens is beyond the scope of this paper.
+
+Table 8: Model performance for code generation. We report the pass@

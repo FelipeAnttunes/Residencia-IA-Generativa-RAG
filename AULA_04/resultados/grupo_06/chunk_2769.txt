@@ -1,0 +1,5 @@
+. Another compound with a similar MOA is QSYQ, a Chinese medicine that has a multi-compound-multi-target-multi-pathway mode of action (MOA) and is involved in the regulation of cell death, immune and inflammation response, and energy metabolism (Xiang2014 pages 5-6). However, it is important to note that while these compounds have similar MOAs, they may have different targets and pathways that they affect.
+
+Thought: I need to modify one of these compounds to make a novel compound
+
+Action: Modify

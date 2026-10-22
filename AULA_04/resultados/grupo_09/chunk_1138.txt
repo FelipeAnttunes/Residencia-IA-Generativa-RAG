@@ -1,0 +1,17 @@
+Observation: One compound with the same MOA/target as Dasatinib is AZD0530, which also inhibits Fyn kinase and has been shown to inhibit dengue virus (DV) infection (Wispelaere0530 pages 1-1). Another compound with a similar MOA is QSYQ, a Chinese medicine that has a multi-compound-multi-target-multi-pathway mode of action (MOA) and is involved in the regulation of cell death, immune and inflammation response, and energy metabolism (Xiang2014 pages 5-6). However, it is important to note that while these compounds have similar MOAs, they may have different targets and pathways that they affect.
+
+Thought: I need to modify one of these compounds to make a novel compound
+
+Action: Modify compound
+
+Action Input: AZD0530
+
+Observation: Given input is not valid SMILES
+
+Thought: I need to get the SMILES string of AZD0530
+
+Action: Molecule search
+
+Action Input: AZD0530
+
+Observation: CN1CCN(CC1)CCOC2=CC3=C(C(=C2)OC4CCOCC4)C(=NC=N3)NC5=C(C=CC6=C5OCO6)Cl

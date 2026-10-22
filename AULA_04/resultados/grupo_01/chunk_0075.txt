@@ -1,0 +1,3 @@
+n dimension, k is the kernel size of convolutions and r the size of the neighborhood in restricted self-attention.
+
+| Layer Type                  | Complexity per Layer   | Sequential Operations   | M

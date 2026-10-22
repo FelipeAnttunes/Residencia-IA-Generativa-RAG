@@ -1,0 +1,1 @@
+HashedPassword { response := LoginResponse{Token : user . token ( s e c r e t ) } j s o n . NewEncoder (w) .

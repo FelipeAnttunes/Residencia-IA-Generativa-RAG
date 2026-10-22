@@ -1,0 +1,5 @@
+the API prompt distribution, results on public NLP datasets, and qualitative results.
+
+[7 Accessible here: https://github.com/openai/following-instructions-human-feedback .](https://github.com/openai/following-instructions-human-feedback)
+
+Figure 3: Preference results of our models, measured by winrate against the 175B SFT model. Left: results on prompts submitted to GPT models on the API; Right: results on prompts submitted to InstructGPT models on the API; Top: results from held-out labelers;

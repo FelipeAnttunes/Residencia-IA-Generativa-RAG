@@ -1,0 +1,1 @@
+Averting these unintended behaviors is especially important for language models that are deployed and used in hundreds of applications. ∗ Primary authors. This was a joint project of the OpenAI Alignment team.

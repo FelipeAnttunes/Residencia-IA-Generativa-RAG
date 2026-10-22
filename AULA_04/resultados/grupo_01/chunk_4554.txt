@@ -1,0 +1,1 @@
+PT model, an alert message would pop up stating that prompts submitted to these models could be used to train future versions of our models. We also communicated this in a message on the developer Sla

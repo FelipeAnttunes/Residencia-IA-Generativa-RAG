@@ -1,0 +1,3 @@
+n layer 2 d model d ff                |
+| De-embed              | -                                        | 2 d model n vocab                       |
+| Total (Non-Embedding) | N = 2 d model n layer

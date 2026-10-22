@@ -1,0 +1,5 @@
+embeddings are the sum of the token embeddings, the segmentation embeddings and the position embeddings.
+
+<!-- image -->
+
+The NSP task is closely related to representationlearning objectives used in J

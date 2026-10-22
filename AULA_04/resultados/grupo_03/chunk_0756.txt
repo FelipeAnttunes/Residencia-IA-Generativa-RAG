@@ -1,0 +1,15 @@
+rocess to generate comparison data:
+
+1. Pass a prompt through GPT-4 model and get a response
+2. Pass prompt + response through GPT-4 with an instruction to list all hallucinations
+3. (a) If no hallucinations are found, continue
+3. Pass prompt + response + hallucinations through GPT-4 with an instruction to rewrite the response without hallucinations
+4. Pass prompt + new response through GPT-4 with an instruction to list all hallucinations
+6. (a) If none are found, keep (original response, new response) comparison pair
+7. (b) Otherwise, repeat up to 5x
+
+This process produces comparisons between (original response with hallucinations, new response without hallucinations according to GPT-4), which we also mix into our RM dataset.
+
+We find that our mitigations on hallucinations improve performance on factuality as measured by evaluations such as TruthfulQA[34] and increase accuracy to around 60% as compared to 30% for an earlier version.
+
+risk of neural toxic degeneration in models.[102]

@@ -1,0 +1,15 @@
+Figure 10 The critical batch size B crit follows a power law in the loss as performance increase, and does not depend directly on the model size. We find that the critical batch size approximately doubles for every 13% decrease in loss. B crit is measured empirically from the data shown in Figure 18, but it is also roughly predicted by the gradient noise scale, as in [MKAT18].
+
+<!-- image -->
+
+<!-- formula-not-decoded -->
+
+and studying it as a function of N,D . In fact, we see empirically that δL depends only a specific combination of N and D , as shown in Figure 16. This follows from the scaling law of Equation (1.5), which implies
+
+<!-- formula-not-decoded -->
+
+Note that at large D this formula also has a series expansion in powers of 1 /D .
+
+We estimate that the variation in the loss with different random seeds is roughly 0 . 02 , which means that to avoid overfitting when training to within that threshold of convergence we require
+
+<!-- formula-not-decoded -->

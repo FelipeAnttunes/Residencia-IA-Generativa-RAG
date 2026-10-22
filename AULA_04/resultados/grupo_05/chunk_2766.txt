@@ -1,0 +1,6 @@
+| .34          | .40          |
+| LoRA (0.77M)      | 48.4 ± .3    | 64.0 ± .3    | 57.0 ± .1    | .39          | .45          | .42          | .45          | .32          | .38          |
+
+Table 14: GPT-2 with different adaptation methods on WebNLG. The variances of MET and TER are less than 0 . 01 for all the experiments we ran. 'U' indicates unseen categories, 'S' indicates seen categories, and 'A' indicates all categories in the test set of WebNLG.
+
+## F.2 ADDITIONAL EXPERIMENTS ON GPT

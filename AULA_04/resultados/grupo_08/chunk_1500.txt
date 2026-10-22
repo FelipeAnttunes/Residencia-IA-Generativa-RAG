@@ -1,0 +1,3 @@
+Table 18: Example prompt demonstrating GPT-4's visual input capability. ## GPT-4 visual input example, Moar Layers :
+
+User Can you explain why this is funny. Think about it step-by-step.

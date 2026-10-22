@@ -1,0 +1,3 @@
+ask were in a different language than the one used for pre-training, retraining the entire model (similar to LoRA with r = d model ) could certainly outperform LoRA with a small r .
+
+Subspace similari

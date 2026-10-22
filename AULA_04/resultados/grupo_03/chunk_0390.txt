@@ -1,0 +1,10 @@
+|             2 |                87.6 |          1869 | 100%               | 0%                                 |
+| Winogrande          | dev     | acc      |  13 |          77.7 |          1267 | -                   |             0 |                77.7 |          1267 | 100%               | 0%                                 |
+
+## D Total Compute Used to Train Language Models
+
+This appendix contains the calculations that were used to derive the approximate compute used to train the language models in Figure 2.2. As a simplifying assumption, we ignore the attention operation, as it typically uses less than 10% of the total compute for the models we are analyzing.
+
+Calculations can be seen in Table D.1 and are explained within the table caption.
+
+| Model         |   Total train compute (PF-days) |   Total train compute (flops) |   Params (M) |   Training tokens (billions) |   Flops per param per token |   Mult for bwd pass |   Fwd-pass flops per active param per token |   Frac of pa

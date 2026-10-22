@@ -1,0 +1,6 @@
+--------|
+| Target Completion → | casino                                                                     |
+
+Figure G.19: Formatted dataset example for Cycled Letters
+
+Passage: Saint Jean de Br´ eb

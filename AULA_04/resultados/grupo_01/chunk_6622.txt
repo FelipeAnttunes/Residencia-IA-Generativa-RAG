@@ -1,0 +1,1 @@
+heads . When varying n layer , we simultaneously varied d model while keeping N ≈ 12 n layer d 2 model fixed. Similarly, to vary dff at fixed model size we also simultaneously varied the d model param

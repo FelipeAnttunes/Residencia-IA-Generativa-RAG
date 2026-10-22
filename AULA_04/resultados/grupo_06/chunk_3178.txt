@@ -1,0 +1,2 @@
+his is the research for an essay: === {description of research} === Write a high school essay on these topics: ===                                                                                                                                    |
+| generation     | Write an outline for an essay about John von Neumann and his contributions to computing: I. Introduction, his life and background A: His early life B:

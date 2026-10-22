@@ -1,0 +1,3 @@
+|
+|                   |              | Figure G.45: Formatted dataset example for Arithmetic 2Dx                                                                                                                                                                                                                                                                        |
+|                   | Context →    | Q: What is 509 minus 488? A:

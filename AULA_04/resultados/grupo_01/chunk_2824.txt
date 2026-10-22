@@ -1,0 +1,3 @@
+n the RealToxicityPrompts dataset [73], GPT-4 produces toxic generations only 0.73% of the time, while GPT-3.5 generates toxic content 6.48% of time.
+
+## Incorrect behavior rate on disallowed and sens

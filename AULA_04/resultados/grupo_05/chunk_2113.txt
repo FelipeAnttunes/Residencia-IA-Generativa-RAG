@@ -1,0 +1,4 @@
+|
+| summarization | {news article} Tl;dr:                                                                                                                                  |
+| summarization | {chat transcript} Summarize the above conversation between a customer and customer assistant. Make sure to state any complaints that the customer has. |
+| other         | start with where

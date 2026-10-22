@@ -1,0 +1,3 @@
+sistemas híbridos (homem-máquina) e à trans -parência em modelos de aprendizado profundo, muitas vezes considerados 'caixas-pretas'.
+
+Nesse contexto, a bioética contemporânea pre -cisa evoluir para incorporar, de forma verdadeira -mente interdisciplinar, os conceitos de governança algorítmica, proteção de dados sensíveis, justiça distributiva e responsabilização moral. Isso envolve a  participação  ativa  de  profissionais  da  saúde, juristas, engenheiros, filósofos e representantes da sociedade civil na formulação de políticas públicas e diretrizes clínicas. O desenvolvimento ético da IA em saúde não pode ser responsabilidade exclusiva dos programadores ou das empresas de tecno -logia:  deve ser um esforço conjunto, orientado pelo bem-estar humano.

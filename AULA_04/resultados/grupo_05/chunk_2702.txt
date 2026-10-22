@@ -1,0 +1,4 @@
+ing, 2020.
+- Brian Lester, Rami Al-Rfou, and Noah Constant. The Power of Scale for Parameter-Efficient Prompt Tuning. arXiv:2104.08691 [cs] , April 2021. URL http://arxiv.org/abs/2104.08691 . arXiv: 2104.08691.
+- Chunyuan Li, Heerad Farkhoor, Rosanne Liu, and Jason Yosinski. Measuring the Intrinsic Dimension of Objective Landscapes. arXiv:1804.08838 [cs, stat] , April 2018a. URL http: //arxiv.org/abs/1804.08838 . arXiv: 1804.08838.
+- Xiang Lisa Li and Percy Liang. Prefix-Tuning: Optimizing Conti

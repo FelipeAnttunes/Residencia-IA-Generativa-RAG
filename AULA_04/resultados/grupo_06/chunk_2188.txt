@@ -1,0 +1,3 @@
+| Advanced Sommelier (theory knowledge)     | 4%       | 77%                     | 77%                                  | 77%                     | 77%                      |
+| Leetcode (easy)                           | 0%       | 31 / 41                 | 31 / 41                              | 31 / 41                 | 31 / 41                  |
+| Leetcode (medium)                         | 0%       | 21 / 80                 | 21 / 80                              | 21 / 80                 | 21

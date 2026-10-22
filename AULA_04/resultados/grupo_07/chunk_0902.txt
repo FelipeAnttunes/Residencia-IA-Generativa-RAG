@@ -1,0 +1,1 @@
+Rewon Child and Scott Gray contributed the sparse transformer.

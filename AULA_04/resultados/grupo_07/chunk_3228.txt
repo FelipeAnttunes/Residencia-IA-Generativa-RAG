@@ -1,0 +1,1 @@
+Since both A r =8 and A r =64 are learned using the same pre-trained model, Figure 3 indicates that the top singular-vector directions of A r =8 and A r =64 are the most useful, while other directions potentially contain mostly random noises accumulated during training. Hence, the adaptation matrix can indeed have a very low rank.

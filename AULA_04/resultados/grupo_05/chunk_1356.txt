@@ -1,0 +1,7 @@
+llaborators at Casetext and Stanford CodeX for conducting the simulated bar exam: P. Arredondo (Casetext/Stanford CodeX), D. Katz (Stanford CodeX), M. Bommarito (Stanford CodeX), S. Gao (Casetext).
+
+GPT-4 was used for help with wording, formatting, and styling throughout this work.
+
+## References
+
+- [1] Tom Brown, Benjamin Mann, Nick Ryder, Melanie Subbiah, Jared D. Kaplan, Prafulla Dhariwal, Arvind Neelakantan, Pranav Shyam, Girish Sastry, Amanda Askell, et al. Language models are few-shot lear

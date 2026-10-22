@@ -1,0 +1,3 @@
+022). Moreover, we also overlap the computation of activations and the communication between GPUs over the network (due to all\_reduce operations) as much as possible.
+
+2 https://github.com/facebookre

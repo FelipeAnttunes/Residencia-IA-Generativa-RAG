@@ -1,0 +1,11 @@
+as por valores específicos: a popularidade, a  autoridade,  a  reputação  ou  a  predição  (Cardon,  2015,  p.  16).  Resumidamente,  os algoritmos de popularidade eram os mais simples entre eles -como o ranqueamento de sites baseado no número de clicks recebidos -enquanto os de predição eram mais sofisticados,  por  alimentarem-se  de  dados  provenientes  de  técnicas  de Machine
+
+7 Peer-to-peer , forma de comunicação direta entre dois usuários, trocando mensagens instantâneas.
+
+c
+
+①
+
+Learning . Apesar de suas diferenças, há um elo unificador entre as diferentes formas de  cálculo  apresentadas  por  cada  uma  destas  famílias:  todas  são  alimentadas  por dados produzidos por usuários da web .
+
+A partir deste quadro, a problemática da privacidade dos dados produzidos pelos usuários é pautada a partir da seguinte perspectiva: a consciência da ascensão do big  data como  a  forma  primordial  de  funcionamento  dos  algoritmos  conduz  à reflexão  de  que  métricas  sociais  importa

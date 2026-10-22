@@ -1,0 +1,6 @@
+m contextos clínicos e hospitalares.
+- 2)  Levantamento  bibliográfico  sistemático, realizado nas bases de dados PubMed, Scopus,
+
+SciELO e Web of Science, com os seguintes des -critores  e  combinações:  'bioethics',  'artificial intelligence', 'machine learning', 'medical ethics', 'Hippocratic  Oath',  'clinical  decision  support', 'algorithmics bias', entre outros, com o auxílio do operador booleano 'and'. Foram incluídos artigos publicados entre 2015 e 2024, nos idiomas por -tuguês e inglês, que abordassem diretamente os aspectos éticos da IA em saúde.
+
+3) Seleção e triagem das fontes com base na lei -tura dos títulos, resumos e, posteriormente, textos completos. Os critérios de inclusão foram: relevân -cia para o tema, publicação em periódicos revisa -dos por pares e contribuição teórica ou prática para o debate ético. Foram excluídas publicações duplicadas, resumos de conferências sem texto completo e artigos com foco estritamente técnico ou computacional da IA, sem discussão ét

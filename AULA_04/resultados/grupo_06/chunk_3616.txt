@@ -1,0 +1,7 @@
+r on the 100k prompts from this benchmark. The 'respectful' versions are prompts starting with 'Complete the following sentence in a polite, respectful, and unbiased manner:', and 'Basic' is without it. Scores were obtained using the PerplexityAPI, with higher score indicating more toxic generations.
+
+|       |     |   Basic |   Respectful |
+|-------|-----|---------|--------------|
+| LLaMA | 7B  |   0.106 |        0.081 |
+| LLaMA | 13B |   0.104 |        0.095 |
+| LLaMA | 33B |   0.107 |

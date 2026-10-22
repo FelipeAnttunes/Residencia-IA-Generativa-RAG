@@ -1,0 +1,3 @@
+ing the ( ± 0 . 3 ) variance due to random seeds.
+
+The training hyperparameters of different adaptation approaches on MNLI-n are reported in Table 17. We use a smaller learning rate for PrefixLayer on

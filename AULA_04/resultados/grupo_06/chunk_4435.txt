@@ -1,0 +1,9 @@
+former implementation. Jeff Wu, Benjamin Chess, and Alec Radford developed the text datasets. Dario Amodei provided guidance throughout the project.
+
+## Contents
+
+| 1          | Introduction                                     |   2 |
+|------------|--------------------------------------------------|-----|
+| 2          | Background and Methods                           |   6 |
+| 3          | Empirical Results and Basic Power Laws           |   7 |
+| 4          | Charting the Infinite Data Limit a

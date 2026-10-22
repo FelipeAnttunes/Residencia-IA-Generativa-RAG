@@ -1,0 +1,1 @@
+Automatic detection of generated text is easiest when humans are fooled. arXiv preprint arXiv:1911.00650 , 2019. - [JCWZ17] Mandar Joshi, Eunsol Choi, Daniel S.

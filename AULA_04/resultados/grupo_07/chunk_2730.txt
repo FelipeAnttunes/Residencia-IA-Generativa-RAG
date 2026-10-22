@@ -1,0 +1,1 @@
+def prime\_sieve(num: int) -&gt; list[int]: if num &lt;= 0: raise ValueError(f""num: Invalid input, please enter a positive integer."")

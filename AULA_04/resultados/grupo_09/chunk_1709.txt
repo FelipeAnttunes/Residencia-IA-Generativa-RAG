@@ -1,0 +1,9 @@
+An interesting next question to answer, is how 'strong' do we need to amplify those task-specific directions, in order for the model adaptation to work well?
+
+Figure 6: Normalized subspace similarity between the column vectors of A r =8 and A r =64 for both ∆ W q and ∆ W v from the 1st, 32nd, 64th, and 96th layers in a 96-layer Transformer.
+
+<!-- image -->
+
+## H.4 AMPLIFICATION FACTOR
+
+One can naturally consider a feature amplification factor as the ratio ‖ ∆ W ‖ F ‖ U ⊤ WV ⊤ ‖ F , where U and V are the left- and right-singular matrices of the SVD decomposition of ∆ W . (Recall UU ⊤ WV ⊤ V gives the 'projection' of W onto the subspace spanned by ∆ W .)

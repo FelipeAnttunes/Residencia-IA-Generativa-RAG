@@ -1,0 +1,17 @@
+gure G.23: Formatted dataset example for Anagrams 2
+
+Context → Q: Who played tess on touched by an angel?
+
+A:
+
+Delloreese Patricia Early (July 6, 1931 { November 19, 2017), known
+
+→ professionally as Della Reese Context
+
+Figure G.24: Formatted dataset example for Natural Questions
+
+→
+
+TITLE: William Perry (American football) -Professional career
+
+PARAGRAPH: In 1985, he was selected in the first round of the 1985 NFL Draft by the Chicago Bears; he had been hand-picked by coach Mike Ditka. However

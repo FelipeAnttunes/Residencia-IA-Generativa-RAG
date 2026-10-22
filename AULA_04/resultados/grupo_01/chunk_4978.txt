@@ -1,0 +1,5 @@
+As training goes on, the performance on both tasks drops slightly below the GPT-3 baseline.
+
+## E.7 Optimal KL reward coefficient
+
+Even with the pretraining data mix for PPO training, it's still impo

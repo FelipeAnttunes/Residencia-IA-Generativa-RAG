@@ -1,0 +1,1 @@
+thesis. Within the domain of discrete language tasks, we have noticed informally that GPT-3 seems to have special difficulty with 'common sense physics', despite doing well on some datasets (such as P

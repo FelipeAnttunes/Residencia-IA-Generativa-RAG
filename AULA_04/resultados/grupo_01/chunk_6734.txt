@@ -1,0 +1,11 @@
+e used for increased batch sizes.
+
+<!-- image -->
+
+can be fit very well with a power-law
+
+where
+
+<!-- formula-not-decoded -->
+
+In Figure 12, we show the effect of training models of sub-optimal sizes

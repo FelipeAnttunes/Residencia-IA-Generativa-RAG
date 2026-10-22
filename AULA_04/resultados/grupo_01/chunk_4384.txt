@@ -1,0 +1,3 @@
+practice, our labelers don't have visibility into the contexts in which a given prompt or completion will be seen.
+
+Fourth, OpenAI's customers are not representative of all potential or current users

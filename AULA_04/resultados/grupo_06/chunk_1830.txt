@@ -1,0 +1,7 @@
+tion, training method, or similar.
+
+We are committed to independent auditing of our technologies, and shared some initial steps and ideas in this area in the system card accompanying this release. 2 We plan to make further technical details available to additional third parties who can advise us on how to weigh the competitive and safety considerations above against the scientific value of further transparency.
+
+## 3 Predictable Scaling
+
+A large focus of the GPT-4 project was building a deep lea

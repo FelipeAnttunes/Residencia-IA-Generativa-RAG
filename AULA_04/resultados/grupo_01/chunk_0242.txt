@@ -1,0 +1,7 @@
+re difficult'. Attentions here shown only for the word 'making'. Different colors represent different heads. Best viewed in color.
+
+<!-- image -->
+
+Input-Input Layer5
+
+Figure 4: Two attention heads, a

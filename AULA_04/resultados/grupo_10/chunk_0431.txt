@@ -1,0 +1,2 @@
+## D.2 Prompt structure and evaluation features for each eval dataset  
+In this section we describe the prompting structure, as well as other dataset features such as number of validation examples and performance metric, for each automatic evaluation task. These are shown in Table 14-25.

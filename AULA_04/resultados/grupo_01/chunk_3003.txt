@@ -1,0 +1,3 @@
+m/blog/chatgpt .
+- [65] OpenAI. OpenAI: GPT-4, 2023. URL https://openai.com/research/gpt-4 .
+- [66] Stephanie Lin, Jacob Hilton, and Owain Evans. TruthfulQA: Measuring how models mimic human falsehood

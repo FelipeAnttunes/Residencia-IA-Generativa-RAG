@@ -1,0 +1,1 @@
+8 Evaluating fairness, bias, and representation in language models is a rapidly-developing area with a large body of prior work. See, for example, [HZJ + 19, NBR20, SCNP19].

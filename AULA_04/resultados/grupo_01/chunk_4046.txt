@@ -1,0 +1,9 @@
+t: I need to check if this compound is novel
+
+Action: Patent Search
+
+Action Input: Cc1ccc(NC(=O)c2ccc(CN3CCNCC3)cc2)cc1Nc1nccc(-c2cccnc2)n1
+
+Observation: Novel
+
+Thought: I need to purchase this compou

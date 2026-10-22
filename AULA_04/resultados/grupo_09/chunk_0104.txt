@@ -1,0 +1,4 @@
+| Human                                    | -                                        | -                                        | 82.3                                     | 91.2                                     |
+| #1 Ensemble - nlnet                      | -                                        | -                                        | 86.0                                     | 91.7                                     |
+| #2 Ensemble - QANet                      | -                                        | -                                        | 84.5                                     | 90.5                                     |
+| Published                                | Published                                | Published                                | Published                                | Published                                |

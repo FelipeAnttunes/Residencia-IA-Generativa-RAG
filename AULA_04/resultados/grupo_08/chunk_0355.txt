@@ -1,0 +1,5 @@
+O percurso metodológico seguiu as seguintes etapas:
+
+- 1) Definição do tema e do problema de pesquisa mediante  delimitação  do  escopo  bioético  da atuação da IA em contextos clínicos e hospitalares. - 2)  Levantamento  bibliográfico  sistemático, realizado nas bases de dados PubMed, Scopus,
+
+SciELO e Web of Science, com os seguintes des -critores  e  combinações:  'bioethics',  'artificial intelligence', 'machine learning', 'medical ethics', 'Hippocratic  Oath',  'clinical  decision  support', 'algorithmics bias', entre outros, com o auxílio do operador booleano 'and'. Foram incluídos artigos publicados entre 2015 e 2024, nos idiomas por -tuguês e inglês, que abordassem diretamente os aspectos éticos da IA em saúde.

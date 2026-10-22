@@ -1,0 +1,3 @@
+ens to the prompt, and 'infixing', which appends to the prompt; both are discussed in Li &amp; Liang (2021). We use l p (resp. l i ) denote the number of prefix (resp. infix) tokens. The number of trainable parameters is | Θ | = d model × ( l p + l i ) .
+
+Prefix-layer tuning (PreLayer) is an extension to prefix-embedding tuning. Instead of just learning the word embeddings (or equivalently, the activations after the embedding layer) for some special tokens, we learn the activations after every T

@@ -1,0 +1,5 @@
+ns), it may be possible to use a larger learning rate. We did not experiment with higher learning rates for training runs that did not proceed to convergence.
+
+## D Supplemental Figures
+
+## D.1 Early

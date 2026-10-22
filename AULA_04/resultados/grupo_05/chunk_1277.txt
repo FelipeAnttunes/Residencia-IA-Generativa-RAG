@@ -1,0 +1,5 @@
+h-stakes uses altogether) matching the needs of specific applications. See our System Card for details.
+
+GPT-4 significantly reduces hallucinations relative to previous GPT-3.5 models (which have themselves been improving with continued iteration). GPT-4 scores 19 percentage points higher than our latest GPT-3.5 on our internal, adversarially-designed factuality evaluations (Figure 6).
+
+Figure 6. Performance of GPT-4 on nine internal adversarially-designed factuality evaluations. Accuracy is sho

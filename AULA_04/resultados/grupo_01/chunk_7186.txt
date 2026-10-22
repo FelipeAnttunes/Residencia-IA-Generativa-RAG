@@ -1,0 +1,1 @@
+ar centenas de milhares de registros sem incursões manuais -,  garantindo cobertura completa de ocorrências do primeiro termo 'twitter' em campos `title` ou `abstract`. Para a SciELO, adotamos parsing

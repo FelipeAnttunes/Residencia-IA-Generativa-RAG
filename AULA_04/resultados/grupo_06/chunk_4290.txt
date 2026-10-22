@@ -1,0 +1,14 @@
+|
+| RAG better  | 42.7%        | 37.4%         |
+| Both good   | 11.7%        | 11.8%         |
+| Both poor   | 17.7%        | 6.9%          |
+| No majority | 20.8%        | 20.1%         |
+
+Table 5: Ratio of distinct to total tri-grams for generation tasks.
+
+|           | MSMARCO   | Jeopardy QGen   |
+|-----------|-----------|-----------------|
+| Gold      | 89.6%     | 90.0%           |
+| BART      | 70.7%     | 32.4%           |
+| RAG-Token | 77.8%     | 46.8%           |
+| RAG-Seq.  | 83

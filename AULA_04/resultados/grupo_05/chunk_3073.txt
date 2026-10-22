@@ -1,0 +1,3 @@
+rs, whereas we investigate scaling with both model size and the quantity of training computation.
+
+Various works [AS17, BHMM18] have investigated generalization in highly overparameterized models, finding a 'jamming transition' [GJS + 19] when the model size reaches the dataset size (this may require training many orders of magnitude beyond typical practice, and in particular does not use early stopping). We do not observe such a transition, and find that the necessary training data scales subli

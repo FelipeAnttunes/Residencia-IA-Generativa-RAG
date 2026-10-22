@@ -1,0 +1,5 @@
+. Prompt is lightly cherry-picked (5 selected from 15 to show a diverse range of tasks), and the completions are not cherry-picked.
+
+## Prompt:
+
+Read the following text and answer the three questions

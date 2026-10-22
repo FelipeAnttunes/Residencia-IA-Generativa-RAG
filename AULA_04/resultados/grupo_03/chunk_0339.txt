@@ -1,0 +1,11 @@
+cations, threat actors, and external incentive structures.
+
+## 6.1.1 Potential Misuse Applications
+
+Any socially harmful activity that relies on generating text could be augmented by powerful language models. Examples include misinformation, spam, phishing, abuse of legal and governmental processes, fraudulent academic essay writing and social engineering pretexting. Many of these applications bottleneck on human beings to write sufficiently high quality text. Language models that produce high quality text generation could lower existing barriers to carrying out these activities and increase their efficacy.
+
+The misuse potential of language models increases as the quality of text synthesis improves. The ability of GPT-3 to generate several paragraphs of synthetic content that people find difficult to distinguish from human-written text in 3.9.4 represents a concerning milestone in this regard.
+
+## 6.1.2 Threat Actor Analysis
+
+Threat actors can be organized by skill and resource levels,

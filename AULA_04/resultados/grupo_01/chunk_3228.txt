@@ -1,0 +1,1 @@
+vately held secret holdout, so we did not check it for contamination against our pre-training dataset; however GPT-4's holdout results are close to the results on the validation set (95.6%) which was

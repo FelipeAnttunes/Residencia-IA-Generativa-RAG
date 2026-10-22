@@ -1,0 +1,5 @@
+to research, develop, and enhance technical and process mitigations in this area.
+
+## 2.8 Cybersecurity
+
+GPT-4 is useful for some subtasks of social engineering (like drafting phishing emails), and ex

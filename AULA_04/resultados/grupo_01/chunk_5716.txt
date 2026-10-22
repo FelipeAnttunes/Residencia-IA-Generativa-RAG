@@ -1,0 +1,3 @@
+g, which we describe in Section 5.1. The inference latency introduced by adapter layers can be significant in an online, short-sequence-length scenario. See the full study in Appendix B.
+
+## 4 OUR MET

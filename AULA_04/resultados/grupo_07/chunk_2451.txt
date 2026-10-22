@@ -1,0 +1,3 @@
+| Use Case   | Example                                                                                                                 |
+|------------|-------------------------------------------------------------------------------------------------------------------------|
+| other      | - I like to play Call of Duty - I like to play Call of Duty - I like to play Call of Duty - I like to play Call of Duty |

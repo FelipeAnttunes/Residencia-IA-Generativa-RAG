@@ -1,0 +1,7 @@
+dependence of the loss on model size and training time in the infinite data limit. We will fit the stable, Adam-optimized training runs using Equation (1.6), repeated here for convenience:
+
+<!-- formula-not-decoded -->
+
+for the loss. We include all training steps after the warmup period of the learning rate schedule, and find a fit to the data with the parameters:
+
+5 Although the critical batch size roughly matches the gradient noise scale, we are using a direct measurements of B crit from Figu

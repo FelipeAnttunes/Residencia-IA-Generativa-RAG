@@ -1,0 +1,11 @@
+dix A.5.
+
+## 4 Experiments
+
+In this section, we present BERT fine-tuning results on 11 NLP tasks.
+
+## 4.1 GLUE
+
+The General Language Understanding Evaluation (GLUE) benchmark (Wang et al., 2018a) is a collection of diverse natural language understanding tasks. Detailed descriptions of GLUE datasets are included in Appendix B.1.
+
+To fine-tune on GLUE, we represent the input sequence (for single sentence or sentence pairs) as described in Section 3, and use the final hidden vector C ∈ R H correspo

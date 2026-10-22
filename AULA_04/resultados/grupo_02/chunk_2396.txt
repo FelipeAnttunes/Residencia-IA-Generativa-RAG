@@ -1,0 +1,3 @@
+ntioned in Section 4.2, we only consider weight matrices in the self-attention module. We set a parameter budget of 18M (roughly 35MB if stored in FP16) on GPT-3 175B, which corresponds to r = 8 if we adapt one type of attention weights or r = 4 if we adapt two types, for all 96 layers. The result is presented in Table 5.
+
+|                       | # of Trainable Parameters = 18M   | # of Trainable Parameters = 18M   | # of Trainable Parameters = 18M   | # of Trainable Parameters = 18M   | # of

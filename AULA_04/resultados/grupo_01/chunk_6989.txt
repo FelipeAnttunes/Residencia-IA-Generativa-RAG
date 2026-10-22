@@ -1,0 +1,2 @@
+openai.com , 2019. 2, 5, 6, 7, 8
+- [SCP + 18] Noam Shazeer, Youlong Cheng, Niki Parmar, Dustin Tran, Ashish Vaswani, Penporn Koanantakool, Peter Hawkins, HyoukJoong Lee, Mingsheng Hong, Cliff Young,

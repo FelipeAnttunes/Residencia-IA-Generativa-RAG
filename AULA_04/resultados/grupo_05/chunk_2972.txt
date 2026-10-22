@@ -1,0 +1,3 @@
+e N or available data D , we attain optimal performance by training very large models and stopping significantly short of convergence (see Figure 3). Maximally compute-efficient training would therefore be far more sample efficient than one might expect based on training small models to convergence, with data requirements growing very slowly as D ∼ C 0 . 27 with training compute. (Section 6)
+
+Optimal batch size: The ideal batch size for training these models is roughly a power of the loss only,

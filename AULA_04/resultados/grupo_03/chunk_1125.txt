@@ -1,0 +1,8 @@
+64(9):99-106.
+- Maarten Sap, Hannah Rashkin, Derek Chen, Ronan LeBras, and Yejin Choi. 2019. Socialiqa: Commonsense reasoning about social interactions. arXiv preprint arXiv:1904.09728 .
+- Teven Le Scao, Angela Fan, Christopher Akiki, Ellie Pavlick, Suzana Ili´ c, Daniel Hesslow, Roman Castagné, Alexandra Sasha Luccioni, François Yvon, Matthias Gallé, et al. 2022. Bloom: A 176bparameter open-access multilingual language model. arXiv preprint arXiv:2211.05100 .
+- Rico Sennrich, Barry Haddow, and Alexandra Birch. 2015. Neural machine translation of rare words with subword units. arXiv preprint arXiv:1508.07909 .
+- Claude E Shannon. 1948. A mathematical theory of communication. The Bell system technical journal , 27(3):379-423.
+- Claude E Shannon. 1951. Prediction and entropy of printed english. Bell system technical journal , 30(1):50-64.
+- Noam Shazeer. 2020. Glu variants improve transformer. arXiv preprint arXiv:2002.05202 .
+- Emily Sheng, Kai-Wei Chang, Premkumar Natarajan, and Nanyu

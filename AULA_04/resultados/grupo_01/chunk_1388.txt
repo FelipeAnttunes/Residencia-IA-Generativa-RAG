@@ -1,0 +1,1 @@
+ingle question settings. We observe a wide spread in GPT-3's performance across these datasets suggestive of varying capability with different answer formats. In general we observe GPT-3 is on par wit

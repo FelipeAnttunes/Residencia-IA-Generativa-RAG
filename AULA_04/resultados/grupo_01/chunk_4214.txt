@@ -1,0 +1,5 @@
+fix the performance regressions on public NLP datasets. We call these models 'PPO-ptx.' We maximize the following combined objective function in RL training:
+
+<!-- formula-not-decoded -->
+
+where π RL

@@ -1,0 +1,5 @@
+Throughout we will observe precise power-law scalings for performance as a function of training time, context length, dataset size, model size, and compute budget. ## 1.1 Summary
+
+Our key findings for Transformer language models are are as follows:
+
+2 Here we display predicted compute when using a sufficiently small batch size. See Figure 13 for comparison to the purely empirical data.

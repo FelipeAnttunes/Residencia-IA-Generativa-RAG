@@ -1,0 +1,7 @@
+| 10.01%        |
+| Graduate Record Examination (GRE) Quantitative            |           40 | 35.00%          | 82.50%        | 88.46%                      | 71.43%                      | 7.23%         |
+| AP Art History (FRQ)                                      |            6 | 33.33%          | 100.00%       | 100.00%                     | 100.00%                     | 0.00%         |
+| AP World History (MCQ)                                    |           55 | 27.27%          | 94.55%        | 92.50%                      | 100.00%                     | -2.16%        |
+| Graduate Record Examination                               |           40 | 25.00%          | 97.50%        | 96.67%                      | 100.00%                     | -0.85%        |
+| (GRE) Verbal AP US Government (FRQ)                       |            4 | 25.00%          | 82.35%        | 85.71%                      | 66.67%                      | 4.08%         |
+| AP Physics 2 (FRQ)

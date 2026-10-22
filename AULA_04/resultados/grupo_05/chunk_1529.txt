@@ -1,0 +1,7 @@
+[14, 15, 16] This document often takes the system level of analysis, with that system including non-model mitigations such as use policies, access controls, and monitoring for abuse
+
+3 We intentionally focus on these two versions instead of a comparison to the base GPT-4 model, since the base model proved challenging for domain expert red teamers to use effectively to surface behaviors of interest.
+
+2 See, e.g. discussion of Differential Technology Development in[17].
+
+4 This includes tendencies

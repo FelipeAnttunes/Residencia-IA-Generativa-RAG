@@ -1,0 +1,2 @@
+ngio, Nicholas L´ eonard, and Aaron C. Courville. Estimating or propagating gradients through stochastic neurons for conditional computation. Arxiv , 2013.
+- [BZB + 19] Yonatan Bisk, Rowan Zellers, Ro

@@ -1,0 +1,11 @@
+|             | few-shot      | 25.43        | 30.08        | 35.27        | 23.84        | 30.99        | 35.85        | 21.61        | 27.11        | 27.78        | 23.89              | 29.39              | 33.34              |
+| FR → EN 15    | BLEU        | zero-shot     | 30.65        | 34.99        | 38.92        | 25.56        | 33.25        | 36.90        | 19.85        | 25.22        | 24.16        | 25.77              | 30.41              | 34.28              |
+| FR → EN 15    |             | few-shot      | 31.37        | 35.49        | 39.93        | 24.73        | 31.76        | 35.07        | 21.65        | 29.96        | 26.58        | 27.67              | 33.56              | 36.76              |
+| CNN/DM        | ROUGE-L     |               | 0.182        | 0.197        | 0.196        | 0.198        | 0.235        | 0.225        | 0.218        | 0.231        | 0.227        | 0.214              | 0.231              | 0.220              |
+| TLDR          | ROUGE-L     |               | 0.182        | 0.197        | 0.196        | 0.198        | 0.235        | 0.225        | 0.218        | 0.231        | 0.227        | 0.214              | 0.231              | 0.220              |
+
+In Figure 35, we show that training for longer results in regressions on public NLP datasets, on the 1.3B model. We apply our default training method for PPO with pretraining mix, with three different random seeds. Instead of training for 256k episodes, we train for 512k episodes. As can be seen, on DROP and SquadV2, the model starts out with better performance than the GPT-3 model. As training goes on, the performance on both tasks drops slightly below the GPT-3 baseline.
+
+## E.7 Optimal KL reward coefficient
+
+Even with the pretraining data mix for PPO training, it's still important to tune the KL reward coefficient properly. In Figure 36, we show the human likert score as a function of the KL reward coefficient. Both 0 and 2 for KL reward coefficient result in poor perform

@@ -1,0 +1,5 @@
+T-3 175B, the number of trainable parameters | Θ | can be as small as 0 . 01% of | Φ 0 | .
+
+## 3 AREN'T EXISTING SOLUTIONS GOOD ENOUGH?
+
+The problem we set out to tackle is by no means new. Since the inception of transfer learning, dozens of works have sought to make model adaptation more parameter- and compute-efficient. See Section 6 for a survey of some of the well-known works. Using language modeling as an example, there are two prominent strategies when it comes to efficient adaptations: ad

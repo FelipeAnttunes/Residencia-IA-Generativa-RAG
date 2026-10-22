@@ -1,0 +1,7 @@
+do instruction following.
+
+Table 8. Comparison between GPT-4 base and GPT-4 post-RLHF on exam benchmarks. Averaged across all exams, the base model achieves an average score of 73.7% while the RLHF model achieves an average score of 74.0%, which suggests that post-training does not substantially alter base model capability.
+
+| Exam                                           | Base model   | RLHF model   |
+|------------------------------------------------|--------------|--------------|
+| LSAT (MC

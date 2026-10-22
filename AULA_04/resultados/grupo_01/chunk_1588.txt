@@ -1,0 +1,1 @@
+s some gap between training and validation performance, the gap grows only minimally with model size and training time, suggesting that most of the gap comes from a difference in difficulty rather tha

@@ -1,0 +1,2 @@
+|
+| summarization | I rephrased it for him in plain terms that a second grader could understand: """ """ {text}

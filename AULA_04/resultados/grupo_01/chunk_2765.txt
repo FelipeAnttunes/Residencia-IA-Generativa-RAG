@@ -1,0 +1,3 @@
+problems the same way humans do, such as introducing security vulnerabilities into code it produces.
+
+GPT-4 can also be confidently wrong in its predictions, not taking care to double-check work when

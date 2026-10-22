@@ -1,0 +1,4 @@
+ampled uniformly from [0 , 100) ; the answer may be negative. Example: 'Q: What is 34 minus 53? A: -19'.
+- 3 digit addition (3D+) - Same as 2 digit addition, except numbers are uniformly sampled from [0 , 1000) .
+
+Figure 3.10: Results on all 10 arithmetic tasks in the few-shot settings for models of different sizes. There is a significant jump from the second largest model (GPT-3 13B) to the largest model (GPT-3 175), with the latter being able to reliably accurate 2 digit arithmetic, usually ac

@@ -1,0 +1,3 @@
+| Completion → | 3                                                                                                                                                                                                                                                                                                                                |
+|                   |              | Figure G.43: Formatted dataset example for Arithmetic 2D-                                                                                                                                                                                                                                                                        |
+|                   | Context →    | Q: What is 98 plus 45? A:

@@ -1,0 +1,3 @@
+eneration, open QA, closed QA, brainstorming, chat, rewriting, summarization, classification, extraction, or other. Below, we show fictional but realistic prompts from a variety of use cases:
+
+## A.2.

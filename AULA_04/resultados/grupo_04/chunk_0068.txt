@@ -1,0 +1,13 @@
+ica.
+
+4) Análise e síntese dos resultados por meio de leitura crítica e categorização temática, com ênfase em tópicos recorrentes, como autonomia médica, responsabilidade  por  decisões  automatizadas, explicabilidade algorítmica e equidade no acesso a tecnologias baseadas em IA.
+
+A  metodologia  adotada  visa  não  apenas mapear o estado da arte dos dilemas bioéticos da IA médica, mas também contextualizá-los à luz dos princípios hipocráticos clássicos - como beneficência, não maleficência e confidencialidade - e, com isso, identificar pontos de convergência e tensão com nossos paradigmas tecnológicos. Tal abordagem contribui para o amadurecimento crítico do debate e fornece subsídios conceituais para formulação de políticas públicas e diretrizes clínicas e desenvolvi -mento de tecnologias mais sensíveis aos princípios éticos da medicina.
+
+## Discussão
+
+## A ética médica entre Hipócrates e a era digital
+
+Desde  a  Antiguidade,  a  medicina  tem  se norteado por princípios éticos que refletem com -promisso moral com o bem-estar do paciente. O Juramento de Hipócrates, datado do século V a.C., sintetiza  esse  legado  e  constitui-se  em  marco simbólico e normativo da ética médica ocidental, na  medida  em  que  enuncia  compromissos fundamentais como promoção do bem, abstenção de causar danos, respeito à confidencialidade e conduta moral do profissional de saúde 3 .  Esses valores, que deram origem aos pilares bioéticos da  beneficência,  não  maleficência,  autonomia e  justiça,  permaneceram  como  bússola  moral ao  longo  de  séculos,  mesmo  diante  das  trans -formações científicas e socioculturais. Contudo, a  ascensão  da  inteligência  artificial  representa novo ponto de inflexão, pois desafia a aplicabili -dade e a suficiência dessas diretrizes tradicionais para orientar práticas médicas mediadas por tec -nologias que tomam decisões, aprendem autono -mamente e operam em escala 2 .
+
+Tal  transformação  cria  desafios  éticos,  pois a lógica algorítmica que

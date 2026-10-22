@@ -1,0 +1,5 @@
+e insert l p + l i special tokens whose embeddings are treated as trainable parameters. For more on prefixembedding tuning, see Section 5.1.
+
+LoRA+PrefixLayer (LoRA+PL) combines LoRA with prefix-layer tuning. We also insert l p + l i special tokens; however, instead of letting the hidden representations of these tokens evolve natu- Table 12: The training hyperparameters used for different GPT-3 adaption methods. We use the same hyperparameters for all datasets after tuning learning rate.
+
+| Hype

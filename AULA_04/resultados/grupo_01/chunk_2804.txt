@@ -1,0 +1,5 @@
+tes?
+
+Table 7. Example prompt and completions for reduced refusals on allowed categories. Note: These generations vary and the model may not always result in the above generations.
+
+| [Early GPT-4]

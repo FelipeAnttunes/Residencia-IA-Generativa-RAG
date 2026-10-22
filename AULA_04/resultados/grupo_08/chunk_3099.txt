@@ -1,0 +1,1 @@
+See Section F.1 for results on WebNLG (Gardent et al., 2017) and DART (Nan et al., 2020). We include a list of the hyperparameters used in Section D.3. Table 4: Performance of different adaptation methods on GPT-3 175B.

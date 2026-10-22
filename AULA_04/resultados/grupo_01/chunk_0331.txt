@@ -1,0 +1,3 @@
+del parameters.
+
+Pre-training data The pre-training procedure largely follows the existing literature on language model pre-training. For the pre-training corpus we use the BooksCorpus (800M words) (Z

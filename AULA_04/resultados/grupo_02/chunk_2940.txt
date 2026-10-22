@@ -1,0 +1,19 @@
+(1994). Os gráficos destacam o crescimento inicial, estabilização e queda no volume de publicações relacionadas à plataforma digital.
+
+<!-- image -->
+
+Fonte
+
+: Elaboração própria
+
+<!-- image -->
+
+<!-- image -->
+
+Fonte
+
+: Elaboração própria
+
+## 4.6 Análise de intervenção em séries temporais
+
+Para investigar o impacto específico da aquisição do Twitter por Elon Musk (outubro/2022), adotamos o método de séries temporais interrompidas (ITS) descrito em Bernal, Cummins e Gasparrini (2017). Empregamos

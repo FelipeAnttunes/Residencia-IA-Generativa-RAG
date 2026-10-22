@@ -1,0 +1,2 @@
+, and Yejin Choi. Winogrande: An adversarial winograd schema challenge at scale, 2019.
+- [SBC + 19] Irene Solaiman, Miles Brundage, Jack Clark, Amanda Askell, Ariel Herbert-Voss, Jeff Wu, Alec Radford

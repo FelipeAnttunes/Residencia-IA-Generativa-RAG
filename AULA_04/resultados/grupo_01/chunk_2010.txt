@@ -1,0 +1,3 @@
+title and author heading, or broke into prose commentary.
+
+Figure F.1: Four uncurated completions from a context suggesting the model compose a poem in the style of Wallace Stevens with the title 'Sh

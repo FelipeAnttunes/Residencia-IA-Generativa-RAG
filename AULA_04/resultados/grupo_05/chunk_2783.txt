@@ -1,0 +1,4 @@
+---------|-------------------|
+| Optimizer                                    | -                                               | AdamW                     | AdamW             | AdamW                     | AdamW             |
+| Warmup Tokens LR Schedule Batch Size # Epoch | - - - -                                         | 20 40                     | 20 40             | 250,000 Linear 100 4      | 128 2             |
+| Learning Rate                                | FineTune PrefixEmbed PrefixLay

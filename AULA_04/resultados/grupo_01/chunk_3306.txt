@@ -1,0 +1,3 @@
+of scope.
+
+Known risks associated with smaller language models are also present with GPT-4. GPT-4 can generate potentially harmful content, such as advice on planning attacks or hate speech. It can re

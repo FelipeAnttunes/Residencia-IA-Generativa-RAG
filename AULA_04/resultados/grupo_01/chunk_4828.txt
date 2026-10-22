@@ -1,0 +1,5 @@
+ls are 5e-6, 1.04e-5 and 2.45e-6, respectively.
+
+## C.4 Details of RLHF training
+
+We then initialize the RL policies from the above supervised fine-tuned models with pretraining mix. These models are

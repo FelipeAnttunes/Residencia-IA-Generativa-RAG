@@ -1,0 +1,3 @@
+Wikipedia [4.5%]. We add Wikipedia dumps from the June-August 2022 period, covering 20
+
+Table 1: Pre-training data. Data mixtures used for pretraining, for each subset we list the sampling proportion, number of epochs performed on the subset when training on 1.4T tokens, and disk size.

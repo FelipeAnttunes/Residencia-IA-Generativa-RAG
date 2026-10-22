@@ -1,0 +1,3 @@
+f there is a small difference between the evaluation and training data) as well as false positives. We only use partial information from the evaluation examples, utilizing just the question, context, or equivalent data while ignoring answer, response, or equivalent data. In some cases, the multiple-choice options are also excluded. These exclusions may lead to an increase in false positives.
+
+The RLHF post-training dataset is vastly smaller than the pretraining set and unlikely to have any parti

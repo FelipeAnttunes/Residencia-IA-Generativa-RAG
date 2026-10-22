@@ -1,0 +1,22 @@
+s. This is also the number of training steps that would be used if the model were trained at a batch size much greater than the critical batch size.
+- α X - power-law exponents for the scaling of the loss as L ( X ) ∝ 1 /X α X where X can be any of N,D,C,S,B,C min .
+
+## 2 Background and Methods
+
+We train language models on WebText2, an extended version of the WebText [RWC + 19] dataset, tokenized using byte-pair encoding [SHB15] with a vocabulary size n vocab = 50257 . We optimize the autoregressive log-likelihood (i.e. cross-entropy loss) averaged over a 1024-token context, which is also our principal performance metric. We record the loss on the WebText2 test distribution and on a selection of other text distributions. We primarily train decoder-only [LSP + 18, RNSS18] Transformer [VSP + 17] models, though we also train LSTM models and Universal Transformers [DGV + 18] for comparison.
+
+## 2.1 Parameter and Compute Scaling of Transformers
+
+We parameterize the Transformer architecture using hyperparameters n layer (number of layers), d model (dimension of the residual stream), dff (dimension of the intermediate feed-forward layer), d attn (dimension of the attention output), and n heads (number of attention heads per layer). We include n ctx tokens in the input context, with n ctx = 1024 except where otherwise noted.
+
+We use N to denote the model size, which we define as the number of non-embedding parameters
+
+<!-- formula-not-decoded -->
+
+where we have excluded biases and other sub-leading terms. Our models also have n vocab d model parameters in an embedding matrix, and use n ctx d model parameters for positional embeddings, but we do not include these when discussing the 'model size' N ; we will see that this produces significantly cleaner scaling laws.
+
+Evaluating a forward pass of the Transformer involves roughly
+
+<!-- formula-not-decoded -->
+
+add-multiply operations, where the factor of two comes from the multiply-accumulate operation used in matrix multiplica

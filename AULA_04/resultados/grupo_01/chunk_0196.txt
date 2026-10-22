@@ -1,0 +1,4 @@
+| multi-task               |        93.0 |
+| Dyer et al. (2016) [8]             | generative               |        93.3 |
+
+Our results in Table 4 show that despite the lack of task-specific tun

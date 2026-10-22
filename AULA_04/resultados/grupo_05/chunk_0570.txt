@@ -1,0 +1,7 @@
+[SPP + 19]
+
+Table 3.2: Performance on cloze and completion tasks. GPT-3 significantly improves SOTA on LAMBADA while achieving respectable performance on two difficult completion prediction datasets. a [Tur20] b [RWC + 19] c [LDL19] d [LCH + 20]
+
+| Setting         | LAMBADA (acc)   | LAMBADA (ppl)   | StoryCloze (acc)   | HellaSwag (acc)   |
+|-----------------|-----------------|-----------------|--------------------|-------------------|
+| SOTA            | 68.0 a          | 8.63 b          | 91.

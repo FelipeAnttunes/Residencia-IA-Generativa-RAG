@@ -1,0 +1,3 @@
+ead Jiayi Weng RL Infrastructure author Sarah Yoo Human data operations manager Wojciech Zaremba Human data lead Chong Zhang Refusals &amp; model safety co-lead Shengjia Zhao Reward model lead
+
+Barret

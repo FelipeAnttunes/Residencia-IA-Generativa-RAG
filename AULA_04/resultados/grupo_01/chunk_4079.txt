@@ -1,0 +1,3 @@
+he GPT-3 architecture. Our main findings are as follows:
+
+3 Specifically, we train on prompts submitted to earlier versions of the InstructGPT models on the OpenAI API Playground, which were trained o

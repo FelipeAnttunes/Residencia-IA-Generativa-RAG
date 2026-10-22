@@ -1,0 +1,4 @@
+| 40.5      | 65.1      | 70.5         | 35.4 44.4           | 56.9      | 65.9      | 69.2      |
+| High School Mathematics             | STEM                  | 28.0      | 23.7      | 31.9         | 24.8 23.7           | 27.0      | 34.4      | 37.0      |
+| High School Microeconomics          | Social Science        | 42.0      | 66.4      | 77.7         | 31.9 47.5           | 55.5      | 68.9      | 78.6      |
+| High School Physics                 | STEM                  | 28.0      | 3

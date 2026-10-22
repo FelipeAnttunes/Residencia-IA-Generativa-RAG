@@ -1,0 +1,4 @@
+All data comes from the ground truth datasets in this section, and no samples from GPT-3 are included here. | Article:                                                                                        |
+|-------------------------------------------------------------------------------------------------|
+| Q: What shouldn't you do when talking about sports with colleagues from another country? |
+| A: Criticizing the sports of your colleagues' country.

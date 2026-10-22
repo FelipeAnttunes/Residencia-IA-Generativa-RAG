@@ -1,0 +1,5 @@
+∆ W such that it is preferable to adapt more weight matrices than adapting a single type of weights with a larger rank.
+
+## 7.2 WHAT IS THE OPTIMAL RANK r FOR LORA?
+
+We turn our attention to the effec

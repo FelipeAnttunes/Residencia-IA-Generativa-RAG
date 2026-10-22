@@ -1,0 +1,15 @@
+lead
+
+## OpenAI Evals library 11
+
+Shixiang Shane Gu, Angela Jiang, Logan Kilpatrick, Andrew Kondrich, Pamela Mishkin, Jakub Pachocki, Ted Sanders, Jessica Shieh, Alvin Wang, Marvin Zhang
+
+## Model-graded evaluation infrastructure 11
+
+Liam Fedus, Rapha Gontijo-Lopes, Shixiang Shane Gu, Andrew Kondrich, Michael (Rai) Pokorny, Wojciech Zaremba, Chong Zhang, Marvin Zhang, Shengjia Zhao, Barret Zoph
+
+## Acceleration forecasting 11
+
+Alan Hickey, Daniel Kokotajlo, Cullen O'Keefe, Sarah Shoker
+
+## ChatG

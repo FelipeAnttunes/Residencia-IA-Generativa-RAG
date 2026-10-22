@@ -1,0 +1,5 @@
+ortantly, we start with the pre-trained RoBERTa large model when adapting to MRPC, RTE, and STS-B, instead of a model already adapted to MNLI. The runs with this restricted setup are marked with † . See the hyperparameters used in our runs in Table 9.
+
+## D.2 DEBERTA
+
+We again train using AdamW with a linear learning rate decay schedule. Following He et al. (2021), we tune learning rate, dropout probability, warm-up steps, and batch size. We use the same model sequence length used by (He et al.,

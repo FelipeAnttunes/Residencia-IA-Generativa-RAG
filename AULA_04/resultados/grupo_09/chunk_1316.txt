@@ -1,0 +1,15 @@
+The data that we collect spans a wide range of categories and use cases. Table 1 shows the diversity of categories in our RM training and validation datasets as labeled by our contractors. The distribution of categories for the PPO datasets was similar. We additionally show a subset of our labeled prompt metadata in Table 7. Note that our annotation fields changed over the course of the project, so not every prompt was annotated for every field.
+
+Table 8: Average prompts per customer
+
+| Model   | Split Prompts per customer   |
+|---------|------------------------------|
+| SFT     | train 1.65                   |
+| SFT     | valid 1.87                   |
+| RM      | train 5.35                   |
+| RM      | valid 27.96                  |
+| PPO     | train 6.01                   |
+| PPO     | valid 31.55                  |
+| -       | test 1.81                    |
+
+Table 9: Prompt lengths by dataset

@@ -1,0 +1,7 @@
+Propostas bioéticas para uma IA centrada no paciente
+
+Com base na literatura revisada, é possível deli -near algumas diretrizes bioéticas para o desenvol -vimento e a aplicação da IA na medicina:
+
+1) Transparência e explicabilidade algorítmica: os sistemas devem ser auditáveis e compreensí -veis, para permitir ao médico e ao paciente enten -derem os critérios das decisões sugeridas  4,24 .
+
+2) Consentimento informado dinâmico: mecanis -mos de consentimento contínuo e contextualizado devem ser de

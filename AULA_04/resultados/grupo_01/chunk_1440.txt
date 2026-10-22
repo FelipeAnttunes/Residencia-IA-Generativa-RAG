@@ -1,0 +1,4 @@
+19'.
+- 3 digit addition (3D+) - Same as 2 digit addition, except numbers are uniformly sampled from [0 , 1000) .
+
+Figure 3.10: Results on all 10 arithmetic tasks in the few-shot settings for models of

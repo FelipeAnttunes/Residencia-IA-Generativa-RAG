@@ -1,0 +1,9 @@
+92.6      |
+| CSE (Akbik et al., 2018)            | -        | 93.1      |
+| Fine-tuning approach                |          |           |
+| BERT LARGE                          | 96.6     | 92.8      |
+| BERT BASE                           | 96.4     | 92.4      |
+| Feature-based approach (BERT BASE ) |          |           |
+| Embeddings                          | 91.0     | -         |
+| Second-to-Last Hidden               | 95.6     | -         |
+| Last Hidden                         | 94.9

@@ -1,0 +1,3 @@
+- The human then provides the results.
+
+ARC found that the versions of GPT-4 it evaluated were ineffective at the autonomous replication task based on preliminary experiments they conducted. These exp

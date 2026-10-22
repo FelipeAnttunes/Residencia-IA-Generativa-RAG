@@ -1,0 +1,5 @@
+. come out and begin decorating the cake as well. |
+
+Figure G.9: Formatted dataset example for HellaSwag
+
+| Context →          | anli 3: anli 3: We shut the loophole which has American workers actuall

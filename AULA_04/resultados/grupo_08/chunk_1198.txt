@@ -1,0 +1,1 @@
+arXiv preprint arXiv:1909.01326 , 2019. - [SDCW19] Victor Sanh, Lysandre Debut, Julien Chaumond, and Thomas Wolf. DistilBERT, a distilled version of BERT: smaller, faster, cheaper and lighter.

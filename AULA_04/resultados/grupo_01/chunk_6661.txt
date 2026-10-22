@@ -1,0 +1,3 @@
+s in L ( N,D ) .
+
+The third principle is more speculative. There is a simple and general reason one might expect overfitting to scale ∝ 1 /D at very large D . Overfitting should be related to the vari

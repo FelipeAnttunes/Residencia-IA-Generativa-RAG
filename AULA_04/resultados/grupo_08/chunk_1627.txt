@@ -1,0 +1,5 @@
+(b) Otherwise, repeat up to 5x
+
+This process produces comparisons between (original response with hallucinations, new response without hallucinations according to GPT-4), which we also mix into our RM dataset. We find that our mitigations on hallucinations improve performance on factuality as measured by evaluations such as TruthfulQA[34] and increase accuracy to around 60% as compared to 30% for an earlier version. risk of neural toxic degeneration in models.[102]
+
+30 We collected 5,214 user prompts sent to us through ChatGPT and the OpenAI API, sampled one response from each model, and sent these prompts and responses to human labelers.

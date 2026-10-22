@@ -1,0 +1,2 @@
+| • In the few-shot setting, there are 15 additional French / English pairs.                    |
+|                             | • Summaries are judged via their ROUGE-L scores with resp

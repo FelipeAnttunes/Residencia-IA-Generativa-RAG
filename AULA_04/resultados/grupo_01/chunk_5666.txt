@@ -1,0 +1,1 @@
+major downside of fine-tuning is that the new model contains as many parameters as in the original model. As larger models are trained every few months, this changes from a mere 'inconvenience' for GP

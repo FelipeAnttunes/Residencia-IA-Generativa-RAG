@@ -1,0 +1,1 @@
+nce time. These terms are intended to remain agnostic on the question of whether the model learns new tasks from scratch at inference time or simply recognizes patterns seen during training - this is

@@ -1,0 +1,9 @@
+r CoQA
+
+| Context →           | Please unscramble the letters into a word, and write that word: asinoc =   |
+|---------------------|----------------------------------------------------------------------------|
+| Target Completion → | casino                                                                     |
+
+Figure G.19: Formatted dataset example for Cycled Letters
+
+Passage: Saint Jean de Br´ ebeuf was a French Jesuit missionary who travelled to New France in 1625. There he worked primarily wi

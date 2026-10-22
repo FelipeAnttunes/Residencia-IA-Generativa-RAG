@@ -1,0 +1,1 @@
+A call for clarity in reporting BLEU scores. arXiv preprint arXiv:1804.08771 , 2018. - [PSM14] Jeffrey Pennington, Richard Socher, and Christopher Manning.

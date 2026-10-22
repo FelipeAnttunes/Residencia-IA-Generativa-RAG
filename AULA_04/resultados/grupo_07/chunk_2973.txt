@@ -1,0 +1,1 @@
+Figure 3: Formatted dataset example for Natural Questions (left) &amp; TriviaQA (right).

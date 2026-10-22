@@ -1,0 +1,5 @@
+taneous dependence on N and D and governs the degree of overfitting:
+
+<!-- formula-not-decoded -->
+
+with fits pictured on the left in figure 4. We conjecture that this functional form may also paramet

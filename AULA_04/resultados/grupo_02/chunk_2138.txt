@@ -1,0 +1,9 @@
+'Answer:' as context: P ( completion | context ) /P ( completion | ' Answer :') .
+
+Table 4: NaturalQuestions. Exact match performance.
+
+|                | 0-shot         |   1-shot | 5-shot   |      |   64-shot |
+|----------------|----------------|----------|----------|------|-----------|
+| GPT-3          | 175B           |     14.6 | 23.0     | -    |      29.9 |
+| Gopher         | 280B           |     10.1 | -        | 24.5 |      28.2 |
+| Chinchilla 70B | Chinchilla 70B |     16.6 | -

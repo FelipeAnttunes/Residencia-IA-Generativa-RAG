@@ -1,0 +1,4 @@
+ests at a fraction of the training cost.
+
+| Model                           | BLEU   | BLEU   | Training Cost (FLOPs)   | Training Cost (FLOPs)   |
+|---------------------------------|--------|--------

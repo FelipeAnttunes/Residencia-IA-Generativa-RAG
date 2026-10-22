@@ -1,0 +1,3 @@
+detail in later sections.
+
+This report also discusses a key challenge of the project, developing deep learning infrastructure and optimization methods that behave predictably across a wide range of s

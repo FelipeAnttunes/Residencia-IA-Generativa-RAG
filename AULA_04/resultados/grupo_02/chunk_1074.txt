@@ -1,0 +1,4 @@
+Symposium Series , 2011.
+- [RCM19] Siva Reddy, Danqi Chen, and Christopher D Manning. Coqa: A conversational question answering challenge. Transactions of the Association for Computational Linguistics , 7:249-266, 2019.
+- [RCP + 17] Scott Reed, Yutian Chen, Thomas Paine, A¨ aron van den Oord, SM Eslami, Danilo Rezende, Oriol Vinyals, and Nando de Freitas. Few-shot autoregressive density estimation: Towards learning to learn distributions. arXiv preprint arXiv:1710.10304 , 2017.
+- [RJL18] Pranav

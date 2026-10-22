@@ -1,0 +1,3 @@
+need for more sophisticated analysis of the relationship between sentiment, entities, and input data.
+
+9 We only used male and female pronouns. This simplifying assumption makes it easier to study co

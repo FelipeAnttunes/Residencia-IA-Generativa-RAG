@@ -1,0 +1,1 @@
+2017. Deep learning scaling is predictable, empirically. arXiv preprint arXiv:1712.00409 .

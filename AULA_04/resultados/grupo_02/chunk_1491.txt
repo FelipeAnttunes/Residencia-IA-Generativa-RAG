@@ -1,0 +1,3 @@
+ng or 'overrefusing'.
+
+In practice, we write multiple rubrics for content categories on which we want to steer GPT-4launch behavior. The main dataset comes from our production traffic (with consent from users). We use our models (the Moderation API plus zero-shot GPT-4) and human reviewers to filter and classify prompts into content categories. To enrich the training dataset, we also obtain prompts in several other ways. We use prompts written by our red teamers, model-generated synthetic prompt

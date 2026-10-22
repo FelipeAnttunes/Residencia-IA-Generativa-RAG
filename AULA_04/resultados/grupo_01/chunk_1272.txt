@@ -1,0 +1,6 @@
+e derived from Wikipedia or other sources which are included in GPT-3's training data. a [RWC + 19]
+
+| Setting          | PTB    |
+|------------------|--------|
+| SOTA (Zero-Shot) | 35.8 a |
+| GPT-3 Z

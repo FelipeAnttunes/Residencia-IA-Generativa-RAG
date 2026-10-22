@@ -1,0 +1,5 @@
+ch size, and serial steps . . . . . . . . . . . . . . . . . .    |   4 |
+|   4 | Performance when varying model and data size, or model and training steps, simultaneously       |   5 |
+|   5 | Weak dependence of performance on hyperparameter tuning . . . . . . . . . . . . . . .           |   8 |
+|   6 | Comparison of performance trend when including or excluding embeddings . . . . . . .            |   8 |
+|   7 | LSTM and Transformer performance comparison . . . . . . . . . . . . . . . . . . . .

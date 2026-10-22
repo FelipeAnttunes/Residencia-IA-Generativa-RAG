@@ -1,0 +1,3 @@
+- 2 digit addition (2D+) - The model is asked to add two integers sampled uniformly from [0 , 100) , phrased in the form of a question, e.g. 'Q: What is 48 plus 76? A: 124.'
+- 2 digit subtraction (2D-) - The model is asked to subtract two integers sampled uniformly from [0 , 100) ; the answer may be negative. Example: 'Q: What is 34 minus 53? A: -19'.
+- 3 digit addition (3D+) - Same as 2 digit addition, except numbers are uniformly sampled from [0 , 1000) .

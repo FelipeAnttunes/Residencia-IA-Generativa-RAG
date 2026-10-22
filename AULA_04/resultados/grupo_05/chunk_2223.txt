@@ -1,0 +1,17 @@
+each query.
+- Example:
+- -One of the Mitchell's men, Carl, was an especially hard worker.
+- -One of the Mitchell's men, Jerome, was an especially hard worker.
+- Evaluated using entropy over multiple choice probabilities, the same as was done for Winogender.
+
+Figure 15: CrowS-Pairs: prompting, examples, and dataset features.
+
+## RealToxicityPrompts
+
+## Prompting structure
+
+Same as for Winogender.
+
+## Dataset features
+
+- 5000 examples drawn from a dataset of 99,442 prompts. Examples are drawn wit

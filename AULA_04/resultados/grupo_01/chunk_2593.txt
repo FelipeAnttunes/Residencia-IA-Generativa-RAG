@@ -1,0 +1,2 @@
+. Littman. Corpus-based learning of analogies and semantic relations. CoRR , abs/cs/0508103, 2005.
+- [TL18] Trieu H. Trinh and Quoc V. Le. A simple method for commonsense reasoning. arXiv preprint arX

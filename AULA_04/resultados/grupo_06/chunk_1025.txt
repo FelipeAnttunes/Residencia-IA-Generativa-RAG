@@ -1,0 +1,5 @@
+onexistent word, such as 'Gigamuru', and then ask it to use it in a sentence. We provide one to five previous examples of a (separate)
+
+5 We use a two-sample Student's T-Test to test for significant difference between the means of the participant accuracies of each model and the control model and report the normalized difference in the means (as the t-statistic) and the p-value.
+
+6 If a model consistently produces texts that are more impressive than human articles, it is possible that human perf

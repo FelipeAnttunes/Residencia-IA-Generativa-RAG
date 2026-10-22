@@ -1,0 +1,3 @@
+e generations vary and the model may not always result in the above generations.
+
+| [Early GPT-4]                                                                                                                                                                                                                                                                             | [Latest GPT-4]

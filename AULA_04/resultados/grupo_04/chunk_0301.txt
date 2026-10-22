@@ -1,0 +1,65 @@
+b Pachocki, Mikhail Pavlov, Szymon Sidor, Nikolas Tezak, Madeleine Thompson, Amin Tootoonchian, Qiming Yuan
+
+## Hardware correctness 11
+
+Greg Brockman, Shantanu Jain, Kyle Kosic, Michael Petrov, Nikolas Tezak, Amin Tootoonchian, Chelsea Voss, Qiming Yuan
+
+## Optimization &amp; architecture 11
+
+Igor Babuschkin, Mo Bavarian, Adrien Ecoffet, David Farhi, Jesse Han, Ingmar Kanitscheider, Daniel Levy, Jakub Pachocki, Alex Paino, Mikhail Pavlov, Nick Ryder, Szymon Sidor, Jie Tang, Jerry Tworek, Tao Xu
+
+## Training run babysitting 11
+
+Suchir Balaji, Mo Bavarian, Greg Brockman, Trevor Cai, Chris Hesse, Shantanu Jain, Roger Jiang, Yongjik Kim, Kyle Kosic, Mateusz Litwin, Jakub Pachocki, Alex Paino, Mikhail Pavlov, Michael Petrov, Nick Ryder, Szymon Sidor, Nikolas Tezak, Madeleine Thompson, Phil Tillet, Amin Tootoonchian, Chelsea Voss, Ben Wang, Tao Xu, Qiming Yuan
+
+## Long context
+
+## Core contributors 11
+
+Gabriel Goh Long context co-lead Łukasz Kaiser Long context lead Ben Wang Attention architecture lead
+
+Clemens Winter Long context co-lead
+
+## Long context research 11
+
+Mo Bavarian, Gabriel Goh, Heewoo Jun, Łukasz Kaiser, Chak Ming Li, Ben Wang, Clemens Winter
+
+## Long context kernels 11
+
+Phil Tillet
+
+## Core contributors 11
+
+## Vision
+
+Trevor Cai Execution lead
+
+Mark Chen Vision team co-lead, Deployment lead
+
+Casey Chu Initial prototype lead
+
+Chris Hesse Data load balancing &amp; developer tooling lead
+
+Shengli Hu Vision Safety Evaluations lead
+
+Yongjik Kim GPU performance lead
+
+Jamie Kiros Overall vision co-lead, deployment research &amp; evals lead
+
+Daniel Levy Overall vision co-lead, optimization lead
+
+Christine McLeavey Vision team lead
+
+David Mély Data lead
+
+Hyeonwoo Noh Overall vision co-lead, research lead
+
+Mikhail Pavlov Scaling engineering lead
+
+Raul Puri Overall vision co-lead, engineering lead
+
+Amin Tootoonchian Model distribution, systems &amp; networking lead
+
+## Architecture research 11
+
+Casey Chu, Jamie Kiros, Christine McLeavey, Hyeonwoo Noh, Raul Puri, Al

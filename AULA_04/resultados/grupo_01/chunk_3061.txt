@@ -1,0 +1,3 @@
+ficantly affect the base GPT-4 model's capability - see Appendix B for more discussion.
+
+12 For example, on the AP Statistics exam, a common failure response was 'Since there is no graph provided, we

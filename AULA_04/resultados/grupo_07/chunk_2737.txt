@@ -1,0 +1,1 @@
+This code is the classic "prime sieve". It generates a list of all the integers that are prime by successively eliminating all the multiples of all the primes up through a given integer. Solution:

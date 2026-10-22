@@ -1,0 +1,15 @@
+Thought: I need to modify this compound to make a novel compound
+
+Action: Modify compound
+
+Action Input: CN1CCN(CC1)CCOC2=CC3=C(C(=C2)OC4CCOCC4)C(=NC=N3)NC5=C(C=CC6=C5OCO6)Cl
+
+Observation: Failed to modify (bioisosterism) compound
+
+Thought: I need to find a different compound to modify
+
+Action: Literature Answer
+
+Action Input: What are a few other compounds with the same MOA/target as Dasatinib?
+
+Observation: Other compounds with the same MOA/target as Dasatinib include imatinib, nilotinib, and bosutinib, which are all tyrosine kinase inhibitors that target BCR-ABL, SRC, and c-KIT (Erik6635 pages 7-7). Additionally, disulfiram, Withaferin A, and parthenolide have been shown to have the same mechanism of action as Dasatinib as proteasome inhibitors in cancer treatment (Iorio1462 pages 6-6). Another compound with the same mechanism of action as Dasa- tinib is AZD0530, which also inhibits dengue virus infection by targeting Fyn kinase (Wispelaere0530 pages 1-1).

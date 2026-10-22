@@ -1,0 +1,1 @@
+Training of BERTBASE was performed on 4 Cloud TPUs in Pod configuration (16 TPU chips total). 13 Training of BERTLARGE was performed on 16 Cloud TPUs (64 TPU chips total). Each pretraining took 4 days to complete.

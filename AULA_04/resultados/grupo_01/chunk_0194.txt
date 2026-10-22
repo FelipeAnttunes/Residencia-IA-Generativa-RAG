@@ -1,0 +1,3 @@
+| semi-supervised          |        91.3 |
+| Huang &Harper (2009) [14]          | semi-supervised          |        91.3 |
+| McClosky et al. (2006) [26]        | semi-supervised          |

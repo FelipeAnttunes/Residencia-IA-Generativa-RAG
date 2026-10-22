@@ -1,0 +1,5 @@
+. . . . . . .   |  27 |
+
+## List of Tables
+
+| 1          | Parameter and compute counts for Transformer   | Parameter and compute counts for Transformer                                                                                                                                                                                                                                                                 | 7

@@ -1,0 +1,3 @@
+end by two more orders of magnitude, we observe only a slight (if any) departure from the power-law. One might worry that these improvements in cross-entropy loss come only from modeling spurious details of our training corpus. However, we will see in the following sections that improvements in cross-entropy loss lead to consistent performance gains across a broad spectrum of natural language tasks.
+
+Below, we evaluate the 8 models described in Section 2 (the 175 billion parameter parameter GPT-

@@ -1,0 +1,3 @@
+ecent work [LCG + 19].
+
+Although these models have been trained on the WebText2 dataset, their test loss on a variety of other datasets is also a power-law in N with nearly identical power, as shown i

@@ -1,0 +1,3 @@
+Therefore, a single batch could contain up to 64 × ( K 2 ) ≤ 2,304 comparisons. ## C.3 Details of the initialization models for RLHF
+
+We initialize the RLHF models from a pretrained GPT-3 model and apply supervised fine-tuning for 2 epochs on the demonstration dataset. We also mix in 10% pretraining data during fine-tuning, since we find it helpful for PPO training (see Appendix E.11 for details).

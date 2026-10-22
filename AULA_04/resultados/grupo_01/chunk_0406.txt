@@ -1,0 +1,5 @@
+stem.
+
+## 4.4 SWAG
+
+The Situations With Adversarial Generations (SWAG) dataset contains 113k sentence-pair completion examples that evaluate grounded commonsense inference (Zellers et al., 2018). Give

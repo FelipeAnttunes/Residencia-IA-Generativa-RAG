@@ -1,0 +1,5 @@
+ro-shot results by roughly 10%.
+
+## 3.2 Closed Book Question Answering
+
+In this section we measure GPT-3's ability to answer questions about broad factual knowledge. Due to the immense amount of possi

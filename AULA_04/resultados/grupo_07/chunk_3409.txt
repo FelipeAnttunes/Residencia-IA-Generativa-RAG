@@ -1,0 +1,1 @@
+Table 6: Ablations on the dev set. As FEVER is a classification task, both RAG models are equivalent.

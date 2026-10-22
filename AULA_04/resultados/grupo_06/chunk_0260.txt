@@ -1,0 +1,7 @@
+|
+| BERT LARGE (Ens.+TriviaQA)               | 86.2                                     | 92.2                                     | 87.4                                     | 93.2                                     |
+
+Table 3: SQuAD 2.0 results. We exclude entries that use BERT as one of their components.
+
+| System              | System          | Dev       | Dev       | Test      | Test      |
+|---------------------|-----------------|-----------|-----------|-----------|---

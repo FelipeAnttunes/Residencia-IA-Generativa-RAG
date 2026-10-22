@@ -1,0 +1,1 @@
+2019. Root mean square layer normalization. Advances in Neural Information Processing Systems , 32.

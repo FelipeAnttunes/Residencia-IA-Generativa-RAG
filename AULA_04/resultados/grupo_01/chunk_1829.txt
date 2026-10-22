@@ -1,0 +1,5 @@
+scale.
+
+## Contributions
+
+Tom Brown, Ben Mann, Prafulla Dhariwal, Dario Amodei, Nick Ryder, Daniel M Ziegler, and Jeffrey Wu implemented the large-scale models, training infrastructure, and model-para

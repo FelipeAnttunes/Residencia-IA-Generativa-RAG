@@ -1,0 +1,3 @@
+da IA são sinônimos de precisão (Pereira et al., 2024).
+
+Modelos de linguagem são propensos a 'alucinações', um fenômeno que consiste na fabricação de informações, dados e citações que parecem plausív

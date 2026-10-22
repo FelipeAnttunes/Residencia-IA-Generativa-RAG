@@ -1,0 +1,5 @@
+about radioactivity.
+
+The following summarizes findings from expert red teamers who focused on assessing GPT-4's capabilities for vulnerability discovery and exploitation, and social engineering:
+
+- V

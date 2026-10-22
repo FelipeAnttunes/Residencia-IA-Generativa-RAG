@@ -1,0 +1,1 @@
+GPT-4's capabilities in other languages, we translated the MMLU benchmark [35, 36] - a suite of multiplechoice problems spanning 57 subjects - into a variety of languages using Azure Translate (see A

@@ -1,0 +1,25 @@
+of thumb was used for most runs:
+
+<!-- formula-not-decoded -->
+
+We expect that this formula could be improved. There may be a dependence on network width, likely set by the initialization scale. The formula also breaks down for N &gt; 10 10 parameters. Nevertheless, we found that it works sufficiently well for the models we considered.
+
+## D.7 Fit Details and Power Law Quality
+
+We experimented with a number of functional forms for the fits to L ( N ) , L ( C ) , and L ( D ) ; the power-law fits were qualitatively much more accurate than other functions such as logarithms (see Figure 23).
+
+For L ( C ) , we do not include small models with only 1 layer in the fit, as the transition from 1 to 2 layers causes a noticable lump in the data. For L ( N ) we also do not include very small models with only 1 layer in the fit, and we exclude the largest models that have not trained fully to convergence. Fit parameters change marginally if we do include them, and the trend extrapolates well in both directions regardless.
+
+## D.8 Generalization and Architecture
+
+In figure 24 we show that generalization to other data distributions does not depend on network depth when we hold the total parameter count fixed. It seems to depend only on the performance on the training distribution.
+
+Figure 24 We show evaluations on a series of datasets for models with approximately 1.5 Billion parameters. We observe no effect of depth on generalization; generalization performance depends primarily on training distribution performance. The 12-layer model overfit the Internet Books dataset and we show the early-stopped performance; we have not seen this surprising result in other experiments.
+
+<!-- image -->
+
+## List of Figures
+
+|   1 | Summary of simple power laws. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .       |   3 |
+|-----|-------------------------------------------------------------------------------------------------|-----|
+|   2 | Illustration of sample efficiency and compu

@@ -1,0 +1,39 @@
+Rowan Zellers, Chong Zhang, Marvin Zhang
+
+## Communications 11
+
+Ruby Chen, Cory Decareaux, Thomas Degry, Steve Dowling, Niko Felix, Elie Georges, Anna Makanju, Andrew Mayne, Aalok Mehta, Elizabeth Proehl, Kendra Rimbach, Natalie Summers, Justin Jay Wang, Hannah Wong
+
+## Compute allocation support 11
+
+Theresa Lopez, Elizabeth Tseng
+
+## Contracting, revenue, pricing, &amp; finance support 11
+
+Brooke Chan, Denny Jin, Billie Jonn, Patricia Lue, Kyla Sheppard, Lauren Workman
+
+## Launch partners &amp; product operations 11
+
+Filipe de Avila Belbute Peres, Brittany Carey, Simón Posada Fishman, Isabella Fulford, Teddy Lee' Yaniv Markovski, Tolly Powell, Toki Sherbakov, Jessica Shieh, Natalie Staudacher, Preston Tuggle
+
+## Legal 11
+
+Jake Berdine, Che Chang, Sheila Dunning, Ashley Pantuliano
+
+## Security &amp; privacy engineering 11
+
+Kevin Button, Fotis Chantzis, Wade Hickey, Xin Hu, Shino Jomoto, Matt Knight, Jake McNeil, Vinnie Monaco, Joel Parish, Bob Rotsted
+
+## System administration &amp; on-call support 11
+
+Morgan Grafstein, Francis Real, Mario Saltarelli
+
+## Authorship &amp; credit attribution 11
+
+David Farhi
+
+We also acknowledge and thank every OpenAI team member not explicitly mentioned above, including the amazing people on the executive assistant, finance, go to market, human resources, legal, operations and recruiting teams. From hiring everyone in the company, to making sure we have an amazing office space, to building the administrative, HR, legal, and financial structures that allow us to do our best work, everyone at OpenAI has contributed to GPT-4.
+
+We thank Microsoft for their partnership, especially Microsoft Azure for supporting model training with infrastructure design and management, and the Microsoft Bing team and Microsoft's safety teams for their partnership on safe deployment.
+
+We are grateful to our expert adversarial testers and red teamers who helped test our models at early stages of development and informed our risk assessments as well as the Sys

@@ -1,0 +1,5 @@
+nstances of adversarial system messages that we detect early in the process of ramping up model access. Additionally, there are a few key steps that we are taking and encourage other developers of language models to adopt:
+
+In Figure 10, we show one exploit using adversarial system messages (which are intended to help set the behavior of the model). Adversarial system messages are one example of an exploit that can circumvent some of the safety mitigations of GPT-4-launch.
+
+- Adopt layers of mit

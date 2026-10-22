@@ -1,0 +1,7 @@
+set example for WSC
+
+Context → Q: 'Nude Descending A Staircase' is perhaps the most famous painting by which 20th century artist?
+
+A:
+
+Target Completion → MARCEL DUCHAMP Target Completion → r mutt Target Completion → duchamp Target Completion → marcel duchamp Target Completion → R.Mutt Target Completion → Marcel duChamp Target Completion → Henri-Robert-Marcel Duchamp Target Completion → Marcel du Champ Target Completion → henri robert marcel duchamp Target Completion → Duchampian Target Completi

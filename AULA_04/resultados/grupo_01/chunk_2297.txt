@@ -1,0 +1,5 @@
+ontr´ e que les larves m^ ales ´ etaient ` a des stades plus avanc´ es que les larves femelles. |
+
+Figure G.38: Formatted dataset example for En → Fr
+
+Figure G.39: Formatted dataset example for Fr → E

@@ -1,0 +1,3 @@
+<!-- formula-not-decoded -->
+
+Table 17: The hyperparameters used for different GPT-3 adaptation methods on MNLI(m)n .

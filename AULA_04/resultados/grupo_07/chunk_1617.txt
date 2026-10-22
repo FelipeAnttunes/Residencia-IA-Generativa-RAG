@@ -1,0 +1,1 @@
+Finally, the expression for T ( x ) is:

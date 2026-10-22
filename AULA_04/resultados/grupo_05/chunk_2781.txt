@@ -1,0 +1,9 @@
+37.6 |         75.2 |          79.5 |           88.6 |
+| GPT-3 (PrefixLayer) |          48.3 |         82.5 |          85.9 |           89.6 |
+| GPT-3 (LoRA)        |          63.8 |         85.6 |          89.2 |           91.7 |
+
+To be concrete, let the singular values of U i ⊤ A U j B to be σ 1 , σ 2 , · · · , σ p where p = min { i, j } . We know that the Projection Metric Ham &amp; Lee (2008) is defined as:
+
+<!-- formula-not-decoded -->
+
+Table 17: The hyperparameters used for different

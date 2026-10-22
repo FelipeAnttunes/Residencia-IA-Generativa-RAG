@@ -1,0 +1,1 @@
+We use Adam with learning rate of 1e-4, β 1 = 0 . 9 , β 2 = 0 . 999 , L2 weight decay of 0 .

@@ -1,0 +1,2 @@
+ithm for matrix completion. SIAM Journal on optimization , 20(4):1956-1982, 2010.
+- Daniel Cer, Mona Diab, Eneko Agirre, Inigo Lopez-Gazpio, and Lucia Specia. Semeval-2017 task 1: Semantic textual sim

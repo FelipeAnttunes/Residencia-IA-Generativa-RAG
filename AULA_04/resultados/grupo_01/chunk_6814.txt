@@ -1,0 +1,5 @@
+!-- formula-not-decoded -->
+
+Here, S represents the number of parameter updates when training at the critical batch size [MKAT18], which was defined in Equation (5.2) 9 :
+
+<!-- formula-not-decoded -->

@@ -1,0 +1,2 @@
+18                                                                                         |
+| [Goo01]    | [Goo01]                                        | Joshua Goodman. A bit of progress in language modeling. CoRR , cs.CL/0108005, 2001.

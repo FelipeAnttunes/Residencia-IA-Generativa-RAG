@@ -1,0 +1,15 @@
+ents   |
+|------------|-----------------|-------------------------------------|-------------------------------------|------------------------------|
+| Control    | 88%             | 84%-91%                             | -                                   | 2.7%                         |
+| GPT-3 175B | 52%             | 48%-57%                             | 12.7 (3.2 e -23)                    | 10.6%                        |
+
+Figure 3.14: The GPT-3 generated news article that humans had the greatest difficulty distinguishing from a human written article (accuracy: 12%).
+
+<!-- image -->
+
+Figure 3.15: The GPT-3 generated news article that humans found the easiest to distinguish from a human written article (accuracy: 61%).
+
+<!-- image -->
+
+```
+A "whatpu" is a small, furry animal native to Tanzania. An example of a sentence that uses the word whatpu is: We were traveling in Africa and we saw these very cute whatpus. To do a "farduddle" means to jump up and down really fast. An example of

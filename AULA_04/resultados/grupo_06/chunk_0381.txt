@@ -1,0 +1,7 @@
+1 to 5 denoting how similar the two sentences are in terms of semantic meaning.
+
+MRPC Microsoft Research Paraphrase Corpus consists of sentence pairs automatically extracted from online news sources, with human annotations for whether the sentences in the pair are semantically equivalent (Dolan and Brockett, 2005).
+
+RTE Recognizing Textual Entailment is a binary entailment task similar to MNLI, but with much less training data (Bentivogli et al., 2009). 14
+
+WNLI Winograd NLI is a small natural

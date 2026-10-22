@@ -1,0 +1,11 @@
+dard Transformers. Recurrent Transformers perform slightly better when comparing models with equal parameter count, but slightly worse when accounting for reuse and comparing per FLOP.
+
+<!-- image -->
+
+Figure 18 These figures demonstrate fits to Equation (5.1) for a large number of values of the loss L , and for two different Transformer model sizes. These fits were used to measure B crit ( L ) for Figure 10.
+
+<!-- image -->
+
+## D.4 Sample Efficiency vs Model Size
+
+It is easy to see from figure

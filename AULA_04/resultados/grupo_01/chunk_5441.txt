@@ -1,0 +1,2 @@
+rvised multitask learners. OpenAI blog , 1(8):9.
+- Jack W. Rae, Sebastian Borgeaud, Trevor Cai, Katie Millican, Jordan Hoffmann, Francis Song, John Aslanides, Sarah Henderson, Roman Ring, Susannah You

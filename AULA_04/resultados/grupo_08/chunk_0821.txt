@@ -1,0 +1,1 @@
+6 If a model consistently produces texts that are more impressive than human articles, it is possible that human performance on this task would drop below 50%. Indeed, many individual participants scored below 50% on this task. 7 Additional non-news samples can be found in Appendix F.

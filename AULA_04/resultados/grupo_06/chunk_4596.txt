@@ -1,0 +1,5 @@
+from the noise floor L -L noise would be a more meaningful performance metric, with even a small decrease in this distance potentially representing a significant boost in qualitative performance. Since the artificial noise would affect all of our trends equally, the critical point of 6.8 would not change (aside from the absolute value of L ∗ ), and may be meaningful even if it occurs after the leveling off.
+
+## 7 Related Work
+
+Power laws can arise from a wide variety of sources [THK18]. Power-la

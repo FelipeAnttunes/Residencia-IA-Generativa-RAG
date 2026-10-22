@@ -1,0 +1,7 @@
+Since apparently L min is much smaller than the values of L we have achieved, we used a parameterization where B crit diverges as L → 0 .
+
+We will use B crit ( L ) to estimate the relation between the number of training steps S while training at batch size B = 2 19 tokens and the number of training steps while training at B ≫ B crit . This is simply
+
+<!-- formula-not-decoded -->
+
+for any given target value L for the loss. This also defines a critical value of the compute needed to train to L wi

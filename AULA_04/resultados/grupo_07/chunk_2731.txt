@@ -1,0 +1,1 @@
+sieve = [True] * (num + 1) prime = [] start = 2 end = int(math.sqrt(num))

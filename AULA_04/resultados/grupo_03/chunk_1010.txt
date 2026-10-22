@@ -1,0 +1,47 @@
+tem.
+
+Question: From this passage can one reasonably conclude that Maglev is commercially used?
+
+Answer:
+
+[Yes / No]
+
+## Dataset features
+
+- 277 binary multiple choice questions, part of SuperGLUE
+- In the few-shot setting, there are 15 additional question / answer pairs.
+
+Figure 22: RTE: prompting, examples, and dataset features.
+
+## SST (Stanford Sentiment Treebank)
+
+## Example prompt
+
+For each snippet of text, label the sentiment of the text as positive or negative.
+
+Text: this film seems thirsty for reflection, itself taking on adolescent qualities.
+
+Label:
+
+[positive / negative]
+
+## Dataset features
+
+- 872 binary multiple choice sentiment analysis questions
+- In the few-shot setting, there are 15 additional text / label pairs.
+
+Figure 23: SST: prompting, examples, and dataset features.
+
+## Hellaswag
+
+## Example prompt
+
+Translate the following sentences from French into English.
+
+French: Je suis payé de manière décente, mais pas de manière extravagante.
+
+English:
+
+[completion]
+
+##

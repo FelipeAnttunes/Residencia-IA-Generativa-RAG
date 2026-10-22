@@ -1,0 +1,1 @@
+Multitask prompted training enables zero-shot task generalization. arXiv preprint arXiv:2110.08207 . - Schick, T., Udupa, S., and Schütze, H.

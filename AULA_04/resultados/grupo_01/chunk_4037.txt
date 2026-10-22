@@ -1,0 +1,11 @@
+y affect.
+
+Thought: I need to modify one of these compounds to make a novel compound
+
+Action: Modify compound
+
+Action Input: AZD0530
+
+Observation: Given input is not valid SMILES
+
+Thought: I need to g

@@ -1,0 +1,8 @@
+st server.
+
+| Setting                                      |   NaturalQS |   WebQS |   TriviaQA |
+|----------------------------------------------|-------------|---------|------------|
+| RAG (Fine-tuned, Open-Domain) [LPP + 20]     |        44.5 |    45.5 |       68.0 |
+| T5-11B+SSM (Fine-tuned, Closed-Book) [RRS20] |        36.6 |    44.7 |       60.5 |
+| T5-11B (Fine-tuned, Closed-Book)             |        34.5 |    37.4 |       50.1 |
+| GPT-3 Zero-Shot                              |        14

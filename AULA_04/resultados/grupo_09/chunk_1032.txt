@@ -1,0 +1,5 @@
+We use a mix of reviewers and automated systems to identify and enforce against misuse of our models. Our automated systems include a suite of machine learning and rule-based classifier detections that identify content that might violate our policies. When a user repeatedly prompts our models with policy-violating content, we take actions such as issuing a warning, temporarily suspending, or in severe cases, banning the user. Our reviewers ensure that our classifiers are correctly blocking violative content and understand how users are interacting with our systems.
+
+## 4.2 Content Classifier Development
+
+Moderation classifiers play a key role in our monitoring and enforcement pipeline. We are constantly developing and improving these classifiers. Several of our moderation classifiers are accessible to developers via our Moderation API endpoint, which enables developers to filter out harmful content while integrating language models into their products.

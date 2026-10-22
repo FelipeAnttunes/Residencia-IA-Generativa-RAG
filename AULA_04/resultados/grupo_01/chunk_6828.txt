@@ -1,0 +1,5 @@
+nce of using a suboptimal model size:
+
+<!-- formula-not-decoded -->
+
+The result is shown in Figure X. Models between 0.6x and 2.2x the optimal size can be used with only a 20% increase in compute budg

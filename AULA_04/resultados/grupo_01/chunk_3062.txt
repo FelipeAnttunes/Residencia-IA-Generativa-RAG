@@ -1,0 +1,9 @@
+cannot determine the correct answer for this problem."
+
+## A.8 Example few-shot prompts
+
+Example prompt for a multiple choice exam (AP Art History [82])
+
+## ANSWER KEY
+
+Here are the answers for the pr

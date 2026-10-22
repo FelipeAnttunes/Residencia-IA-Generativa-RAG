@@ -1,0 +1,9 @@
+et the SMILES string of AZD0530
+
+Action: Molecule search
+
+Action Input: AZD0530
+
+Observation: CN1CCN(CC1)CCOC2=CC3=C(C(=C2)OC4CCOCC4)C(=NC=N3)NC5=C(C=CC6=C5OCO6)Cl
+
+Thought: I need to modify this comp

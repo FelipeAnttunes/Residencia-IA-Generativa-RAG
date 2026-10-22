@@ -1,0 +1,9 @@
+ders
+
+## Vision evaluations 11
+
+Shixiang Shane Gu, Shengli Hu, Jamie Kiros, Hyeonwoo Noh, Raul Puri, Rowan Zellers
+
+## Economic impact evaluation 11
+
+Tyna Eloundou, Sam Manning, Aalok Mehta, Pamela Mi

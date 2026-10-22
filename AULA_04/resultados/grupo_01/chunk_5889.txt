@@ -1,0 +1,5 @@
+h other.
+
+## 7.3 HOW DOES THE ADAPTATION MATRIX ∆ W COMPARE TO W ?
+
+Wefurther investigate the relationship between ∆ W and W . In particular, does ∆ W highly correlate with W ? (Or mathematically, is

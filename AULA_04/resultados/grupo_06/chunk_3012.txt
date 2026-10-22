@@ -1,0 +1,3 @@
+because this facilitates high-bandwidth communication with a smaller set of contractors who are doing the task full-time. However, this group is clearly not representative of the full spectrum of people who will use and be affected by our deployed models. As a simple example, our labelers are primarily English-speaking and our data consists almost entirely of English instructions.
+
+There are also many ways in which we could improve our data collection set-up. For instance, most comparisons are

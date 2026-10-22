@@ -1,0 +1,5 @@
+hat the gap between zero-, one-, and few-shot performance often grows with model capacity, perhaps suggesting that larger models are more proficient meta-learners.
+
+Finally, given the broad spectrum of capabilities displayed by GPT-3, we discuss concerns about bias, fairness, and broader societal impacts, and attempt a preliminary analysis of GPT-3's characteristics in this regard.
+
+The remainder of this paper is organized as follows. In Section 2, we describe our approach and methods for traini

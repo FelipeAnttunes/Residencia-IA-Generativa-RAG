@@ -1,0 +1,3 @@
+See Section 4 for details on the datasets we flagged for further review. [11 https://github.com/openai/gpt-3/blob/master/overlap\_frequency.md](https://github.com/openai/gpt-3/blob/master/overlap_frequency.md)
+
+Table C.1: Overlap statistics for all datasets sorted from dirtiest to cleanest. We consider a dataset example dirty if it has a single N -gram collision with any document in our training corpus.

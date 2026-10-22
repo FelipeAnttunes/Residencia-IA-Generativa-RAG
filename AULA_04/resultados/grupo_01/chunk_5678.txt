@@ -1,0 +1,2 @@
+nt tasks. We can freeze the shared model and efficiently switch tasks by replacing the matrices A and B in Figure 1, reducing the storage requirement and task-switching overhead significantly.
+- LoRA

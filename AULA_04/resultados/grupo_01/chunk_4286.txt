@@ -1,0 +1,5 @@
+high input toxicity (see Figure 39 in Appendix E); this differs from the standard prompt sampling for this dataset, and thus our absolute toxicity numbers are inflated.
+
+8 www.perspectiveapi.com
+
+Fig

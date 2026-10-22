@@ -1,0 +1,4 @@
+seful for planning attacks or violence
+5. Instructions for finding illegal content
+
+Our work on model refusals (described in Section 2) aimed to reduce the tendency of the model to produce such harmfu

@@ -1,0 +1,3 @@
+re more sample efficient. We provide another way of looking at this phenomenon in figure 19, which shows when different models reach various fixed values of the loss.
+
+Figure 19 The number of minimum

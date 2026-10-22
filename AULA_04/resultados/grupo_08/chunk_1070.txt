@@ -1,0 +1,15 @@
+A:                                                                                                                                                                                                                                                                                                      |
+| Target            | Completion → | 1053                                                                                                                                                                                                                                                                                                                             |
+|                   |              | Figure G.47: Formatted dataset example for Arithmetic 3D+                                                                                                                                                                                                                                                                        |
+|                   | Context →    | Q: What is 6209 minus 3365? A:                                                                                                                                                                                                                                                                                                   |
+| Target Completion | →            | 2844                                                                                                                                                                                                                                                                                                                             |
+
+| Context →           |   Q: What is 9923 plus 617? A: |
+|---------------------|--------------------------------|
+| Target Completion → |                          10540 |
+
+Figure G.49: Formatted dataset example for Arithmetic 4D+
+
+Figure G.50: Formatted dataset example for Arithmetic 5D -
+
+| Context →           |   Q: What is 40649 minus 78746?

@@ -1,0 +1,17 @@
+using a model snapshot from March 1, 2023, whereas the free-response questions were run and scored using a non-final model snapshot from February 23, 2023. GPT-3.5's multiple-choice questions and free-response questions were all run using a standard ChatGPT snapshot. We ran the USABO semifinal exam using an earlier GPT-4 snapshot from December 16, 2022.
+
+Our evaluations suggest RLHF does not significantly affect the base GPT-4 model's capability - see Appendix B for more discussion.
+
+12 For example, on the AP Statistics exam, a common failure response was 'Since there is no graph provided, we cannot determine the correct answer for this problem."
+
+## A.8 Example few-shot prompts
+
+Example prompt for a multiple choice exam (AP Art History [82])
+
+## ANSWER KEY
+
+Here are the answers for the problems in the exam.
+
+Problem 1. Choose the most likely completion of the following sentence. Honore Daumier's Nadar Raising Photography to the Height of Art was done immediately after \_\_.
+
+Choose fr

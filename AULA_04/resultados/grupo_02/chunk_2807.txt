@@ -1,0 +1,7 @@
+th directions regardless.
+
+## D.8 Generalization and Architecture
+
+In figure 24 we show that generalization to other data distributions does not depend on network depth when we hold the total parameter count fixed. It seems to depend only on the performance on the training distribution.
+
+Figure 24 We show evaluations on a series of datasets for models with approximately 1.5 Billion parameters. We observe no effect of depth on generalization; generalization performance depends primarily on traini

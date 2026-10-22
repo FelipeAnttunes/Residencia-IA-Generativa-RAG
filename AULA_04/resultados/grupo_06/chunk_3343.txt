@@ -1,0 +1,15 @@
+k surface.
+- more people take off their clothing and do half jumps in the river.
+
+## Dataset features
+
+- 10,042 multiple choice completion prompts
+- In the few-shot setting, there are an additional 15 paragraphs.
+
+Figure 21: Hellaswag: prompting, examples, and dataset features.
+
+## RTE (Recognizing Textual Entailment)
+
+## Example prompt
+
+Passage: It appears that the super-conducting maglev system is technically ready to be used commercially as a very high-speed, large-capacity transportation sys

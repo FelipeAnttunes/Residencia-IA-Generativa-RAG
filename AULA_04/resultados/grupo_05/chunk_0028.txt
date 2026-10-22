@@ -1,0 +1,7 @@
+milar to that of single-head attention with full dimensionality.
+
+## 3.2.3 Applications of Attention in our Model
+
+The Transformer uses multi-head attention in three different ways:
+
+- In "encoder-decoder attention" layers, the queries come from the previous decoder layer, and the memory keys and values come from the output of the encoder. This allows every position in the decoder to attend over all positions in the input sequence. This mimics the typical encoder-decoder attention mechanisms in

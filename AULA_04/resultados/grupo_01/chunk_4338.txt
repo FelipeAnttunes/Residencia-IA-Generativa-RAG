@@ -1,0 +1,3 @@
+er language. In comparison, we find that GPT-3 can perform these tasks but requires more careful prompting, and rarely follows instructions in these domains.
+
+InstructGPT still makes simple mistakes.

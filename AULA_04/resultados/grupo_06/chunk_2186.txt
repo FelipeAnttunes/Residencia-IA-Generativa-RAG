@@ -1,0 +1,4 @@
+21st)               | 30 / 150 (6th - 12th)   | 31 / 150 (7th - 12th)    |
+| AMC12                                     | 4%       | 48 / 150 (19th - 40th)  | 50 / 150 (26th - 44th)               | 60 / 150 (45th - 66th)  | 62 / 150 (52nd - 68th)   |
+| Introductory Sommelier (theory knowledge) | 5%       | 92%                     | 92%                                  | 92%                     | 92%                      |
+| Certified Sommelier (theory knowl- edge)  | 9%       | 86%

@@ -1,0 +1,3 @@
+B crit ( L )
+
+A simple empirical theory for the batch size dependence of training was developed in [MKAT18] (see also [SLA + 18, ZLN + 19]). It was argued that there is a critical batch size B crit f

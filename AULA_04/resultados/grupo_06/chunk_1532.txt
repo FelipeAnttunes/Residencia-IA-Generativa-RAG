@@ -1,0 +1,13 @@
+her sweater sweater for for my my jacket.
+
+jacket.
+
+She
+
+She thinks thinks the the
+
+Figure G.14: Formatted dataset example for Winogrande. The 'partial' evaluation method we use compares the probability of the completion given a correct and incorrect context.
+
+| Correct Context →   | Johnny likes fruits more than vegetables in his new keto diet because the fruits     |
+|---------------------|--------------------------------------------------------------------------------------|
+| Incorrect Conte

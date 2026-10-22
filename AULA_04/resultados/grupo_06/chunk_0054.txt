@@ -1,0 +1,7 @@
+he encoder and decoder stacks. The positional encodings have the same dimension d model as the embeddings, so that the two can be summed. There are many choices of positional encodings, learned and fixed [9].
+
+In this work, we use sine and cosine functions of different frequencies:
+
+<!-- formula-not-decoded -->
+
+where pos is the position and i is the dimension. That is, each dimension of the positional encoding corresponds to a sinusoid. The wavelengths form a geometric progression from 2 π to 1

@@ -1,0 +1,2 @@
+/10.18653/v1/S17-2001 .
+- Ronan Collobert and Jason Weston. A unified architecture for natural language processing: deep neural networks with multitask learning. In Proceedings of the 25th internation

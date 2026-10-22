@@ -1,0 +1,5 @@
+record in competitive forecasting environments.[95]
+
+At the model-level we've also made changes to address the risks of both overreliance and underreliance. Weve found that GPT-4 exhibits enhanced steerability which allows it to better infer users intentions without extensive prompt tuning.
+
+Our existing mitigations across all of these axes include documentation and hedging language within the model. However, mitigating overreliance requires multiple defenses, and especially depends on downstrea

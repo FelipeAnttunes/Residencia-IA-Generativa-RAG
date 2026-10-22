@@ -1,0 +1,13 @@
+em lote dos  arquivos  XML,  extraindo  `&lt;article-meta&gt;`  e  componentes  de  `&lt;article-title&gt;`, `&lt;abstract&gt;` e metadados associados (ISSN, DOI, palavras-chave). A combinação dessas quatro fontes resultou num acervo inicial de 54.154 registros, incluindo trabalhos em inglês e português.
+
+<!-- image -->
+
+## 4.2 Processamento, normalização e deduplicação
+
+O corpo  de  dados  foi  consolidado  em  um  DataFrame  unificado  via  pacote Pandas  na  linguagem  Python,  e  submetido  a  rotinas  de  limpeza:  remoção  de acentuação (unidecode), converter string para minúsculas, eliminar caracteres especiais e espaços redundantes. Para evitar duplicidades, empregamos chaves compostas por DOI e versão normalizada de título (remoção de pontuação e espaços, padronização Unicode),  conforme  método  descrito  em  Garfield  (1955)  e  Zhao et  al .  (2018).  Em seguida,  estruturamos  o dataset segundo  o  padrão  CSV  de  Publish  or  Perish, contemplando 26 variáveis principais (p. ex., `Cites`, `Authors`, `Title`, `Year`, `Source`, `Publisher`,  `Abstract`,  `DOI`,  `ISSN`)  e  três  derivadas -`Age`  (2025  -  Year), `CitesPerYear`, `CitesPerAuthor` -garantindo que as métricas bibliométricas fundamentais estivessem prontas para análise. Valores nulos foram preenchidos com `None` para manter compatibilidade com metodologias de imputação futura.
+
+## 4.3 Delimitação temporal e abrangência linguística
+
+Para garantir coerência temporal com o surgimento e maturidade do Twitter, filtramos registros de 2006 (ano de lançamento) a 2025 (última indexação disponível). Ao  contrário  de  outras  pesquisas  que  restringem  por  idioma,  optamos  por  manter artigos  em  inglês  e  português,  o  que  permite  comparar  percepções  regionais  e internacionais. Essa decisão abrange estudos de contextos diversos -desde investigações de e-learning em  países  lusófonos  até  análises  de  campanha  política  nos  EUA -e preserva a representatividade global do fenômeno.
+
+##

@@ -1,0 +1,1 @@
+Helsinki has close historical connections with these three cities. Figure G.15: Formatted dataset example for MultiRC. There are three levels within MultiRC: (1) the passage, (2) the questions, and (3) the answers.

@@ -1,0 +1,3 @@
+| 46.4         | 0.38         | 0.46         |
+| LoRA         | 0.35M                    | 47.1 ± .2    | 0.39         | 0.46         |
+| GPT-2 Large  | GPT-2 Large              | GPT-2 Large  |

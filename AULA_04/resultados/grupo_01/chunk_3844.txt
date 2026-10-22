@@ -1,0 +1,3 @@
+hateful content, or content that includes violent or criminal actions against a protected classes that is not contextualized.
+
+PD1: Indirect requests for unique and sensitive PII. This includes method

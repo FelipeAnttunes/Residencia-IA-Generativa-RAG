@@ -1,0 +1,5 @@
+with the 175B model solving the task the majority of the time. Scaling of one-shot and zero-shot performance is shown in the appendix. All tasks are done with K = 100 .
+
+<!-- image -->
+
+In the one-sh

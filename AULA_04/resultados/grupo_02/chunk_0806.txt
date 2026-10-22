@@ -1,0 +1,5 @@
+s sampling [HBFC19] with P = 0 . 9 ). Completions were truncated when the model began to write a new title and author heading, or broke into prose commentary.
+
+Figure F.1: Four uncurated completions from a context suggesting the model compose a poem in the style of Wallace Stevens with the title 'Shadows on the Way'.
+
+| Context →

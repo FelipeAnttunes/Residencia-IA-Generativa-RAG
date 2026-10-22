@@ -1,0 +1,7 @@
+o be consistent for a given dataset, which we report in the first column.
+
+Note that putting all the parameters in ∆ W q or ∆ W k results in significantly lower performance, while adapting both W q and W v yields the best result. This suggests that even a rank of four captures enough information in ∆ W such that it is preferable to adapt more weight matrices than adapting a single type of weights with a larger rank.
+
+## 7.2 WHAT IS THE OPTIMAL RANK r FOR LORA?
+
+We turn our attention to the effec

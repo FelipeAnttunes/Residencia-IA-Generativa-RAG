@@ -1,0 +1,1 @@
+We perform deduplication at the book level, removing books with more than 90% content overlap. ArXiv [2.5%]. We process arXiv Latex files to add scientific data to our dataset.

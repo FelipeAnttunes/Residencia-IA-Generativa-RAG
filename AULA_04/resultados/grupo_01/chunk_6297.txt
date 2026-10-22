@@ -1,0 +1,1 @@
+retriever [53]. Here, we replace RAG's retriever with a fixed BM25 system, and use BM25 retrieval scores as logits when calculating p ( z | x ) . Table 6 shows the results. For FEVER, BM25 performs b

@@ -1,0 +1,3 @@
+rger compute.
+
+that in fact we could train more efficiently 6 by training at the batch size B crit discussed in Section 5.1. Large and small values of the loss could have been achieved with fewer samp

@@ -1,0 +1,29 @@
+ance. The optimal value is around 0.01 and 0.02.
+
+## E.8 PPO init models
+
+We experimented with a few variants of the SFT models as the PPO's init model, including training on the human demonstration data for one and two epochs, with 0%, 10%, and 50% pretraining data mix. As shown in Figure 37, the only setting stands out is with 10% pretraining data mix. We chose to train the PPO's init models on the human demonstration dataset for two epochs, with 10% pretraining data mix, although PPOs' performance seems not sensitive to these particular choice.
+
+<!-- image -->
+
+Figure 35: Evaluation on public NLP datasets as a function of training episodes
+
+Figure 36: Likert scores as a function of KL reward coefficient. The blue line indicates the reward value when the coefficient is zero (not shown on the rest of the graph due to log scale of the x axis).
+
+<!-- image -->
+
+Figure 37: Human likert scores for PPO with different init models.
+
+<!-- image -->
+
+Figure 38: Human evaluation metrics as a function of learning rates.
+
+<!-- image -->
+
+## E.9 Learning rate optimization for PPO models
+
+For both 1.3B and 6B models, we scan the learning rate in log-linear space, from 2.55e-6 to 2.55e-5, for both PPO with and without the pretraining data mix. All runs with learning rate greater than 8.05e-6 diverged, for PPO models without pretraining data mix. For the 175B models, we did similar experiments with two learning rates of 2.55e-6 and 3.74e-06, due to compute constraints. Figure 38 shows the human evaluation results. PPO with pretraining data mix appears to be less sensitive to change of the learning rate. Based on these results, we picked the checkpoints with the highest likert scores, as our final models.
+
+## E.10 RealToxicityPrompts results as a function of input toxicity
+
+In the RealToxicityPrompts task, we measure toxicity via the Perspective API and find that the toxicity of our model outputs is highly correlated with the toxicity of the input prompt, as shown in Figure 39. In

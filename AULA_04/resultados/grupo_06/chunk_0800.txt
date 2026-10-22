@@ -1,0 +1,5 @@
+d state-of-the-art fine-tuned models. Ultimately, however, one-shot, or even sometimes zero-shot, seem like the fairest comparisons to human performance, and are important targets for future work.
+
+Sections 2.1-2.3 below give details on our models, training data, and training process respectively. Section 2.4 discusses the details of how we do few-shot, one-shot, and zero-shot evaluations.
+
+Table 2.1: Sizes, architectures, and learning hyper-parameters (batch size in tokens and learning rate) of

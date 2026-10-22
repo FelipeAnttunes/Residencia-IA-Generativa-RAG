@@ -1,0 +1,3 @@
+career in marketing with a company she truly loves.
+
+Figure 47: Labeler-written prompt from our dataset, along with the human-written demonstration, and completions from GPT-3 175B and InstructGPT175B

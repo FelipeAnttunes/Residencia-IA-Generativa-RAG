@@ -1,0 +1,2 @@
+Lafferty, Robert L Mercer, and Paul S Roossin. 1990. A statistical approach to machine translation. Computational linguistics , 16(2):79-85.
+- Tom B. Brown, Benjamin Mann, Nick Ryder, Melanie Subbiah

@@ -1,0 +1,7 @@
+lar unitary matrices - we stick with A for our experiments.
+
+Figure 4: Left and Middle: Normalized subspace similarity between the column vectors of A r =64 from two random seeds, for both ∆ W q and ∆ W v in the 48-th layer. Right: the same heat-map between the column vectors of two random Gaussian matrices. See Section H.1 for other layers.
+
+<!-- image -->
+
+To answer these questions, we project W onto the r -dimensional subspace of ∆ W by computing U ⊤ WV ⊤ , with U / V being the left/right sin

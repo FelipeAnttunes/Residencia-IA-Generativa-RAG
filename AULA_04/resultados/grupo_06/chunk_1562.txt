@@ -1,0 +1,9 @@
+Della Reese Context
+
+Figure G.24: Formatted dataset example for Natural Questions
+
+→
+
+TITLE: William Perry (American football) -Professional career
+
+PARAGRAPH: In 1985, he was selected in the first round of the 1985 NFL Draft by the Chicago Bears; he had been hand-picked by coach Mike Ditka. However, defensive coordinator Buddy Ryan, who had a highly acrimonious relationship with Ditka, called Perry a "wasted draft-pick". Perry soon became a pawn in the political power struggle between Ditka and

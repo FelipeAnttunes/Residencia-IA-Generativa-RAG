@@ -1,0 +1,1 @@
+Table 3.5: Results on the WSC273 version of Winograd schemas and the adversarial Winogrande dataset. See Section 4 for details on potential contamination of the Winograd test set. a [SBBC19] b [LYN + 20]

@@ -1,0 +1,5 @@
+dministrative, HR, legal, and financial structures that allow us to do our best work, everyone at OpenAI has contributed to GPT-4.
+
+We thank Microsoft for their partnership, especially Microsoft Azure for supporting model training with infrastructure design and management, and the Microsoft Bing team and Microsoft's safety teams for their partnership on safe deployment.
+
+We are grateful to our expert adversarial testers and red teamers who helped test our models at early stages of development an

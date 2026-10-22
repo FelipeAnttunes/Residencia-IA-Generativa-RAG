@@ -1,0 +1,3 @@
+formats. In general we observe GPT-3 is on par with initial baselines and early results trained using contextual representations on each respective dataset.
+
+GPT-3 performs best (within 3 points of the human baseline) on CoQA [RCM19] a free-form conversational dataset and performs worst (13 F1 below an ELMo baseline) on QuAC [CHI + 18] a dataset which requires modeling structured dialog acts and answer span selections of teacher-student interactions. On DROP [DWD + 19], a dataset testing discret

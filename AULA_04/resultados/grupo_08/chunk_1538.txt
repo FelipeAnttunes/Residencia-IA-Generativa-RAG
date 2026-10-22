@@ -1,0 +1,3 @@
+For example, if you ask the model to summarize an article and its summary includes information that was not in the article, then that would be a closed-domain hallucination. Open domain hallucinations, in contrast, are when the model confidently provides false information about the world without reference to any particular input context. ## 2.3 Harmful Content
+
+Language models can be prompted to generate different kinds of harmful content.

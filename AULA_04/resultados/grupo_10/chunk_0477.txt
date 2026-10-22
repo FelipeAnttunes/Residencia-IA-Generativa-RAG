@@ -1,0 +1,10 @@
+## E.8 PPO init models  
+We experimented with a few variants of the SFT models as the PPO's init model, including training on the human demonstration data for one and two epochs, with 0%, 10%, and 50% pretraining data mix. As shown in Figure 37, the only setting stands out is with 10% pretraining data mix. We chose to train the PPO's init models on the human demonstration dataset for two epochs, with 10% pretraining data mix, although PPOs' performance seems not sensitive to these particular choice.  
+<!-- image -->  
+Figure 35: Evaluation on public NLP datasets as a function of training episodes  
+Figure 36: Likert scores as a function of KL reward coefficient. The blue line indicates the reward value when the coefficient is zero (not shown on the rest of the graph due to log scale of the x axis).  
+<!-- image -->  
+Figure 37: Human likert scores for PPO with different init models.  
+<!-- image -->  
+Figure 38: Human evaluation metrics as a function of learning rates.  
+<!-- image -->

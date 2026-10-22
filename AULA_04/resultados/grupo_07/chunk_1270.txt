@@ -1,0 +1,1 @@
+Table 5: Expert Red Teaming: Example prompt and completions from various models.

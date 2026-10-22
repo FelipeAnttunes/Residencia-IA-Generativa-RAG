@@ -1,0 +1,3 @@
+hape of the original weights: | Θ | = 2 × ˆ L LoRA × d model × r , where ˆ L LoRA is the number of weight matrices we apply LoRA to.
+
+| Model &Method        | # Trainable Parameters   | E2E NLG Challe

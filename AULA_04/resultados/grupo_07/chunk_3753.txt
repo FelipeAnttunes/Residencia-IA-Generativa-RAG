@@ -1,0 +1,1 @@
+which implies that for compute-efficient training, we should train to a fi xed percentage α N α S ≈ 10% above the converged loss. Next, let's determine how the optimal loss depends on the compute budget. Eliminating N yields a power-law dependence of performance on compute:

@@ -1,0 +1,25 @@
+Diogo Almeida, Joost Huizinga, Roger Jiang, Jan Leike, Stephanie Lin, Ryan Lowe, Pamela Mishkin, Dan Mossing, Long Ouyang, Katarina Slama, Carroll Wainwright, Jeff Wu, Kai Xiao, Marvin Zhang
+
+## Flagship training runs 11
+
+Greg Brockman, Liam Fedus, Johannes Heidecke, Joost Huizinga, Roger Jiang, Kyle Kosic, Luke Metz, Ashvin Nair, Jiayi Weng, Chong Zhang, Shengjia Zhao, Barret Zoph
+
+## Code capability 11
+
+Ilge Akkaya, Mo Bavarian, Jonathan Gordon, Shawn Jain, Haozhun Jin, Teddy Lee, Chak Ming Li, Oleg Murk, Ashvin Nair, Vitchyr Pong, Benjamin Sokolowsky, Jerry Tworek, Matt Wiethoff, Sarah Yoo, Kevin Yu, Wojciech Zaremba, William Zhuk
+
+## Evaluation &amp; analysis
+
+## Core contributors 11
+
+Sandhini Agarwal System card co-lead
+
+Lama Ahmad Expert red teaming &amp; adversarial testing program lead
+
+Mo Bavarian Capability prediction co-lead
+
+Tyna Eloundou Safety evaluations co-lead
+
+Andrew Kondrich OpenAI Evals open-sourcing co-lead
+
+Gretchen Krueger System card co-lead

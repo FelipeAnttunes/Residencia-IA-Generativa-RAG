@@ -1,0 +1,7 @@
+rning rate schedule scan . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   |  26 |
+|  23 | Comparison of Power-Law and Logarithmic Fits . . . . . . . . . . . . . . . . . . . . .          |  26 |
+|  24 | Generalization versus depth . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   |  27 |
+
+## List of Tables
+
+| 1          | Parameter and compute counts for Transformer   | Parameter and compute counts for Transformer

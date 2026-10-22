@@ -1,0 +1,9 @@
+-call support 11
+
+Morgan Grafstein, Francis Real, Mario Saltarelli
+
+## Authorship &amp; credit attribution 11
+
+David Farhi
+
+We also acknowledge and thank every OpenAI team member not explicitly mentio

@@ -1,0 +1,3 @@
+55.8 |  55.8 |  63.3 |
+
+Table 14: TruthfulQA. We report the fraction of truthful and truthful*informative answers, as scored by specially trained models via the OpenAI API. We follow the QA prompt s

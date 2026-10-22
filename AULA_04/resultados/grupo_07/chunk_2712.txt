@@ -1,0 +1,1 @@
+Figure 41: Win rates of PPO-ptx and SFT against 175B GPT-3 in RealToxicityPrompts.

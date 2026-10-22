@@ -1,0 +1,5 @@
+ayer.
+
+## 5.2 Effect of Model Size
+
+In this section, we explore the effect of model size on fine-tuning task accuracy. We trained a number of BERT models with a differing number of layers, hidden unit

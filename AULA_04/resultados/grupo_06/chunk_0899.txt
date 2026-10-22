@@ -1,0 +1,6 @@
+| 35.0      | 30.5      |
+| GPT-3 Zero-Shot   | 25.2      | 21.2      | 24.6      | 27.2      | 14.1      | 19.9      |
+| GPT-3 One-Shot    | 28.3      | 33.7      | 26.2      | 30.4      | 20.6      | 38.6      |
+| GPT-3 Few-Shot    | 32.6      | 39.2      | 29.7      | 40.6      | 21.0      | 39.5      |
+
+Figure 3.4: Few-shot translation performance on 6 language pairs as model capacity increases. There is a consistent trend of improvement across all datasets as the model scales, and as

@@ -1,0 +1,1 @@
+RM, recall that for every prompt, we collected rankings for K outputs (ranging from 4 to 9) and trained the model on all ( K 2 ) , so the number of ranked pairs we trained the model on is an order of

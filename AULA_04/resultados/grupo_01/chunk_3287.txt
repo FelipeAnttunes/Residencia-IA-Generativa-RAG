@@ -1,0 +1,7 @@
+despite being simplistic, the "stack more layers" approach is often effective in practice.
+
+Table 19: Example prompt demonstrating GPT-4's visual input capability.
+
+## H System Card
+
+The System Card [

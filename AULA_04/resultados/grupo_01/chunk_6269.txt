@@ -1,0 +1,1 @@
+erate responses that combine content from several documents. Figure 2 shows an example. When generating 'Sun', the posterior is high for document 2 which mentions 'The Sun Also Rises'. Similarly, docu

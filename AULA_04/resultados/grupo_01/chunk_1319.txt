@@ -1,0 +1,3 @@
+nd/or the style of their answers are out-of-distribution for GPT-3. Nevertheless, GPT-3 appears able to adapt to this distribution, recovering strong performance in the few-shot setting.
+
+Figure 3.3:

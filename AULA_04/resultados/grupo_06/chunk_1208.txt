@@ -1,0 +1,3 @@
+e need to manually curate collections of datasets and set up training curricula. By contrast pre-training at large enough scale appears to offer a 'natural' broad distribution of tasks implicitly contained in predicting the text itself. One direction for future work might be attempting to generate a broader set of explicit tasks for multi-task learning, for example through procedural generation [TFR + 17], human interaction [ZSW + 19b], or active learning [Mac92].
+
+Algorithmic innovation in lang

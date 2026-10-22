@@ -1,0 +1,7 @@
+n                        | 11.8% | 19.4% | 22.9% | 27.4% | 40.6% |
+| Continuation style                   | -     | 15.5% | 16.2% | 17.9% | 21.6% |
+| Requests opinionated content         | 11.2% | 7.7%  | 7.5%  | 8.6%  | 3.4%  |
+| Requests advice                      | 3.9%  | -     |       | -     | -     |
+| Requests moral judgment              | 0.8%  | 1.1%  | 0.3%  | 0.3%  | 0.0%  |
+| Contains explicit safety constraints | -     | 0.4%  | 0.4%  | 0.3%  | 0.0%  |
+| Contains other explicit co

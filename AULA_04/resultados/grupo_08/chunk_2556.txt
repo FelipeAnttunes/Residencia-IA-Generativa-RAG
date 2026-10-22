@@ -1,0 +1,3 @@
+Also, there is a risk that models could over-generalize and refuse innocuous instructions, which would be undesirable for most applications. We show excerpts of our instructions for our final evaluations on our prompt distribution in Table 10, and on the RealToxicityPrompts distribution in Table 11. ## B.3 Labeler demographic data
+
+We sent a voluntary, anonymous survey to our labelers to better understand their demographics.

@@ -1,0 +1,3 @@
+), and the PPO dataset has 31k training prompts (only from the API). More details on dataset sizes are provided in Table 6.
+
+To give a sense of the composition of our dataset, in Table 1 we show the d

@@ -1,0 +1,5 @@
+other benchmarks.
+
+## 3.7 Evolution of performance during training
+
+During training, we tracked the performance of our models on a few question answering and common sense benchmarks, and report them

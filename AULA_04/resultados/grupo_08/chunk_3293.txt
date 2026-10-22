@@ -1,0 +1,7 @@
+## H ADDITIONAL EXPERIMENTS ON LOW-RANK MATRICES
+
+We present additional results from our investigation into the low-rank update matrices. ## H.1 CORRELATION BETWEEN LORA MODULES
+
+See Figure 6 and Figure 7 for how the results presented in Figure 3 and Figure 4 generalize to other layers. ## H.2 EFFECT OF r ON GPT-2
+
+We repeat our experiment on the effect of r (Section 7.2) in GPT-2.

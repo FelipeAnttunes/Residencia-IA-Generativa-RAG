@@ -1,0 +1,9 @@
+adapting only some parameters or learning external modules for new tasks. This way, we only need to store and load a small number of task-specific parameters in addition to the pre-trained model for each task, greatly boosting the operational efficiency when deployed. However, existing techniques f(x)
+
+∗ Equal contribution.
+
+0
+
+1 mance significantly as shown in Appendix A.
+
+Compared to V1, this draft includes better baselines, experiments on GLUE, and more on adapter latency. While GPT-3 175B ac

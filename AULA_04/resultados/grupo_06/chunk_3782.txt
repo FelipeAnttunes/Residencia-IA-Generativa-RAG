@@ -1,0 +1,5 @@
+one knows the above sequence, but how many have wondered why it grows so fast? It seems to be the fastest growing sequence in mathematics.
+
+The sequence was discovered by Leonardo of Pisa around 1200. It is an infinite sequence which appears to grow very rapidly, at least in its initial terms. It is perhaps the most famous sequence in mathematics, for it pops up everywhere. The sequence is called the Fibonacci sequence, named after Leonardo of Pisa, who was also known as Fibonacci.
+
+He first inv

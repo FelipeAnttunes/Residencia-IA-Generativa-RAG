@@ -1,0 +1,5 @@
+oblem more realistic.
+
+Weuse a simple approach to extend the SQuAD v1.1 BERT model for this task. We treat questions that do not have an answer as having an answer span with start and end at the [CLS] token. The probability space for the start and end answer span positions is extended to include the position of the [CLS] token. For prediction, we compare the score of the no-answer span: s null = S · C + E · C to the score of the best non-null span
+
+12 The TriviaQA data we used consists of paragr

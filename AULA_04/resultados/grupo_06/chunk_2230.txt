@@ -1,0 +1,3 @@
+used the base GPT-4 model (without RLHF) for these evals.
+
+| English                                                                                                                                                                                                                                                                                                             | Swahili

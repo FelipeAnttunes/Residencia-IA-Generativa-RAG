@@ -1,0 +1,3 @@
+For a more detailed explanation of our analysis, we refer the reader to Appendix C. ## 5 Limitations
+
+GPT-3 and our analysis of it have a number of limitations. Below we describe some of these and suggest directions for future work.

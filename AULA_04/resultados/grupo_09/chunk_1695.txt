@@ -1,0 +1,7 @@
+Table 14: GPT-2 with different adaptation methods on WebNLG. The variances of MET and TER are less than 0 . 01 for all the experiments we ran. 'U' indicates unseen categories, 'S' indicates seen categories, and 'A' indicates all categories in the test set of WebNLG.
+
+## F.2 ADDITIONAL EXPERIMENTS ON GPT-3
+
+We present additional runs on GPT-3 with different adaptation methods in Table 15. The focus is on identifying the trade-off between performance and the number of trainable parameters.
+
+## F.3 LOW-DATA REGIME

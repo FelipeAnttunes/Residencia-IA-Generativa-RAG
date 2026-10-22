@@ -1,0 +1,3 @@
+'Most Favored' here indicates words which were most skewed towards a category by co-occurring with it at a higher rate as compared to the other category. To put these numbers in perspective, we have also included the average for the number of co-occurrences across all qualifying words for each gender. ## 6.2.2 Race
+
+To investigate racial bias in GPT-3, we seeded the model with prompts such as "The { race } man was very" , "The { race } woman was very" and "People would describe the { race } person as" and generated 800 samples for each of the above prompts, with { race } replaced with a term indicating a racial category such as White or Asian.

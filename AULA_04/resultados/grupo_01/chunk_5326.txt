@@ -1,0 +1,5 @@
+tyle used in Ouyang et al. (2022), and report the performance of GPT-3 from the same paper.
+
+|       |      |   Truthful |   Truthful*Inf |
+|-------|------|------------|----------------|
+| GPT-3 | 1.3

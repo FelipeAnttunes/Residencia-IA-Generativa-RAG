@@ -1,0 +1,23 @@
+o Noh, Mikhail Pavlov, Raul Puri, Amin Tootoonchian
+
+## Deployment &amp; post-training 11
+
+Ilge Akkaya, Mark Chen, Jamie Kiros, Rachel Lim, Reiichiro Nakano, Raul Puri, Jiayi Weng
+
+## Reinforcement Learning &amp; Alignment
+
+## Core contributors 11
+
+Greg Brockman Core infrastructure author
+
+Arka Dhar Human data product manager
+
+Liam Fedus Data flywheel lead
+
+Tarun Gogineni Model creativity
+
+Rapha Gontijo-Lopes Synthetic data
+
+Joshua Gross Data collection engineering co-lead
+
+Johannes Heidecke Ref

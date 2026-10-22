@@ -1,0 +1,2 @@
+amar, A., and Abbeel, P. (2017). Constrained policy optimization. In International Conference on Machine Learning , pages 22-31. PMLR.
+- Anthony, T., Tian, Z., and Barber, D. (2017). Thinking fast and

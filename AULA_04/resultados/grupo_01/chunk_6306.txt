@@ -1,0 +1,6 @@
+5: Ratio of distinct to total tri-grams for generation tasks.
+
+|           | MSMARCO   | Jeopardy QGen   |
+|-----------|-----------|-----------------|
+| Gold      | 89.6%     | 90.0%           |
+| BA

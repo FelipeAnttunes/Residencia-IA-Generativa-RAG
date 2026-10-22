@@ -1,0 +1,2 @@
+itably'.
+- Anagrams of all but first and last characters (A1) - The model is given a word where every letter except the first and last have been scrambled randomly, and must output the original word.

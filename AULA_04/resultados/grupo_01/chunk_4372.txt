@@ -1,0 +1,5 @@
+fectiveness and limitations.
+
+## 5.2 Who are we aligning to?
+
+When aligning language models with human intentions, their end behavior is a function of the underlying model (and its training data), the

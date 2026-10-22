@@ -1,0 +1,3 @@
+We include all training steps after the warmup period of the learning rate schedule, and find a fit to the data with the parameters:
+
+5 Although the critical batch size roughly matches the gradient noise scale, we are using a direct measurements of B crit from Figures 18 and 10 for all our later analyses. Figure 11 When we hold either total compute or number of training steps fixed, performance follows L ( N,S ) from Equation (5.6). Each value of compute budget has an associated optimal model size that maximizes performance.

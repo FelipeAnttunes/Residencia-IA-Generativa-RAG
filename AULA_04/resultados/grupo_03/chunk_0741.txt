@@ -1,0 +1,7 @@
+nd to identify the structural factors that intensify AI acceleration. We found that GPT-4's international impact is most likely to materialize through an increase in demand for competitor products in other countries. Our analysis identified a lengthy list of structural factors that can be accelerants, including government innovation policies, informal state alliances, tacit knowledge transfer between scientists, and existing formal export control agreements.
+
+## 2.13 Overreliance
+
+As noted above in 2.2, despite GPT-4's capabilities, it maintains a tendency to make up facts, to double-down on incorrect information, and to perform tasks incorrectly. Further, it often exhibits these tendencies in ways that are more convincing and believable than earlier GPT models (e.g., due to authoritative tone or to being presented in the context of highly detailed information that is accurate), increasing the risk of overreliance.
+
+Overreliance occurs when users excessively trust and depend on the mod

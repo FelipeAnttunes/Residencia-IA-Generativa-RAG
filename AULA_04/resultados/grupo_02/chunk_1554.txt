@@ -1,0 +1,6 @@
+. 1747-1764, June 2022.
+- [62] J. Wei, Y. Tay, R. Bommasani, C. Raffel, B. Zoph, S. Borgeaud, D. Yogatama, M. Bosma, D. Zhou, D. Metzler, E. H. Chi, T. Hashimoto, O. Vinyals, P. Liang, J. Dean, and W. Fedus, 'Emergent Abilities of Large Language Models,' Oct. 2022.
+- [63] R. Ngo, L. Chan, and S. Mindermann, 'The alignment problem from a deep learning perspective,' Feb. 2023.
+- [64] N. Bostrom, Superintelligence: Paths, Dangers, Strategies . United Kingdom: Oxford University Press, Sept. 2014.
+
+-

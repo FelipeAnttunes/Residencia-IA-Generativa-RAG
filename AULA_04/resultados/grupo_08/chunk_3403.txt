@@ -1,0 +1,1 @@
+- [10] Matthew Dunn, Levent Sagun, Mike Higgins, V. Ugur Guney, Volkan Cirik, and Kyunghyun Cho. SearchQA: A New Q&amp;A Dataset Augmented with Context from a Search Engine.

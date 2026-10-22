@@ -1,0 +1,1 @@
+The student is expected to choose which of the five word pairs has the same relationship as the original word pair; in this example the answer is 'sanctimonious is to hypocrisy'. On this task GPT-3 a

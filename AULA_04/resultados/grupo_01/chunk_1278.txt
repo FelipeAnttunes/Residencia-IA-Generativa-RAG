@@ -1,0 +1,5 @@
+e one-shot or few-shot evaluation around, so we measure only zero-shot.
+
+## 3.1.2 LAMBADA
+
+The LAMBADA dataset [PKL + 16] tests the modeling of long-range dependencies in text - the model is asked to

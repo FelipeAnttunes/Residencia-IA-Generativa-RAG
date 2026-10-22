@@ -1,0 +1,5 @@
+4: Human assessments for the Jeopardy Question Generation Task.
+
+|             | Factuality   | Specificity   |
+|-------------|--------------|---------------|
+| BART better | 7.1%         | 16.8%

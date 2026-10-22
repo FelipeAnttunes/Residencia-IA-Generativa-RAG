@@ -1,0 +1,6 @@
+in the appendix.
+
+<!-- image -->
+
+- 3 digit subtraction (3D-) - Same as 2 digit subtraction, except numbers are uniformly sampled from [0 , 1000) .
+- 4 digit addition (4D+) - Same as 3 digit addition

@@ -1,0 +1,6 @@
+Jinyu Li, and Yifan Gong. Low-rank plus diagonal adaptation for deep neural networks. In 2016 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP) , pp. 5005-5009. IEEE, 2016.
+- Victor Zhong, Caiming Xiong, and Richard Socher. Seq2sql: Generating structured queries from natural language using reinforcement learning. CoRR , abs/1709.00103, 2017. URL http:// arxiv.org/abs/1709.00103 .
+
+## A LARGE LANGUAGE MODELS STILL NEED PARAMETER UPDATES
+
+Few-shot learning, or prom

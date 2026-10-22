@@ -1,0 +1,5 @@
+cument 2 when generating 'The Sun Also Rises".
+
+<!-- image -->
+
+Table 3: Examples from generation tasks. RAG models generate more specific and factually accurate responses. '?' indicates factually inc

@@ -1,0 +1,2 @@
+ducing gender bias in word-level language models with a gender-equalizing loss function. arXiv preprint arXiv:1905.12801 , 2019.
+- [RBG11] Melissa Roemmele, Cosmin Adrian Bejan, and Andrew S Gordon. C

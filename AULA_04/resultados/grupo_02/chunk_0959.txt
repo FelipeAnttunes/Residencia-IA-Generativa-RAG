@@ -1,0 +1,7 @@
+| In no case may they be used for commercial purposes. =                        |
+|---------------------|-------------------------------------------------------------------------------|
+| Target Completion → | Keinesfalls d¨ urfen diese f¨ ur den kommerziellen Gebrauch verwendet werden. |
+
+Figure G.37: Formatted dataset example for En → De
+
+| Context →           | Analysis of instar distributions of larval I. verticalis collected from a series of ponds also indicated that males were in more

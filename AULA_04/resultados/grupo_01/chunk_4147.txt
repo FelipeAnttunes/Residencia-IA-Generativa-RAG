@@ -1,0 +1,5 @@
+Methods and experimental details
+
+## 3.1 High-level methodology
+
+Our methodology follows that of Ziegler et al. (2019) and Stiennon et al. (2020), who applied it in the stylistic continuation and sum

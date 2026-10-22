@@ -1,0 +1,1 @@
+re-trained Transformer should we adapt to maximize downstream performance? 2) Is the 'optimal' adaptation matrix ∆ W really rankdeficient ? If so, what is a good rank to use in practice? 3) What is th

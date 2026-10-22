@@ -1,0 +1,3 @@
+al index and asking it open-domain questions on that topic, or by helping people be more effective at their jobs.
+
+With these advantages also come potential downsides: Wikipedia, or any potential external knowledge source, will probably never be entirely factual and completely devoid of bias. Since RAG can be employed as a language model, similar concerns as for GPT-2 [50] are valid here, although arguably to a lesser extent, including that it might be used to generate abuse, faked or misleading

@@ -1,0 +1,1 @@
+PaLI: A jointly-scaled multilingual language-image model. arXiv preprint arXiv:2209.06794 , 2022. - [24] Ben Wang and Aran Komatsuzaki.

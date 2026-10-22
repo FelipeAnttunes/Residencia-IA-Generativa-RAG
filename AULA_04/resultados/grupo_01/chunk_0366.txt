@@ -1,0 +1,1 @@
+oduct between T i and S followed by a softmax over all of the words in the paragraph: P i = e S · T i ∑ j e S · T j . The analogous formula is used for the end of the answer span. The score of a candi

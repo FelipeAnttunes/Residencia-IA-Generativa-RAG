@@ -1,0 +1,11 @@
+## A.8 Example few-shot prompts
+
+Example prompt for a multiple choice exam (AP Art History [82])
+
+## ANSWER KEY
+
+Here are the answers for the problems in the exam.
+
+Problem 1. Choose the most likely completion of the following sentence. Honore Daumier's Nadar Raising Photography to the Height of Art was done immediately after \_\_.
+
+Choose from the following options: [A] the first photographic exhibition in history [B] the first use of color photography [C] a court decision that determined that photographs could be considered works of art [D] the invention of the zoopraxiscope

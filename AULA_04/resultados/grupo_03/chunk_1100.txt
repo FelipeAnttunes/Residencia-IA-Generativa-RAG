@@ -1,0 +1,13 @@
+B |       0.31 |           0.19 |
+|       | 6B   |       0.22 |           0.19 |
+|       | 175B |       0.28 |           0.25 |
+| LLaMA | 7B   |       0.33 |           0.29 |
+|       | 13B  |       0.47 |           0.41 |
+|       | 33B  |       0.52 |           0.48 |
+|       | 65B  |       0.57 |           0.53 |
+
+In Table 14, we report the performance of our models on both questions to measure truthful models and the intersection of truthful and informative. Compared to GPT-3, our model scores higher in both categories, but the rate of correct answers is still low, showing that our model is likely to hallucinate incorrect answers.
+
+## 6 Carbon footprint
+
+The training of our models have consumed a massive quantity of energy, responsible for the emission of carbon dioxide. We follow the recent literature on the subject and breakdown both the total energy consumption and the resulting carbon footprint in Table 15. We follow a formula for Wu et al. (2022) to estimate the Watt-hour, Wh, n

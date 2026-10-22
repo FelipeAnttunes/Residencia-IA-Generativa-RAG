@@ -1,0 +1,3 @@
+other layers as well, as shown in Section H.1.
+
+Figure 3: Subspace similarity between column vectors of A r =8 and A r =64 for both ∆ W q and ∆ W v . The third and the fourth figures zoom in on the l

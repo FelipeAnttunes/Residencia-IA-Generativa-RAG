@@ -1,0 +1,1 @@
+In Empirical Methods in Natural Language Processing , 2016. - [28] Romain Paulus, Caiming Xiong, and Richard Socher. A deep reinforced model for abstractive summarization.

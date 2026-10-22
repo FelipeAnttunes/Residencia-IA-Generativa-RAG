@@ -1,0 +1,2 @@
+Ryan Sepassi, and Blake Hechtman. Mesh-tensorflow: Deep learning for supercomputers, 2018, 1811.02084. 19
+- [SHB15] Rico Sennrich, Barry Haddow, and Alexandra Birch. Neural machine translation of rare

@@ -1,0 +1,7 @@
+F.2 for more details on the plotted data points.
+
+<!-- image -->
+
+## 6 RELATED WORKS
+
+Transformer Language Models. Transformer (Vaswani et al., 2017) is a sequence-to-sequence architecture that makes heavy use of self-attention. Radford et al. (a) applied it to autoregressive language modeling by using a stack of Transformer decoders. Since then, Transformer-based language models have dominated NLP, achieving the state-of-the-art in many tasks. A new paradigm emerged with BERT (Devlin et al., 20

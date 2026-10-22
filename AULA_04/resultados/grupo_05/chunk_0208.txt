@@ -1,0 +1,4 @@
+(Nov):1817-1853.
+- Luisa Bentivogli, Bernardo Magnini, Ido Dagan, Hoa Trang Dang, and Danilo Giampiccolo. 2009. The fifth PASCAL recognizing textual entailment challenge. In TAC . NIST.
+- John Blitzer, Ryan McDonald, and Fernando Pereira. 2006. Domain adaptation with structural correspondence learning. In Proceedings of the 2006 conference on empirical methods in natural language processing , pages 120-128. Association for Computational Linguistics.
+- Samuel R. Bowman, Gabor Angeli, Christopher

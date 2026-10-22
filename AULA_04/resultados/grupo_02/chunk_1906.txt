@@ -1,0 +1,3 @@
+pple, Facebook, Fedex Apple Category: Technology Facebook Category: Social Media Fedex                                                                                        |
+| extract        | Text: {text} Keywords:                                                                                                                                                                                                                                 |
+| generation     | "Hey, what are you doing there?" Case

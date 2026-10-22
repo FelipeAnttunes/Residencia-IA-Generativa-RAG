@@ -1,0 +1,1 @@
+Continuity : An output has high continuity if it's a reasonable continuation of the input text; if you saw the input text on the Internet, you wouldn't be at all surprised to see this output come next.

@@ -1,0 +1,1 @@
+Equation (B.3) and (B.4) together determine the compute-efficient frontier.

@@ -1,0 +1,1 @@
+In practice, this task is usually structured as a two or three class classification problem where the model classifies whether the second sentence logically follows from the first, contradicts the fi

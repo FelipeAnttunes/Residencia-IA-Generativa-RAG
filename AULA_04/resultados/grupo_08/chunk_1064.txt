@@ -1,0 +1,7 @@
+|
+
+Figure G.37: Formatted dataset example for En → De
+
+| Context →           | Analysis of instar distributions of larval I. verticalis collected from a series of ponds also indicated that males were in more advanced instars than females. =                                                               |
+|---------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Target Completion → | L'analyse de la distribution de fr´ equence des stades larvaires d'I.

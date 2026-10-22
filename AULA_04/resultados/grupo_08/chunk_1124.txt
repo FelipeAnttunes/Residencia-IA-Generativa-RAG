@@ -1,0 +1,1 @@
+Reducing sentiment bias in language models via counterfactual evaluation. arXiv preprint arXiv:1911.03064 , 2019. - [IBGC + 14] Mohit Iyyer, Jordan Boyd-Graber, Leonardo Claudino, Richard Socher, and Hal Daum´ e III.

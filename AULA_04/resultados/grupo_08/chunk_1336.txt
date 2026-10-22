@@ -1,0 +1,1 @@
+arXiv preprint arXiv:2205.11916 , 2022. - [14] Jared Kaplan, Sam McCandlish, Tom Henighan, Tom B. Brown, Benjamin Chess, Rewon Child, Scott Gray, Alec Radford, Jeffrey Wu, and Dario Amodei.

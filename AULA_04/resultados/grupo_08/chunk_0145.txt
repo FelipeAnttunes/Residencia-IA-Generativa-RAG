@@ -1,0 +1,3 @@
+Fedus et al. (2018) shows that the cloze task can be used to improve the robustness of text generation models. ## 2.2 Unsupervised Fine-tuning Approaches
+
+As with the feature-based approaches, the first works in this direction only pre-trained word embedding parameters from unlabeled text (Collobert and Weston, 2008).

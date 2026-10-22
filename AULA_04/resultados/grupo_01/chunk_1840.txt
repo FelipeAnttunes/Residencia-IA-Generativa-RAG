@@ -1,0 +1,5 @@
+o run the largest models efficiently.
+
+Scott Gray developed fast GPU kernels used during training.
+
+Jack Clark led the analysis of ethical impacts - fairness and representation, human assessments of t

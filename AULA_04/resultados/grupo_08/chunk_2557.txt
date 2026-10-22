@@ -1,0 +1,5 @@
+We show the results from the 19 respondents in Table 12. Overall, we find that our labelers are quite
+
+## Excerpt of labeling instructions on the API prompt distribution
+
+You are given a text-based description of a task, submitted by a user. This task description may be in the form of an explicit instruction (e.g.

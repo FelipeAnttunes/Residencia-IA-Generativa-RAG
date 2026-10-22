@@ -1,0 +1,5 @@
+|    5.00E-06 |   5.00E-04 | 1.00E-04                   |  1.6E-03 |    1.00E-04 | 2.00E-04 |
+
+rally, we replace them after every Transformer block with an input agnostic vector. Thus, both the embeddings and subsequent Transformer block activations are treated as trainable parameters. For more on prefix-layer tuning, see Section 5.1.
+
+In Table 15, we show the evaluation results of LoRA+PE and LoRA+PL on WikiSQL and MultiNLI. First of all, LoRA+PE significantly outperforms both LoRA and pref

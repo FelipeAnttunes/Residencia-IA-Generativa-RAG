@@ -1,0 +1,3 @@
+ew cases [27], however, such attention mechanisms are used in conjunction with a recurrent network.
+
+In this work we propose the Transformer, a model architecture eschewing recurrence and instead rely

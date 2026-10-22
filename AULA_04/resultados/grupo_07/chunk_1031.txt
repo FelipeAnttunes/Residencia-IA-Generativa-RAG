@@ -1,0 +1,3 @@
+| Context →                           | Bob went to the gas station to fill up his car. His tank was completely empty and so was his wallet. The cashier offered to pay for his gas if he came back later to pay. Bob felt grateful as he drove home.   |
+|-------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Correct Answer → Incorrect Answer → | Bob believed that there were good people in the world. Bob contemplated how unfriendly the world was.                                                                                                           |

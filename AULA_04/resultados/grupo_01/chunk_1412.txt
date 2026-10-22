@@ -1,0 +1,3 @@
+used the same set of randomly drawn examples from the training set as context for all of the problems we evaluated.
+
+We observe a wide range in GPT-3's performance across tasks. On COPA and ReCoRD GP

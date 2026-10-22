@@ -1,0 +1,1 @@
+- [KR16] Yoon Kim and Alexander M. Rush. Sequence-level knowledge distillation.

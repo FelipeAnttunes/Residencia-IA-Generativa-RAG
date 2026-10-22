@@ -1,0 +1,3 @@
+m o tempo, essa dependência pode atrofiar capacidades cognitivas essenciais (Lopes et al., 2024; Sampaio et al., 2024).
+
+O terceiro risco tange à privacidade e propriedade intelectual. Ao interagir com ferramentas de IA, pesquisadores expõem ideias e rascunhos ao treinamento de modelos, gerando questões de confidencialidade (Winberg et al., 2024). A falta de transparência sobre o uso de dados protegidos agrava o cenário (Bai et al., 2024; Sampaio et al., 2024). Além disso, a natureza derivativa

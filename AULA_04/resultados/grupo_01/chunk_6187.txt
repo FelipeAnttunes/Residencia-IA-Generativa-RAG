@@ -1,0 +1,1 @@
+a retriever p η ( z | x ) with parameters η that returns (top-K truncated) distributions over text passages given a query x and (ii) a generator p θ ( y i | x, z, y 1: i -1 ) parametrized by θ that ge

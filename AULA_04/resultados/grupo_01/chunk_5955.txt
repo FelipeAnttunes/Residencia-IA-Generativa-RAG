@@ -1,0 +1,2 @@
+. The e2e dataset: New challenges for endto-end generation. arXiv preprint arXiv:1706.09254 , 2017.
+- Samet Oymak, Zalan Fabian, Mingchen Li, and Mahdi Soltanolkotabi. Generalization guarantees for ne

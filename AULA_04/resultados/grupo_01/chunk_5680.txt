@@ -1,0 +1,2 @@
+for most parameters. Instead, we only optimize the injected, much smaller low-rank matrices.
+- Our simple linear design allows us to merge the trainable matrices with the frozen weights when deployed,

@@ -1,0 +1,3 @@
+and RAG-Token require different ways to approximate arg max y p ( y | x ) .
+
+RAG-Token The RAG-Token model can be seen as a standard, autoregressive seq2seq generator with transition probability: p ′

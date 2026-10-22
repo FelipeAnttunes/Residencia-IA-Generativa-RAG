@@ -1,0 +1,1 @@
+To ablate the fine-tuning approach, we apply the feature-based approach by extracting the activations from one or more layers without fi ne-tuning any parameters of BERT. These contextual embeddings are used as input to a randomly initialized two-layer 768-dimensional BiLSTM before the classification layer.

@@ -1,0 +1,3 @@
+causal nature of the language modeling task.
+
+To further improve training efficiency, we reduced the amount of activations that are recomputed during the backward pass with checkpointing. More precise

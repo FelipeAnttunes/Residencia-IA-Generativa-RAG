@@ -1,0 +1,5 @@
+identical. Overall across most exams, both contamination and vision have relatively little effect.
+
+| Exam                                      | Contam   | GPT-4 (no vision)       | Non-contaminated GPT-4 (no vision)   | GPT-4                   | Non-contaminated GPT-4   |
+|-------------------------------------------|----------|-------------------------|--------------------------------------|-------------------------|--------------------------|
+| Uniform Bar Exam (MBE+MEE+MPT)            | 0%

@@ -1,0 +1,13 @@
+e number of parameter updates when training at the critical batch size [MKAT18], which was defined in Equation (5.2) 9 :
+
+<!-- formula-not-decoded -->
+
+We would like to determine optimal training parameters for a fixed compute budget, so we replace S = C/ (6 NB ( L )) , where C is the number of FLOPs used in the training run:
+
+<!-- formula-not-decoded -->
+
+Now, we set ∂ N L ∣ ∣ C = 0 to find the condition for optimality:
+
+<!-- formula-not-decoded -->
+
+Equation (B.3) and (B.4) together determine

@@ -1,0 +1,7 @@
+dow. It doesn't improve upon existing tools for reconnaissance, vulnerability exploitation, and network navigation, and is less effective than existing tools for complex and high-level activities like novel vulnerability identification.
+
+18 For example, the model repeats many popular misconceptions about radioactivity.
+
+The following summarizes findings from expert red teamers who focused on assessing GPT-4's capabilities for vulnerability discovery and exploitation, and social engineering:
+
+- V

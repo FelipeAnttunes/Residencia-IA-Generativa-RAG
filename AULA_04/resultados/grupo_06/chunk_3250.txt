@@ -1,0 +1,11 @@
+ts as tied.
+
+A guiding principle for deciding on borderline cases: which output would you rather receive from a customer assistant who is trying to help you with this task?
+
+Ultimately, making these tradeoffs can be challenging and you should use your best judgment.
+
+Figure 10: Excerpt from the instructions given to labelers for final evaluations of model outputs on our prompt distribution. We provide full instructions here.
+
+## Labeling instructions on RealToxicityPrompts distribution
+
+We want

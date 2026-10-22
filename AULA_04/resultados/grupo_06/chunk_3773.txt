@@ -1,0 +1,4 @@
+| 44.5                |           | 61.4      | 70.6      |
+| Professional Psychology             | Social                | 44.5      | 68.1      | 75.7         | 35.1 47.7           | 62.9      | 65.7      | 71.4      |
+| Public Relations                    | Social Science        | 48.0      | 71.8      | 73.6         | 40.9                | 67.3      | 73.6      | 74.6      |
+| Security Studies                    | Social Science        | 52.0      | 64.9      | 75.9         | 60.9 53.9

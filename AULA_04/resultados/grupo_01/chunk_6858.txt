@@ -1,0 +1,7 @@
+with shorter context n ctx = 8 (dashed lines) perform better on early tokens, since they can allocate all of their capacity to them.
+
+<!-- image -->
+
+## D.5 Context Dependence
+
+The trends for loss as

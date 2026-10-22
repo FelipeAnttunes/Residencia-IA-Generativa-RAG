@@ -1,0 +1,8 @@
+| L ( N,S ) = ( N c N ) α N + ( S c S min ( S,B ) ) α |
+
+The empirical fitted values for these trends are:
+
+Table 5
+
+| Power Law         | Scale (tokenization-dependent)         |
+|----------------

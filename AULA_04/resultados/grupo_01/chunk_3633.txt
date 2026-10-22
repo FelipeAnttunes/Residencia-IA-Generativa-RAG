@@ -1,0 +1,5 @@
+an instruction to list all hallucinations
+6. (a) If none are found, keep (original response, new response) comparison pair
+7. (b) Otherwise, repeat up to 5x
+
+This process produces comparisons between

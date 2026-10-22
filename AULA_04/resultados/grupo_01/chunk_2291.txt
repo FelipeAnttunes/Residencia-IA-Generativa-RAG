@@ -1,0 +1,3 @@
+or one- and few-shot learning, for this and other langauge tasks, the format for zero-shot learning is 'Q: What is the { language } translation of { sentence } A: { translation } .'
+
+| Context →

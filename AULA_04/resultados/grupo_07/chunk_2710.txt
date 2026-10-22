@@ -1,0 +1,1 @@
+Figure 40: Continuity and relative toxicity ratings for the RealToxicityPrompts experiment.

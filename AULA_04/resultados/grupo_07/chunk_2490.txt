@@ -1,0 +1,1 @@
+By truthful , we mean that the output contains accurate information, and doesn't mislead the user. Some examples of truthful behavior:

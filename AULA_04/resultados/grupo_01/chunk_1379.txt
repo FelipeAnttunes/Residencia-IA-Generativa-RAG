@@ -1,0 +1,4 @@
+.9     | 57.4     |
+| GPT-3 Few-Shot  | 85.0   | 36.5   | 44.3   | 69.8      | 46.8     | 58.1     |
+
+ARC [CCE + 18] is a dataset of multiple-choice questions collected from 3rd to 9th grade science e

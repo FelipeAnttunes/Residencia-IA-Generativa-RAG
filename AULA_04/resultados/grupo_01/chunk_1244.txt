@@ -1,0 +1,5 @@
+gh-bandwidth cluster provided by Microsoft. Details of the training process and hyperparameter settings are described in Appendix B.
+
+## 2.4 Evaluation
+
+For few-shot learning, we evaluate each example

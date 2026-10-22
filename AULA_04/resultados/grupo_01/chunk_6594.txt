@@ -1,0 +1,5 @@
+forward pass of the Transformer involves roughly
+
+<!-- formula-not-decoded -->
+
+add-multiply operations, where the factor of two comes from the multiply-accumulate operation used in matrix multiplica

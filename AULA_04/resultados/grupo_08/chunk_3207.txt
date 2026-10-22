@@ -1,0 +1,1 @@
+Adapterfusion: Non-destructive task composition for transfer learning, 2021. - Daniel Povey, Gaofeng Cheng, Yiming Wang, Ke Li, Hainan Xu, Mahsa Yarmohammadi, and Sanjeev Khudanpur. Semi-orthogonal low-rank matrix factorization for deep neural networks.

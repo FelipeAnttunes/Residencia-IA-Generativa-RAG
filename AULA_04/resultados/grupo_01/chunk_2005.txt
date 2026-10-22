@@ -1,0 +1,1 @@
+vious experiments. These were used to create two 12-question quizzes per model, each consisting of half human written and half model generated articles. Comprehension questions were added and articles

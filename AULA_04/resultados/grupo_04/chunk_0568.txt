@@ -1,0 +1,18 @@
+nd remove articles, punctuation and duplicate whitespaces. Figure 3 presents formatted examples in the 1-shot setting for Natural Questions and TriviaQA respectively. In all settings, we preprend the string Answer these questions:\n to the list of questions and answers.
+
+Figure 3: Formatted dataset example for Natural Questions (left) &amp; TriviaQA (right).
+
+| Context → Answer these questions: Q: Who sang who wants to be a millionaire in high society? A: Frank Sinatra Q: Who wrote the book the origin of species? A:   | Context → Answer these questions: Q: In Scotland a bothy/bothie is a? A: House Q: The ancient city of Troy is located in what modern country? A:   |
+|-----------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------|
+| Target → Charles Darwin                                                                                                                                         | Target → Turkey                                                                                                                                    |
+
+[5 https://competitions.codalab.org/competitions/17208](https://competitions.codalab.org/competitions/17208)
+
+## B MMLU
+
+Table 16: MMLU. Detailed 5-shot results per domain on the test sets.
+
+|                                     |                       | GPT-3     | Gopher    | Chinchilla   | LLaMA               | LLaMA     | LLaMA     | LLaMA-I   |
+|-------------------------------------|-----------------------|-----------|-----------|--------------|---------------------|-----------|-----------|-----------|
+|                                     |                       | 175B      | 280B      | 70B          | 7B                  | 13B       | 65B       | 65B       |
+| Abstract Algebra

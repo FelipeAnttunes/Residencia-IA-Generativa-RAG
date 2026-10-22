@@ -1,0 +1,5 @@
+## 4 Results
+
+## 4.1 Open-domain Question Answering
+
+Table 1 shows results for RAG along with state-of-the-art models. On all four open-domain QA tasks, RAG sets a new state of the art (only on the T5

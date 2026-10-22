@@ -1,0 +1,1 @@
+A decomposable attention model for natural language inference. In EMNLP . - Jeffrey Pennington, Richard Socher, and Christopher D.

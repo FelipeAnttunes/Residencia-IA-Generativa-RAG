@@ -1,0 +1,2 @@
+anguage inference problems for sentence representation evaluation. In Proceedings of EMNLP , 2018.
+- [PKL + 16] Denis Paperno, Germ´ an Kruszewski, Angeliki Lazaridou, Quan Ngoc Pham, Raffaella Bernar

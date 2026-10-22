@@ -1,0 +1,11 @@
+uções incorretas, como 'rica tapeçaria' que vem do inglês ' rich tapestry '; marcadores de texto ('-') e formas de construir orações subordinadas com dois pontos ':' e ponto e vírgula ';'(ver Sampaio &amp; Figueiredo, 2025). Em suma, o objetivo é não deixar que a IA 'lave' a sua escrita.
+
+## II.4. Fase 4: verificação rigorosa de fatos e fontes
+
+Após a curadoria e reescrita do texto, o pesquisador deve verificar de forma independente e meticulosa cada informação, dado, estatística e referência bibliográfica gerada pela ferramenta. É um erro assumir que a fluidez e a aparente coerência do texto da IA são sinônimos de precisão (Pereira et al., 2024).
+
+Modelos de linguagem são propensos a 'alucinações', um fenômeno que consiste na fabricação de informações, dados e citações que parecem plausíveis, mas são falsos ou imprecisos (Trindade &amp; Oliveira, 2024; Lopes et al., 2024). Confiar cegamente nessas saídas, sem uma validação rigorosa, compromete a integridade da pesquisa, podendo configurar má conduta acadêmica e minar a credibilidade do autor.
+
+A verificação deve acontecer especialmente em termos de quatro elementos. Primeiramente, a verificação factual , na qual o pesquisador confirma datas, nomes e estatísticas em fontes primárias ou em bases de dados confiáveis. Em segundo lugar, a verificação bibliográfica , que envolve checar a existência real de cada obra citada, validando seus DOIs e autores em plataformas como Scopus, Web of Science ou Google Scholar, porém sugerimos nunca usar citações geradas por IA , e, especialmente, nunca citar textos que não foram lidos pelo autor (algo já possível com certas ferramentas, ver Apêndice).
+
+Não se trata apenas de citações inventadas ou falsas, mas a IA pode citar textos e autores que existem, mas citar incorretamente. Por exemplo, ela pode gerar uma citação correta ao clássico trabalho de 'Bowling Alone' de Robert Putnam, mas atribuir a ele uma ideia que é da literatura de cultura política, mas não presente na obra ou mes

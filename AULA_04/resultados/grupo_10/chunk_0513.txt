@@ -1,0 +1,19 @@
+## 3 Main results  
+Following previous work (Brown et al., 2020), we consider zero-shot and few-shot tasks, and report results on a total of 20 benchmarks:  
+- Zero-shot. We provide a textual description of the task and a test example. The model either provides an answer using open-ended generation, or ranks the proposed answers.
+- Few-shot. We provide a few examples of the task (between 1 and 64) and a test example. The model takes this text as input and generates the answer or ranks different options.  
+Wecompare LLaMA with other foundation models, namely the non-publicly available language models GPT-3 (Brown et al., 2020), Gopher (Rae et al., 2021), Chinchilla (Hoffmann et al., 2022) and PaLM (Chowdhery et al., 2022), as well as the open-sourced OPT models (Zhang et al., 2022), GPT-J (Wang and Komatsuzaki, 2021), and GPTNeo (Black et al., 2022). In Section 4, we also briefly compare LLaMA with instruction-tuned models such as OPT-IML (Iyer et al., 2022) and Flan-PaLM (Chung et al., 2022).  
+We evaluate LLaMA on free-form generation tasks and multiple choice tasks. In the multiple choice tasks, the objective is to select the most appropriate completion among a set of given options, based on a provided context. We select the completion with the highest likelihood given the provided context. We follow Gao et al. (2021) and use the likelihood normalized by the number of characters in the completion, except for certain datasets (OpenBookQA, BoolQ), for which we follow Brown et al. (2020), and select a completion based on the likelihood normalized by the likelihood of the completion given 'Answer:' as context: P ( completion | context ) /P ( completion | ' Answer :') .  
+Table 4: NaturalQuestions. Exact match performance.  
+|                | 0-shot         |   1-shot | 5-shot   |      |   64-shot |
+|----------------|----------------|----------|----------|------|-----------|
+| GPT-3          | 175B           |     14.6 | 23.0     | -    |      29.9 |
+| Gopher         | 280B           |     10.1 | -        | 24.5 |      28.2 |
+| Chinchilla 70B | Chinchilla 70B |     16.6 | -        | 31.5 |      35.5 |
+| PaLM           | 8B             |      8.4 | 10.6     | -    |      14.6 |
+|                | 62B            |     18.1 | 26.5     | -    |      27.6 |
+|                | 540B           |     21.2 | 29.3     | -    |      39.6 |
+| LLaMA          | 7B             |     16.8 | 18.7     | 22.0 |      26.1 |
+|                | 13B            |     20.1 | 23.4     | 28.1 |      31.9 |
+|                | 33B            |     24.9 | 28.3     | 32.9 |      36.0 |
+|                | 65B            |     23.8 | 31.0     | 35.0 |      39.9 |

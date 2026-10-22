@@ -1,0 +1,3 @@
+and only learns longer-range correlations later in training.
+
+We have also included models trained with a tiny context n ctx = 8 in order to compare with our longer context models. Even modestly sized

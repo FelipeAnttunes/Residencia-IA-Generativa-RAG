@@ -1,0 +1,4 @@
+tweet,' and the queries would be tweets and the responses either 'Positive' or 'Negative.' We can then format these as few-shot prompts like those in Brown et al. (2020). With K query-response pairs, we create K training examples using the other K-1 in the context.
+- User-based: We had a number of use-cases stated in applications to the OpenAI API. We asked labelers to come up with prompts corresponding to these use cases.
+
+In order to preserve the anonymity of the application information, we ha

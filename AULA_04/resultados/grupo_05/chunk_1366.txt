@@ -1,0 +1,4 @@
+dels. TMLR , 2022.
+- [20] Mostafa Dehghani, Stephan Gouws, Oriol Vinyals, Jakob Uszkoreit, and Lukasz Kaiser. Universal transformers. In International Conference on Learning Representations , 2019. URL https://openreview.net/forum?id=HyzdRiR9Y7 .
+- [21] Jianlin Su, Yu Lu, Shengfeng Pan, Ahmed Murtadha, Bo Wen, and Yunfeng Liu. RoFormer: Enhanced transformer with rotary position embedding. arXiv preprint arXiv:2104.09864 , 2021.
+- [22] Jean-Baptiste Alayrac, Jeff Donahue, Pauline Luc, Antoine Mie

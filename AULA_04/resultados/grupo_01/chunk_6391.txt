@@ -1,0 +1,2 @@
+e 190-198, Cambridge, MA, USA, 2015. MIT Press. URL https://papers.nips.cc/paper/ 5857-inferring-algorithmic-patterns-with-stack-augmented-recurrent-nets .
+- [26] Vladimir Karpukhin, Barlas Oguz, Sewo

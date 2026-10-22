@@ -1,0 +1,23 @@
+-lead
+
+Gretchen Krueger System card co-lead
+
+Michael Lampe Privacy and PII evaluations lead
+
+Pamela Mishkin Economic impact &amp; overreliance evaluations lead
+
+Benjamin Sokolowsky Capability prediction co-lead
+
+Jack Rae Research benchmark execution lead
+
+Chelsea Voss Eval execution lead
+
+Alvin Wang OpenAI Evals lead
+
+Kai Xiao Safety evaluations co-lead
+
+Marvin Zhang OpenAI Evals open-sourcing co-lead
+
+## OpenAI Evals library 11
+
+Shixiang Shane Gu, Angela Jiang, Logan Kilpatrick, Andrew Kondrich

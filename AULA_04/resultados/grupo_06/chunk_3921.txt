@@ -1,0 +1,5 @@
+s initialized to the pre-trained weights and biases, and all model parameters undergo gradient updates.A simple variant is to update only some layers while freezing others. We include one such baseline reported in prior work (Li &amp; Liang, 2021) on GPT-2, which adapts just the last two layers ( FT Top2 ).
+
+4 We still need the 350GB model during deployment; however, storing 100 adapted models only requires 350GB + 35MB * 100 ≈ 354GB as opposed to 100 * 350GB ≈ 35TB.
+
+5 For GPT-3 175B, the train

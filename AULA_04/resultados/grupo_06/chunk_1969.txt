@@ -1,0 +1,19 @@
+e correctness lead
+
+Michael Petrov Hardware correctness lead
+
+Nick Ryder Architecture &amp; data lead
+
+Szymon Sidor Optimization vice lead
+
+Nikolas Tezak Execution lead
+
+Phil Tillet Triton lead
+
+Amin Tootoonchian Model distribution, systems &amp; networking lead Qiming Yuan Dataset sourcing and processing lead
+
+Wojciech Zaremba Manager of dataset team
+
+## Compute cluster scaling 11
+
+Christopher Berner, Oleg Boiko, Andrew Cann, Ben Chess, Christian Gibson, Mateusz Litwin, Emy Parparita, Henri Rou

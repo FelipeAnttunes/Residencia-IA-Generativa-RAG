@@ -1,0 +1,2 @@
+ct Match |      | B-1             | QB-1            | R-L       | B-1       | Label Accuracy | Label Accuracy |
+| RAG-Token-BM25      | 29.7 | 41.5        | 32.1        | 33.1 | 17.5            | 22.3

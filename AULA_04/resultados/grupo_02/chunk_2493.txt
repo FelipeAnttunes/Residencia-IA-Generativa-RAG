@@ -1,0 +1,3 @@
+) = ‖ U i ⊤ A U B ‖ 2 F min { i,j } to measure the subspace similarity between two column orthonormal matrices U i A ∈ R d × i and U j B ∈ R d × j , obtained by taking columns of the left singular matrices of A and B . We point out that this similarity is simply a reverse of the standard Projection Metric that measures distance between subspaces Ham &amp; Lee (2008).
+
+Table 15: Hyperparameter analysis of different adaptation approaches on WikiSQL and MNLI. Both prefix-embedding tuning (PrefixEmb

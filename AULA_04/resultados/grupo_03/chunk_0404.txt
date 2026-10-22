@@ -1,0 +1,9 @@
+tical tests mirror those of the previous experiments.
+
+## F Additional Samples from GPT-3
+
+GPT-3 adapts well to many tasks other than the ones explored in the main body of the paper. As an example, in Figure F.1, we show four uncurated samples from a prompt suggesting that the model write a poem, with a given title, in the style of Wallace Stevens. We first experimented with a few prompts, then generated four samples with no additional editing or selection (sampling at temperature 1 using nucleus sampling [HBFC19] with P = 0 . 9 ). Completions were truncated when the model began to write a new title and author heading, or broke into prose commentary.
+
+Figure F.1: Four uncurated completions from a context suggesting the model compose a poem in the style of Wallace Stevens with the title 'Shadows on the Way'.
+
+| Context →

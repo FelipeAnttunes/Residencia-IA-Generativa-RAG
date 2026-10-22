@@ -1,0 +1,6 @@
+our GPT-3 experiments are listed in Table 12.
+
+Table 10: The hyperparameters for DeBERTa XXL on tasks included in the GLUE benchmark.
+
+| Method           | Dataset                                                                                      | MNLI                 | SST-2                 | MRPC                   | CoLA                          | QNLI                         | QQP                     | RTE                     | STS-B                  |
+|------------------|----------------

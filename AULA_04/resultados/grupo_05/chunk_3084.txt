@@ -1,0 +1,9 @@
+ds described throughout the paper.
+
+Table 4
+
+| Parameters   | Data   | Compute    | Batch Size   | Equation                                            |
+|--------------|--------|------------|--------------|-----------------------------------------------------|
+| N            | ∞      | ∞          | Fixed        | L ( N ) = ( N c /N ) α N                            |
+| ∞            | D      | Early Stop | Fixed        | L ( D ) = ( D c /D ) α D                            |
+| Optimal      | ∞

@@ -1,0 +1,1 @@
+Pfau, Tom Schaul, Brendan Shillingford, and Nando De Freitas. Learning to learn by gradient descent by gradient descent. In Advances in neural information processing systems , pages 3981-3989, 2016.

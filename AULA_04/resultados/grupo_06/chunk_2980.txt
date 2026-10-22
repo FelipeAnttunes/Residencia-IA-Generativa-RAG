@@ -1,0 +1,7 @@
+ward model. We suspect that behavior (1) occurs because there are few prompts in the training set that assume false premises, and our models don't generalize well to these examples. We believe both these behaviors could be dramatically reduced with adversarial data collection (Dinan et al., 2019b).
+
+## 5 Discussion
+
+## 5.1 Implications for alignment research
+
+This research is part of our broader research program to align AI systems with human intentions (Christiano et al., 2017; Ziegler et al.,

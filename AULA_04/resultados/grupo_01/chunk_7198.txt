@@ -1,0 +1,1 @@
+selecionamos quatro  expressõeschave:  'espaço  público',  'public  sphere',  'arena  de  debate'  e 'opinião pública' (Feldman ; Sanger, 2007; Jurafsky; Martin, 2020). Implementamos em Python uma fu

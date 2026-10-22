@@ -1,0 +1,7 @@
+O aprimoramento da tecnologia algorítmica é relevante para a compreensão desta questão. De início, nos primórdios da web , os algoritmos serviam para classificação de reputação de sites (Cardon, 2015, p. 19); no entanto, novas necessidades levaram ao surgimento de novas famílias de algoritmos e, de acordo com Cardon, cada uma destas utilizava formas de classificação determinadas por valores específicos: a popularidade, a  autoridade,  a  reputação  ou  a  predição  (Cardon,  2015,  p.  16).  Resumidamente,  os algoritmos de popularidade eram os mais simples entre eles -como o ranqueamento de sites baseado no número de clicks recebidos -enquanto os de predição eram mais sofisticados,  por  alimentarem-se  de  dados  provenientes  de  técnicas  de Machine
+
+7 Peer-to-peer , forma de comunicação direta entre dois usuários, trocando mensagens instantâneas.
+
+c
+
+①

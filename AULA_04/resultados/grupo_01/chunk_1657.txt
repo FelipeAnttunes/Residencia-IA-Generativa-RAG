@@ -1,0 +1,3 @@
+rning, or adding additional modalities such as images to provide grounding and a better model of the world [CLY + 19].
+
+Another limitation broadly shared by language models is poor sample efficiency d

@@ -1,0 +1,1 @@
+Attention is all you need. In Proceedings of the 31st International Conference on Neural Information Processing Systems , pp. 6000-6010, 2017.

@@ -1,0 +1,5 @@
+nhada para assegurar rigor, transparência e reprodutibilidade.
+
+## 4.1 Seleção e integração de fontes
+
+Inicialmente, conduzimos buscas exaustivas em três repositórios eletrônicos e uma ferramenta de i

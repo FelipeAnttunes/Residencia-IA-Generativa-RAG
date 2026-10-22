@@ -1,0 +1,2 @@
+act on trade-offs between data parallelism and the number of serial training steps required, which would have a major impact on training time.
+- We did not thoroughly investigate the small data regime

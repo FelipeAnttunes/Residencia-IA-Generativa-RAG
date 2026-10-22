@@ -1,0 +1,1 @@
+del's performance until the ELO rating converges to an equilibrium rating (this simulates repeatedly attempting the contest with the same model performance). We simulated each of the 10 contests 100 t

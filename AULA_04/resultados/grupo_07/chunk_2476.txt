@@ -1,0 +1,1 @@
+More specifically, from an initial pool of labeler candidates, we selected our training labelers according to the following criteria:

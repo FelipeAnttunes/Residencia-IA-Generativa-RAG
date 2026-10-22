@@ -1,0 +1,3 @@
+nce and Allocations
+
+Let us first study the loss as a function of the optimally allocated compute from Equation (5.5). The result is plotted in Figure 13, along with a power-law fit. We see that as co

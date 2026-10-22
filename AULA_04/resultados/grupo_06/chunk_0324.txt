@@ -1,0 +1,3 @@
+man, and David Sontag. 2017. Discourse-based objectives for fast unsupervised sentence representation learning. CoRR , abs/1705.00557.
+- Mandar Joshi, Eunsol Choi, Daniel S Weld, and Luke Zettlemoyer. 2017. Triviaqa: A large scale distantly supervised challenge dataset for reading comprehension. In ACL .
+- Ryan Kiros, Yukun Zhu, Ruslan R Salakhutdinov, Richard Zemel, Raquel Urtasun, Antonio Torralba, and Sanja Fidler. 2015. Skip-thought vectors. In Advances in neural information processing syste

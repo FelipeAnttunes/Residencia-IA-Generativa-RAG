@@ -1,0 +1,5 @@
+(3) shed light on the fundamental principles of using pre-trained language models for downstream tasks, which is a critical topic in NLP.
+
+## 7.1 WHICH WEIGHT MATRICES IN TRANSFORMER SHOULD WE APPLY LORA TO?
+
+Given a limited parameter budget, which types of weights should we adapt with LoRA to obtain the best performance on downstream tasks? As mentioned in Section 4.2, we only consider weight matrices in the self-attention module. We set a parameter budget of 18M (roughly 35MB if stored in FP1

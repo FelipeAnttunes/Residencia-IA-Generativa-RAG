@@ -1,0 +1,1 @@
+def prime\_sieve(num: int) -&gt; list[int]:

@@ -1,0 +1,3 @@
+either the number of non-embedding parameters N , the dataset size D , or the optimally allocated compute budget C min (see Figure 1):
+
+1. For models with a limited number of parameters, trained to c

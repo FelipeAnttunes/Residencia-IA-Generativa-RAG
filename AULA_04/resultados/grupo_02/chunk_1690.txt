@@ -1,0 +1,5 @@
+not usually follow instructions in these domains. This result is exciting because it suggests that our models are able to generalize the notion of 'following instructions.' They retain some alignment even on tasks for which they get very little direct supervision signal.
+
+InstructGPT still makes simple mistakes. For example, InstructGPT can still fail to follow instructions, make up facts, give long hedging answers to simple questions, or fail to detect instructions with false premises.
+
+Overal

@@ -1,0 +1,4 @@
+8758 | 3611    |
+| TriviaQA                     |   78786 |          8838 | 11314   |
+| WebQuestions                 |    3418 |           362 | 2033    |
+| CuratedTrec                  |     635

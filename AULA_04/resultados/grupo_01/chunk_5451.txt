@@ -1,0 +1,2 @@
+esolution. In NAACL-HLT 2018 .
+- Keisuke Sakaguchi, Ronan Le Bras, Chandra Bhagavatula, and Yejin Choi. 2021. Winogrande: An adversarial winograd schema challenge at scale. Communications of the ACM ,

@@ -1,0 +1,3 @@
+t result by Wei et al. [45], we find that GPT-4 reverses this trend, as shown on one of the tasks called Hindsight Neglect [46] in Figure 3.
+
+Figure 3. Performance of GPT-4 and smaller models on the H

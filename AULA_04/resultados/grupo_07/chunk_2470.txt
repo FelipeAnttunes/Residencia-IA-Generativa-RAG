@@ -1,0 +1,1 @@
+We used a lightweight classifier ( langid.py ) to classify the language of all instructions in our dataset. Empirically, around 96% of our dataset (110k datapoints) is classified as English, although we estimate that the actual fraction may be 99% or higher, due to classifier inaccuracies.

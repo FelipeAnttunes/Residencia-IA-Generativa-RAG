@@ -1,0 +1,3 @@
+ng knowledge-intensive generation task.
+
+We use the splits from SearchQA [10], with 100K train, 14K dev, and 27K test examples. As this is a new task, we train a BART model for comparison. Following [

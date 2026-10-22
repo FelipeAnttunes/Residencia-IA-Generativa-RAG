@@ -1,0 +1,1 @@
+We give two such examples above, from two different heads from the encoder self-attention at layer 5 of 6. The heads clearly learned to perform different tasks. <!-- image -->

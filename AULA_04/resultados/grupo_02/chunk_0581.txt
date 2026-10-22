@@ -1,0 +1,5 @@
+t numbers, with parentheses around the last two. For example, 'Q: What is 6+(4*8)? A: 38'. The three 1 digit numbers are selected uniformly on [0 , 10) and the operations are selected uniformly from { +,-,* } .
+
+In all 10 tasks the model must generate the correct answer exactly. For each task we generate a dataset of 2,000 random instances of the task and evaluate all models on those instances.
+
+First we evaluate GPT-3 in the few-shot setting, for which results are shown in Figure 3.10. On addit

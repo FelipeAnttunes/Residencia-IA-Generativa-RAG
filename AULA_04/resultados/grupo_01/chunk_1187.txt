@@ -1,0 +1,2 @@
+-training data) and then rapidly adapting to a new task.
+- One-Shot (1S) is the same as few-shot except that only one demonstration is allowed, in addition to a natural language description of the tas

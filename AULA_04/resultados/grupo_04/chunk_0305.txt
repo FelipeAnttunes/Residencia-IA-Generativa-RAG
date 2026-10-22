@@ -1,0 +1,47 @@
+# Coding evaluations 11
+
+Ilge Akkaya, Mo Bavarian, Jonathan Gordon, Shawn Jain, Chak Ming Li, Oleg Murk, Vitchyr Pong, Benjamin Sokolowsky, Jerry Tworek, Kevin Yu, Wojciech Zaremba
+
+## Real-world use case evaluations 11
+
+Andrew Kondrich, Joe Palermo, Boris Power, Ted Sanders
+
+## Contamination investigations 11
+
+Adrien Ecoffet, Roger Jiang, Ingmar Kanitscheider, Scott Mayer McKinney, Alex Paino, Giambattista Parascandolo, Jack Rae, Qiming Yuan
+
+## Instruction following and API evals 11
+
+Diogo Almeida, Carroll Wainwright, Marvin Zhang
+
+## Novel capability discovery 11
+
+Filipe de Avila Belbute Peres, Kevin Button, Fotis Chantzis, Mike Heaton, Wade Hickey, Xin Hu, Andrew Kondrich, Matt Knight, Andrew Mayne, Jake McNeil, Vinnie Monaco, Joe Palermo, Joel Parish, Boris Power, Bob Rotsted, Ted Sanders
+
+## Vision evaluations 11
+
+Shixiang Shane Gu, Shengli Hu, Jamie Kiros, Hyeonwoo Noh, Raul Puri, Rowan Zellers
+
+## Economic impact evaluation 11
+
+Tyna Eloundou, Sam Manning, Aalok Mehta, Pamela Mishkin
+
+## Non-proliferation, international humanitarian law &amp; national security red teaming 11
+
+Sarah Shoker
+
+## Overreliance analysis 11
+
+Miles Brundage, Michael Lampe, Pamela Mishkin
+
+## Privacy and PII evaluations 11
+
+Michael Lampe, Vinnie Monaco, Ashley Pantuliano
+
+## Safety and policy evaluations 11
+
+Josh Achiam, Sandhini Agarwal, Lama Ahmad, Jeff Belgum, Tyna Eloundou, Johannes Heidecke, Shengli Hu, Joost Huizinga, Jamie Kiros, Gretchen Krueger, Michael Lampe, Stephanie Lin, Ryan Lowe, Todor Markov, Vinnie Monaco, Tong Mu, Raul Puri, Girish Sastry, Andrea Vallone, Carroll Wainwright, CJ Weinmann, Lilian Weng, Kai Xiao, Chong Zhang
+
+## OpenAI adversarial testers 11
+
+Josh Achiam, Steven Adler, Lama Ahmad, Shyamal Anadkat, Red Avila, Gabriel Bernadett-Shapiro, Anna-Luisa Brakman, Tim Brooks, Miles Brundage, Chelsea Carlson, Derek Chen, Hyung Won Chung, Jeremiah Currier, Daniel Kokotajlo, David Dohan, Adrien Ecoffet, Juston Forte, Vik Goel, Ryan Greene, Johannes Heidecke, Alan Hi

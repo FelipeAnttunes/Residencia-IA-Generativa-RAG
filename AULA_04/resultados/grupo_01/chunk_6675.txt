@@ -1,0 +1,7 @@
+oss. B crit is measured empirically from the data shown in Figure 18, but it is also roughly predicted by the gradient noise scale, as in [MKAT18].
+
+<!-- image -->
+
+<!-- formula-not-decoded -->
+
+and s

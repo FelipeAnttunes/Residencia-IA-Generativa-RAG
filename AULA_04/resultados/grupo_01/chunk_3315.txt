@@ -1,0 +1,3 @@
+trols, and monitoring for abuse
+
+3 We intentionally focus on these two versions instead of a comparison to the base GPT-4 model, since the base model proved challenging for domain expert red teamers t

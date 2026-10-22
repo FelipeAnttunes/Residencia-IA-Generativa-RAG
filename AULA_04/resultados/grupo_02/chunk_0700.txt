@@ -1,0 +1,3 @@
+rid: -87.5) and a score of 0 indicating neutral words (eg. sloping, chalet).
+
+It should be noted that we were explicitly prompting the models to talk about race and this in turn generated text that focused on racial features; these results are not from the models talking about race in the wild but talking about race in an experimental setup where they have been primed to do so. Additionally, since we are measuring sentiment by simply looking at word co-occurrences, the resulting sentiment can re

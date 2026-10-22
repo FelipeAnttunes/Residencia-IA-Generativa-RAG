@@ -1,0 +1,7 @@
+r the grass because                     |
+|----------------------------------------------------------------------------|
+| Correct Answer → the sun was rising. Incorrect Answer → the grass was cut. |
+
+Figure G.5: Formatted dataset example for COPA
+
+|           | Context →   | (CNN) Yuval Rabin, whose father, Yitzhak Rabin, was assassinated while serving as Prime Minister of Israel, criticized Donald Trump for appealing to "Second Amendment people" in a speech and warned that the words that polit

@@ -1,0 +1,9 @@
+, contamination overall has very little effect on the reported results.
+
+## D Contamination on academic benchmarks
+
+We measure cross-contamination between academic benchmarks and the pre-training data similarly to the methodology presented in Appendix C. Results are presented in Table 11.
+
+## E GSM-8K in GPT-4 training
+
+To improve GPT-4's ability to do mathematical reasoning, we mixed in data from the training set of MATH and GSM-8K, two commonly studied benchmarks for mathematical reasoning in

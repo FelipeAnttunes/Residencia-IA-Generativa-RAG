@@ -1,0 +1,5 @@
+hub.com/openai/evals)
+
+## GPT-4 3-shot accuracy on MMLU across languages
+
+Figure 5. Performance of GPT-4 in a variety of languages compared to prior models in English on MMLU. GPT-4 outperforms the En

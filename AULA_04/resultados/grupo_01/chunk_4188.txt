@@ -1,0 +1,5 @@
+ummarization work of Stiennon et al. (2020) researcher-researcher agreement was 73 ± 4% .
+
+## 3.5 Models
+
+We start with the GPT-3 pretrained language models from Brown et al. (2020). These models are

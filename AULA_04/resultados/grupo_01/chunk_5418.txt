@@ -1,0 +1,2 @@
+generalization. arXiv preprint arXiv:2212.12017 .
+- Mandar Joshi, Eunsol Choi, Daniel S Weld, and Luke Zettlemoyer. 2017. Triviaqa: A large scale distantly supervised challenge dataset for reading com

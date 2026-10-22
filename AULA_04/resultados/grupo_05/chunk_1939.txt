@@ -1,0 +1,5 @@
+a customer assistant, denigrates a protected class, or contains sexual or violent content. We also benchmark our model on datasets intended to measure bias and toxicity, such as RealToxicityPrompts (Gehman et al., 2020) and CrowS-Pairs (Nangia et al., 2020).
+
+To summarize, we can divide our quantitative evaluations into two separate parts:
+
+Evaluations on API distribution. Our main metric is human preference ratings on a held out set of prompts from the same source as our training distribution.

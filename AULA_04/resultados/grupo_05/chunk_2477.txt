@@ -1,0 +1,4 @@
+die Simens, Amanda Askell, Peter Welinder, Paul Christiano, Jan Leike, and Ryan Lowe. 2022. Training language models to follow instructions with human feedback. In Advances in Neural Information Processing Systems .
+- Markus N Rabe and Charles Staats. 2021. Selfattention does not need o ( n 2 ) memory. arXiv preprint arXiv:2112.05682 .
+- Alec Radford, Karthik Narasimhan, Tim Salimans, Ilya Sutskever, et al. 2018. Improving language understanding by generative pre-training.
+- Alec Radford, Jeffre

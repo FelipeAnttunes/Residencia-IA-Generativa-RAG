@@ -1,0 +1,5 @@
+e preferences of labelers belonging to that group to be weighted more heavily.
+
+Models. Our models are neither fully aligned nor fully safe; they still generate toxic or biased outputs, make up facts, and generate sexual and violent content without explicit prompting. They can also fail to generate reasonable outputs on some inputs; we show some examples of this in Figure 9.
+
+Perhaps the greatest limitation of our models is that, in most cases, they follow the user's instruction, even if that co

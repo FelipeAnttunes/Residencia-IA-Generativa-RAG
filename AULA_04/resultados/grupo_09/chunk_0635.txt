@@ -1,0 +1,31 @@
+Figure G.10: Formatted dataset example for ANLI R3
+
+```
+Context → Question: George wants to warm his hands quickly by rubbing them. Which skin surface will produce the most heat? Answer: Correct Answer → dry palms Incorrect Answer → wet palms Incorrect Answer → palms covered with oil Incorrect Answer → palms covered with lotion
+```
+
+Figure G.11: Formatted dataset example for ARC (Challenge). When predicting, we normalize by the unconditional probability of each answer as described in 2.
+
+Figure G.12: Formatted dataset example for SAT Analogies
+
+| Context →          | lull is to trust as      |
+|--------------------|--------------------------|
+| Correct Answer →   | cajole is to compliance  |
+| Incorrect Answer → | balk is to fortitude     |
+| Incorrect Answer → | betray is to loyalty     |
+| Incorrect Answer → | hinder is to destination |
+| Incorrect Answer → | soothe is to passion     |
+
+Grace was
+
+sweater
+
+Grace was
+
+jacket
+
+looks
+
+Correct Context
+
+Incorrect Context

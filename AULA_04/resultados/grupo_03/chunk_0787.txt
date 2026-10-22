@@ -1,0 +1,9 @@
+022.
+- [87] E. van Inwegen, Z. Munyikwa, and J. J. Horton, 'Algorithmic Writing Assistance on Jobseekers' Resumes Increases Hires,' Jan. 2023.
+- [88] A. Ziegler, E. Kalliamvakou, S. Simister, G. Sittampalam, A. Li, A. Rice, D. Rifkin, and E. Aftandilian, 'Productivity Assessment of Neural Code Completion,' May 2022.
+- [89] S. Noy and W. Zhang, 'Experimental evidence on the productivity effects of generative artificial intelligence,' Available at SSRN 4375283 , 2023.
+- [90] S. Peng, E. Kalliamvakou, P. Cihon, and M. Demirer, 'The impact of ai on developer productivity: Evidence from github copilot,' arXiv preprint arXiv:2302.06590 , 2023.
+- [91] D. Acemoglu and P. Restrepo, 'Demographics and Automation,' The Review of Economic Studies , vol. 89, pp. 1-44, Jan. 2022.
+- [92] Partnership on AI, 'AI and Job Quality,' tech. rep., Partnership on AI, Sept. 2022.
+- [93] 'OpenAI Charter.' https://openai.com/charter, Apr. 2018.
+- [94] S. Armstrong, N. Bostrom, and C. Shulman, 'Racing to the preci

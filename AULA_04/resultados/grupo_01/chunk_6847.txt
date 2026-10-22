@@ -1,0 +1,5 @@
+r a given model size when training on different sized datasets.
+
+## D.2 Universal Transformers
+
+We compare the performance of standard Transformers to recurrent Transformers [DGV + 18] in Figure 17. T

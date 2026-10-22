@@ -1,0 +1,9 @@
+arroll Wainwright, Lilian Weng, Kai Xiao, Chong Zhang, Barret Zoph
+
+## Foundational RLHF and InstructGPT work 11
+
+Diogo Almeida, Joost Huizinga, Roger Jiang, Jan Leike, Stephanie Lin, Ryan Lowe, Pamela Mishkin, Dan Mossing, Long Ouyang, Katarina Slama, Carroll Wainwright, Jeff Wu, Kai Xiao, Marvin Zhang
+
+## Flagship training runs 11
+
+Greg Brockman, Liam Fedus, Johannes Heidecke, Joost Huizinga, Roger Jiang, Kyle Kosic, Luke Metz, Ashvin Nair, Jiayi Weng, Chong Zhang, Shengjia Zhao, Barret Zoph

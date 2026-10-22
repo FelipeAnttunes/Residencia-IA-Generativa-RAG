@@ -1,0 +1,1 @@
+arXiv preprint arXiv:1701.06538 , 2017. - [18] Barret Zoph, Irwan Bello, Sameer Kumar, Nan Du, Yanping Huang, Jeff Dean, Noam Shazeer, and William Fedus. ST-MoE: Designing stable and transferable sparse expert models.

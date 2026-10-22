@@ -1,0 +1,4 @@
+| 1.85%         |
+| Certified Sommelier (theory knowledge)                    |          298 | 8.72%           | 86.24%        | 86.40%                      | 84.62%                      | 0.18%         |
+| SAT Math (MCQ)                                            |           58 | 6.90%           | 87.93%        | 87.04%                      | 100.00%                     | -1.02%        |
+| AP Calculus BC (MCQ)                                      |           45 | 6.67%           |

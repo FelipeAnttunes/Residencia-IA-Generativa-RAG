@@ -1,0 +1,1 @@
+. Amodei, T. Brown, J. Kaplan, S. McCandlish, C. Olah, and J. Clark, 'Predictability and Surprise in Large Generative Models,' in 2022 ACM Conference on Fairness, Accountability, and Transparency , pp

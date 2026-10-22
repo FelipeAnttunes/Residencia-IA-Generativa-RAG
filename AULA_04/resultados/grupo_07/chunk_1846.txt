@@ -1,0 +1,2 @@
+1. The model helped speed up development of robust, unambiguous taxonomies needed for content classification (i.e. content policies). This included classifying test sets when prompted with a taxonomy, enabling an assessment of prompts that it labeled incorrectly by identifying gaps in the taxonomy that led to the incorrect label.
+2. The model helped facilitate the labeling of training data that was fed into classifier training; the model demonstrated high performance on few-shot classification, which helped to bootstrap the creation of labeled data for human review.

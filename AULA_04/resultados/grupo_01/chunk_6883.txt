@@ -1,0 +1,7 @@
+arly-stopped performance; we have not seen this surprising result in other experiments.
+
+<!-- image -->
+
+## List of Figures
+
+|   1 | Summary of simple power laws. . . . . . . . . . . . . . . . . . . .

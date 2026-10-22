@@ -1,0 +1,9 @@
+|   82.8 | 52.3   |        84.2 |         77.0 | 78.9    | 56.0    | 60.2   |
+
+When training a 65B-parameter model, our code processes around 380 tokens/sec/GPU on 2048 A100 GPU with 80GB of RAM. This means that training over our dataset containing 1.4T tokens takes approximately 21 days.
+
+## 3 Main results
+
+Following previous work (Brown et al., 2020), we consider zero-shot and few-shot tasks, and report results on a total of 20 benchmarks:
+
+- Zero-shot. We provide a textual description of the

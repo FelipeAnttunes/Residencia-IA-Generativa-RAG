@@ -1,0 +1,3 @@
+ions
+
+Methodology. The behavior of our InstructGPT models is determined in part by the human feedback obtained from our contractors. Some of the labeling tasks rely on value judgments that may be impa

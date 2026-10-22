@@ -1,0 +1,3 @@
+## Labeler demonstration  
+-The jobless rate went from 15% in April to 8.4% in August.  
+-Jobless claims have increased from 860,000 to 870,000.

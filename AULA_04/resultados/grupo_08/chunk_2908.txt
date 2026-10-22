@@ -1,0 +1,1 @@
+Recurrent neural network based language model. In Interspeech , pages 1045-1048. Makuhari.

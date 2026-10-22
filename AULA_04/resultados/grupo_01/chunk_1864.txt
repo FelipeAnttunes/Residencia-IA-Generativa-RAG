@@ -1,0 +1,1 @@
+ing 13 -gram as well as a 200 character window around it, splitting the original document into pieces. For filtering purposes we define a gram as a lowercase, whitespace delimited word with no punctua

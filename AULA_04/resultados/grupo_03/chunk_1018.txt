@@ -1,0 +1,13 @@
+coefficient that leads to a significant improvement on DROP and SQuAD and not much regression on validatoin reward.
+
+<!-- image -->
+
+Figure 34: Evaluation on public NLP datasets as a function of KL reward coefficient. Increasing the KL coefficient does not fully mitigate the regressions on DROP and SQuAD.
+
+<!-- image -->
+
+Table 14: Automatic evaluations
+
+|               |             |               | GPT models   | GPT models   | GPT models   | SFT models   | SFT models   | SFT models   | PPO models   | PPO models   | PPO models   | PPO + ptx models   | PPO + ptx models   | PPO + ptx models   |
+|---------------|-------------|---------------|--------------|--------------|--------------|--------------|--------------|--------------|--------------|--------------|--------------|--------------------|--------------------|--------------------|
+| Task          | Metric      | Prompt        | XL           | 6b           | 175b         | XL           | 6b           | 175b         | XL

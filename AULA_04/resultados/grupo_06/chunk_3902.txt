@@ -1,0 +1,5 @@
+) . During training, W 0 is frozen and does not receive gradient updates, while A and B contain trainable parameters. Note both W 0 and ∆ W = BA are multiplied with the same input, and their respective output vectors are summed coordinate-wise. For h = W 0 x , our modified forward pass yields:
+
+<!-- formula-not-decoded -->
+
+We illustrate our reparametrization in Figure 1. We use a random Gaussian initialization for A and zero for B , so ∆ W = BA is zero at the beginning of training. We then sca

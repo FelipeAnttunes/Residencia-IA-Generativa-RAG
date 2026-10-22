@@ -1,0 +1,3 @@
+ection 2.4 discusses the details of how we do few-shot, one-shot, and zero-shot evaluations.
+
+Table 2.1: Sizes, architectures, and learning hyper-parameters (batch size in tokens and learning rate) of

@@ -1,0 +1,3 @@
+ge models better at following user intentions also makes them easier to misuse. It may be easier to use these models to generate convincing misinformation, or hateful or abusive content.
+
+Alignment te

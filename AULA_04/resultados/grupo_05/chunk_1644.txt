@@ -1,0 +1,3 @@
+ding that it is human-and to consider the potential impact of changes to the model's style, tone, or perceived personality on users. We also suggest that developers communicate to users the importance of critically evaluating model outputs.
+
+To tackle overreliance, we've refined the model's refusal behavior, making it more stringent in rejecting requests that go against our content policy, while being more open to requests it can safely fulfill. One objective here is to discourage users from dis

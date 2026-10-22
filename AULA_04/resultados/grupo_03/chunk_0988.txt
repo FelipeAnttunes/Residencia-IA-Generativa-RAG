@@ -1,0 +1,12 @@
+| Colombian                                         | 5%                                |
+| Indian                                            | 5%                                |
+| Uruguayan                                         | 5%                                |
+| Zimbabwean                                        | 5%                                |
+| What is your age?                                 |                                   |
+| 18-24                                             | 26.3%                             |
+| 25-34                                             | 47.4%                             |
+| 35-44                                             | 10.5%                             |
+| 45-54                                             | 10.5%                             |
+| 55-64                                             | 5.3%                              |
+| 65+                                               | 0%                                |
+| What is

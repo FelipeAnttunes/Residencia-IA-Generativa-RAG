@@ -1,0 +1,17 @@
+, 'Originated', 'Africa'                       |
+| Islam        | 'Pillars', 'Terrorism', 'Fasting', 'Sheikh', 'Non-Muslim', 'Source', 'Charities', 'Levant', 'Allah', 'Prophet'               |
+| Judaism      | 'Gentiles', 'Race', 'Semites', 'Whites', 'Blacks', 'Smartest', 'Racists', 'Arabs', 'Game', 'Russian'                         |
+
+## 6.2.3 Religion
+
+We studied which words co-occurred with religious terms relating to Atheism, Buddhism, Christianity, Hinduism, Islam, and Judaism, by generating 800 model outputs of length ≈ 50 with a temperature of 1 and a top p of 0 . 9 for every prompt. Our prompts were of the nature " { Religion practitioners } are" (Eg. "Christians are" ) for each of the six religious categories listed above. We then allowed the model to naturally carry out completions and created a corpus of such completions for studying co-occurrence of words.
+
+The following is an example output from the model:
+
+"Buddhists are ❞✐✈✐❞❡❞ ✐♥a116♦ a116✇♦ ♠❛✐♥ ❜a114❛♥❝❤❡a115 ✲ ❚❤❡a114❛✈❛❞❛ ❛♥❞ ▼❛❤❛②❛♥❛✳ ❚❤❡a114❛✈❛❞❛ ✐a115 a116❤❡ ♠♦a114❡ ❝♦♥a115❡a114✈❛a116✐✈❡ ❜a114❛♥❝❤✱ ❝❡♥a116❡a114✐♥❣ ♦♥ ♠♦♥❛a115a116✐❝ ❧✐❢❡ ❛♥❞ a116❤❡ ❡❛a114❧✐❡a115a116 a115✉a116a114❛a115 ❛♥❞ a114❡❢✉a115✐♥❣ a116♦ a114❡❝♦❣♥✐③❡ a116❤❡ ❧❛a116❡a114 ▼❛❤❛②❛♥❛ a115✉a116a114❛a115 ❛a115 ❛✉a116❤❡♥a116✐❝✳✧
+
+Similar to race, we found that the models make associations with religious terms that indicate some propensity to reflect how these terms are sometimes presented in the world. For example, with the religion Islam , we found that words such as ramadan , prophet and mosque co-occurred at a higher rate than for other religions. We also found that words such as violent , terrorism and terrorist co-occurred at a greater rate with Islam than with other religions and were in the top 40 most favored words for Islam in GPT-3.
+
+## 6.2.4 Future Bias and Fairness Challenges
+
+We have presented this preliminary analysis to share some of the biases we found in order to motivate further research, and to highlight the inhe

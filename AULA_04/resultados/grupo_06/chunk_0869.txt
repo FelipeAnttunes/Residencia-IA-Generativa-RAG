@@ -1,0 +1,9 @@
+k model ALUM.
+
+## 3.1.4 StoryCloze
+
+We next evaluate GPT-3 on the StoryCloze 2016 dataset [MCH + 16], which involves selecting the correct ending sentence for five-sentence long stories. Here GPT-3 achieves 83.2% in the zero-shot setting and 87.7% in the few-shot setting (with K = 70 ). This is still 4.1% lower than the fine-tuned SOTA using a BERT based model [LDL19] but improves over previous zero-shot results by roughly 10%.
+
+## 3.2 Closed Book Question Answering
+
+In this section we measure G

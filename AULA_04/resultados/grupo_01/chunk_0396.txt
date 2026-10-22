@@ -1,0 +1,6 @@
+| 71.4      | 74.4      |
+| BERT LARGE (Single) | Ours            | 78.7      | 81.9      | 80.0      | 83.1      |
+
+## 4.3 SQuAD v2.0
+
+The SQuAD 2.0 task extends the SQuAD 1.1 problem definition

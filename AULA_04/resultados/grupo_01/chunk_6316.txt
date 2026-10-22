@@ -1,0 +1,1 @@
+gnificant differences in performance between them. We have the flexibility to adjust the number of retrieved documents at test time, which can affect performance and runtime. Figure 3 (left) shows tha

@@ -1,0 +1,7 @@
+-- image -->
+
+Figure 32: Bias results on Winogender and CrowS-Pairs.
+
+<!-- image -->
+
+Figure 33: Evaluation on public NLP datasets as a function of pretraining loss coefficient. There is a pretraining

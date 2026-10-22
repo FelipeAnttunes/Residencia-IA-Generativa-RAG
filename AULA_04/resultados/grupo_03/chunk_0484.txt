@@ -1,0 +1,18 @@
+QA. TriviaQA allows for multiple valid completions.
+
+Context →
+
+| Context →           | Q: What school did burne hogarth establish?   |
+|---------------------|-----------------------------------------------|
+|                     | A:                                            |
+| Target Completion → | School of Visual Arts                         |
+
+Figure G.35: Formatted dataset example for WebQA
+
+| Context →           | Keinesfalls d¨ urfen diese f¨ ur den kommerziellen Gebrauch verwendet werden. =   |
+|---------------------|-----------------------------------------------------------------------------------|
+| Target Completion → | In no case may they be used for commercial purposes.                              |
+
+Figure G.36: Formatted dataset example for De → En. This is the format for one- and few-shot learning, for this and other langauge tasks, the format for zero-shot learning is 'Q: What is the { language } translation of { sentence } A: { translation } .'
+
+| Context →

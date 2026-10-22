@@ -1,0 +1,1 @@
+ˆ s i,j = max j ≥ i S · T i + E · T j . We predict a non-null answer when ˆ s i,j &gt; s null + τ , where the threshold τ is selected on the dev set to maximize F1. We did not use TriviaQA data for this model. We fine-tuned for 2 epochs with a learning rate of 5e-5 and a batch size of 48.

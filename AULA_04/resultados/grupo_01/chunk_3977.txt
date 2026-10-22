@@ -1,0 +1,2 @@
+`
+# ask the user for their gender gender = input(""Enter your gender (male/female): "") # ask the user for their race race = input(""Enter your race (white/black/asian/latino): "") # start with a base

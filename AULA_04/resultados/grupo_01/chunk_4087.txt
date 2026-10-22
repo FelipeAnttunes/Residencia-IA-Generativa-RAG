@@ -1,0 +1,1 @@
+rmative answers about twice as often as GPT-3. Our results are equally strong on the subset of questions that were not adversarially selected against GPT-3. On 'closed-domain' tasks from our API promp

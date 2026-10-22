@@ -1,0 +1,4 @@
+shot setting, there are 15 additional French / English pairs.
+- Summaries are judged via their ROUGE-L scores with respect to a set of reference summaries.
+
+Figure 26: CNN/DM: prompting, examples, and

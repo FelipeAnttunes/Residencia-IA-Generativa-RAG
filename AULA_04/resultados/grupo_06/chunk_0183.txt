@@ -1,0 +1,3 @@
+ddings are an integral part of modern NLP systems, offering significant improvements over embeddings learned from scratch (Turian et al., 2010). To pretrain word embedding vectors, left-to-right language modeling objectives have been used (Mnih and Hinton, 2009), as well as objectives to discriminate correct from incorrect words in left and right context (Mikolov et al., 2013).
+
+These approaches have been generalized to coarser granularities, such as sentence embeddings (Kiros et al., 2015; Loge

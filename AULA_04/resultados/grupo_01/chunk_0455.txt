@@ -1,0 +1,4 @@
+) |          |           |
+| Embeddings                          | 91.0     | -         |
+| Second-to-Last Hidden               | 95.6     | -         |
+| Last Hidden                         | 94.9

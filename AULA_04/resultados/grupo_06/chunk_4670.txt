@@ -1,0 +1,9 @@
+of thumb was used for most runs:
+
+<!-- formula-not-decoded -->
+
+We expect that this formula could be improved. There may be a dependence on network width, likely set by the initialization scale. The formula also breaks down for N &gt; 10 10 parameters. Nevertheless, we found that it works sufficiently well for the models we considered.
+
+## D.7 Fit Details and Power Law Quality
+
+We experimented with a number of functional forms for the fits to L ( N ) , L ( C ) , and L ( D ) ; the power-law fits

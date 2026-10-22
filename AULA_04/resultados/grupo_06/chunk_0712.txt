@@ -1,0 +1,4 @@
+------------------|---------------------|---------------------|
+| Jared Kaplan †              | Prafulla Dhariwal           | Prafulla Dhariwal           | Arvind Neelakantan     | Pranav Shyam        | Girish Sastry       |
+| Amanda Askell               | Sandhini Agarwal            | Sandhini Agarwal            | Ariel Herbert-Voss     | Gretchen Krueger    | Tom Henighan        |
+| Rewon Child                 | Aditya Ramesh               | Aditya Ramesh               | Daniel M. Ziegler

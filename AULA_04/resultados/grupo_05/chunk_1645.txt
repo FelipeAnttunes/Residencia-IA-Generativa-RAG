@@ -1,0 +1,3 @@
+One objective here is to discourage users from disregarding the model's refusals.
+
+However, it's worth noting that GPT-4 still displays a tendency to hedge in its responses. Some of our early studies suggest that this epistemic humility may inadvertently foster overreliance, as users develop trust in the model's cautious approach. It's crucial to recognize that the model isn't always accurate in admitting its limitations, as evidenced by its tendency to hallucinate. Additionally, users might gro

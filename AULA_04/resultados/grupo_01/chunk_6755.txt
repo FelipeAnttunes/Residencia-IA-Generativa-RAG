@@ -1,0 +1,3 @@
+a problem with overfitting, even if the training process never re-uses any data!
+
+According to Figure 1, we expect that when we are bottlenecked by the dataset size (ie by overfitting), the loss shou

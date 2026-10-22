@@ -1,0 +1,7 @@
+se the letters in a word.
+
+Figure 3.11: Few-shot performance on the five word scrambling tasks for different sizes of model. There is generally smooth improvement with model size although the random insertion task shows an upward slope of improvement with the 175B model solving the task the majority of the time. Scaling of one-shot and zero-shot performance is shown in the appendix. All tasks are done with K = 100 .
+
+<!-- image -->
+
+In the one-shot setting, performance is significantly weaker (d

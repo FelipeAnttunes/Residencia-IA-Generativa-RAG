@@ -1,0 +1,4 @@
+----|------------|
+| Tasks       | MNLI-m (Acc) | QNLI (Acc) | MRPC (Acc) | SST-2 (Acc) | SQuAD (F1) |
+| BERT BASE   | 84.4         | 88.4       | 86.7       | 92.7        | 88.5       |
+| No NSP

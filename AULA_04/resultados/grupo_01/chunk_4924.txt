@@ -1,0 +1,3 @@
+score appeared to be insensitive to the exact values of pretraining loss coefficient in our ablation studies.
+
+We further investigate whether increasing the coefficient of KL reward ( β in Equation 2

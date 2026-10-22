@@ -1,0 +1,5 @@
+he same pretraining data, fine-tuning scheme, and hyperparameters as BERTBASE:
+
+No NSP : A bidirectional model which is trained using the 'masked LM' (MLM) but without the 'next sentence prediction' (NSP) task.
+
+LTR&amp;NoNSP : A left-context-only model which is trained using a standard Left-to-Right (LTR) LM, rather than an MLM. The left-only constraint was also applied at fine-tuning, because removing it introduced a pre-train/fine-tune mismatch that degraded downstream performance. Additional

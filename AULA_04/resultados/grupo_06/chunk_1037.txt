@@ -1,0 +1,4 @@
+strument. An example of a sentence that uses the word Gigamuru is: ■ ❤❛✈❡ ❛ ●✐❣❛♠✉a114✉ a116❤❛a116 ♠② ✉♥❝❧❡ ❣❛✈❡ ♠❡ ❛a115 ❛ ❣✐❢a116✳ ■ ❧♦✈❡ a116♦ ♣❧❛② ✐a116 ❛a116 ❤♦♠❡✳ To "screeg" something is to swing a sword at it. An example of a sentence that uses the word screeg is: ❲❡ a115❝a114❡❡❣❤❡❞ ❛a116 ❡❛❝❤ ♦a116❤❡a114 ❢♦a114 a115❡✈❡a114❛❧ ♠✐♥✉a116❡a115 ❛♥❞ a116❤❡♥ ✇❡ ✇❡♥a116 ♦✉a116a115✐❞❡ ❛♥❞ ❛a116❡ ✐❝❡ ❝a114❡❛♠✳
+```
+
+Figure 3.16: Representative GPT-3 completions for the few-shot task of using a new

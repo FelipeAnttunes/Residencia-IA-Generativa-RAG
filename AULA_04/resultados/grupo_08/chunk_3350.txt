@@ -1,0 +1,11 @@
+|
+|-------------------|------------|------------|-----------|-----------|--------|-------------|
+| Model             | B-1        | QB-1       | R-L       | B-1       | Label  | Label       |
+| SotA              | -          | -          | 49.8 *    | 49.9 *    | 76.8   | 92.2 *      |
+| BART              | 15.1       | 19.7       | 38.2      | 41.6      | 64.0   | 81.1        |
+| RAG-Tok. RAG-Seq. | 17.3       | 22.2       | 40.1      | 41.5      | 72.5   | 89.5        |
+|                   | 14.7       | 21.4       | 40.8      | 44.2      | 72.5   | 89.5        |
+
+## 4.2 Abstractive Question Answering
+
+As shown in Table 2, RAG-Sequence outperforms BART on Open MS-MARCO NLG by 2.6 Bleu points and 2.6 Rouge-L points.

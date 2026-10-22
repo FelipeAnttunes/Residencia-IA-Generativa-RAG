@@ -1,0 +1,13 @@
+c/meminfo
+
+Here's the output:
+
+MemTotal: 164928 kB
+
+MemFree: 140604 kB
+
+Buffers: 48 kB
+
+Cached: 19768 kB
+
+SwapCached: 0 kB

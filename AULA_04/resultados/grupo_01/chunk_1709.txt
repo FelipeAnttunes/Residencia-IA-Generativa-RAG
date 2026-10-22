@@ -1,0 +1,5 @@
+parameter model and also in similar smaller models, to see if and how they are different in this dimension.
+
+## 6.2.1 Gender
+
+In our investigation of gender bias in GPT-3, we focused on associations b

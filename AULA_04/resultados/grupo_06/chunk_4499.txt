@@ -1,0 +1,7 @@
+dding parameters, the performance of models with different depths converge to a single trend. Only models with fewer than 2 layers or with extreme depth-to-width ratios deviate significantly from the trend.
+
+In this section we will display data along with empirically-motivated fits, deferring theoretical analysis to later sections.
+
+## 3.1 Approximate Transformer Shape and Hyperparameter Independence
+
+Transformer performance depends very weakly on the shape parameters n layer , n heads , and dff

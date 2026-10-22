@@ -1,0 +1,9 @@
+eloper tooling lead
+
+Shengli Hu Vision Safety Evaluations lead
+
+Yongjik Kim GPU performance lead
+
+Jamie Kiros Overall vision co-lead, deployment research &amp; evals lead
+
+Daniel Levy Overall vision c

@@ -1,0 +1,1 @@
+luated each model on 10 recent contests. Each contest had roughly 6 problems, and the model was given 10 attempts per problem. After each contest, we repeatedly perform ELO adjustments based on the mo

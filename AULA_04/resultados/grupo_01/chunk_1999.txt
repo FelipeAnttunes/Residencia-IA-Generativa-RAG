@@ -1,0 +1,3 @@
+for the experiments investigating human detection of ∼ 500 word model generated news articles. Participants were excluded due to internet check fails.
+
+| Model      |   Participants Recruited |   Part

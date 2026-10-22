@@ -1,0 +1,3 @@
+(as a paid job), and who they received them from. Some crucial caveats apply:
+
+First, we are aligning to demonstrations and preferences provided by our training labelers, who directly produce the data

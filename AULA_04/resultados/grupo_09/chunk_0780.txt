@@ -1,0 +1,4 @@
+| DROP [58] (F1 score)                                              | 80.9                       | 64.1                         | 70.8                                          | 88.4                                                         |
+| Reading comprehension& arithmetic.                                | 3-shot                     | 3-shot                       | 1-shot PaLM [3]                               | QDGAT [59]                                                   |
+| GSM-8K [60]                                                       | 92.0% ∗                    | 57.1%                        | 58.8%                                         | 87.3%                                                        |
+| Grade-school mathematics questions                                | 5-shot chain-of-thought    | 5-shot                       | 8-shot Minerva [61]                           | Chinchilla + SFT+ORM-RL, ORMreranking [62]                   |

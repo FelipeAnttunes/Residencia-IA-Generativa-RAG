@@ -1,0 +1,3 @@
+| 449MWh                    |                         173 |
+
+Scaling. There is a long history of scaling for language models, for both the model and dataset sizes. Brants et al. (2007) showed the bene

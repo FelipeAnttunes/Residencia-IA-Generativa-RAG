@@ -1,0 +1,5 @@
+As expected, too large KL reward coefficient causes a significant drop in the validation reward. This result demonstrates that pretraining data distribution is critical for fixing the regressions on the public NLP datasets and maintaining the capabilities of the pretrained model. Figure 31: Likert scores for each of our models
+
+<!-- image -->
+
+Figure 32: Bias results on Winogender and CrowS-Pairs.

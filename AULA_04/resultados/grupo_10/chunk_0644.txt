@@ -1,0 +1,19 @@
+## 2.1 Parameter and Compute Scaling of Transformers  
+We parameterize the Transformer architecture using hyperparameters n layer (number of layers), d model (dimension of the residual stream), dff (dimension of the intermediate feed-forward layer), d attn (dimension of the attention output), and n heads (number of attention heads per layer). We include n ctx tokens in the input context, with n ctx = 1024 except where otherwise noted.  
+We use N to denote the model size, which we define as the number of non-embedding parameters  
+<!-- formula-not-decoded -->  
+where we have excluded biases and other sub-leading terms. Our models also have n vocab d model parameters in an embedding matrix, and use n ctx d model parameters for positional embeddings, but we do not include these when discussing the 'model size' N ; we will see that this produces significantly cleaner scaling laws.  
+Evaluating a forward pass of the Transformer involves roughly  
+<!-- formula-not-decoded -->  
+add-multiply operations, where the factor of two comes from the multiply-accumulate operation used in matrix multiplication. A more detailed per-operation parameter and compute count is included in Table 1.  
+Table 1 Parameter counts and compute (forward pass) estimates for a Transformer model. Sub-leading terms such as nonlinearities, biases, and layer normalization are omitted.  
+| Operation             | Parameters                               | FLOPs per Token                         |
+|-----------------------|------------------------------------------|-----------------------------------------|
+| Embed                 | ( n vocab + n ctx ) d model              | 4 d model                               |
+| Attention: QKV        | n layer d model 3 d attn                 | 2 n layer d model 3 d attn              |
+| Attention: Mask       | -                                        | 2 n layer n ctx d attn                  |
+| Attention: Project    | n layer d attn d model                   | 2 n layer d attn d embd                 |
+| Feedforward           | n layer 2 d model d ff                   | 2 n layer 2 d model d ff                |
+| De-embed              | -                                        | 2 d model n vocab                       |
+| Total (Non-Embedding) | N = 2 d model n layer (2 d attn + d ff ) | C forward = 2 N +2 n layer n ctx d attn |  
+For contexts and models with d model &gt; n ctx / 12 , the context-dependent computational cost per token is a relatively small fraction of the total compute. Since we primarily study models where d model ≫ n ctx / 12 , we do not include context-dependent terms in our training compute estimate. Accounting for the backwards pass (approximately twice the compute as the forwards pass), we then define the estimated non-embedding compute as C ≈ 6 N fl oating point operators per training token.

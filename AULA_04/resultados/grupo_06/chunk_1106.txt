@@ -1,0 +1,3 @@
+future work, and might come from grounding in the physical world to provide additional information, or from algorithmic improvements.
+
+A limitation, or at least uncertainty, associated with few-shot learning in GPT-3 is ambiguity about whether few-shot learning actually learns new tasks 'from scratch' at inference time, or if it simply recognizes and identifies tasks that it has learned during training. These possibilities exist on a spectrum, ranging from demonstrations in the training set that

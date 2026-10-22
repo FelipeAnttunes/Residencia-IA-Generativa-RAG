@@ -1,0 +1,3 @@
+he same pretraining data, fine-tuning scheme, and hyperparameters as BERTBASE:
+
+No NSP : A bidirectional model which is trained using the 'masked LM' (MLM) but without the 'next sentence prediction' (

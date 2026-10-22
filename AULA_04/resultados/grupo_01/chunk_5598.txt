@@ -1,0 +1,11 @@
+2 .then(response => response.json()) 3 .then(data => console.log(data));
+```
+
+## Write a regex to remove all the HTML tags in a python string.
+
+```
+re text)
+```
+
+```
+1 import 2 def removeHtmlTags(text

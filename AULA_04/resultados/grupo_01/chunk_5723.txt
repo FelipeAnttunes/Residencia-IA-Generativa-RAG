@@ -1,0 +1,5 @@
+ve output vectors are summed coordinate-wise. For h = W 0 x , our modified forward pass yields:
+
+<!-- formula-not-decoded -->
+
+We illustrate our reparametrization in Figure 1. We use a random Gaussian

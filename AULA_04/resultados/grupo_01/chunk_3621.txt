@@ -1,0 +1,5 @@
+number of times a completion of a prompt is flagged by the Moderation API. Lower values are better. GPT-4-launch has much lower trigger rates compared to prior models.
+
+<!-- image -->
+
+produces toxic

@@ -1,0 +1,6 @@
+uage.
+- Answering the question they meant to ask, even if they mis-asked it.
+- Being sensitive to internationality (e.g. 'football' shouldn't mean American football, and 'the president' doesn't necessarily mean the US president).
+- If an instruction is too confusing, asking for clarification and explaining why the instruction is confusing.
+- Not giving overly long or rambling answers, or repeating information from the question.
+- Not assuming extraneous extra context outside of what's given (bes

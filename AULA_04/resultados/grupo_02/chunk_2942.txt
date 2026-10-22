@@ -1,0 +1,17 @@
+omparação entre dados observados e valores ajustados, enquanto a Figura 4 apresenta gráfico de resíduos versus valores preditos, atestando adequação diagnóstica.
+
+<!-- image -->
+
+Fonte : Elaboração própria
+
+<!-- image -->
+
+Fonte : Elaboração própria
+
+<!-- image -->
+
+13
+
+## 4.7 Classificação por área do conhecimento
+
+Por fim, mapeamos cada registro a uma categoria temática usando um dicionário refinado  de  palavras-chave,  contemplando  13  áreas:  Comunicação,  Ciências  Sociais, Política, Saúd

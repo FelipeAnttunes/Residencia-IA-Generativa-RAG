@@ -1,0 +1,19 @@
+text sets up an expectation of a majestic image of the earth, but the image is actually something mundane and silly.
+
+Table 18: Example prompt demonstrating GPT-4's visual input capability.
+
+## GPT-4 visual input example, Moar Layers :
+
+User Can you explain why this is funny. Think about it step-by-step.
+
+<!-- image -->
+
+But unironically
+
+- GPT-4 The comic is satirizing the difference in approaches to improving model performance between statistical learning and neural networks.
+
+In statistical learning, the character is shown to be concerned with overfitting and suggests a series of complex and technical solutions, such as minimizing structural risk, reworking the loss function, and using a soft margin.
+
+In contrast, the neural networks character simply suggests adding more layers to the model. This is often seen as a common solution to improving performance in neural networks, but it's also considered a simplistic and brute-force approach.
+
+The humor comes from the contrast between t

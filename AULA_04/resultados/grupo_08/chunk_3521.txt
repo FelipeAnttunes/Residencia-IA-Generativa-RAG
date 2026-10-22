@@ -1,0 +1,1 @@
+After submission, We have ported our code to HuggingFace Transformers [66] 3 , which achieves equivalent performance to the previous version but is a cleaner and easier to use implementation. This version is also open-sourced. We also compress the document index using FAISS's compression tools, reducing the CPU memory requirement to 36GB.

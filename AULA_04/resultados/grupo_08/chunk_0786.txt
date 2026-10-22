@@ -1,0 +1,1 @@
+For example, 'Q: What is 6+(4*8)? A: 38'. The three 1 digit numbers are selected uniformly on [0 , 10) and the operations are selected uniformly from { +,-,* } .

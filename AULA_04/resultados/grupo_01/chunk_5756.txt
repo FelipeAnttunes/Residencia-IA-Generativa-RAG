@@ -1,0 +1,4 @@
+) for a fair comparison.
+
+| Model &Method         | # Trainable Parameters   | MNLI      | SST-2     | MRPC       | CoLA       | QNLI      | QQP       | RTE        | STS-B      |   Avg. |
+|-----------

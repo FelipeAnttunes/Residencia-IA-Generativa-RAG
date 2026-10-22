@@ -1,0 +1,4 @@
+rparameters                                        |   Fine-Tune |   PreEmbed | PreLayer                   |   BitFit |   Adapter H |     LoRA |
+|--------------------------------------------------------|-------------|------------|----------------------------|----------|-------------|----------|
+| Optimizer Batch Size # Epoch Warmup Tokens LR Schedule |             |            | AdamW 128 2 250,000 Linear |          |             |          |
+| Learning Rate

@@ -1,0 +1,7 @@
+ce only 15% of words are predicted in each batch rather than every word?
+
+Answer: The MLM model does converge slightly slower than the LTR model. However, in terms of absolute accuracy the MLM model begins to outperform the LTR model almost immediately.
+
+## C.2 Ablation for Different Masking Procedures
+
+In Section 3.1, we mention that BERT uses a mixed strategy for masking the target tokens when pre-training with the masked language model (MLM) objective. The following is an ablation study to ev

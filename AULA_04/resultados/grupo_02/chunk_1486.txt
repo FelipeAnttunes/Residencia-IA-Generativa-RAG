@@ -1,0 +1,3 @@
+by the nature of the material. Additionally, for vendor-managed workers, we have implemented ongoing workers' wellness surveys and support procedures that we regularly discuss with our vendors.
+
+demonstration data to finetune GPT-4 using supervised learning (SFT) to imitate the behavior in the demonstrations. We use the ranking data to train a reward model (RM), which predicts the average labeler's preference for a given output, and use this signal as a reward to fine-tune the GPT-4 SFT model u

@@ -1,0 +1,3 @@
+handle large inputs and outputs such as images, audio and video. Making generation less sequential is another research goals of ours.
+
+The code we used to train and evaluate our models is available at

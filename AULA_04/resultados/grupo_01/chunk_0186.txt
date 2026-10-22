@@ -1,0 +1,3 @@
+in small-data regimes [37].
+
+We trained a 4-layer transformer with d model = 1024 on the Wall Street Journal (WSJ) portion of the Penn Treebank [25], about 40K training sentences. We also trained it i

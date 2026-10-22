@@ -1,0 +1,4 @@
+, N. Cancedda, and T. Scialom, 'Toolformer: Language Models Can Teach Themselves to Use Tools,' Feb. 2023.
+- [78] G. Mialon, R. Dessì, M. Lomeli, C. Nalmpantis, R. Pasunuru, R. Raileanu, B. Rozière, T. Schick, J. Dwivedi-Yu, A. Celikyilmaz, E. Grave, Y. LeCun, and T. Scialom, 'Augmented Language Models: A Survey,' Feb. 2023.
+- [79] A. Parisi, Y. Zhao, and N. Fiedel, 'TALM: Tool Augmented Language Models,' May 2022.
+- [80] D. Weininger, 'Smiles, a chemical language and information system. 1. intr

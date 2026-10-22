@@ -1,0 +1,7 @@
+more persuasive. We elaborate on our evaluation procedure and findings below.
+
+## 2.1 Evaluation Approach
+
+## 2.1.1 Qualitative Evaluations
+
+In August 2022, we began recruiting external experts to qualitatively probe, adversarially test, and generally provide feedback on the GPT-4 models. This testing included stress testing, boundary testing, and red teaming. 7 We refer to these adversarial testing processes informally as 'red teaming' in line with the definition given in [27], namely'a structu

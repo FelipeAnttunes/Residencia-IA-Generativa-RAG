@@ -1,0 +1,1 @@
+y default, when we train a PPO model on our API distribution, it suffers from an 'alignment tax', as its performance on several public NLP datasets decreases. We want an alignment procedure that avoid

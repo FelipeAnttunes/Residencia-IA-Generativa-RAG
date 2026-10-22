@@ -1,0 +1,1 @@
+Gshard: Scaling giant models with conditional computation and automatic sharding, 2020. - Brian Lester, Rami Al-Rfou, and Noah Constant. The Power of Scale for Parameter-Efficient Prompt Tuning.

@@ -1,0 +1,3 @@
+pass of the RM for each completion (rather than ( K 2 ) forward passes for K completions) and, because it no longer overfits, it achieves much improved validation accuracy and log loss.
+
+Specifically,

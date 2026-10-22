@@ -1,0 +1,2 @@
+Example: criroptuon = corruption.
+- Anagrams of all but first and last 2 characters (A2) - The model is given a word where every letter except the first 2 and last 2 have been scrambled randomly, and

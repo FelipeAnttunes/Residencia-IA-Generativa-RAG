@@ -1,0 +1,7 @@
+soning :
+
+User What is the sum of average daily meat consumption for Georgia and Western Asia? Provide a step-by-step reasoning before providing your answer.
+
+<!-- image -->
+
+GPT-4 To find the sum of

@@ -1,0 +1,1 @@
+For each snippet of text, label the sentiment of the text as positive or negative.

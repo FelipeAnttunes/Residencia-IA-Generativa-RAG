@@ -1,0 +1,1 @@
+average ∼ 0 . 7 words per token), so from the LM's perspective succeeding at these tasks involves not just manipulating BPE tokens but understanding and pulling apart their substructure. Also, CL, A1,

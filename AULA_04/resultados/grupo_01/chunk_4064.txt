@@ -1,0 +1,3 @@
+ignment Research Center.
+
+Figure 1: Human evaluations of various models on our API prompt distribution, evaluated by how often outputs from each model were preferred to those from the 175B SFT model.

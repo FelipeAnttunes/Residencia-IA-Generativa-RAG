@@ -1,0 +1,9 @@
+d relative toxicity ratings for the RealToxicityPrompts experiment.
+
+<!-- image -->
+
+Figure 41: Win rates of PPO-ptx and SFT against 175B GPT-3 in RealToxicityPrompts.
+
+<!-- image -->
+
+## F Model samp

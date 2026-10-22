@@ -1,0 +1,1 @@
+- Sepp Hochreiter and Jürgen Schmidhuber. 1997. Long short-term memory.

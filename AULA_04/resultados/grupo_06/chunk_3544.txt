@@ -1,0 +1,9 @@
+f 0 . 1 and gradient clipping of 1 . 0 . We use 2 , 000 warmup steps, and vary the learning rate and batch size with the size of the model (see Table 2 for details).
+
+Figure 1: Training loss over train tokens for the 7B, 13B, 33B, and 65 models. LLaMA-33B and LLaMA65B were trained on 1.4T tokens. The smaller models were trained on 1.0T tokens. All models are trained with a batch size of 4M tokens.
+
+<!-- image -->
+
+## 2.4 Efficient implementation
+
+Wemake several optimizations to improve the train

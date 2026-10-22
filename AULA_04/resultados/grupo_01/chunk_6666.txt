@@ -1,0 +1,5 @@
+the data well, which is the most important justification for our L ( N,D ) ansatz.
+
+## 4.2 Results
+
+We regularize all our models with 10% dropout, and by tracking test loss and stopping once it is no

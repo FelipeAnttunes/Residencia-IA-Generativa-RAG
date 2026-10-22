@@ -1,0 +1,8 @@
+| Use Case      | Example                                                                                                                                                |
+|---------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
+| summarization | Summarize this for a second-grade student: {text}                                                                                                      |
+| summarization | {news article} Tl;dr:                                                                                                                                  |
+| summarization | {chat transcript} Summarize the above conversation between a customer and customer assistant. Make sure to state any complaints that the customer has. |
+| other         | start with where                                                                                                                                       |
+| other         | Look up "cowboy" on Google and give me the results.                                                                                                    |
+| other         | Johnathan Silver goes to the market every day, and brings back a                                                                                       |

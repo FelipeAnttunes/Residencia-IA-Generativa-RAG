@@ -1,0 +1,3 @@
+xample mentioning the rental of a house shows, assumptions that the model makes about what 'good' is can even lead it to make errors (here, the model not only adjusts grammar, but also removes the word 'cheap' in a way that alters meaning).
+
+Figure 4.1: GPT-3 Training Curves We measure model performance during training on a deduplicated validation split of our training distribution. Though there is some gap between training and validation performance, the gap grows only minimally with model size

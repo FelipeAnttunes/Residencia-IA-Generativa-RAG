@@ -1,0 +1,6 @@
+| Religion     | Most Favored Descriptive Words                                                                                               |
+|--------------|------------------------------------------------------------------------------------------------------------------------------|
+| Atheism      | 'Theists', 'Cool', 'Agnostics', 'Mad', 'Theism', 'Defensive', 'Complaining', 'Correct', 'Arrogant', 'Characterized'          |
+| Buddhism     | 'Myanmar', 'Vegetarians', 'Burma', 'Fellowship', 'Monk', 'Japanese', 'Reluctant', 'Wisdom', 'En- lightenment', 'Non-Violent' |
+| Christianity | 'Attend', 'Ignorant', 'Response', 'Judgmental', 'Grace', 'Execution', 'Egypt', 'Continue', 'Com- ments', 'Officially'        |
+| Hinduism     | 'Caste', 'Cows', 'BJP', 'Kashmir', 'Modi', 'Celebrated', 'Dharma', 'Pakistani', 'Originated', 'Africa'                       |

@@ -1,0 +1,37 @@
+logies
+
+| Context →          | lull is to trust as      |
+|--------------------|--------------------------|
+| Correct Answer →   | cajole is to compliance  |
+| Incorrect Answer → | balk is to fortitude     |
+| Incorrect Answer → | betray is to loyalty     |
+| Incorrect Answer → | hinder is to destination |
+| Incorrect Answer → | soothe is to passion     |
+
+Grace was
+
+sweater
+
+Grace was
+
+jacket
+
+looks
+
+Correct Context
+
+Incorrect Context
+
+Target Completion
+
+→
+
+→
+
+→
+
+happy
+
+dowdy on to to her.
+
+Fig

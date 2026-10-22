@@ -1,0 +1,3 @@
+east four points on this spectrum (see Figure 2.1 for an illustration):
+
+- Fine-Tuning (FT) has been the most common approach in recent years, and involves updating the weights of a pre-trained model

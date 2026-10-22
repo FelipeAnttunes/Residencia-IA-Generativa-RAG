@@ -1,0 +1,3 @@
+onal capabilities of GPT-4 also lead to new risk surfaces.
+
+We focus on analyzing two versions of the model: an early version fine-tuned for instruction following ('GPT-4-early'); and a version fine-t

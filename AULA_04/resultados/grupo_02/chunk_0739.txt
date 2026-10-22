@@ -1,0 +1,7 @@
+ini Agarwal, Amanda Askell, Girish Sastry, and Jack Clark wrote the paper.
+
+Sam McCandlish led the analysis of model scaling, and advised Tom Henighan and Jared Kaplan on their work.
+
+Alec Radford advised the project from an NLP perspective, suggested tasks, put the results in context, and demonstrated the benefit of weight decay for training.
+
+Ilya Sutskever was an early advocate for scaling large generative likelihood models, and advised Pranav, Prafulla, Rewon, Alec, and Aditya on their work.

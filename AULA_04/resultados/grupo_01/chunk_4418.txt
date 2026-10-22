@@ -1,0 +1,3 @@
+reward model conditioned on generating a small number of harmful behaviors.
+
+Comparisons are also not necessarily the most efficient way of providing an alignment signal. For example, we could have l

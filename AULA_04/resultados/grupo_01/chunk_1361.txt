@@ -1,0 +1,3 @@
+QA result is evaluated on the test server. See Section 4 for details on potential contamination issues on the PIQA test set.
+
+| Setting         | PIQA   | ARC (Easy)      | ARC (Challenge)   | OpenBoo

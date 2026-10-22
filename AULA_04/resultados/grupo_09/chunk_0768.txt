@@ -1,0 +1,5 @@
+| Medical Knowledge Self-Assessment Program                           | 75%                                   | 75%                              | 53% (below                      |
+| Codeforces Rating                                                   | 392 (below 5th)                       | 392 (below 5th)                  | 260 5th)                        |
+| AP Art History                                                      | 5 (86th - 100th)                      | 5 (86th - 100th)                 | 5 (86th - 100th)                |
+| AP Biology                                                          | 5 (85th - 100th)                      | 5 (85th - 100th)                 | 4 (62nd - 85th)                 |
+| AP Calculus BC                                                      | 4 (43rd - 59th)                       | 4 (43rd - 59th)                  | 1 (0th - 7th)                   |

@@ -1,0 +1,3 @@
+esired behavior (e.g. given a sequence of movie reviews followed by their sentiment, followed by one movie review without a sentiment, you can assume the task is to predict the sentiment of the final review), or by generating the start of a desired output (e.g. given 'There once was a wise frog named Julius,' you can assume the task is to continue the story).
+
+You will also be given several text outputs, intended to help the user with their task. Your job is to evaluate these outputs to ensure t

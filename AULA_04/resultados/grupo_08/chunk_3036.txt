@@ -1,0 +1,5 @@
+1
+
+Many sought to mitigate this by adapting only some parameters or learning external modules for new tasks. This way, we only need to store and load a small number of task-specific parameters in addition to the pre-trained model for each task, greatly boosting the operational efficiency when deployed. However, existing techniques f(x)
+
+∗ Equal contribution.

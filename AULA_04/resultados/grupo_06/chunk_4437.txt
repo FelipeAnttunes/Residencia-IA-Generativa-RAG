@@ -1,0 +1,8 @@
+| Optimal Allocation of the Compute Budget         |  14 |
+| 7          | Related Work                                     |  18 |
+| 8          | Discussion                                       |  18 |
+| Appendices | Appendices                                       |  20 |
+| A          | Summary of Power Laws                            |  20 |
+| B          | Empirical Model of Compute-Efficient Frontier    |  20 |
+| C          | Caveats                                          |  22 |
+|

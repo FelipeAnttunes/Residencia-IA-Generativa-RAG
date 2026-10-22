@@ -1,0 +1,5 @@
+rocess to generate comparison data:
+
+1. Pass a prompt through GPT-4 model and get a response
+2. Pass prompt + response through GPT-4 with an instruction to list all hallucinations
+3. (a) If no halluci

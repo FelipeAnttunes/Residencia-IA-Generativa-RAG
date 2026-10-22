@@ -1,0 +1,11 @@
+, H=1024, A=16, Total Parameters=340M).
+
+BERTBASE was chosen to have the same model size as OpenAI GPT for comparison purposes. Critically, however, the BERT Transformer uses bidirectional self-attention, while the GPT Transformer uses constrained self-attention where every token can only attend to context to its left. 4
+
+1 https://github.com/tensorflow/tensor2tensor
+
+2 http://nlp.seas.harvard.edu/2018/04/03/attention.html
+
+3
+
+In all cases we set the feed-forward/filter size to be 4 H , i.e., 30

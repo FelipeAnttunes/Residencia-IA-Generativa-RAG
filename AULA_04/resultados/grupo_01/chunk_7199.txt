@@ -1,0 +1,1 @@
+nção de busca baseada em expressões regulares com delimitadores finegrained (`\b...\b`), aplicada de forma iterativa aos campos `Title` e `Abstract` de cada registro. Quando um termo era detectado, a

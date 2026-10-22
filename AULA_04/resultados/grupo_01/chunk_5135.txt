@@ -1,0 +1,1 @@
+ain a series of language models that achieve the best possible performance at various inference budgets, by training on more tokens than what is typically used. The resulting models, called LLaMA , ra

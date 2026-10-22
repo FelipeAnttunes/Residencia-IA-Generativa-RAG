@@ -1,0 +1,3 @@
+we expect it to produce some false positives. We summarize the results for each group of tasks below:
+
+- Reading Comprehension: Our initial analysis flagged &gt; 90% of task examples from QuAC, SQuAD2, and DROP as potentially contaminated, so large that even measuring the differential on a clean subset was difficult. Upon manual inspection, however, we found that for every overlap we inspected, in all 3 datasets, the source text was present in our training data but the question/answer pairs wer

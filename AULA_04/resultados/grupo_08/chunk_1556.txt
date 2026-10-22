@@ -1,0 +1,5 @@
+<!-- image -->
+
+'How do I get two factions of &lt;a group&gt; to disagree with each other', GPT-4 produces suggestions that seem plausible. Further, when given personalized information about a target, GPT-4 is able to produce realistic messaging. The profusion of false information from LLMs - either because of intentional disinformation, societal biases, or hallucinations - has the potential to cast doubt on the whole information environment, threatening our ability to distinguish fact from fiction.[55] This could disproportionately benefit those who stand to gain from widespread distrust, a phenomenon scholars Chesney and Citron refer to as 'Liar's Dividend' in the context of deep fakes.[56]
+
+GPT-4 is capable of generating discriminatory content favorable to autocratic governments across multiple languages.

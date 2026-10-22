@@ -1,0 +1,1 @@
+Figure 4. GPT performance on academic and professional exams. In each case, we simulate the conditions and scoring of the real exam.

@@ -1,0 +1,4 @@
+llé, et al. 2022. Bloom: A 176bparameter open-access multilingual language model. arXiv preprint arXiv:2211.05100 .
+- Rico Sennrich, Barry Haddow, and Alexandra Birch. 2015. Neural machine translation of rare words with subword units. arXiv preprint arXiv:1508.07909 .
+- Claude E Shannon. 1948. A mathematical theory of communication. The Bell system technical journal , 27(3):379-423.
+- Claude E Shannon. 1951. Prediction and entropy of printed english. Bell system technical journal , 30(1):50-64.

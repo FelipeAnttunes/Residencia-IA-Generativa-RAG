@@ -1,0 +1,3 @@
+QL code. To mitigate this risk, you should use parameterized queries or prepared statements.
+
+4. Error handling: The code does not check for errors when calling the 'token.SignedString(key)' function,

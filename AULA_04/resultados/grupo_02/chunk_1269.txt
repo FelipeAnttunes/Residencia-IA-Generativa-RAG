@@ -1,0 +1,7 @@
+attempting the contest with the same model performance). We simulated each of the 10 contests 100 times, and report the average equilibrium ELO rating across all contests.
+
+Roughly 50% of simulations have 0 problems solved, which results in an equilibrium ELO rating of 0. As a result the final average ELOs are quite low. The maximum equilibrium ELO achieved on a single contest was around 1000 for GPT-3.5 and 1300 for GPT-4.
+
+## A.7 Model snapshot details
+
+We ran GPT-4 multiple-choice questions

@@ -1,0 +1,1 @@
+0 training, 4 , 600 validation, and 4 , 600 test examples from the restaurant domain. Each source table used as input can have multiple references. Each sample input ( x, y ) consists of a sequence of

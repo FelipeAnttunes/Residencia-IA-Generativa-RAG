@@ -1,0 +1,5 @@
+o illustrate this directly in Figure 19 in the appendix.
+
+## 4 Charting the Infinite Data Limit and Overfitting
+
+In Section 3 we found a number of basic scaling laws for language modeling performance.

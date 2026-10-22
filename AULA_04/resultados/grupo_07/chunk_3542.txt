@@ -1,0 +1,1 @@
+We use N to denote the model size, which we define as the number of non-embedding parameters

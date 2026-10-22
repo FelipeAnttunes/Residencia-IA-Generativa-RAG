@@ -1,0 +1,3 @@
+Algorithmic Systems,' Feb. 2023.
+- [66] J. Andreas, 'Language Models as Agent Models,' Dec. 2022.
+- [67] J. Steinhardt, 'Emergent Deception and Emergent Optimization.' https://boundedregret.ghost.io/

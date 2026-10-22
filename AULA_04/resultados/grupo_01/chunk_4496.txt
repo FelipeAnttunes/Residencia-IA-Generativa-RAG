@@ -1,0 +1,3 @@
+8 .
+- Lawrence, C. and Riezler, S. (2018). Improving a neural semantic parser by counterfactual learning from human bandit feedback. arXiv preprint arXiv:1805.01252 .
+- Leike, J., Krueger, D., Everitt

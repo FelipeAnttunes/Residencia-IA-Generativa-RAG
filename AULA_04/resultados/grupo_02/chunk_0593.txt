@@ -1,0 +1,3 @@
+ults are shown in Figure 3.11. Task performance tends to grow smoothly with model size, with the full GPT-3 model achieving 66.9% on removing random insertions, 38.6% on cycling letters, 40.2% on the easier anagram task, and 15.1% on the more difficult anagram task (where only the first and last letters are held fixed). None of the models can reverse the letters in a word.
+
+Figure 3.11: Few-shot performance on the five word scrambling tasks for different sizes of model. There is generally smooth

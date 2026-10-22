@@ -1,0 +1,3 @@
+⊤ ‖ F , where U and V are the left- and right-singular matrices of the SVD decomposition of ∆ W . (Recall UU ⊤ WV ⊤ V gives the 'projection' of W onto the subspace spanned by ∆ W .)
+
+Intuitively, when

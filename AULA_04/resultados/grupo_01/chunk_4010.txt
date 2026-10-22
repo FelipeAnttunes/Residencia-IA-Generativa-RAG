@@ -1,0 +1,5 @@
+, e r r o r ) { var user User db , err \\:= s q l . Open ( " p o s t g r e s " , " user=postgres password=postgres \dbname=postgres sslmode=disable ")
+```
+
+```
+i f err != ni l { return nil , err } def

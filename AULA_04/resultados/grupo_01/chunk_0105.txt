@@ -1,0 +1,5 @@
+a set of sentence pairs containing approximately 25000 source tokens and 25000 target tokens.
+
+## 5.2 Hardware and Schedule
+
+We trained our models on one machine with 8 NVIDIA P100 GPUs. For our base

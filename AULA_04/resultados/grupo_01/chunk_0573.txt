@@ -1,0 +1,5 @@
+Brockett, 2005).
+
+RTE Recognizing Textual Entailment is a binary entailment task similar to MNLI, but with much less training data (Bentivogli et al., 2009). 14
+
+WNLI Winograd NLI is a small natural

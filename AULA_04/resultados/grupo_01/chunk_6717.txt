@@ -1,0 +1,5 @@
+though S stop is adjusted to mimic training at B ≫ B crit ), while L ( N, ∞ ) is computed from the fit to L ( N,D ) evaluated at D = ∞ .
+
+## 6 Optimal Allocation of the Compute Budget
+
+We displayed th

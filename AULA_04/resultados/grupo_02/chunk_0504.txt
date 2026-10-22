@@ -1,0 +1,5 @@
+e the task similar to what is done by [RSR + 19] (see Appendix G) for details.
+
+On tasks with free-form completion, we use beam search with the same parameters as [RSR + 19]: a beam width of 4 and a length penalty of α = 0 . 6 . We score the model using F1 similarity score, BLEU, or exact match, depending on what is standard for the dataset at hand.
+
+Final results are reported on the test set when publicly available, for each model size and learning setting (zero-, one-, and few-shot). When the

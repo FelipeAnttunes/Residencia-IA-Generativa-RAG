@@ -1,0 +1,7 @@
+| 0.46         |
+| Adapter L    | 0.88M                    | 45.7 ± .1    | 0.38         | 0.46         |
+| Adapter L    | 23M                      | 47.1 ± .1    | 0.39         | 0.45         |
+| PrefLayer    | 0.77M                    | 46.7         | 0.38         | 0.45         |
+| LoRA         | 0.77M                    | 47.5 ± .1    | 0.39         | 0.45         |
+
+| Method            | WebNLG       | WebNLG       | WebNLG       | WebNLG       | WebNLG       | WebNLG       | WebNLG

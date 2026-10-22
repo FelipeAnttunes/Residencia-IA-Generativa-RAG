@@ -1,0 +1,3 @@
+nstructions in different languages, despite these instructions being very rare in the fine-tuning distribution. In contrast, GPT-3 can perform these tasks but requires more careful prompting, and does not usually follow instructions in these domains. This result is exciting because it suggests that our models are able to generalize the notion of 'following instructions.' They retain some alignment even on tasks for which they get very little direct supervision signal.
+
+InstructGPT still makes si

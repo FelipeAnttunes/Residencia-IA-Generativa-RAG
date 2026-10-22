@@ -1,0 +1,4 @@
+Few-shot: We ask the labelers to come up with an instruction, and multiple query/response pairs for that instruction.
+- User-based: We had a number of use-cases stated in waitlist applications to the OpenAI API. We asked labelers to come up with prompts corresponding to these use cases.
+
+From these prompts, we produce three different datasets used in our fine-tuning procedure: (1) our SFT dataset, with labeler demonstrations used to train our SFT models, (2) our RM dataset, with labeler rankings

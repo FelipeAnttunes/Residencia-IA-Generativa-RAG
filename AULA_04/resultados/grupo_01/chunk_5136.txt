@@ -1,0 +1,1 @@
+nges from 7B to 65B parameters with competitive performance compared to the best existing LLMs. For instance, LLaMA-13B outperforms GPT-3 on most benchmarks, despite being 10 × smaller. We believe tha

@@ -1,0 +1,10 @@
+| -         |
+| Weighted Sum Last Four Hidden       | 95.9     | -         |
+| Concat Last Four Hidden             | 96.1     | -         |
+| Weighted Sum All 12 Layers          | 95.5     | -         |
+
+layer in the output. We use the representation of the first sub-token as the input to the token-level classifier over the NER label set.
+
+To ablate the fine-tuning approach, we apply the feature-based approach by extracting the activations from one or more layers without fi ne-tuning any parameters of BERT. These contextual embeddings are used as input to a randomly initialized two-layer 768-dimensional BiLSTM before the classification layer.
+
+Results are presented in Table 7. BERTLARGE performs competitively with state-of-the-art methods. The best performing method concatenates the token representations from the top four hidden layers of the pre-trained Transformer, which is only 0.3 F1 behind fine-tuning the entire model. This demonstrates that BERT is effective for both finetuning

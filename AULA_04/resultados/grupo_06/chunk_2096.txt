@@ -1,0 +1,5 @@
+a multiple-choice answer letter(s).
+
+We sourced each multiple-choice section as a pair of exams: one holdout and one nonholdout. We iterated on our methodology using the nonholdout exam, and then ran each holdout exam once for a final score. We did not source a nonholdout exam for the USABO and for the MKSAP questions and instead ran these once using our best-guess methodology as determined by iterating on the AP Biology exam.
+
+For the AMC 10 and AMC 12 held-out test exams, we discovered a bug

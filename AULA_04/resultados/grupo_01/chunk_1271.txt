@@ -1,0 +1,5 @@
+g parameters from compute and parameter counts.
+
+<!-- image -->
+
+Table 3.1: Zero-shot results on PTB language modeling dataset. Many other common language modeling datasets are omitted because they ar

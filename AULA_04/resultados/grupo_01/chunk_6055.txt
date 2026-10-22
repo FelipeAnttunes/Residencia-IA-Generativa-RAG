@@ -1,0 +1,3 @@
+ions of these tokens evolve natu- Table 12: The training hyperparameters used for different GPT-3 adaption methods. We use the same hyperparameters for all datasets after tuning learning rate.
+
+| Hype

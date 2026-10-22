@@ -1,0 +1,3 @@
+et al. (a). Variants of it include learning just a subset of the parameters Devlin et al. (2019b); Collobert &amp; Weston (2008), yet practitioners often retrain all of them to maximize the downstream performance. However, the enormity of GPT-3 175B makes it challenging to perform fine-tuning in the usual way due to the large checkpoint it produces and the high hardware barrier to entry since it has the same memory footprint as pre-training.
+
+Parameter-Efficient Adaptation. Many have proposed in

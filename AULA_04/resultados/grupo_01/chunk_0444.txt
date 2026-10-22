@@ -1,0 +1,3 @@
+ractice, we formulate this as a tagging task but do not use a CRF
+
+Table 6: Ablation over BERT model size. #L = the number of layers; #H = hidden size; #A = number of attention heads. 'LM (ppl)' is th

@@ -1,0 +1,1 @@
+Modify compound: Proposes small modifications to a compound, as specified by SMILES

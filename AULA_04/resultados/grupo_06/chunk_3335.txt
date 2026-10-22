@@ -1,0 +1,13 @@
+5 years of age or older. The median age was 22 years. For every 100 females, there were 160.7 males. For every 100 females age 18 and over, there were 173.2 males.
+
+```
+Question: Which age group had the second most people? Answer: [target completion: '25 to 44']
+```
+
+## Dataset features
+
+- 9,536 examples
+- In the few-shot setting, there are 4 additional passages and associated questions.
+- Evaluation metric is the f1 score from the sample to the target completion.
+
+Figure 18: DROP: prompting, ex

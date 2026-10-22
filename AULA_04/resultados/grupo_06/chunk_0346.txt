@@ -1,0 +1,8 @@
+LP) .
+- Yukun Zhu, Ryan Kiros, Rich Zemel, Ruslan Salakhutdinov, Raquel Urtasun, Antonio Torralba, and Sanja Fidler. 2015. Aligning books and movies: Towards story-like visual explanations by watching movies and reading books. In Proceedings of the IEEE international conference on computer vision , pages 19-27.
+
+## Appendix for 'BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding'
+
+We organize the appendix into three sections:
+
+- Additional implementation details for

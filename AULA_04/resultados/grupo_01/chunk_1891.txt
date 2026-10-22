@@ -1,0 +1,1 @@
+| Split   | Metric   |   N |   Acc/F1/BLEU |   Total Count | Dirty Acc/F1/BLEU   |   Dirty Count |   Clean Acc/F1/BLEU |   Clean Count | Clean Percentage   | Relative Difference Clean vs All

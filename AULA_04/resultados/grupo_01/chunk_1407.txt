@@ -1,0 +1,5 @@
+|
+
+32
+
+Figure 3.8: Performance on SuperGLUE increases with model size and number of examples in context. Avalue of K = 32 means that our model was shown 32 examples per task, for 256 examples to

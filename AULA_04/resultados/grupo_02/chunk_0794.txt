@@ -1,0 +1,6 @@
+moval of the intentionally bad control model, as described in the main text.
+
+Table E.1: Participant details and article lengths for each experiment to evaluate human detection of ∼ 200 word model generated news articles. Participants were excluded due to internet check fails.
+
+| Model        |   Participants Recruited |   Participants Excluded | Genders (m:f:other)   |   Mean Age | Average Word Count (human:model)   |
+|--------------|--------------------------|-------------------------|--------

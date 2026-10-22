@@ -1,0 +1,5 @@
+gate potential harms from the deployment of GPT-4, including adversarial testing with domain experts, and a model-assisted safety pipeline.
+
+## 2 Scope and Limitations of this Technical Report
+
+This r

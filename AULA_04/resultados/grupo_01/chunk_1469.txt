@@ -1,0 +1,3 @@
+# 3.9.2 Word Scrambling and Manipulation Tasks
+
+To test GPT-3's ability to learn novel symbolic manipulations from a few examples, we designed a small battery of 5 'character manipulation' tasks. Each

@@ -1,0 +1,2 @@
+e not, meaning the model gains only background information and cannot memorize the answer to a specific question.
+- German translation: We found 25% of the examples in the WMT16 German-English test se

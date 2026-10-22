@@ -1,0 +1,3 @@
+Barocas, S., Daumé III, H., and Wallach, H. (2020). Language (technology) is power: A critical survey of" bias" in nlp. arXiv preprint arXiv:2005.14050 .
+
+- Böhm, F., Gao, Y., Meyer, C. M., Shapira, O

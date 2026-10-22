@@ -1,0 +1,3 @@
+Em terceiro lugar, a verificação de plágio , pois ideias e textos gerados por IA podem estar baseados em ideias e textos já publicados, podendo gerar um plágio inadvertido. Finalmente, a verificação lógica , que consiste em avaliar a coerência interna do argumento e a ausência de contradições (Lee et al., 2025). Esse processo de validação é o componente final do ciclo proposto por Bai et al. (2024), sendo a etapa que efetivamente garante a qualidade e a confiabilidade do trabalho.
+
+## II.5. Fase 5: responsabilidade final e transparência

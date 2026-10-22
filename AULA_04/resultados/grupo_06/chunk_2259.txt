@@ -1,0 +1,5 @@
+GPT-3 using supervised learning and then use reinforcement learning from human feedback to further fine-tune the model. The resulting model, called InstructGPT, shows improvements in truthfulness and reductions in toxic output generation while having minimal performance regressions on public NLP datasets.
+
+The authors conclude that fine-tuning with human feedback is a promising direction for aligning language models with human intent.
+
+- User Could you explain the process described in Figure 2?

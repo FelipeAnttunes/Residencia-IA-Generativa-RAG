@@ -1,0 +1,5 @@
+, Clemens Winter, Tao Xu, Qiming Yuan, Wojciech Zaremba
+
+## Distributed training infrastructure 11
+
+Greg Brockman, Trevor Cai, Chris Hesse, Shantanu Jain, Yongjik Kim, Kyle Kosic, Mateusz Litwin, Jaku

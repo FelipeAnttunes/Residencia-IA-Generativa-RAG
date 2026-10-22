@@ -1,0 +1,3 @@
+e to make increasingly effective use of in-context information, including both task examples and natural language task descriptions.
+
+Finally, it is worth adding that solving these tasks requires character-level manipulations, whereas our BPE encoding operates on significant fractions of a word (on average ∼ 0 . 7 words per token), so from the LM's perspective succeeding at these tasks involves not just manipulating BPE tokens but understanding and pulling apart their substructure. Also, CL, A1,

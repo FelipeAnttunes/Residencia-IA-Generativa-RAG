@@ -1,0 +1,1 @@
+labeled completions, from which there were up to ( K 2 ) possible comparisons. Ties were dropped. Therefore, a single batch could contain up to 64 × ( K 2 ) ≤ 2,304 comparisons.

@@ -1,0 +1,3 @@
+Then, we train the rest 10% of the steps of sequence of 512 to learn the positional embeddings. ## A.3 Fine-tuning Procedure
+
+For fine-tuning, most model hyperparameters are the same as in pre-training, with the exception of the batch size, learning rate, and number of training epochs. The dropout probability was always kept at 0.1.

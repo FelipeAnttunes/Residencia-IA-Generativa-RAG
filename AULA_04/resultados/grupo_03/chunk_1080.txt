@@ -1,0 +1,17 @@
+57.2 |
+| Chinchilla 70B |     55.4 | -        |     64.1 |      64.6 |
+| 7B             |     50.0 | 53.4     |     56.3 |      57.6 |
+| 13B            |     56.6 | 60.5     |     63.1 |      64.0 |
+| LLaMA 33B      |     65.1 | 67.9     |     69.9 |      70.4 |
+| 65B            |     68.2 | 71.6     |     72.6 |      73.0 |
+
+## 3.3 Reading Comprehension
+
+We evaluate our models on the RACE reading comprehension benchmark (Lai et al., 2017). This dataset was collected from English reading comprehension exams designed for middle and high school Chinese students. We follow the evaluation setup from Brown et al. (2020) and report results in Table 6. On these benchmarks, LLaMA-65B is competitive with PaLM-540B, and, LLaMA-13B outperforms GPT-3 by a few percents.
+
+Table 6: Reading Comprehension. Zero-shot accuracy.
+
+|       |      |   RACE-middle |   RACE-high |
+|-------|------|---------------|-------------|
+| GPT-3 | 175B |          58.4 |        45.5 |
+| PaLM  | 8B   |          57.9 |

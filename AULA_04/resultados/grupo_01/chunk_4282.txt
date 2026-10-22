@@ -1,0 +1,3 @@
+s are also evidenced by the fact that our PPO models hallucinate (i.e. fabricate information) less often on closed-domain tasks from our API distribution, which we've shown in Figure 4.
+
+InstructGPT s

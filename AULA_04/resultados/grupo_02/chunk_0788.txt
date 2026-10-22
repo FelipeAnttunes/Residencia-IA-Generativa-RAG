@@ -1,0 +1,4 @@
+3 |                                           2 |                                    1.0 |
+| GPT-3 175B    |                        3.64E+03 |                      3.14E+23 |      174,600 |                          300 |                           6 |                   3 |                                           2 |                                    1.0 |
+
+Table D.1: Starting from the right hand side and moving left, we begin with the number of training tokens that each model was tr

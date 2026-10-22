@@ -1,0 +1,2 @@
+Trainable Parameters = 18M   | # of Trainable Parameters = 18M   | # of Trainable Parameters = 18M   |
+|-----------------------|-----------------------------------|-----------------------------------|

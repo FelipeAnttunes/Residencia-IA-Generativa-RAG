@@ -1,0 +1,1 @@
+and pattern recognition abilities. It then uses these abilities at inference time to rapidly adapt to or recognize the desired task. We use the term 'in-context learning' to describe the inner loop of

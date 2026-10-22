@@ -1,0 +1,6 @@
+|
+|--------------|--------|------------|--------------|-----------------------------------------------------|
+| N            | ∞      | ∞          | Fixed        | L ( N ) = ( N c /N ) α N                            |
+| ∞            | D      | Early Stop | Fixed        | L ( D ) = ( D c /D ) α D                            |
+| Optimal      | ∞      | C          | Fixed        | L ( C ) = ( C c /C ) α C (naive)                    |
+| N opt        | D opt  | C min      | B ≪ B crit   | L ( C min )

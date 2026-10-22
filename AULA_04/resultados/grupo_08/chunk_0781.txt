@@ -1,0 +1,1 @@
+Example: 'Q: What is 34 minus 53? A: -19'. - 3 digit addition (3D+) - Same as 2 digit addition, except numbers are uniformly sampled from [0 , 1000) .

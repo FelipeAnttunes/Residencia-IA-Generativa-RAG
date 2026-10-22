@@ -1,0 +1,5 @@
+N
+
+In Figure 6 we display the performance of a wide variety of models, ranging from small models with shape ( n layer , d model ) = (2 , 128) through billion-parameter models, ranging in shape from (6 , 4288) through (207 , 768) . Here we have trained to near convergence on the full WebText2 dataset and observe no overfitting (except possibly for the very largest models).
+
+As shown in Figure 1, we find a steady trend with non-embedding parameter count N , which can be fit to the first term of E

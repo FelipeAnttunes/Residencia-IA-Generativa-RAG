@@ -1,0 +1,7 @@
+on. However, this can come at the cost of reduced transparency and increased centralization of power because it requires the API provider to make decisions on where to draw the line on each of these questions.
+
+Finally, as discussed in Section 5.2, the question of who these models are aligned to is extremely important, and will significantly affect whether the net impact of these models is positive or negative.
+
+## Acknowledgements
+
+First, we would like to thank Lilian Weng, Jason Kwon, Boris Po

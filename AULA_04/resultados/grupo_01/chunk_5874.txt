@@ -1,0 +1,3 @@
+which suggests that a low-rank adaptation matrix is sufficient.
+
+6 However, we do not expect a small r to work for every task or dataset. Consider the following thought experiment: if the downstream t

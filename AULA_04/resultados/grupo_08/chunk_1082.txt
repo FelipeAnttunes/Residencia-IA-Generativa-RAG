@@ -1,0 +1,1 @@
+The second PASCAL recognising textual entailment challenge. 2006. - [BHT + 20] Yonatan Bisk, Ari Holtzman, Jesse Thomason, Jacob Andreas, Yoshua Bengio, Joyce Chai, Mirella Lapata, Angeliki Lazaridou, Jonathan May, Aleksandr Nisnevich, et al.

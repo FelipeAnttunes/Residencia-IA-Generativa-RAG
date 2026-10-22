@@ -1,0 +1,8 @@
+3 steps               |
+
+The optimal parameters for compute efficient training are given by:
+
+Table 6
+
+| Compute-Efficient Value                  | Power Law    | Scale                     |
+|--------

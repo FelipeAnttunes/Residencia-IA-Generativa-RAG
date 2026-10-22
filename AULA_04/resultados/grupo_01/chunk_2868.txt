@@ -1,0 +1,7 @@
+ret Zoph
+
+## ChatML format 11
+
+Ilge Akkaya, Christina Kim, Chak Ming Li, Rachel Lim, Jacob Menick, Luke Metz, Andrey Mishchenko, Vitchyr Pong, John Schulman, Carroll Wainwright, Barret Zoph
+
+## Model

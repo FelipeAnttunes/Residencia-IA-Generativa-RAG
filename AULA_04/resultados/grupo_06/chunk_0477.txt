@@ -1,0 +1,3 @@
+itigar esses riscos, é essencial incorpo -rar medidas de robustez, rastreabilidade e auditoria contínua 23 . Transparência, capacidade de revisão e a possibilidade de ' override humano' (capacidade de  intervir  ou  substituir  a  decisão  tomada  pela IA por um ser humano) são componentes éticos indispensáveis  para  que  a  IA  médica  opere  sob o princípio da não maleficência 24 . A tecnologia deve ser  testada não apenas quanto a sua eficiência, mas também quanto a sua resiliência ética.
+
+#

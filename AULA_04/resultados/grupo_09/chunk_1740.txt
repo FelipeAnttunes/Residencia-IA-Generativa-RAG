@@ -1,0 +1,1 @@
+. For TQA, to compare with T5 [52], we also evaluate on the TQA Wiki test set.

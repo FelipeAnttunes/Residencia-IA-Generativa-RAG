@@ -1,0 +1,3 @@
+## Autonomia e opacidade algorítmica
+
+O princípio da autonomia é central na ética médica  moderna  e  representa  o  direito  do paciente  de  tomar  decisões  informadas  sobre seu  próprio  cuidado.  A  realização  plena  desse princípio, fundamentado na transparência da rela -ção médico-paciente, depende de comunicação clara, compreensão dos riscos e participação ativa do paciente no processo terapêutico. Contudo, a ascensão da IA, especialmente em formas de deep learning , ameaça minar essa transparência essencial. Algoritmos complexos, treinados com grandes  volumes  de  dados,  frequentemente operam como 'caixas-pretas', ou seja, são inca -pazes de explicar, de forma compreensível, como chegaram a determinada recomendação  1,2,4,22 .

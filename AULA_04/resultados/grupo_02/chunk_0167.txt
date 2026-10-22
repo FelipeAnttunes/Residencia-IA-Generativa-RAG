@@ -1,0 +1,9 @@
+5.7       | 91.6        | 84.9       |
+
+## 5.1 Effect of Pre-training Tasks
+
+We demonstrate the importance of the deep bidirectionality of BERT by evaluating two pretraining objectives using exactly the same pretraining data, fine-tuning scheme, and hyperparameters as BERTBASE:
+
+No NSP : A bidirectional model which is trained using the 'masked LM' (MLM) but without the 'next sentence prediction' (NSP) task.
+
+LTR&amp;NoNSP : A left-context-only model which is trained using a standard Left-to-Righ

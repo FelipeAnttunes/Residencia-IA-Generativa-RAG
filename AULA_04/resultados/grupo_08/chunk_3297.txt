@@ -1,0 +1,7 @@
+<!-- image -->
+
+## H.4 AMPLIFICATION FACTOR
+
+One can naturally consider a feature amplification factor as the ratio ‖ ∆ W ‖ F ‖ U ⊤ WV ⊤ ‖ F , where U and V are the left- and right-singular matrices of the SVD decomposition of ∆ W . (Recall UU ⊤ WV ⊤ V gives the 'projection' of W onto the subspace spanned by ∆ W .)
+
+Intuitively, when ∆ W mostly contains task-specific directions, this quantity measures how much of them are amplified by ∆ W . As shown in Section 7.3, for r = 4 , this amplification factor is as large as 20.

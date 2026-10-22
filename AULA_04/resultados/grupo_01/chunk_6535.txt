@@ -1,0 +1,5 @@
+ge models are are as follows:
+
+2 Here we display predicted compute when using a sufficiently small batch size. See Figure 13 for comparison to the purely empirical data.
+
+Figure 1 Language modeling pe

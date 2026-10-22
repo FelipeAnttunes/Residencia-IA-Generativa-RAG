@@ -1,0 +1,1 @@
+Sam McCandlish led the analysis of model scaling, and advised Tom Henighan and Jared Kaplan on their work.

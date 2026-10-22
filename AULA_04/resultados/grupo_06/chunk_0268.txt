@@ -1,0 +1,8 @@
+| 59.1  | 59.2   |
+| OpenAI GPT              | -     | 78.0   |
+| BERT BASE               | 81.6  | -      |
+| BERT LARGE              | 86.6  | 86.3   |
+| Human (expert) †        | -     | 85.0   |
+| Human (5 annotations) † | -     | 88.0   |
+
+ˆ s i,j = max j ≥ i S · T i + E · T j . We predict a non-null answer when ˆ s i,j &gt; s null + τ , where the threshold τ is selected on the dev set to maximize F1. We did not use TriviaQA data for this model. We fine-tuned for 2 epochs with a

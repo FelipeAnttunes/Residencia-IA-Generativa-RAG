@@ -1,0 +1,6 @@
+145450 |         10000 | 10000   |
+| FEVER-2-way                  |   96966 |          6666 | 6666    |
+
+## H Retrieval Collapse
+
+In preliminary experiments, we observed that for some tasks such as s

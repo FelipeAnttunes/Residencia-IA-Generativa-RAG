@@ -1,0 +1,4 @@
+ata can be found at https://github.com/mcdm/CommitmentBank/.
+- [DSC + 16] Yan Duan, John Schulman, Xi Chen, Peter L. Bartlett, Ilya Sutskever, and Pieter Abbeel. Rl 2 : Fast reinforcement learning via slow reinforcement learning. ArXiv , abs/1611.02779, 2016.
+- [DWD + 19] Dheeru Dua, Yizhong Wang, Pradeep Dasigi, Gabriel Stanovsky, Sameer Singh, and Matt Gardner. Drop: A reading comprehension benchmark requiring discrete reasoning over paragraphs. arXiv preprint arXiv:1903.00161 , 2019.
+- [DYY +

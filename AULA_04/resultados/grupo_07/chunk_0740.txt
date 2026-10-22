@@ -1,0 +1,1 @@
+As Figure 3.10 makes clear, small models do poorly on all of these tasks - even the 13 billion parameter model (the second largest after the 175 billion full GPT-3) can solve 2 digit addition and subtraction only half the time, and all other operations less than 10% of the time.

@@ -1,0 +1,4 @@
+| 2 d model n vocab                       |
+| Total (Non-Embedding) | N = 2 d model n layer (2 d attn + d ff ) | C forward = 2 N +2 n layer n ctx d attn |
+
+For contexts and models with d model &gt; n ctx / 12 , the context-dependent computational cost per token is a relatively small fraction of the total compute. Since we primarily study models where d model ≫ n ctx / 12 , we do not include context-dependent terms in our training compute estimate. Accounting for the backwards pass (appro

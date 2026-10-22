@@ -1,0 +1,2 @@
+|                    |
+| Winograd Winogrande             | acc acc         | test            | 84.6      | 7 50      | 52.0 52.1                | 74.7 57.4 5

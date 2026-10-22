@@ -1,0 +1,2 @@
+One epoch is all you need, 2019, arXiv:1906.06669. 18
+- [KSH12] Alex Krizhevsky, Ilya Sutskever, and Geoffrey E. Hinton.

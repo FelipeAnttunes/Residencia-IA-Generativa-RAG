@@ -1,0 +1,10 @@
+sions or repeats). Results are shown in Figure 3.17.
+
+## 4 Measuring and Preventing Memorization Of Benchmarks
+
+Since our training dataset is sourced from the internet, it is possible that our model was trained on some of our benchmark test sets. Accurately detecting test contamination from internet-scale datasets is a new area of research without established best practices. While it is common practice to train large models without investigating contamination, given the increasing scale of pretraining datasets, we believe this issue is becoming increasingly important to attend to.
+
+This concern is not just hypothetical. One of the first papers to train a language model on Common Crawl data [TL18] detected and removed a training document which overlapped with one of their evaluation datasets. Other work such as GPT-2 [RWC + 19] also conducted post-hoc overlap analysis. Their study was relatively encouraging, finding that
+
+```
+Poor English input: I eated the purple berries. Good English output: I ate the purple berries. Poor English input: Thank you for picking me as your designer. I'd appreciate it. Good English output: Thank you for choosing me as your designer. I appreciate it. Poor English input: The mentioned changes have done. or I did the alteration that you requested. or I changed things you wanted and did the modifications. Good English output: The requested changes have been made. or I made the alteration that you requested. or I changed things you wanted and made the modifications. Poor English input: I'd be more than happy to work with you in another project. ●♦♦❞ ❊♥❣❧✐a115❤ ♦✉a116♣✉a116✿ ■✬❞ ❜❡ ♠♦a114❡ a116❤❛♥ ❤❛♣♣② a116♦ ✇♦a114❦ ✇✐a116❤ ②♦✉ ♦♥ ❛♥♦a116❤❡a114 ♣a114♦❥❡❝a116✳ Poor English input: Please provide me with a short brief of the design you're looking for and that'd be nice if you could share some examples or project you did before. ●♦♦❞ ❊♥❣❧✐a115❤ ♦✉a116♣✉a116✿ a80❧❡❛a115❡ ♣a114♦✈✐❞❡ ♠❡ ✇✐a116❤ ❛ ❜a114✐❡❢ ❞❡a115❝a114✐♣a116✐♦♥ ♦❢ a116❤❡ ❞❡a115✐❣♥ ②♦

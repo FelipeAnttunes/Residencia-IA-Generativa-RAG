@@ -1,0 +1,6 @@
+Label = IsNext Input = [CLS] the man [MASK] to the store [SEP] penguin [MASK] are flight ##less birds [SEP] Label = NotNext
+```
+
+## A.2 Pre-training Procedure
+
+To generate each training input sequenc

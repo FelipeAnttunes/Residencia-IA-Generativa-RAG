@@ -1,0 +1,1 @@
+ced by roughly 10,000 × (from 350GB to 35MB) 4 . This allows us to train with significantly fewer GPUs and avoid I/O bottlenecks. Another benefit is that we can switch between tasks while deployed at

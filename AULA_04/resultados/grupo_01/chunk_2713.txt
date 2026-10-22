@@ -1,0 +1,2 @@
+xternal LM evaluated few-shot   | SOTA Best external model (incl. benchmark-specific tuning)   |
+|-------------------------------------------------------------------|----------------------------|-----

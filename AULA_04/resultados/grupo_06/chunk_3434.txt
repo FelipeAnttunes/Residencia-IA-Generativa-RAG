@@ -1,0 +1,3 @@
+tiques qui se trouvent autour d'elle. Elle traverse le forum romain, contemple des temples antiques et des statues magnifiques, et s'émerveille de la beauté et de la magie de cette époque envoûtante. Puis elle saute encore dans le temps, traversant les siècles sans jamais s'arrêter. Jusqu'à ce qu'elle ait atteint son but ultime - la Grèce antique, son lieu de résidence ultime, et le plus beau voyage de sa vie. |
+
+Figure 42: Model samples on a prompt cherry-picked to show instruction following be

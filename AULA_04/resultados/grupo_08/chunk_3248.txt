@@ -1,0 +1,1 @@
+The task is to generate SQL queries from natural language questions and table schemata. We encode context as x = { table schema , query } and target as y = { SQL } . The dataset is release under the BSD 3-Clause License.

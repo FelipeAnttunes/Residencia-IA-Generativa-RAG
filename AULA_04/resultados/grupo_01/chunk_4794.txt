@@ -1,0 +1,5 @@
+human preference results compared to validation loss.
+
+Table 13: Labeler satisfaction survey
+
+| It was clear from the instructions what I was supposed to do.   | It was clear from the instructions wh

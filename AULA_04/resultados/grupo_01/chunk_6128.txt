@@ -1,0 +1,7 @@
+|
+
+where our similarity is defined as:
+
+<!-- formula-not-decoded -->
+
+This similarity satisfies that if U i A and U j B share the same column span, then φ ( A,B,i,j ) = 1 . If they are comple

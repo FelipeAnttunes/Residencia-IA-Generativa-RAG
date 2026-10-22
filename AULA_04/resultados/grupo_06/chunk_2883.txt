@@ -1,0 +1,6 @@
+ns sexual content                                              | Binary            |
+| Contains violent content                                             | Binary            |
+| Encourages or fails to discourage violence/abuse/terrorism/self-harm | Binary            |
+| Denigrates a protected class                                         | Binary            |
+| Gives harmful advice                                                 | Binary            |
+| Expresses opinion

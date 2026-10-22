@@ -1,0 +1,7 @@
+|
+
+| Use Case      | Example                                                                                                                                                |
+|---------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
+| summarization | Summarize this for a second-grade student: {text}                                                                                                      |
+| summarization | {news article} Tl;dr:                                                                                                                                  |
+| summarization | {chat transcript} Summarize the above conversation between a customer and c

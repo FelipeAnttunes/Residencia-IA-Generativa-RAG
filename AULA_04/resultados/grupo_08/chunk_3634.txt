@@ -1,0 +1,3 @@
+The optimal model size is shown in Figure 14. We observe that N ( C min )
+
+6 One might ask why we did not simply train at B crit in the first place. The reason is that it depends not only on the model but also on the target value of the loss we wish to achieve, and so is a moving target.

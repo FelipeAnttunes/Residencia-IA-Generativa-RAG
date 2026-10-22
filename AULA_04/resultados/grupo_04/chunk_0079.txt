@@ -1,0 +1,15 @@
+ano em sua complexidade 27 .
+
+Esse cenário desafia a própria identidade do médico. Se antes ele era visto como cuidador e conselheiro, hoje corre o risco de ser reduzido a operador técnico de sistemas, perdendo espaço para o raciocínio clínico e para a aética do encon -tro. É importante resgatar a noção de que a medi -cina deve ser, antes de tudo, compromisso com o bem do outro 3 - algo que não pode ser delegado a máquinas, por mais eficientes que sejam.
+
+Para  enfrentar  essa  crise,  torna-se  urgente promover uma formação médica voltada à ética digital,  ao  pensamento  crítico  sobre  IA  e  ao desenvolvimento de competências comunicacio -nais para interações mediadas por tecnologia  16 . Restaurar  a  centralidade  da  relação  humana no  cuidado  é  imperativo  ético  que  nenhuma inovação pode substituir.
+
+## Reinterpretação dos princípios hipocráticos no século XXI
+
+A  análise  dos  estudos  revisados  revela  que os  princípios  éticos  enunciados  por  Hipócrates continuam sendo uma base moral valiosa para a medicina contemporânea, mas necessitam de reinterpretação diante dos desafios da inteligência artificial. Essa reinterpretação pode ser sintetizada em quatro movimentos:
+
+1) Autonomia 2.0: a autonomia do paciente, no contexto da IA, não se limita à escolha de trata -mentos e inclui o direito a explicação, não discrimi -nação algorítmica e proteção de dados sensíveis. Surge a necessidade de consentimento informado ampliado, capaz de abordar riscos tecnológicos e o funcionamento de sistemas automatizados 24 .
+
+2) Beneficência inclusiva: fazer o bem requer assegurar que os benefícios das tecnologias sejam distribuídos  de  forma  equitativa.  Isso  implica monitorar vieses de dados, priorizar desenvolvi -mento ético de algoritmos e evitar que inovações aumentem desigualdades sociais 14 .
+
+3) Não maleficência sistêmica: prevenir danos não  significa  apenas  evitar  erros  clínicos,  mas também  antecipar  consequências  sistêmicas da automação, como exclu

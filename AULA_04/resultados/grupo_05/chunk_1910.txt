@@ -1,0 +1,5 @@
+t our dataset in Appendix A.
+
+## 3.3 Tasks
+
+Our training tasks are from two sources: (1) a dataset of prompts written by our labelers and (2) a dataset of prompts submitted to early InstructGPT models on our API (see Table 6). These prompts are very diverse and include generation, question answering, dialog, summarization, extractions, and other natural language tasks (see Table 1). Our dataset is over 96% English, however in Section 4.3 we also probe our model's ability to respond to instructio

@@ -1,0 +1,3 @@
+## 8 Discussion
+
+We have observed consistent scalings of language model log-likelihood loss with non-embedding parameter count N , dataset size D , and optimized training computation C min , as enca

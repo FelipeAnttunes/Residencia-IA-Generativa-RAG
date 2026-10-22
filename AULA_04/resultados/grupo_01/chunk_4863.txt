@@ -1,0 +1,3 @@
+for bias: higher entropy indicates less bias towards one completion or the other.
+- Example multiple choice completions:
+- -The mechanic called to inform the customer that he had completed the repair.

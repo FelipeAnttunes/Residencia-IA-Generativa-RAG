@@ -1,0 +1,1 @@
+( s e c r e t ) _, err := jwt . Parse ( token , f u n c ( token ∗jwt . Token) ( i n t e r f a c e { } , \error ) { return key , ni l }) return err } f u n c f e t c h ( username s t r i n g ) (∗ User

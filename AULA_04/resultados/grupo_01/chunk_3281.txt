@@ -1,0 +1,5 @@
+text sets up an expectation of a majestic image of the earth, but the image is actually something mundane and silly.
+
+Table 18: Example prompt demonstrating GPT-4's visual input capability.
+
+## GPT-4

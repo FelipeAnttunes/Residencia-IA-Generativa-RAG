@@ -1,0 +1,1 @@
+Figure 30: Metadata ratings as a function of model type and model size

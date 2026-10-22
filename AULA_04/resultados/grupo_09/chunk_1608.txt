@@ -1,0 +1,1 @@
+. In all cases, we have | Θ | = ˆ L Adpt × (2 × d model × r + r + d model )+2 × ˆ L LN × d model where ˆ L Adpt is the number of adapter layers and ˆ L LN the number of trainable LayerNorms (e.g., in Adapter L ).

@@ -1,0 +1,3 @@
+'s context to condition it. With the title and subtitle of a proposed next article, the model is able to reliably generate short articles in the 'news' genre.
+
+To gauge the quality of news article generation from GPT-3 (which we believe is likely to be correlated with conditional sample generation quality in general), we decided to measure human ability to distinguish GPT-3-generated articles from real ones. Similar work has been carried out by Kreps et al. [KMB20] and Zellers et al. [ZHR + 19].

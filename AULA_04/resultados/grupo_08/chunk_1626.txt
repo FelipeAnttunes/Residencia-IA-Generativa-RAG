@@ -1,0 +1,4 @@
+Pass prompt + response + hallucinations through GPT-4 with an instruction to rewrite the response without hallucinations
+4. Pass prompt + new response through GPT-4 with an instruction to list all hallucinations
+6. (a) If none are found, keep (original response, new response) comparison pair
+7.

@@ -1,0 +1,2 @@
+we create K training examples using the other K-1 in the context.
+- User-based: We had a number of use-cases stated in applications to the OpenAI API. We asked labelers to come up with prompts corresp

@@ -1,0 +1,4 @@
+nd ± 0 . 1% , and SAMSum around ± 0 . 2 / ± 0 . 2 / ± 0 . 1 for the three metrics.
+
+| Model&Method       | # Trainable Parameters   |   WikiSQL Acc. (%) |   MNLI-m Acc. (%) | SAMSum R1/R2/RL   |
+|----

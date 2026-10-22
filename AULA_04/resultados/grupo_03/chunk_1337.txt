@@ -1,0 +1,13 @@
+able parameters for strong open-domain QA performance. The non-parametric memory index does not consist of trainable parameters, but does consists of 21M 728 dimensional vectors, consisting of 15.3B values. These can be easily be stored at 8-bit floating point precision to manage memory and disk footprints.
+
+Table 7: Number of instances in the datasets used. *A hidden subset of this data is used for evaluation
+
+| Task                         |   Train |   Development | Test    |
+|------------------------------|---------|---------------|---------|
+| Natural Questions            |   79169 |          8758 | 3611    |
+| TriviaQA                     |   78786 |          8838 | 11314   |
+| WebQuestions                 |    3418 |           362 | 2033    |
+| CuratedTrec                  |     635 |           134 | 635     |
+| Jeopardy Question Generation |   97392 |         13714 | 26849   |
+| MS-MARCO                     |  153726 |         12468 | 101093* |
+| FEVER-3-way                  |

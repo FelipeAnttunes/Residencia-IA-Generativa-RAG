@@ -1,0 +1,4 @@
+| N/A           |
+| Leetcode (hard)                                           |           45 | 0.00%           | 6.67%         | 6.67%                       | N/A                         | N/A           |
+| Leetcode (easy)                                           |           41 | 0.00%           | 75.61%        | 75.61%                      | N/A                         | N/A           |
+| AP Psychology (FRQ)                                       |            2 | 0.00%           | 85.71%

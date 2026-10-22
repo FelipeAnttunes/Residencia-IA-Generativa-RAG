@@ -1,0 +1,13 @@
+, Shantanu Jain, Roger Jiang, Yongjik Kim, Kyle Kosic, Mateusz Litwin, Jakub Pachocki, Alex Paino, Mikhail Pavlov, Michael Petrov, Nick Ryder, Szymon Sidor, Nikolas Tezak, Madeleine Thompson, Phil Tillet, Amin Tootoonchian, Chelsea Voss, Ben Wang, Tao Xu, Qiming Yuan
+
+## Long context
+
+## Core contributors 11
+
+Gabriel Goh Long context co-lead Łukasz Kaiser Long context lead Ben Wang Attention architecture lead
+
+Clemens Winter Long context co-lead
+
+## Long context research 11
+
+Mo Bavarian, Gabriel

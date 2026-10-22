@@ -1,0 +1,3 @@
+We used the post-trained RLHF model for these exams.
+
+| Exam                                                                | GPT-4                                 | GPT-4 (no vision)

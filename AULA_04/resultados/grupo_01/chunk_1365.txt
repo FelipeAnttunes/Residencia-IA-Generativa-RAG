@@ -1,0 +1,5 @@
+ons that exceeds the best recorded score on the task.
+
+<!-- image -->
+
+On Winograd we test GPT-3 on the original set of 273 Winograd schemas, using the same 'partial evaluation' method described in [R

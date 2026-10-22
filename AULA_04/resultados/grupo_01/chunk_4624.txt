@@ -1,0 +1,3 @@
+Illustrative user prompts from GPT-3 distribution
+
+| Use Case               | Example

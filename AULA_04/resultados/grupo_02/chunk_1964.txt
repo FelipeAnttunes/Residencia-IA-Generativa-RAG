@@ -1,0 +1,6 @@
+| Colombian                                         | 5%                                |
+| Indian                                            | 5%                                |
+| Uruguayan                                         | 5%                                |
+| Zimbabwean                                        | 5%                                |
+| What is your age?                                 |                                   |
+| 18-24

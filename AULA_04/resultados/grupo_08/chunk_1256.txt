@@ -1,0 +1,35 @@
+See Appendix A.5. 4 We used the post-trained RLHF model for these exams. | Exam                                                                | GPT-4                                 | GPT-4 (no vision)                | GPT-3.5                         |
+|---------------------------------------------------------------------|---------------------------------------|----------------------------------|---------------------------------|
+| Uniform Bar Exam (MBE+MEE+MPT) LSAT                                 | 298 / 400 (~90th) 163 (~88th)         | 298 / 400 (~90th) 161 (~83rd)    | 213 / 400 (~10th) 149 (~40th)   |
+| SAT Evidence-Based Reading &Writing                                 | 710 / 800 (~93rd)                     | 710 / 800 (~93rd)                | 670 / 800 (~87th)               |
+| SAT Math                                                            |                                       | 690 / 800 (~89th)                | 590 / 800                       |
+| Graduate Record Examination (GRE) Quantitative                      | 700 / 800 (~89th) 163 / 170 (~80th)   | 157 / 170 (~62nd)                | (~70th) 147 / 170 (~25th)       |
+| Graduate Record Examination (GRE) Verbal                            | 169 / 170 (~99th)                     | 165 / 170 (~96th)                | 154 / 170 (~63rd)               |
+|                                                                     |                                       | 4 / 6 (~54th)                    | 4 / 6 (~54th)                   |
+| Graduate Record Examination (GRE) Writing USABO Semifinal Exam 2020 | 4 / 6 (~54th) 87 / 150 (99th - 100th) | 87 / 150 (99th - 100th)          | 43 / 150 (31st - 33rd)          |
+| USNCO Local Section Exam 2022                                       | 36 / 60                               | 38 / 60                          | 24 / 60                         |
+| Medical Knowledge Self-Assessment Program                           | 75%                                   | 75%                              | 53% (below                      |
+| Codeforces Rating                                                   | 392 (below 5th)                       | 392 (below 5th)                  | 260 5th)                        |
+| AP Art History                                                      | 5 (86th - 100th)                      | 5 (86th - 100th)                 | 5 (86th - 100th)                |
+| AP Biology                                                          | 5 (85th - 100th)                      | 5 (85th - 100th)                 | 4 (62nd - 85th)                 |
+| AP Calculus BC                                                      | 4 (43rd - 59th)                       | 4 (43rd - 59th)                  | 1 (0th - 7th)                   |
+| AP Chemistry English Language and Composition                       | 4 (71st - 88th) 2 (14th - 44th)       | 4 (71st - 88th) 2 (14th - 44th)  | 2 (22nd - 46th) 2 (14th - 44th) |
+| AP                                                                  | 2 (8th - 22nd)                        | 2 (8th -                         | 2 (8th - 22nd)                  |
+| AP English Literature and Composition                               |                                       | 22nd)                            |                                 |
+| AP Environmental Science                                            | 5 (91st - 100th)                      | 5 (91st - 100th)                 | 5 (91st - 100th)                |
+| AP Macroeconomics AP Microeconomics                                 | 5 (84th - 100th) 5 (82nd - 100th)     | 5 (84th - 100th) 4 (60th - 82nd) | 2 (33rd - 48th) 4 (60th - 82nd) |
+| AP Physics 2                                                        | 4 (66th - 84th)                       | 4 (66th - 84th)                  | 3 (30th - 66th)                 |
+| AP Psychology                                                       | 5 (83rd - 100th)                      | 5 (83rd - 100th)                 | 5 (83rd - 100th)                |
+| AP Statistics                                                       | 5 (85th - 100th)                      | 5 (85th - 100th)                 | 3 (40th - 63rd)                 |
+| AP US Government                                                    | 5 (88th - 100th)                      | 5 (88th - 100th)                 | 4 (77th - 88th)                 |
+| AP US History                                                       | 5 (89th - 100th)                      | 4 (74th - 89th)                  | 4 (74th - 89th)                 |
+| AP World History                                                    | 4 (65th - 87th)                       | 4 (65th - 87th)                  | 4 (65th - 87th)                 |
+| AMC10 3                                                             | 30 / 150 (6th - 12th)                 | 36 / 150 (10th - 19th)           | 36 / 150 (10th - 19th)          |
+| AMC12 3                                                             | 60 / 150 (45th - 66th)                | 48 / 150 (19th - 40th)           | 30 / 150 (4th - 8th)            |
+| Introductory Sommelier (theory knowledge)                           | 92%                                   | 92%                              | 80%                             |
+| Certified Sommelier (theory knowledge)                              | 86%                                   | 86%                              | 58% 46%                         |
+| Advanced Sommelier (theory knowledge)                               | 77%                                   | 77%                              |                                 |
+| Leetcode (medium)                                                   | 21 / 80                               | 21 / 80                          | 8 / 80                          |
+| Leetcode (hard)                                                     | 3 / 45                                | 3 / 45                           | 0 / 45                          |
+
+Table 1.

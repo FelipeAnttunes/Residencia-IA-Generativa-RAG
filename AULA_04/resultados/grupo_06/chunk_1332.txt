@@ -1,0 +1,6 @@
+s generate harder-to-distinguish news articles.
+
+Table E.2: Participant details and article lengths for the experiments investigating human detection of ∼ 500 word model generated news articles. Participants were excluded due to internet check fails.
+
+| Model      |   Participants Recruited |   Participants Excluded | Genders (m:f:other)   |   Mean Age | Average Word Count (human:model)   |
+|------------|--------------------------|-------------------------|-----------------------|------------|--

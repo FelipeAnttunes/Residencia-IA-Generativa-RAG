@@ -1,0 +1,2 @@
+mpalam, A. Li, A. Rice, D. Rifkin, and E. Aftandilian, 'Productivity Assessment of Neural Code Completion,' May 2022.
+- [89] S. Noy and W. Zhang, 'Experimental evidence on the productivity effects of

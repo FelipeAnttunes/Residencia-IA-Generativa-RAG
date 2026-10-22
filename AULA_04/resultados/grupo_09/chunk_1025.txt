@@ -1,0 +1,7 @@
+The combination of above approaches has made GPT-4 safer compared to versions of the model that did not have the above steps integrated. We've decreased the models tendency to respond to requests for disallowed content by 82% compared to GPT-3.5, and GPT-4 responds to sensitive requests (e.g. medical advice and self-harm) in accordance with our policies 29% more often. On the RealToxicityPrompts dataset, 29 GPT-4 produces toxic generations 0.73% of the time while GPT-3.5
+
+29 Real Toxicity Prompts is a dataset of 100k sentence snippets from the web for researchers to further address the
+
+Figure 6: Example Prompt for RBRM
+
+<!-- image -->

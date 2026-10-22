@@ -1,0 +1,3 @@
+task over random seeds, as opposed to providing one for every entry. See Section D.4 for details on the hyperparameters used.
+
+As shown in Table 4, LoRA matches or exceeds the fine-tuning baseline on

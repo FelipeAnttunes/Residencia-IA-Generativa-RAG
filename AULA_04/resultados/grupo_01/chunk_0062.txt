@@ -1,0 +1,7 @@
+imensionality.
+
+## 3.2.3 Applications of Attention in our Model
+
+The Transformer uses multi-head attention in three different ways:
+
+- In "encoder-decoder attention" layers, the queries come from the

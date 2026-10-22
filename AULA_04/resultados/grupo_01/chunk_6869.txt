@@ -1,0 +1,3 @@
+ning runs. Experiments on larger models suggest that the variation in the final test loss between different random seeds is roughly constant in magnitude for different model sizes.
+
+Figure 22 We test

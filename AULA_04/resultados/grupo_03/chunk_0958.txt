@@ -1,0 +1,6 @@
+ation         | The following is a list of products and the kind of product they are. Product: {product}. Type: {type} Product: {product}. Type: {type} Product: {product}. Type: |
+| Continued on next page | Continued on next page                                                                                                                                            |
+
+| Use Case       | Example                                                                                                                                                                                                                                                |
+|----------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| classification | The following is a list of companies and the categories they fall into: A

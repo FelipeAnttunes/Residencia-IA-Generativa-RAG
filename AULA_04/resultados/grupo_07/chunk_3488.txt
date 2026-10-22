@@ -1,0 +1,1 @@
+Throughout we will observe precise power-law scalings for performance as a function of training time, context length, dataset size, model size, and compute budget.

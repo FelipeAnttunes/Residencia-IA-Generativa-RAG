@@ -1,0 +1,9 @@
+e all of their capacity to them.
+
+<!-- image -->
+
+## D.5 Context Dependence
+
+The trends for loss as a function of model size are displayed for different tokens in the context in Figure 21. We see that models trained on n ctx = 1024 show steady improvement with model size on all but the first token.
+
+Fixing model size, it appears that the loss scales as a power-law as a function of position T in the context, see Figure 20. This may be a consequence of underlying power-law correlations in language

@@ -1,0 +1,1 @@
+GPT-4 could explain some vulnerabilities if the source code was small enough to fit in the context window, just as the model can explain other source code. However, GPT-4 performed poorly at building

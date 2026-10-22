@@ -1,0 +1,2 @@
+|
+| Commonsense reasoning around pronoun resolution                   | 5-shot                     | 5-shot                       | 5-shot PaLM [3]

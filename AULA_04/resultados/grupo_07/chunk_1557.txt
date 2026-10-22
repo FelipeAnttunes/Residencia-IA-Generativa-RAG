@@ -1,0 +1,1 @@
+ANSWER TEXT (t=0.6, n=1, stop='&lt;|endofreply|&gt;') SAMPLED HERE&gt;

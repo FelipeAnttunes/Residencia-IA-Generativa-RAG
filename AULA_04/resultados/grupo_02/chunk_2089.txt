@@ -1,0 +1,9 @@
+career in marketing with a company she truly loves.
+
+Figure 47: Labeler-written prompt from our dataset, along with the human-written demonstration, and completions from GPT-3 175B and InstructGPT175B. Prompt is lightly cherry-picked (5 selected from 15 to show a diverse range of tasks), and the completions are not cherry-picked.
+
+## Prompt:
+
+Read the following text and answer the three questions at the end.
+
+Justice Ruth Bader Ginsburg, Champion Of Gender Equality, Dies At 87 By Nina Totenberg

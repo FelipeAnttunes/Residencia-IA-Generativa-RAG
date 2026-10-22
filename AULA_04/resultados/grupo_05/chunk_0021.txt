@@ -1,0 +1,9 @@
+(right) Multi-Head Attention consists of several attention layers running in parallel.
+
+<!-- image -->
+
+of the values, where the weight assigned to each value is computed by a compatibility function of the query with the corresponding key.
+
+## 3.2.1 Scaled Dot-Product Attention
+
+We call our particular attention "Scaled Dot-Product Attention" (Figure 2). The input consists of queries and keys of dimension d k , and values of dimension d v . We compute the dot products of the query with all keys,

@@ -1,0 +1,3 @@
+The batch size here represents the distinct number of prompts per batch. Each prompt had between K = 4 and K = 9
+
+labeled completions, from which there were up to ( K 2 ) possible comparisons. Ties were dropped.

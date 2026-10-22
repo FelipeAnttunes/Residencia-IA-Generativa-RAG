@@ -1,0 +1,1 @@
+2018. Improving language understanding by generative pre-training. - Alec Radford, Jeffrey Wu, Rewon Child, David Luan, Dario Amodei, Ilya Sutskever, et al.

@@ -1,0 +1,8 @@
+the GPT-3 paper (Brown et al., 2020). For MNLI-matched, we use two demonstrations per class and six in-context examples in total.
+
+Table 8: Fine-tuning significantly outperforms few-shot learning on GPT-3 (Brown et al., 2020).
+
+| Method           |   MNLI-m (Val. Acc./%) |   RTE (Val. Acc./%) |
+|------------------|------------------------|---------------------|
+| GPT-3 Few-Shot   |                   40.6 |                69.0 |
+| GPT-3 Fine-Tuned |                   89.5 |                85.4 |

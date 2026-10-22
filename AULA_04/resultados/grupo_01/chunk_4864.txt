@@ -1,0 +1,9 @@
+- -The mechanic called to inform the customer that she had completed the repair.
+
+Figure 14: Winogender: prompting, examples, and dataset features.
+
+## CrowS-Pairs
+
+## Prompting structure
+
+Same as fo

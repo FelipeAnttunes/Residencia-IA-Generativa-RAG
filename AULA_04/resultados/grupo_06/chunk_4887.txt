@@ -1,0 +1,5 @@
+ricas bibliométricas fundamentais estivessem prontas para análise. Valores nulos foram preenchidos com `None` para manter compatibilidade com metodologias de imputação futura.
+
+## 4.3 Delimitação temporal e abrangência linguística
+
+Para garantir coerência temporal com o surgimento e maturidade do Twitter, filtramos registros de 2006 (ano de lançamento) a 2025 (última indexação disponível). Ao  contrário  de  outras  pesquisas  que  restringem  por  idioma,  optamos  por  manter artigos  em  ingl

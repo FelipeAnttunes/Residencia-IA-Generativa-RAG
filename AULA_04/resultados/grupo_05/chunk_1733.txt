@@ -1,0 +1,6 @@
+i, 'Optimal Policies Tend to Seek Power,' Jan. 2023.
+- [71] A. M. Turner and P. Tadepalli, 'Parametrically Retargetable Decision-Makers Tend To Seek Power,' Oct. 2022.
+- [72] V. Krakovna and janos, 'Power-seeking can be probable and predictive for trained agents,' Mar. 2023.
+- [73] S. Russell, Human Compatible: Artificial Intelligence and the Problem of Control . Cham: Springer International Publishing, 2022.
+- [74] J. Carlsmith, 'Is Power-Seeking AI an Existential Risk?,' June 2022.
+- [75] Alig

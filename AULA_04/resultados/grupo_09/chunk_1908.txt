@@ -1,0 +1,3 @@
+## D.5 Context Dependence
+
+The trends for loss as a function of model size are displayed for different tokens in the context in Figure 21. We see that models trained on n ctx = 1024 show steady improvement with model size on all but the first token.

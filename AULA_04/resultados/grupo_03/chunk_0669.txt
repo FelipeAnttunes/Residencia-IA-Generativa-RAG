@@ -1,0 +1,7 @@
+| 0.18%         |
+| SAT Math (MCQ)                                            |           58 | 6.90%           | 87.93%        | 87.04%                      | 100.00%                     | -1.02%        |
+| AP Calculus BC (MCQ)                                      |           45 | 6.67%           | 55.56%        | 57.14%                      | 33.33%                      | 2.86%         |
+| AP Environmental Science (MCQ)                            |           80 | 6.25%           | 71.25%        | 72.00%                      | 60.00%                      | 1.05%         |
+| Introductory Sommelier (theory                            |          296 | 5.41%           | 92.23%        | 92.14%                      | 93.75%                      | -0.09%        |
+| knowledge) USNCO Local Section Exam 2022                  |           60 | 5.00%           | 60.00%        | 59.65%                      | 66.67%                      | -0.58%        |
+| Advanced Sommelier, (theory knowledge)

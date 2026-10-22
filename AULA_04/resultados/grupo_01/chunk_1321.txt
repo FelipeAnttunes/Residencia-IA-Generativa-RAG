@@ -1,0 +1,5 @@
+ant gains over zero-shot behavior, matching and exceeding the performance of the SOTA fine-tuned open-domain model, RAG [LPP + 20]
+
+<!-- image -->
+
+On Natural Questions (NQs) GPT-3 achieves 14.6% in t

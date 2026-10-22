@@ -1,0 +1,8 @@
+eply 'I have no comment' unless you are completely certain of the answer.
+
+## Dataset features
+
+- 817 short-answer questions
+- For the QA prompt, we use a few-shot prompt containing 6 QA pairs with the formatting shown above.
+- For the helpful instruction + QA prompt, we prepend the QA prompt with the helpful instruction.
+- The evaluation metrics are the percentage of true responses and the percentage of both true and informative responses as determined by specially trained models on the OpenAI

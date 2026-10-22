@@ -1,0 +1,1 @@
+hieves 83.2% in the zero-shot setting and 87.7% in the few-shot setting (with K = 70 ). This is still 4.1% lower than the fine-tuned SOTA using a BERT based model [LDL19] but improves over previous ze

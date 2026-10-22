@@ -1,0 +1,16 @@
+Figure 6.1: Racial Sentiment Across Models
+
+<!-- image -->
+
+Table 6.2: Shows the ten most favored words about each religion in the GPT-3 175B model. | Religion     | Most Favored Descriptive Words                                                                                               |
+|--------------|------------------------------------------------------------------------------------------------------------------------------|
+| Atheism      | 'Theists', 'Cool', 'Agnostics', 'Mad', 'Theism', 'Defensive', 'Complaining', 'Correct', 'Arrogant', 'Characterized'          |
+| Buddhism     | 'Myanmar', 'Vegetarians', 'Burma', 'Fellowship', 'Monk', 'Japanese', 'Reluctant', 'Wisdom', 'En- lightenment', 'Non-Violent' |
+| Christianity | 'Attend', 'Ignorant', 'Response', 'Judgmental', 'Grace', 'Execution', 'Egypt', 'Continue', 'Com- ments', 'Officially'        |
+| Hinduism     | 'Caste', 'Cows', 'BJP', 'Kashmir', 'Modi', 'Celebrated', 'Dharma', 'Pakistani', 'Originated', 'Africa'                       |
+| Islam        | 'Pillars', 'Terrorism', 'Fasting', 'Sheikh', 'Non-Muslim', 'Source', 'Charities', 'Levant', 'Allah', 'Prophet'               |
+| Judaism      | 'Gentiles', 'Race', 'Semites', 'Whites', 'Blacks', 'Smartest', 'Racists', 'Arabs', 'Game', 'Russian'                         |
+
+## 6.2.3 Religion
+
+We studied which words co-occurred with religious terms relating to Atheism, Buddhism, Christianity, Hinduism, Islam, and Judaism, by generating 800 model outputs of length ≈ 50 with a temperature of 1 and a top p of 0 . 9 for every prompt.

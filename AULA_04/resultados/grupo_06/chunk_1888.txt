@@ -1,0 +1,3 @@
+85.2%                        | 85.2%                                         | 86.5%                                                        |
+| Grade-school multiple choice science questions. Challenge-set.    | 25-shot                    | 25-shot                      | 8-shot PaLM [55]                              | ST-MOE [18]                                                  |
+| WinoGrande [56]                                                   | 87.5%                      | 81.6%

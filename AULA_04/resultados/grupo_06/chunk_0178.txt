@@ -1,0 +1,3 @@
+ntence prediction' task that jointly pretrains text-pair representations. The contributions of our paper are as follows:
+
+- We demonstrate the importance of bidirectional pre-training for language representations. Unlike Radford et al. (2018), which uses unidirectional language models for pre-training, BERT uses masked language models to enable pretrained deep bidirectional representations. This is also in contrast to Peters et al. (2018a), which uses a shallow concatenation of independently tra

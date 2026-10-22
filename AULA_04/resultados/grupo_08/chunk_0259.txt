@@ -1,0 +1,1 @@
+The winograd schema challenge. In Aaai spring symposium: Logical formalizations of commonsense reasoning , volume 46, page 47. - Lajanugen Logeswaran and Honglak Lee.

@@ -1,0 +1,4 @@
+- the boat slows down and the woman and man fall on the rock surface. - more people take off their clothing and do half jumps in the river. ## Dataset features
+
+- 10,042 multiple choice completion prompts
+- In the few-shot setting, there are an additional 15 paragraphs.

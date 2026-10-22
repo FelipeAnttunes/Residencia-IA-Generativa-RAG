@@ -1,0 +1,5 @@
+tely orthogonal, then φ ( A,B,i,j ) = 0 . Otherwise, φ ( A,B,i,j ) ∈ (0 , 1) .
+
+## H ADDITIONAL EXPERIMENTS ON LOW-RANK MATRICES
+
+We present additional results from our investigation into the low-rank

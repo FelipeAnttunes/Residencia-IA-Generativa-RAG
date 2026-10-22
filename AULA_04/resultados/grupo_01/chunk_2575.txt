@@ -1,0 +1,2 @@
+odel for few-shot learning. ICLR 2017 (oral) , 2016.
+- [RLL + 19] Qiu Ran, Yankai Lin, Peng Li, Jie Zhou, and Zhiyuan Liu. NumNet: Machine reading comprehension with numerical reasoning. In Proceeding

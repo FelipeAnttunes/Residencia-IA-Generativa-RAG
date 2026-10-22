@@ -1,0 +1,4 @@
+e-Yan Liu. Multi-agent dual learning. ICLR 2019 , 2018.
+- [XDH + 19] Qizhe Xie, Zihang Dai, Eduard Hovy, Minh-Thang Luong, and Quoc V. Le. Unsupervised data augmentation for consistency training, 2019.
+- [YdC + 19] Dani Yogatama, Cyprien de Masson d'Autume, Jerome Connor, Tomas Kocisky, Mike Chrzanowski, Lingpeng Kong, Angeliki Lazaridou, Wang Ling, Lei Yu, Chris Dyer, et al. Learning and evaluating general linguistic intelligence. arXiv preprint arXiv:1901.11373 , 2019.
+- [YDY + 19] Zhilin Yang

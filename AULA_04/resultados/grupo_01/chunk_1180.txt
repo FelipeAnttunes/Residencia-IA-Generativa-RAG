@@ -1,0 +1,2 @@
+ance, but GPT-3 can be fine-tuned in principle and this is a promising direction for future work.
+- Few-Shot (FS) is the term we will use in this work to refer to the setting where the model is given

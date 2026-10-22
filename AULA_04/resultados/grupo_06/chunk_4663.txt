@@ -1,0 +1,5 @@
+ith a tiny context n ctx = 8 in order to compare with our longer context models. Even modestly sized models trained on n ctx = 8 can dominate our largest n ctx = 1024 models on very early tokens. This also suggests that further improvements should be possible with much larger models trained on large contexts.
+
+## D.6 Learning Rate Schedules and Error Analysis
+
+We experimented with a variety of learning rates and schedules. A host of schedules and resulting test performances for a small language

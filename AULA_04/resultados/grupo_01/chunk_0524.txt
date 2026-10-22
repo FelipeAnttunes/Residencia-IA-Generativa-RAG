@@ -1,0 +1,1 @@
+Assuming the unlabeled sentence is my dog is hairy , and during the random masking procedure we chose the 4-th token (which corresponding to hairy ), our masking procedure can be further illustrated

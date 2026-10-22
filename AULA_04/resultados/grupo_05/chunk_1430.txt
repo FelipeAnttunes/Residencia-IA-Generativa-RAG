@@ -1,0 +1,11 @@
+pt for a free-response question In the example prompt below, the task prompt would be replaced by a prompt like an official sample GRE essay task, and the essay response with an example of a high-scoring essay [83].
+
+```
+<|endofreply|>Analytical Writing: Issue Essay <TEXT OF SAMPLE ISSUE TASK PROMPT> Response:<|endofprompt|><TEXT OF SAMPLE ISSUE TASK ESSAY RESPONSE SCORE 6><|endofreply|> <FREE-RESPONSE PROMPT TEXT GOES HERE>
+```
+
+```
+Response:<|endofprompt|> (<MODEL
+```
+
+ANSWER TEXT (t=0.6, n=1,

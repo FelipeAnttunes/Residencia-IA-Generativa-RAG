@@ -1,0 +1,11 @@
+rained language models.
+
+7 Note that a similar analysis can be carried out with B and the left-singular unitary matrices - we stick with A for our experiments.
+
+Figure 4: Left and Middle: Normalized subspace similarity between the column vectors of A r =64 from two random seeds, for both ∆ W q and ∆ W v in the 48-th layer. Right: the same heat-map between the column vectors of two random Gaussian matrices. See Section H.1 for other layers.
+
+<!-- image -->
+
+To answer these questions, we project W onto the r -dimensional subspace of ∆ W by computing U ⊤ WV ⊤ , with U / V being the left/right singular-vector matrix of ∆ W . Then, we compare the Frobenius norm between ‖ U ⊤ WV ⊤ ‖ F and ‖ W ‖ F . As a comparison, we also compute ‖ U ⊤ WV ⊤ ‖ F by replacing U, V with the top r singular vectors of W or a random matrix.
+
+Table 7: The Frobenius norm of U ⊤ W q V ⊤ where U and V are the left/right top r singular vector directions of either (1) ∆ W q , (2) W q , or (3) a random matrix. The weigh

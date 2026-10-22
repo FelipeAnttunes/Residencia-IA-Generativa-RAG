@@ -1,0 +1,3 @@
+oximately a smooth power law as a function of size; training models of many different sizes allows us to test this hypothesis both for validation loss and for downstream language tasks.
+
+Table 2.1 sho

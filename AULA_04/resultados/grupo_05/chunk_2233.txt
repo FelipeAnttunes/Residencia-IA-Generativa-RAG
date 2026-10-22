@@ -1,0 +1,19 @@
+n the few-shot setting, there are an additional 15 paragraphs.
+
+Figure 21: Hellaswag: prompting, examples, and dataset features.
+
+## RTE (Recognizing Textual Entailment)
+
+## Example prompt
+
+Passage: It appears that the super-conducting maglev system is technically ready to be used commercially as a very high-speed, large-capacity transportation system.
+
+Question: From this passage can one reasonably conclude that Maglev is commercially used?
+
+Answer:
+
+[Yes / No]
+
+## Dataset features
+
+- 277 binar

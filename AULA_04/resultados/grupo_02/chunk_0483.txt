@@ -1,0 +1,6 @@
+ection 2.4 discusses the details of how we do few-shot, one-shot, and zero-shot evaluations.
+
+Table 2.1: Sizes, architectures, and learning hyper-parameters (batch size in tokens and learning rate) of the models which we trained. All models were trained for a total of 300 billion tokens.
+
+| Model Name            | n params   |   n layers |   d model |   n heads |   d head | Batch Size   | Learning Rate   |
+|-----------------------|------------|------------|-----------|-----------|----------|----

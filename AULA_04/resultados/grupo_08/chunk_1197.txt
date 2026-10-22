@@ -1,0 +1,1 @@
+Release strategies and the social impacts of language models, 2019. - [SCNP19] Emily Sheng, Kai-Wei Chang, Premkumar Natarajan, and Nanyun Peng. The woman worked as a babysitter: On biases in language generation.

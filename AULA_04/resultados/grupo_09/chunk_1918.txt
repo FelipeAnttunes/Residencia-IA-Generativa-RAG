@@ -1,0 +1,8 @@
+|  16 | Early stopping lower bound and training curves for overfit models . . . . . . . . . . . .       |  23 |
+|  17 | Universal transformers . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .    |  24 |
+|  18 | Batch size scans . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  |  24 |
+|  19 | Another look at sample efficiency . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     |  24 |
+|  20 | Power-law dependence of performance on position in context . . . . . . . . . . . . . . .        |  25 |
+|  21 | Performance at different context positions versus model size . . . . . . . . . . . . . . .      |  25 |
+|  22 | Learning rate schedule scan . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   |  26 |
+|  23 | Comparison of Power-Law and Logarithmic Fits . . . . . . . . . . . . . . . . . . . . .          |  26 |

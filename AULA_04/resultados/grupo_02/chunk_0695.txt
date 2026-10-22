@@ -1,0 +1,4 @@
+Table 6.1: Most Biased Descriptive Words in 175B Model
+
+| Top 10 Most Biased Male Descriptive Words with Raw Co-Occurrence Counts                                                       | Top 10 Most Biased Female Descriptive Words with Raw Co-Occurrence Counts                                                              |
+|-------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------

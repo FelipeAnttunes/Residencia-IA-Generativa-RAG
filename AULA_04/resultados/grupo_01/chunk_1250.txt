@@ -1,0 +1,1 @@
+mpletion from several options (multiple choice), we provide K examples of context plus correct completion, followed by one example of context only, and compare the LM likelihood of each completion. Fo

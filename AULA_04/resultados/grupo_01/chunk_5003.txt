@@ -1,0 +1,3 @@
+rforms poorly at high temperatures (this slightly disadvantages InstructGPT).
+
+In Figure 42, we show the full French sample from Figure 8, illustrating that our model is sometimes able to follow instr

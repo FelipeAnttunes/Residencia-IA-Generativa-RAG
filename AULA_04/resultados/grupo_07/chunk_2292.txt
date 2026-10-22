@@ -1,0 +1,1 @@
+where r θ ( x, y ) is the scalar output of the reward model for prompt x and completion y with parameters θ , y w is the preferred completion out of the pair of y w and y l , and D is the dataset of human comparisons.

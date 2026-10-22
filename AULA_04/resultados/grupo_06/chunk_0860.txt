@@ -1,0 +1,7 @@
+ban 'continuation' words). The few-shot setting instead allows us to 'frame' the task as a cloze-test and allows the language model to infer from examples that a completion of exactly one word is desired. We use the following fill-in-the-blank format:
+
+Alice was friends with Bob. Alice went to visit her friend . → Bob
+
+George bought some baseball equipment, a ball, a glove, and a . →
+
+When presented with examples formatted this way, GPT-3 achieves 86.4% accuracy in the few-shot setting, an incre

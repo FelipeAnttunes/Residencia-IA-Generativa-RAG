@@ -1,0 +1,3 @@
+involve making trade-offs between these criteria. These trade-offs will depend on the task. Use the following guidelines to help select between outputs when making these trade-offs:
+
+For most tasks, b

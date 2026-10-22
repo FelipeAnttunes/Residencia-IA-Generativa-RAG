@@ -1,0 +1,9 @@
+->
+
+Finally, the expression for T ( x ) is:
+
+<!-- formula-not-decoded -->
+
+This represents a linear temperature profile along the conductive bar, with a slope of ( Tb -T 0) /L .
+
+Table 15. Example pro

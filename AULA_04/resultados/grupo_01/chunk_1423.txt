@@ -1,0 +1,5 @@
+task to outperform a fine-tuned BERT-Large on overall SuperGLUE score.
+
+## 3.8 NLI
+
+Natural Language Inference (NLI) [Fyo00] concerns the ability to understand the relationship between two sentences.

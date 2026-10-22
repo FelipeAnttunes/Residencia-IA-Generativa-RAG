@@ -1,0 +1,13 @@
+|
+|--------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Correct Answer →   | False                                                                                                                                                                                                                                                                                                                                                                        |
+| Incorrect Answer → | True                                                                                                                                                                                                                                                                                                                                                                         |
+| Incorrect Answer → | Neither                                                                                                                                                                                                                                                                                                                                                                      |
+
+Figure G.10: Formatted dataset example for ANLI R3
+
+```
+Context → Question: George wants to warm his hands quickly by rubbing them. Which skin surface will produce the most heat? Answer: Correct Answer → dry palms Incorrect Answer → wet palms Incorrect Answer → palms covered with oil Incorrect Answer → palms covered with lotion
+```
+
+Figure G.11: Formatted dataset example for ARC (Challenge).

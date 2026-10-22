@@ -1,0 +1,3 @@
+should hold for any smooth loss function, since we expect to be able to expand the loss about the D →∞ limit. However, this argument assumes that 1 /D corrections dominate over other sources of variance, such as the finite batch size and other limits on the efficacy of optimization. Without empirical confirmation, we would not be very confident of its applicability.
+
+Our third principle explains the asymmetry between the roles of N and D in Equation (1.5). Very similar symmetric expressions 4 ar

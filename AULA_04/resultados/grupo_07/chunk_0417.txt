@@ -1,0 +1,1 @@
+1) Transparência e explicabilidade algorítmica: os sistemas devem ser auditáveis e compreensí -veis, para permitir ao médico e ao paciente enten -derem os critérios das decisões sugeridas  4,24 .

@@ -1,0 +1,7 @@
+The prompt consists of a question which requires understanding a physics problem with a diagram written in French and solving it using chain-of-thought prompting. ## GPT-4 visual input example, Extreme Ironing :
+
+User What is unusual about this image? <!-- image -->
+
+Source: https://www.barnorama.com/wp-content/uploads/2016/12/03-Confusing-Pictures.jpg
+
+GPT-4 The unusual thing about this image is that a man is ironing clothes on an ironing board attached to the roof of a moving taxi.

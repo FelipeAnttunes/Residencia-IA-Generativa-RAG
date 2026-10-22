@@ -1,0 +1,4 @@
+to existing weight matrices. As mentioned in Section 4.2, we only apply LoRA to W q and W v in most experiments for simplicity. The number of trainable parameters is determined by the rank r and the shape of the original weights: | Θ | = 2 × ˆ L LoRA × d model × r , where ˆ L LoRA is the number of weight matrices we apply LoRA to.
+
+| Model &Method        | # Trainable Parameters   | E2E NLG Challenge   | E2E NLG Challenge   | E2E NLG Challenge   | E2E NLG Challenge   | E2E NLG Challenge   |
+|---

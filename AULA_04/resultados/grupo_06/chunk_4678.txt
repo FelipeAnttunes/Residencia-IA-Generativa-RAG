@@ -1,0 +1,5 @@
+6 | Comparison of performance trend when including or excluding embeddings . . . . . . .            |   8 |
+|   7 | LSTM and Transformer performance comparison . . . . . . . . . . . . . . . . . . . . .           |   9 |
+|   8 | Generalization to other test datasets . . . . . . . . . . . . . . . . . . . . . . . . . . . .   |  10 |
+|   9 | Universality of overfitting . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . |  11 |
+|  10 | Critical batch size . . . . . . . . . . . . . .

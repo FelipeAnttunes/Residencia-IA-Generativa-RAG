@@ -1,0 +1,3 @@
+nerating articles from a 'control model': a 160M parameter model with no context and increased output randomness.
+
+3 This task is also relevant to the potential misuse of language models discussed in

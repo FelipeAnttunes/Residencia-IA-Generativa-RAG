@@ -1,0 +1,6 @@
+logies
+
+| Context →          | lull is to trust as      |
+|--------------------|--------------------------|
+| Correct Answer →   | cajole is to compliance  |
+| Incorrect Answer → | balk is to fortitud

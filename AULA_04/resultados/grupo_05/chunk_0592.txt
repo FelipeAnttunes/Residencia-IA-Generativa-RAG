@@ -1,0 +1,3 @@
+th only quality-based filtering. Although GPT-3's training data is still primarily English (93% by word count), it also includes 7% of text in other languages. These languages are documented in the supplemental material. In order to better understand translation capability, we also expand our analysis to include two additional commonly studied languages, German and Romanian.
+
+Existing unsupervised machine translation approaches often combine pretraining on a pair of monolingual datasets with bac

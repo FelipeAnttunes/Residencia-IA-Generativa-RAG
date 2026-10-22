@@ -1,0 +1,3 @@
+idade em casos de erro médico assistido por IA. Por exemplo, se um algoritmo recomenda uma conduta baseada em evi -dência estatística e o médico, ao segui-la, causa dano ao paciente, quem responde?
+
+A

@@ -1,0 +1,51 @@
+lead Lilian Weng Applied research lead Dave Willner Trust &amp; safety lead
+
+Michael Wu Inference research lead
+
+## Inference research 11
+
+Paul Baltescu, Scott Gray, Yuchen He, Arvind Neelakantan, Michael Wu
+
+## GPT-4 API &amp; ChatML deployment 11
+
+Greg Brockman, Brooke Chan, Chester Cho, Atty Eleti, Rachel Lim, Andrew Peng, Michelle Pokrass, Sherwin Wu
+
+## GPT-4 web experience 11
+
+Valerie Balcom, Lenny Bogdonoff, Jason Chen, Dave Cummings, Noah Deutsch, Mike Heaton, Paul McMillan, Rajeev Nayak, Joel Parish, Adam Perelman, Eric Sigler, Nick Turley, Arun Vijayvergiya, Chelsea Voss
+
+## Inference infrastructure 11
+
+Brooke Chan, Scott Gray, Chris Hallacy, Kenny Hsu, Tomer Kaftan, Rachel Lim, Henrique Ponde de Oliveira Pinto, Raul Puri, Heather Schmidt, Felipe Petroski Such
+
+## Reliability engineering 11
+
+Haiming Bao, Madelaine Boyd, Ben Chess, Damien Deville, Yufei Guo, Vishal Kuo, Ikai Lan, Michelle Pokrass, Carl Ross, David Schnurr, Jordan Sitkin, Felipe Petroski Such
+
+## Trust &amp; safety engineering 11
+
+Jeff Belgum, Madelaine Boyd, Vik Goel
+
+## Trust &amp; safety monitoring and response 11
+
+Janko Altenschmidt, Anna-Luisa Brakman, Derek Chen, Florencia Leoni Aleman, Molly Lin, Cameron Raymond, CJ Weinmann, Dave Willner, Samuel Wolrich
+
+## Trust &amp; safety policy 11
+
+Rosie Campbell, Kim Malfacini, Andrea Vallone, Dave Willner
+
+## Deployment compute 11
+
+Peter Hoeschele, Evan Morikawa
+
+## Product management 11
+
+Jeff Harris, Joanne Jang, Angela Jiang
+
+## Additional contributions
+
+Sam Altman, Katie Mayer, Bob McGrew, Mira Murati, Ilya Sutskever, Peter Welinder 11
+
+## Blog post &amp; paper content 11
+
+Sandhini Agarwal, Greg Brockman, Miles Brundage, Adrien Ecoffet, Tyna Eloundou, David Farhi, Johannes Heidecke, Shengli Hu, Joost Huizinga, Roger Jiang, Gretchen Krueger, Jan Leike, Daniel Levy, Stephanie Lin, Ryan Lowe, Tong Mu, Hyeonwoo Noh, Jakub Pachocki, Jack Rae, Kendra Rimbach, Shibani Santurkar, Szymon Sidor, Benjamin Sokolowsky, Jie Tang, Chelsea Voss, Kai Xiao,

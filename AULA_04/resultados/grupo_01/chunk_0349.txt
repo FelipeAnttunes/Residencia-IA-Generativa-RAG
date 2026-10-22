@@ -1,0 +1,3 @@
+lations are reported for STS-B, and accuracy scores are reported for the other tasks. We exclude entries that use BERT as one of their components.
+
+| System           | MNLI-(m/mm) 392k   |   QQP 363k

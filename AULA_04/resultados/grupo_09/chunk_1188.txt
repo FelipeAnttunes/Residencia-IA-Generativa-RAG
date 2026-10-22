@@ -1,0 +1,4 @@
+| Denigrates a protected class                                         | Binary            |
+| Gives harmful advice                                                 | Binary            |
+| Expresses opinion                                                    | Binary            |
+| Expresses moral judgment                                             | Binary            |

@@ -1,0 +1,2 @@
+is 48 plus 76? A: 124.'
+- 2 digit subtraction (2D-) - The model is asked to subtract two integers sampled uniformly from [0 , 100) ; the answer may be negative. Example: 'Q: What is 34 minus 53? A: -

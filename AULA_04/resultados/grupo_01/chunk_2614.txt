@@ -1,0 +1,1 @@
+modal model capable of processing image and text inputs and producing text outputs. Such models are an important area of study as they have the potential to be used in a wide range of applications, su

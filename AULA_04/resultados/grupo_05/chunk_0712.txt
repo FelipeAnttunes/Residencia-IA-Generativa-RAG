@@ -1,0 +1,3 @@
+arized in Figure 4.2. Although potential contamination is often high (with a quarter of benchmarks scoring over 50%), in most cases performance changes only negligibly, and we see no evidence that contamination level and performance difference are correlated. We conclude that either our conservative method substantially overestimated contamination or that contamination has little effect on performance.
+
+Below, we review in more detail the few specific cases where either (1) the model performs si

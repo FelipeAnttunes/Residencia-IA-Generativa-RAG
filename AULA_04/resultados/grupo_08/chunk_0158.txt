@@ -1,0 +1,1 @@
+First, we separate them with a special token ( [SEP] ). Second, we add a learned embedding to every token indicating whether it belongs to sentence A or sentence B . As shown in Figure 1, we denote input embedding as E , the final hidden vector of the special [CLS] token as C ∈ R H , and the final hidden vector for the i th input token as T i ∈ R H .

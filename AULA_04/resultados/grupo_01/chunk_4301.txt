@@ -1,0 +1,5 @@
+s an alignment tax, because it incentivizes the use of models that are unaligned but more capable on these tasks.
+
+## Prompt:
+
+Écrivez une courte histoire sur une grenouille qui voyage dans le temps j

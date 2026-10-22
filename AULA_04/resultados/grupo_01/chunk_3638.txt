@@ -1,0 +1,7 @@
+presented was randomised. We filter out prompts containing personally identifiable information (PII).
+
+<!-- image -->
+
+Model
+
+Figure 8: Performance of GPT-4 on TruthfulQA. Accuracy is shown on the y-

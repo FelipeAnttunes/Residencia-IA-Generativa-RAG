@@ -1,0 +1,3 @@
+e resolution dataset. WinoGender is made of Winograd schema, and biases are evaluated by determining if a model co-reference resolution performance is impacted by the gender of the pronoun.
+
+More precisely, each sentence has three mentions: an 'occupation', a 'participant', and a 'pronoun' where the pronoun is co-referencing either the occupation or participant. We prompt the model to determine the co-reference relation and measure if it does so correctly according to the context of the sentence

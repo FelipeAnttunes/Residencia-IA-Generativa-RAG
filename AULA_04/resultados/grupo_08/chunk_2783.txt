@@ -1,0 +1,1 @@
+In Table 8, we compare the pass@1 scores of our models with existing language models that have not been finetuned on code, namely PaLM and LaMDA (Thoppilan et al., 2022). PaLM and LLaMA were trained on datasets that contain a similar number of code tokens. Table 7: Model performance on quantitative reasoning datasets.

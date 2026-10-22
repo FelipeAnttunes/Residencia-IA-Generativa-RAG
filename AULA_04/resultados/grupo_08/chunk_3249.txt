@@ -1,0 +1,1 @@
+SAMSum is introduced in Gliwa et al. (2019) and contains 14 , 732 / 819 training/test examples. It consists of staged chat conversations between two people and corresponding abstractive summaries written by linguists.

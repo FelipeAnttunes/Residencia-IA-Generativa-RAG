@@ -1,0 +1,1 @@
+6 The vector C is not a meaningful sentence representation without fine-tuning, since it was trained with NSP.

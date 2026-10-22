@@ -1,0 +1,3 @@
+= 2 ). We report the best validation performance from each run. The training hyperparameters used in our GPT-3 experiments are listed in Table 12.
+
+Table 10: The hyperparameters for DeBERTa XXL on tas

@@ -1,0 +1,7 @@
+tasks), and the completions are not cherry-picked.
+
+## Prompt:
+
+Create a shopping list from this recipe:
+
+Trim the ends off zucchini. Cut zucchini in half lengthwise; scoop out pulp, leaving 1/2-in. s

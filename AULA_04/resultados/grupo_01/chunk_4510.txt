@@ -1,0 +1,2 @@
+eprint arXiv:2108.07790 .
+- Perez, E., Karamcheti, S., Fergus, R., Weston, J., Kiela, D., and Cho, K. (2019). Finding generalizable evidence by learning to convince q&amp;a models. arXiv preprint arXi

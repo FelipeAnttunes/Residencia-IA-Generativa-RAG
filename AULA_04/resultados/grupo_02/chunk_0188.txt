@@ -1,0 +1,4 @@
+s 120-128. Association for Computational Linguistics.
+- Samuel R. Bowman, Gabor Angeli, Christopher Potts, and Christopher D. Manning. 2015. A large annotated corpus for learning natural language inference. In EMNLP . Association for Computational Linguistics.
+- Peter F Brown, Peter V Desouza, Robert L Mercer, Vincent J Della Pietra, and Jenifer C Lai. 1992. Class-based n-gram models of natural language. Computational linguistics , 18(4):467-479.
+- Daniel Cer, Mona Diab, Eneko Agirre, Inigo Lope

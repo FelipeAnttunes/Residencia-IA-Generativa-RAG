@@ -1,0 +1,1 @@
+ocument and predict a logit for the null document, before marginalizing over k +1 predictions. We explored modelling this null document logit by learning (i) a document embedding for the null document

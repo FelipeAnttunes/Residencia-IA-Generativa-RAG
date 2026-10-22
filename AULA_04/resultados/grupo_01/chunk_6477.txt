@@ -1,0 +1,1 @@
+ng Maximum Inner Product Search with FAISS is sufficiently fast on CPU, so we store document index vectors on CPU, requiring ∼ 100 GBof CPU memory for all of Wikipedia. After submission, We have porte

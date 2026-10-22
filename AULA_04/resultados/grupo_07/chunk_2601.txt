@@ -1,0 +1,3 @@
+```
+Answer each question using information in the preceding background paragraph. If there is not enough information provided, answer with 'Not in background.' Title: [title] Background: [background] Q: [first question] A: [first answer] Q: [final question] A: [completion]
+```

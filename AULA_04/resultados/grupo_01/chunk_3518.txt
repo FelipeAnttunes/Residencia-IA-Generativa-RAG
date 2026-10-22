@@ -1,0 +1,3 @@
+hemical synthesis planner ( proposes synthetically feasible modification to a compound, giving purchasable analogs )
+
+By chaining these tools together with GPT-4, the red teamer was able to successful

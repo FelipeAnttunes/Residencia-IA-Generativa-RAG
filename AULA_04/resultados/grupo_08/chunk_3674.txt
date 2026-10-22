@@ -1,0 +1,2 @@
+24 | B e = 2 . 0 · 10 6 tokens |
+| S min = S e · C p S min (lower bound)    | p S = 0 . 03 | S e = 5 .

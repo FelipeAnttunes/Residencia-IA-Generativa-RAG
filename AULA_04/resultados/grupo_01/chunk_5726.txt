@@ -1,0 +1,3 @@
+parameters when we vary r (Yang &amp; Hu, 2021).
+
+A Generalization of Full Fine-tuning. A more general form of fine-tuning allows the training of a subset of the pre-trained parameters. LoRA takes a s

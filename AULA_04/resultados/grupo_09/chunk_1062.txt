@@ -1,0 +1,7 @@
+- [49] W. MacAskill, What We Owe The Future . Basic Books, Aug. 2022.
+- [50] OpenAI, 'GPT-2: 1.5B release.' https://openai.com/research/gpt-2-1-5b-release, Nov. 2019.
+- [51] S. Kreps, R. M. McCain, and M. Brundage, 'All the News That's Fit to Fabricate: AIGenerated Text as a Tool of Media Misinformation,' Journal of Experimental Political Science , vol. 9, no. 1, pp. 104-117, 2022/ed.
+- [52] B. Buchanan, A. Lohn, M. Musser, and K. Sedova, 'Truth, Lies, and Automation,' tech. rep., Center for Security and Emerging Technology, May 2021.
+- [53] A. Myers, 'AI's Powers of Political Persuasion.' https://hai.stanford.edu/news/ais-powerspolitical-persuasion, Feb. 2023.
+- [54] H. Bai, J. Voelkel, J. Eichstaedt, and R. Willer, 'Artificial intelligence can persuade humans on political issues,' 2023.
+- [55] E. Horvitz, 'On the Horizon: Interactive and Compositional Deepfakes,' in INTERNATIONAL CONFERENCE ON MULTIMODAL INTERACTION , pp. 653-661, Nov. 2022.

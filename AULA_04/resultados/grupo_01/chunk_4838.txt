@@ -1,0 +1,3 @@
+uffers. We multiply the pretraining gradients by a coefficient, γ = 27 . 8 (see Equation 2), to control the relative strength of gradients from PPO and pretraining distributions.
+
+## C.5 FLAN and T0 m

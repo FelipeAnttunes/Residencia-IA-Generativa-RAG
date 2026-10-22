@@ -1,0 +1,7 @@
+g et al., 2018a). The positive examples are (question, sentence) pairs which do contain the correct answer, and the negative examples are (question, sentence) from the same paragraph which do not contain the answer.
+
+Figure 4: Illustrations of Fine-tuning BERT on Different Tasks.
+
+<!-- image -->
+
+SST-2 The Stanford Sentiment Treebank is a binary single-sentence classification task consisting of sentences extracted from movie reviews with human annotations of their sentiment (Socher et al., 2013)

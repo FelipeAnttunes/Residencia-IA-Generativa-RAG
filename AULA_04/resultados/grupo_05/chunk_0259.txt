@@ -1,0 +1,7 @@
+ver, in terms of absolute accuracy the MLM model begins to outperform the LTR model almost immediately.
+
+## C.2 Ablation for Different Masking Procedures
+
+In Section 3.1, we mention that BERT uses a mixed strategy for masking the target tokens when pre-training with the masked language model (MLM) objective. The following is an ablation study to evaluate the effect of different masking strategies.
+
+Figure 5: Ablation over number of training steps. This shows the MNLI accuracy after fine-tuning,

@@ -1,0 +1,5 @@
+e described above to this more typical setup. We define a the convergence factor f as the percent deviation from the converged loss:
+
+<!-- formula-not-decoded -->
+
+For compute-efficient training we ha

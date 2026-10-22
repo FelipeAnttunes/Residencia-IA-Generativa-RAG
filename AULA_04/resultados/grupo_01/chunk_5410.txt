@@ -1,0 +1,2 @@
+dified kneserney language model estimation. In Proceedings of the 51st Annual Meeting of the Association for Computational Linguistics (Volume 2: Short Papers) , pages 690-696.
+- Dan Hendrycks, Collin

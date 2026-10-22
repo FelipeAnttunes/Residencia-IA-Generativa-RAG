@@ -1,0 +1,6 @@
+## D.3 Batch Size  
+We measure the critical batch size using the data displayed in figure 18. This made it possible to estimate B crit ( L ) in figure 10.  
+Figure 17 We compare recurrent Transformers [DGV + 18], which re-use parameters, to standard Transformers. Recurrent Transformers perform slightly better when comparing models with equal parameter count, but slightly worse when accounting for reuse and comparing per FLOP.  
+<!-- image -->  
+Figure 18 These figures demonstrate fits to Equation (5.1) for a large number of values of the loss L , and for two different Transformer model sizes. These fits were used to measure B crit ( L ) for Figure 10.  
+<!-- image -->

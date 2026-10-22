@@ -1,0 +1,5 @@
+e [SPP + 19]
+
+| Setting         | CoQA   | DROP   | QuAC   | SQuADv2   | RACE-h   | RACE-m   |
+|-----------------|--------|--------|--------|-----------|----------|----------|
+| Fine-tuned SOTA | 90.

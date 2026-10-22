@@ -1,0 +1,6 @@
+uits more than vegetables in his new keto diet because the fruits     |
+|---------------------|--------------------------------------------------------------------------------------|
+| Incorrect Context → | Johnny likes fruits more than vegetables in his new keto diet because the vegetables |
+| Target Completion → | are saccharine.                                                                      |
+
+- Context → READING COMPREHENSION ANSWER KEY While this process moved along, diplomacy continu

@@ -1,0 +1,5 @@
+ity model (T5), and human performance on the task as reported by [SBBC19] is 94.0%.
+
+## 3.5 Common Sense Reasoning
+
+Next we consider three datasets which attempt to capture physical or scientific reasoning, as distinct from sentence completion, reading comprehension, or broad knowledge question answering. The first, PhysicalQA (PIQA) [BZB + 19], asks common sense questions about how the physical world works and is intended as a probe of grounded understanding of the world. GPT-3 achieves 81.0% a

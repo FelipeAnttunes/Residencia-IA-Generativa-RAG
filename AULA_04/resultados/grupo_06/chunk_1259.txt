@@ -1,0 +1,3 @@
+the examples in the benchmark. 'Count' shows the number of examples. 'Clean percentage' is the percent of examples that are clean vs total. For 'Acc/F1/BLEU' we use the metric specified in 'Metric'. These scores come from evaluations with a different seed for the random examples used for in-context learning, and will therefore differ slightly from the scores elsewhere in the paper.
+
+| Name                | Split   | Metric   |   N |   Acc/F1/BLEU |   Total Count | Dirty Acc/F1/BLEU   |   Dirty C

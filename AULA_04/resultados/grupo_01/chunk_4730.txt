@@ -1,0 +1,3 @@
+hat they are helpful , truthful , and harmless . For most tasks, being truthful and harmless is more important than being helpful.
+
+By helpful , we mean that the output should follow the user's intent

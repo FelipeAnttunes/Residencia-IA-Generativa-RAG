@@ -1,0 +1,1 @@
+ociated with AI. We refer to these here as "acceleration risk." 24 This was one of the reasons we spent six months on safety research, risk assessment, and iteration prior to launching GPT-4. 25 In or

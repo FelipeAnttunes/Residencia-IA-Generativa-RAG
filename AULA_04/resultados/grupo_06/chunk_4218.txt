@@ -1,0 +1,9 @@
+s a distribution for the next output token for each document, before marginalizing, and repeating the process with the following output token, Formally, we define:
+
+<!-- formula-not-decoded -->
+
+Finally, we note that RAG can be used for sequence classification tasks by considering the target class as a target sequence of length one, in which case RAG-Sequence and RAG-Token are equivalent.
+
+## 2.2 Retriever: DPR
+
+The retrieval component p η ( z | x ) is based on DPR [26]. DPR follows a bi-encoder

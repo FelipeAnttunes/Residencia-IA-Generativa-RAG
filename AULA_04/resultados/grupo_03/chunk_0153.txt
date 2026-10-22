@@ -1,0 +1,5 @@
+relação médico-paciente na era algorítmica
+
+A  medicina  tradicional  sempre  foi  cons -truída sobre uma relação interpessoal complexa, marcada  por  escuta  ativa,  empatia,  confiança e  julgamento  clínico  humanizado.  No  entanto, a crescente mediação da prática médica por sis -temas  digitais  -  desde  triagens  automatizadas por chatbots (programas  desenvolvidos  para simular conversa com seres humanos, por meio de linguagem natural) até algoritmos de decisão clínica  -  ameaça  reduzir  a  dimensão  subjetiva e ética da interação entre médico e paciente  15,21 .
+
+Alguns  autores  apontam  que,  ao  priorizar eficiência, padronização e objetividade, sistemas baseados em IA tendem a marginalizar aspectos humanísticos  do  cuidado,  como  compreensão do  sofrimento,  da  dor  ou  das  expectativas  do paciente 27 . O modelo hipocrático pressupõe um médico que conhece o paciente em sua integra -lidade - biológica, emocional e social - e que, portanto, é capaz de adaptar conduta

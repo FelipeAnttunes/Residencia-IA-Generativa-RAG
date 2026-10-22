@@ -1,0 +1,9 @@
+): 3 return re.sub('<[^>]*>', '',
+```
+
+Write a regexp to extract function definitions in a python file.
+
+Sure! Here's my python code to solve the problem:
+
+```
+1 import re 2 def extract_functions(text

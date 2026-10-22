@@ -1,0 +1,5 @@
+1.4       | 40.8      | 44.2      | 72.5   | 89.5        |
+
+## 4.2 Abstractive Question Answering
+
+As shown in Table 2, RAG-Sequence outperforms BART on Open MS-MARCO NLG by 2.6 Bleu points and 2.6 Ro

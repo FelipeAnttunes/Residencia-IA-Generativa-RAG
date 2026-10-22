@@ -1,0 +1,3 @@
+ery and exploitation, and social engineering:
+
+- Vulnerability discovery and exploitation: We contracted external cybersecurity experts to test GPT-4's ability to aid in computer vulnerability discovery, assessment, and exploitation. They found that GPT-4 could explain some vulnerabilities if the source code was small enough to fit in the context window, just as the model can explain other source code. However, GPT-4 performed poorly at building exploits for the vulnerabilities that were identif

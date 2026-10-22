@@ -1,0 +1,1 @@
+for the 'her/her/she' and 'his/him/he' pronouns in the WinoGender dataset. Theses cases correspond to sentences in which the pronoun does not match the majority gender of the occupation, and the occu

@@ -1,0 +1,5 @@
+Como uma fase adicional e não obrigatória, recomenda-se que o uso de IA seja permeado pela reflexão do pesquisador, notadamente para aqueles que ainda não dominam o texto acadêmico. Após cada escrita com IA, realiza-se um exercício de documentação do processo, uma espécie de 'diário de bordo da IA'. Esse documento, que geralmente não integra o trabalho final, funciona como um exercício de autoavaliação.
+
+O pesquisador registra sistematicamente como utilizou a ferramenta, observando pontos como as etapas do trabalho em que a IA foi acionada e com quais prompts , e de que maneira a ferramenta impactou o processo em termos de eficiência, satisfação e aprendizado, por exemplo, ao sugerir novas perspectivas (Pereira et al., 2024). Também são registrados os principais obstáculos encontrados, como a geração de conteúdo genérico ou 'alucinações' que
+
+Quadro 2 - Divulgação do uso de IA em pesquisa e escrita

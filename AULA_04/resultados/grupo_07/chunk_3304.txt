@@ -1,0 +1,1 @@
+To be concrete, let the singular values of U i ⊤ A U j B to be σ 1 , σ 2 , · · · , σ p where p = min { i, j } . We know that the Projection Metric Ham &amp; Lee (2008) is defined as:

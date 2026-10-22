@@ -1,0 +1,5 @@
+in a reasonably broad range.
+
+## 2.2 Training Dataset
+
+Datasets for language models have rapidly expanded, culminating in the Common Crawl dataset 2 [RSR + 19] constituting nearly a trillion words. Th

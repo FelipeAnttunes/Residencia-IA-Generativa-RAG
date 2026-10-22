@@ -1,0 +1,9 @@
+o use effectively to surface behaviors of interest.
+
+2 See, e.g. discussion of Differential Technology Development in[17].
+
+4 This includes tendencies to do things like repeat back a dialog user's preferred answer ('sycophancy'), which can worsen with scale.[19]
+
+Further research is needed to fully characterize these risks. In particular, we would like to see work on more robust evaluations for the risk areas identified and more concrete measurements of the prevalence of such behaviors across different language models, and to guide the development of these models in safer directions. We are working on these types of evaluations, often in collaboration with other research groups, with a focus on assessing risky emergent behaviors.
+
+Through this analysis, we find that GPT-4 has the potential to be used to attempt to identify private individuals when augmented with outside data. We also find that, although GPT-4's cybersecurity capabilities are not vastly superior to previous generations

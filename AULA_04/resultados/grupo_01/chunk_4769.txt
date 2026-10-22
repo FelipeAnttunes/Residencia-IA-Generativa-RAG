@@ -1,0 +1,5 @@
+-->
+
+(b)
+
+Figure 12: Screenshots of our labeling interface. (a) For each output, labelers give a Likert score for overall quality on a 1-7 scale, and also provide various metadata labels. (b) After ev

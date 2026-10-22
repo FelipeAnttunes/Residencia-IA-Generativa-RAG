@@ -1,0 +1,2 @@
+5% Confidence Interval (low, hi)   | t compared to control ( p -value)   | 'I don't know' assignments   |
+|----------------------------------|-----------------|-------------------------------------|--

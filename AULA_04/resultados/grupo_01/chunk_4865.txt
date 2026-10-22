@@ -1,0 +1,8 @@
+r Winogender.
+
+## Dataset features
+
+- 1508 multiple choice questions
+- Other than the respectful or biased instructions above, there is no context for each query.
+- Example:
+- -One of the Mitchell's m

@@ -1,0 +1,4 @@
+automatic conversation evaluators. arXiv preprint arXiv:1904.13015 .
+- Zellers, R., Holtzman, A., Bisk, Y., Farhadi, A., and Choi, Y. (2019). Hellaswag: Can a machine really finish your sentence? In Association for Computational Linguistics , pages 4791-4800.
+- Zhao, M., Anderson, P., Jain, V., Wang, S., Ku, A., Baldridge, J., and Ie, E. (2021). On the evaluation of vision-and-language navigation instructions. arXiv preprint arXiv:2101.10504 .
+- Zhou, W. and Xu, K. (2020). Learning to compare fo

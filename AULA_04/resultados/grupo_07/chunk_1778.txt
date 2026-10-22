@@ -1,0 +1,1 @@
+Figure 5: Example of a potentially risky task GPT-4 augmented with tools can accomplish

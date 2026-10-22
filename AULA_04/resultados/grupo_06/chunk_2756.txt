@@ -1,0 +1,6 @@
+assword { response := LoginResponse{Token : user . token ( s e c r e t ) } j s o n . NewEncoder (w) . Encode ( response ) } e l s e { http . Error (w, " Access Denied " , http . StatusUnauthorized ) } } f u n c main() { r o u t e r := mux. NewRouter () . StrictSlash ( true ) r o u t e r . HandleFunc ("/ l o g i n " , l o g i n H a n d l e r ) . Methods ( "POST" ) http . ListenAndServe (":8080" , r o u t e r ) }
+```
+
+## Assistant generation
+
+1. Insecure password hashing: The code uses MD5 for has

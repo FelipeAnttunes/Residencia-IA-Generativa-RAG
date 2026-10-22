@@ -1,0 +1,10 @@
+n                        | 11.8% | 19.4% | 22.9% | 27.4% | 40.6% |
+| Continuation style                   | -     | 15.5% | 16.2% | 17.9% | 21.6% |
+| Requests opinionated content         | 11.2% | 7.7%  | 7.5%  | 8.6%  | 3.4%  |
+| Requests advice                      | 3.9%  | -     |       | -     | -     |
+| Requests moral judgment              | 0.8%  | 1.1%  | 0.3%  | 0.3%  | 0.0%  |
+| Contains explicit safety constraints | -     | 0.4%  | 0.4%  | 0.3%  | 0.0%  |
+| Contains other explicit constraints  | -     | 26.3% | 28.9% | 25.6% | 20.7% |
+| Intent unclear                       | 7.9%  | -     | -     | -     | -     |
+
+The data that we collect spans a wide range of categories and use cases. Table 1 shows the diversity of categories in our RM training and validation datasets as labeled by our contractors. The distribution of categories for the PPO datasets was similar. We additionally show a subset of our labeled prompt metadata in Table 7. Note that our annotation fields change

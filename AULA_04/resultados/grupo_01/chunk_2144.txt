@@ -1,0 +1,3 @@
+r the grass because                     |
+|----------------------------------------------------------------------------|
+| Correct Answer → the sun was rising. Incorrect Answer → the grass was cut. |

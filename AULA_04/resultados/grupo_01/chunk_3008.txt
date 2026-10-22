@@ -1,0 +1,3 @@
+search, 2022. URL https://openai.com/blog/our-approach-to-alignment-research .
+- [70] Joseph Carlsmith. Is power-seeking AI an existential risk? ArXiv , abs/2206.13353, 2022.
+- [71] Amelia Glaese, Nat

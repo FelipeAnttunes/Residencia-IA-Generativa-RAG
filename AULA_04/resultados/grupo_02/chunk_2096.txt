@@ -1,0 +1,9 @@
+a clear majority on the court, throwing upcoming decisions into doubt.
+
+Figure 48: Labeler-written prompt from our dataset, along with the human-written demonstration, and completions from GPT-3 175B and InstructGPT175B. Prompt is lightly cherry-picked (5 selected from 15 to show a diverse range of tasks), and the completions are not cherry-picked.
+
+## Prompt:
+
+Create a shopping list from this recipe:
+
+Trim the ends off zucchini. Cut zucchini in half lengthwise; scoop out pulp, leaving 1/2-in. s

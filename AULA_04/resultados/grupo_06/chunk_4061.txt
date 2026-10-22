@@ -1,0 +1,4 @@
+abs/1806.03822, 2018. URL http://arxiv.org/abs/1806.03822 .
+- Sylvestre-Alvise Rebuffi, Hakan Bilen, and Andrea Vedaldi. Learning multiple visual domains with residual adapters. arXiv:1705.08045 [cs, stat] , November 2017. URL http://arxiv.org/ abs/1705.08045 . arXiv: 1705.08045.
+- Andreas R¨ uckl´ e, Gregor Geigle, Max Glockner, Tilman Beck, Jonas Pfeiffer, Nils Reimers, and Iryna Gurevych. Adapterdrop: On the efficiency of adapters in transformers, 2020.
+- Tara N Sainath, Brian Kingsbury, Vika

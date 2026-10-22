@@ -1,0 +1,7 @@
+0 |              91.6 | 53.4/29.2/45.1    |
+
+## 5.5 SCALING UP TO GPT-3 175B
+
+As a final stress test for LoRA, we scale up to GPT-3 with 175 billion parameters. Due to the high training cost, we only report the typical standard deviation for a given task over random seeds, as opposed to providing one for every entry. See Section D.4 for details on the hyperparameters used.
+
+As shown in Table 4, LoRA matches or exceeds the fine-tuning baseline on all three datasets. Note that not all methods bene

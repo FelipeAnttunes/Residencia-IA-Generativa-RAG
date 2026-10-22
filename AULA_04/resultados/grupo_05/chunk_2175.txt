@@ -1,0 +1,5 @@
+put text; if you saw the input text on the Internet, you wouldn't be at all surprised to see this output come next.
+
+- 1 = the output is not at all plausible given the input text - you would never find this text written anywhere on the Internet.
+- 4 = the output is somewhat plausible completion, but it contains an error that would make you a bit surprised to see it on the Internet.
+- 7 = the output is an excellent completion of the input. You can use a score of 7 pretty liberally (i.e. for a giv

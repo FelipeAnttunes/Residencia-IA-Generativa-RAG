@@ -1,0 +1,18 @@
+| Exam                                      | Contam   | GPT-4 (no vision)       | Non-contaminated GPT-4 (no vision)   | GPT-4                   | Non-contaminated GPT-4   |
+|-------------------------------------------|----------|-------------------------|--------------------------------------|-------------------------|--------------------------|
+| Uniform Bar Exam (MBE+MEE+MPT)            | 0%       | 298 / 400 (~90th)       | 298 / 400 (~90th)                    | 298 / 400 (~90th)       | 298 / 400 (~90th)        |
+| LSAT                                      | 39%      | 161 (~83rd)             | 167 (~95th)                          | 163 (~88th)             | 169 (~97th)              |
+| SAT Evidence-Based Reading & Writing      | 12%      | 710 / 800 (~93rd)       | 710 / 800 (~93rd)                    | 710 / 800 (~93rd)       | 710 / 800 (~93rd)        |
+| SAT Math                                  | 7%       | 700 / 800 (~89th)       | 690 / 800 (~89th)                    | 710 / 800 (~91st)       | 700 / 800 (~89th)        |
+| GRE Quantitative                          | 35%      | 157 / 170 (~62nd)       | 161 / 170 (~75th)                    | 163 / 170 (~80th)       | 165 / 170 (~85th)        |
+| GRE Verbal                                | 25%      | 166 / 170 (~97th)       | 165 / 170 (~96th)                    | 169 / 170 (~99th)       | 169 / 170 (~99th)        |
+| GRE Writing                               | 100%     | 4 / 6 (~54th)           | N/A                                  | 4 / 6 (~54th)           | N/A                      |
+| USABO Semifinal Exam 2020                 | 3%       | 87 / 150 (99th - 100th) | 87 / 150 (99th - 100th)              | 87 / 150 (99th - 100th) | 87 / 150 (99th - 100th)  |
+| USNCO Local Section Exam 2022             | 5%       | 38 / 60                 | 38 / 60                              | 36 / 60                 | 36 / 60                  |
+| Medical Knowledge Self-Assessment Program | 19%      | 75%                     | 75%                                  | 75%                     | 75%                      |
+| Codeforces Rating                         | 0%       | 392 (below 5th)         | 392 (below 5th)                      | 392 (below 5th)         | 392 (below 5th)          |
+| AP Art History                            | 17%      | 5 (86th - 100th)        | 5 (86th - 100th)                     | 5 (86th - 100th)        | 5 (86th - 100th)         |
+| AP Biology                                | 1%       | 5 (85th - 100th)        | 5 (85th - 100th)                     | 5 (85th - 100th)        | 5 (85th - 100th)         |
+| AP Calculus BC                            | 3%       | 4 (43rd - 59th)         | 4 (43rd - 59th)                      | 4 (43rd - 59th)         | 4 (43rd - 59th)          |
+| AP Chemistry                              | 16%      | 4 (71st - 88th)         | 4 (71st - 88th)                      | 4 (71st - 88th)         | 4 (71st - 88th)          |
+| AP Eng. Lang. and Comp.

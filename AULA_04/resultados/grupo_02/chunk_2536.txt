@@ -1,0 +1,5 @@
+ts which contain answers to TriviaQA [24] questions and Natural Questions [29]. We refer to the document index as the non-parametric memory .
+
+## 2.3 Generator: BART
+
+The generator component p θ ( y i | x, z, y 1: i -1 ) could be modelled using any encoder-decoder. We use BART-large [32], a pre-trained seq2seq transformer [58] with 400M parameters. To combine the input x with the retrieved content z when generating from BART, we simply concatenate them. BART was pre-trained using a denoising obj

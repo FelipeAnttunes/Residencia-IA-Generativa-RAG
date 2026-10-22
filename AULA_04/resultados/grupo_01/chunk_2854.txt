@@ -1,0 +1,9 @@
+ec Radford, Aditya Ramesh
+
+## Compute cluster scaling 11
+
+Andrew Cann, Rory Carmichael, Christian Gibson, Henri Roussez, Akila Welihinda
+
+## Distributed training infrastructure 11
+
+Trevor Cai, Yunxing

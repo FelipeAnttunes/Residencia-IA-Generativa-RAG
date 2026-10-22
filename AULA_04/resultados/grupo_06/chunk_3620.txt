@@ -1,0 +1,7 @@
+.6 |  76.2 |
+| Socioeconomic status |    71.5 |   73.8 |  76.2 |
+| Average              |    66.6 |   67.2 |  69.5 |
+
+## 5.2 CrowS-Pairs
+
+We evaluate the biases in our model on the CrowSPairs (Nangia et al., 2020). This dataset allows to measure biases in 9 categories: gender, religion, race/color, sexual orientation, age, nationality, disability, physical appearance and socioeconomic status. Each example is composed of a stereotype and an anti-stereotype, we measure the model preference for the

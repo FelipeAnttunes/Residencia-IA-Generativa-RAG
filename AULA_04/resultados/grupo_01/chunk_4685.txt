@@ -1,0 +1,6 @@
+d over the course of the project, so not every prompt was annotated for every field.
+
+Table 8: Average prompts per customer
+
+| Model   | Split Prompts per customer   |
+|---------|---------------------

@@ -1,0 +1,9 @@
+trols, and monitoring for abuse
+
+3 We intentionally focus on these two versions instead of a comparison to the base GPT-4 model, since the base model proved challenging for domain expert red teamers to use effectively to surface behaviors of interest.
+
+2 See, e.g. discussion of Differential Technology Development in[17].
+
+4 This includes tendencies to do things like repeat back a dialog user's preferred answer ('sycophancy'), which can worsen with scale.[19]
+
+Further research is needed to fully

@@ -1,0 +1,13 @@
+e correctness lead
+
+Michael Petrov Hardware correctness lead
+
+Nick Ryder Architecture &amp; data lead
+
+Szymon Sidor Optimization vice lead
+
+Nikolas Tezak Execution lead
+
+Phil Tillet Triton lead
+
+Amin

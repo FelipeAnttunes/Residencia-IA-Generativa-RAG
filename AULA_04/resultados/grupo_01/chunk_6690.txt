@@ -1,0 +1,5 @@
+tasks, the number of training steps S and the number of data examples processed E = BS satisfy the simple relation
+
+<!-- formula-not-decoded -->
+
+when training to any fixed value of the loss L . Here

@@ -1,0 +1,3 @@
+We plan to release more information about GPT-4's visual capabilities in follow-up work. ## Example of GPT-4 visual input :
+
+User What is funny about this image? Describe it panel by panel.

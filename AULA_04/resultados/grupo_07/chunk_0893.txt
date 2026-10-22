@@ -1,0 +1,1 @@
+Tom Brown, Dario Amodei, Ben Mann, and Nick Ryder conducted pre-training experiments.

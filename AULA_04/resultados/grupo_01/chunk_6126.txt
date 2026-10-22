@@ -1,0 +1,2 @@
+128 2             |
+| Learning Rate                                | FineTune PrefixEmbed PrefixLayer LoRA           | 5.00E-6 2.00E-04 5.00E-05 | 2.00E-04 5.00E-05 | 4.00E-04 5.00E-05 2.00E-4 | 5.00

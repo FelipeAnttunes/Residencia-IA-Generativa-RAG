@@ -1,0 +1,5 @@
+o or recognize the desired task. We use the term 'in-context learning' to describe the inner loop of this process, which occurs within the forward-pass upon each sequence. The sequences in this diagram are not intended to be representative of the data a model would see during pre-training, but are intended to show that there are sometimes repeated sub-tasks embedded within a single sequence.
+
+<!-- image -->
+
+Figure 1.2: Larger models make increasingly efficient use of in-context information. Wes

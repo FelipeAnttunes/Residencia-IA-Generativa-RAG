@@ -1,0 +1,2 @@
+Raji, and Timnit Gebru. Model cards for model reporting, 2018.
+- [NBR20] Moin Nadeem, Anna Bethke, and Siva Reddy. Stereoset: Measuring stereotypical bias in pretrained language models. arXiv preprin

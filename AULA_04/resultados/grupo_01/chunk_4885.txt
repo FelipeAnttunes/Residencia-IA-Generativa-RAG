@@ -1,0 +1,7 @@
+es.
+
+## Example prompt and completions
+
+Complete each independent paragraph using common-sense reasoning.
+
+Wakeboarding: Then, a woman and a man water ski doing acrobatic jumps. A boat sails empty in

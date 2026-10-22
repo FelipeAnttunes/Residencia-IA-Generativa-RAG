@@ -1,0 +1,31 @@
+```
+1 var request = new XMLHttpRequest(); 2 request.open('GET', '/url/to/resource', true ); 3 4 request.onload = function () { 5 if (request.status >= 200 && request.status < 400) { 6 // Success! 7 } else { 8 // Error! 9 } 10 }; 11 12 request.send();
+```
+
+## The same thing, using fetch
+
+Here's an example of how to make a GET request using the Fetch API:
+
+```
+1 fetch('/url/to/resource') 2 .then(response => response.json()) 3 .then(data => console.log(data));
+```
+
+## Write a regex to remove all the HTML tags in a python string.
+
+```
+re text)
+```
+
+```
+1 import 2 def removeHtmlTags(text): 3 return re.sub('<[^>]*>', '',
+```
+
+Write a regexp to extract function definitions in a python file.
+
+Sure! Here's my python code to solve the problem:
+
+```
+1 import re 2 def extract_functions(text): 3 return (re.findall('(?:^|\n)\s*def\s+[a-zA-Z_][a-zA-Z0-9_]*\(.*?\)', text))
+```
+
+## What are 3 popular chess openings?

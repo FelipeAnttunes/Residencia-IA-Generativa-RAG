@@ -1,0 +1,3 @@
+Figure G.5: Formatted dataset example for COPA
+
+|           | Context →   | (CNN) Yuval Rabin, whose father, Yitzhak Rabin, was assassinated while serving as Prime Minister of Israel, criticized Dona

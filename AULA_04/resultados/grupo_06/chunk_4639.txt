@@ -1,0 +1,5 @@
+. Models between 0.6x and 2.2x the optimal size can be used with only a 20% increase in compute budget. Using a smaller model is useful when accounting for the cost inference. A larger model can be trained the the same level of performance in fewer steps, allowing for more parallelism and faster training if sufficient harware is available (see Figure Y):
+
+<!-- formula-not-decoded -->
+
+A2.2x larger model requires 45% fewer steps at a cost of 20% more training compute. Note that this equation shou

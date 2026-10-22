@@ -1,0 +1,5 @@
+s as high as 12,288, making LoRA both storage- and compute-efficient.
+
+LoRA possesses several key advantages.
+
+- A pre-trained model can be shared and used to build many small LoRA modules for differe

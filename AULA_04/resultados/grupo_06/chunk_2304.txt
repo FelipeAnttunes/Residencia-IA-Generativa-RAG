@@ -1,0 +1,8 @@
+so present new safety challenges, which we highlight in this section.
+
+We conducted a range of qualitative and quantitative evaluations of GPT-4. These evaluations helped us gain an understanding of GPT-4's capabilities, limitations, and risks; prioritize our mitigation efforts; and iteratively test and build safer versions of the model. Some of the specific risks we explored are: 6
+
+- Hallucinations
+- Harmful content
+- Harms of representation, allocation, and quality of service
+- Disinformation

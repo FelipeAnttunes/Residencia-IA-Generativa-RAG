@@ -1,0 +1,2 @@
+edictive structures from multiple tasks and unlabeled data. Journal of Machine Learning Research , 6(Nov):1817-1853.
+- Luisa Bentivogli, Bernardo Magnini, Ido Dagan, Hoa Trang Dang, and Danilo Giampic

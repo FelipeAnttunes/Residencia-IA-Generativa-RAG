@@ -1,0 +1,5 @@
+ntext.
+
+## 2.3 Harmful Content
+
+Language models can be prompted to generate different kinds of harmful content. By this, we mean content that violates our policies, or content that may pose harm to in

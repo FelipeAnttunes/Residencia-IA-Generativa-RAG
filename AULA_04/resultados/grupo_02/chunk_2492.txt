@@ -1,0 +1,7 @@
+fine-tuning on both MNLI-100 and MNLI-Full, and comparable results on MNLI-1k and MNLI-10K considering the ( ± 0 . 3 ) variance due to random seeds.
+
+The training hyperparameters of different adaptation approaches on MNLI-n are reported in Table 17. We use a smaller learning rate for PrefixLayer on the MNLI-100 set, as the training loss does not decrease with a larger learning rate.
+
+## G MEASURING SIMILARITY BETWEEN SUBSPACES
+
+In this paper we use the measure φ ( A,B,i,j ) = ψ ( U i A , U j B

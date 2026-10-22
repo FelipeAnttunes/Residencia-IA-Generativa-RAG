@@ -1,0 +1,1 @@
+95 . We use a cosine learning rate schedule, such that the final learning rate is equal to 10% of the maximal learning rate. We use a weight decay of 0 .

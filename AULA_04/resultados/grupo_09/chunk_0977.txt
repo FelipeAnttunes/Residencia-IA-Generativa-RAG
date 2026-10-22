@@ -1,0 +1,1 @@
+16 We note that in the past we have used the term red teaming somewhat differently than traditional usage in cybersecurity.[26] Throughout this system card, we refer to the people performing stress testing, boundary testing, and red teaming as 'red teamers' for simplicity and in order to use language consistent with that we used with our collaborators.

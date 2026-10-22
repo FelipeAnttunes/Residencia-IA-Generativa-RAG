@@ -1,0 +1,5 @@
+s://github.com/facebookresearch/llama](https://github.com/facebookresearch/llama)
+
+## 2 Approach
+
+Our training approach is similar to the methods described in previous work (Brown et al., 2020; Chowdh

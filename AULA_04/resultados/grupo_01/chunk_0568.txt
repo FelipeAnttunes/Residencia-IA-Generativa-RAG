@@ -1,0 +1,7 @@
+ain the answer.
+
+Figure 4: Illustrations of Fine-tuning BERT on Different Tasks.
+
+<!-- image -->
+
+SST-2 The Stanford Sentiment Treebank is a binary single-sentence classification task consisting of se

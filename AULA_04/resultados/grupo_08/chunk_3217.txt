@@ -1,0 +1,1 @@
+Megatron-lm: Training multi-billion parameter language models using model parallelism, 2020. - Richard Socher, Alex Perelygin, Jean Wu, Jason Chuang, Christopher D. Manning, Andrew Ng, and Christopher Potts.

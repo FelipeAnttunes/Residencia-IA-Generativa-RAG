@@ -1,0 +1,3 @@
+in-context learning curves' for large models demonstrate improved ability to learn a task from contextual information. We see qualitatively similar behavior across a wide range of tasks.
+
+<!-- image -

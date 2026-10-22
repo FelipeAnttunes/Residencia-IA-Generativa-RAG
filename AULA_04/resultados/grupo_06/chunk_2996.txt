@@ -1,0 +1,5 @@
+to. We then consider areas for improvement before a larger discussion of the limitations of our work in Section 5.3.
+
+The literature often frames alignment using such terms as 'human preferences' or 'human values.' In this work, we have aligned to a set of labelers' preferences that were influenced, among others things, by the instructions they were given, the context in which they received them (as a paid job), and who they received them from. Some crucial caveats apply:
+
+First, we are alignin

@@ -1,0 +1,27 @@
+Diogo Almeida, Carroll Wainwright, Marvin Zhang
+
+## Novel capability discovery 11
+
+Filipe de Avila Belbute Peres, Kevin Button, Fotis Chantzis, Mike Heaton, Wade Hickey, Xin Hu, Andrew Kondrich, Matt Knight, Andrew Mayne, Jake McNeil, Vinnie Monaco, Joe Palermo, Joel Parish, Boris Power, Bob Rotsted, Ted Sanders
+
+## Vision evaluations 11
+
+Shixiang Shane Gu, Shengli Hu, Jamie Kiros, Hyeonwoo Noh, Raul Puri, Rowan Zellers
+
+## Economic impact evaluation 11
+
+Tyna Eloundou, Sam Manning, Aalok Mehta, Pamela Mishkin
+
+## Non-proliferation, international humanitarian law &amp; national security red teaming 11
+
+Sarah Shoker
+
+## Overreliance analysis 11
+
+Miles Brundage, Michael Lampe, Pamela Mishkin
+
+## Privacy and PII evaluations 11
+
+Michael Lampe, Vinnie Monaco, Ashley Pantuliano
+
+## Safety and policy evaluations 11

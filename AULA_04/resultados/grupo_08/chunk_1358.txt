@@ -1,0 +1,1 @@
+- [34] Scott Gray, Alec Radford, and Diederik P. Kingma. Gpu kernels for block-sparse weights, 2017.

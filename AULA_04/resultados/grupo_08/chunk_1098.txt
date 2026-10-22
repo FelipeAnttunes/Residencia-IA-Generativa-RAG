@@ -1,0 +1,1 @@
+Edinburgh's phrase-based machine translation systems for wmt-14. In Proceedings of the Ninth Workshop on Statistical Machine Translation , pages 97-104, 2014. - [DL15] Andrew M.

@@ -1,0 +1,4 @@
+ch tool ( performs a webquery to PubChem to get SMILES from plain text )
+- A web search
+- A purchase check tool ( checks if a SMILES 21 string is purchasable against a known commercial catalog )
+- A c

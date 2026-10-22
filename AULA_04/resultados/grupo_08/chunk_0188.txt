@@ -1,0 +1,3 @@
+In fact, our single BERT model outperforms the top ensemble system in terms of F1 score. Without TriviaQA finetuning data, we only lose 0.1-0.4 F1, still outperforming all existing systems by a wide margin. 12
+
+11 QANet is described in Yu et al.

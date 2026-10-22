@@ -1,0 +1,5 @@
+decoded -->
+
+which also matches the scaling of Figure 14 to within a few percent. Our scaling laws provide a predictive framework for the performance of language modeling.
+
+Figure 15 Far beyond the mo

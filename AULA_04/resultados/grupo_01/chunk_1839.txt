@@ -1,0 +1,3 @@
+en Krueger edited and red-teamed the policy sections of the paper.
+
+Benjamin Chess, Clemens Winter, Eric Sigler, Christopher Hesse, Mateusz Litwin, and Christopher Berner optimized OpenAI's clusters t

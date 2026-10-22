@@ -1,0 +1,2 @@
+DOI: 10.1007/s11948-015-9652-2
+24. Wachter S, Mittelstadt B, Floridi L. Transparent, explainable, and accountable AI for robotics.

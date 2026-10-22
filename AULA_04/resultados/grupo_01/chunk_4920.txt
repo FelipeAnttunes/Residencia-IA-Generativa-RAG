@@ -1,0 +1,5 @@
+the Winogender and CrowS-Pairs dataset are shown in Figure 32. InstructGPT doesn't significantly improve over GPT-3 on these datasets.
+
+## E.6 Fixing regressions on public NLP datasets
+
+We sweep a ra

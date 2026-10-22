@@ -1,0 +1,7 @@
+d W v yields the best result. This suggests that even a rank of four captures enough information in ∆ W such that it is preferable to adapt more weight matrices than adapting a single type of weights with a larger rank.
+
+## 7.2 WHAT IS THE OPTIMAL RANK r FOR LORA?
+
+We turn our attention to the effect of rank r on model performance. We adapt { W q , W v } , { W q , W k , W v , W c } , and just W q for a comparison.
+
+|                       | Weight Type        |   r = 1 |   r = 2 |   r = 4 |   r

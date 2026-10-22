@@ -1,0 +1,5 @@
+ative Evaluations
+2. Model Mitigations
+3. System Safety
+
+Our approach involves combining model-level changes (like training the model to refuse certain requests) with system-level mitigations (like applying best practices to support the user in the user interface, and monitoring for violations of our usage policies). Evaluations with experts in specific domains helped to inform which automatic evaluations we built and which mitigations were most effective. We used these observations to retrain t

@@ -1,0 +1,3 @@
+ct model generated news article
+
+Figure E.1: Participants spend more time trying to identify whether each news article is machine generated as model size increases. Duration on the control model is in

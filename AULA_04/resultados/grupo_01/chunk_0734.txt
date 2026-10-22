@@ -1,0 +1,1 @@
+dentificáveis, como imagens médicas, genomas,  prontuários  e  metadados  pessoais. Mesmo  técnicas  de  anonimização  podem  ser ineficazes, já que algoritmos conseguem reiden -tificar  indivíduos po

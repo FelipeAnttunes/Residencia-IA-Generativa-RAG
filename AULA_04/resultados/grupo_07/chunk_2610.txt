@@ -1,0 +1,2 @@
+- 10,042 multiple choice completion prompts
+- In the few-shot setting, there are an additional 15 paragraphs.

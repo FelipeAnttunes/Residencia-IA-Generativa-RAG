@@ -1,0 +1,1 @@
+. These can be easily be stored at 8-bit floating point precision to manage memory and disk footprints.

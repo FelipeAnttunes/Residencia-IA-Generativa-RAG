@@ -1,0 +1,5 @@
+llel strategies.
+
+Tom Brown, Dario Amodei, Ben Mann, and Nick Ryder conducted pre-training experiments.
+
+Ben Mann and Alec Radford collected, filtered, deduplicated, and conducted overlap analysis on

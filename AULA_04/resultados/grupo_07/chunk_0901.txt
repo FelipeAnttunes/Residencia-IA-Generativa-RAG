@@ -1,0 +1,1 @@
+Rewon Child and Mark Chen developed an early version of our model-parallel strategy.

@@ -1,0 +1,1 @@
+produced by a BERTBASE document encoder [8], and q ( x ) a query representation produced by a query encoder , also based on BERTBASE. Calculating top-k ( p η ( ·| x )) , the list of k documents z with

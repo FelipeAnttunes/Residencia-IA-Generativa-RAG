@@ -1,0 +1,5 @@
+6 However, we do not expect a small r to work for every task or dataset. Consider the following thought experiment: if the downstream task were in a different language than the one used for pre-training, retraining the entire model (similar to LoRA with r = d model ) could certainly outperform LoRA with a small r .
+
+Subspace similarity between different r . Given A r =8 and A r =64 which are the learned adaptation matrices with rank r = 8 and 64 using the same pre-trained model , we perform singular value decomposition and obtain the right-singular unitary matrices U A r =8 and U A r =64 . 7 We hope to answer: how much of the subspace spanned by the top i singular vectors in U A r =8 (for 1 ≤ i ≤ 8 ) is contained in the subspace spanned by top j singular vectors of U A r =64 (for 1 ≤ j ≤ 64 )? We measure this quantity with a normalized subspace similarity based on the Grassmann distance (See Appendix G for a more formal discussion)
+
+<!-- formula-not-decoded -->

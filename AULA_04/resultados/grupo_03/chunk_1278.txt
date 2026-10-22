@@ -1,0 +1,5 @@
+and RAG-Token require different ways to approximate arg max y p ( y | x ) .
+
+RAG-Token The RAG-Token model can be seen as a standard, autoregressive seq2seq generator with transition probability: p ′ θ ( y i | x, y 1: i -1 ) = ∑ z ∈ topk ( p ( ·| x )) p η ( z i | x ) p θ ( y i | x, z i , y 1: i -1 ) To decode, we can plug p ′ θ ( y i | x, y 1: i -1 ) into a standard beam decoder.
+
+RAG-Sequence For RAG-Sequence, the likelihood p ( y | x ) does not break into a conventional pertoken likelihood, hence we cannot solve it with a single beam search. Instead, we run beam search for each document z , scoring each hypothesis using p θ ( y i | x, z, y 1: i -1 ) . This yields a set of hypotheses Y , some of which may not have appeared in the beams of all documents. To estimate the probability of an hypothesis y we run an additional forward pass for each document z for which y does not appear in the beam, multiply generator probability with p η ( z | x ) and then sum the probabilities across beam

@@ -1,0 +1,1 @@
+Figure G.34: Formatted dataset example for TriviaQA. TriviaQA allows for multiple valid completions.

@@ -1,0 +1,1 @@
+arXiv preprint arXiv:1712.00409 , 2017. - [42] Neil C Thompson, Kristjan Greenewald, Keeheon Lee, and Gabriel F Manso. The computational limits of deep learning.

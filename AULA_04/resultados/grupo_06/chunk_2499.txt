@@ -1,0 +1,8 @@
+al labeled comparison data that we use to train our reward models.
+
+For closed-domain hallucinations, we are able to use GPT-4 itself to generate synthetic data. Specifically, we design a multi-step process to generate comparison data:
+
+1. Pass a prompt through GPT-4 model and get a response
+2. Pass prompt + response through GPT-4 with an instruction to list all hallucinations
+3. (a) If no hallucinations are found, continue
+3. Pass prompt + response + hallucinations through GPT-4 with an instruc

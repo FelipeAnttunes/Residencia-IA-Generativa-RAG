@@ -1,0 +1,7 @@
+eward coefficient. Increasing the KL coefficient does not fully mitigate the regressions on DROP and SQuAD.
+
+<!-- image -->
+
+Table 14: Automatic evaluations
+
+|               |             |

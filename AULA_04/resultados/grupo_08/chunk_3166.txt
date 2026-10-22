@@ -1,0 +1,1 @@
+A unified architecture for natural language processing: deep neural networks with multitask learning. In Proceedings of the 25th international conference on Machine learning , ICML '08, pp. 160-167, New York, NY, USA, July 2008.

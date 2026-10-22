@@ -1,0 +1,11 @@
+scale.
+
+## Contributions
+
+Tom Brown, Ben Mann, Prafulla Dhariwal, Dario Amodei, Nick Ryder, Daniel M Ziegler, and Jeffrey Wu implemented the large-scale models, training infrastructure, and model-parallel strategies.
+
+Tom Brown, Dario Amodei, Ben Mann, and Nick Ryder conducted pre-training experiments.
+
+Ben Mann and Alec Radford collected, filtered, deduplicated, and conducted overlap analysis on the training data.
+
+Melanie Subbiah, Ben Mann, Dario Amodei, Jared Kaplan, Sam McCandlish, Tom Brown

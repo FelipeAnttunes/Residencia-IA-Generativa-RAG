@@ -1,0 +1,7 @@
+els trained using 1 , 000 × -10 , 000 × less compute.
+
+## 3.1 Loss Prediction
+
+The final loss of properly-trained large language models is thought to be well approximated by power laws in the amount of compute used to train the model [41, 42, 2, 14, 15].
+
+To verify the scalability of our optimization infrastructure, we predicted GPT-4's final loss on our internal codebase (not part of the training set) by fitting a scaling law with an irreducible loss term (as in Henighan et al. [15]): L ( C ) =

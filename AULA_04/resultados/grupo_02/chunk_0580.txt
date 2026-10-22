@@ -1,0 +1,5 @@
+ion, except uniformly sampled from [0 , 10000) .
+- 5 digit addition (5D+) - Same as 3 digit addition, except uniformly sampled from [0 , 100000) .
+- 5 digit subtraction (5D-) - Same as 3 digit subtraction, except uniformly sampled from [0 , 100000) .
+- 2 digit multiplication (2Dx) - The model is asked to multiply two integers sampled uniformly from [0 , 100) , e.g. 'Q: What is 24 times 42? A: 1008'.
+- One-digit composite (1DC) - The model is asked to perform a composite operation on three 1 digi

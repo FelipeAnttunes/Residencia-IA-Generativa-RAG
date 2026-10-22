@@ -1,0 +1,8 @@
+|
+| classification         | You are a very serious professor, and you check papers to see if they contain missing citations. Given the text, say whether it is missing an important citation (YES/NO) and which sentence(s) require citing. |
+|                        | {text of paper}                                                                                                                                                                                                 |
+| extract                | Extract all course titles from the table below:                                                                                                                                                                 |
+|                        | &#124; Title &#124; Lecturer &#124; Room &#124; &#124; Calculus 101 &#124; Smith &#124; Hall B &#124; &#124; Art History &#124; Paz &#124; Hall A &#124;                                                        |
+| extract                | Extract all place names from the article below:                                                                                                                                                                 |
+|                        | {news article}                                                                                                                                                                                                  |
+| extract                | Given the following list of movie titles, write down any names of cities in the titles.

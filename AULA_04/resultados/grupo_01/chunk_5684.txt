@@ -1,0 +1,1 @@
+pretrained weight matrix and ∆ W its accumulated gradient update during adaptation. We use r to denote the rank of a LoRA module. We follow the conventions set out by (Vaswani et al., 2017; Brown et

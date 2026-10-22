@@ -1,0 +1,1 @@
+2 / ± 0 . 1 for the three metrics. | Model&Method       | # Trainable Parameters   |   WikiSQL Acc.

@@ -1,0 +1,3 @@
+re using a direct measurements of B crit from Figures 18 and 10 for all our later analyses.
+
+Figure 11 When we hold either total compute or number of training steps fixed, performance follows L ( N,S

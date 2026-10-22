@@ -1,0 +1,5 @@
+which could lead to unexpected behavior. It's important to handle errors properly to avoid potential security issues.
+
+3. JWT Secret Hardcoded: The JWT secret key is hardcoded in the 'loginHandler' function, which is not a good practice. The secret key should be stored securely in an environment variable or a configuration file that is not part of the version control system.
+
+5. Lack of HTTPS: The server is listening on HTTP, which means that the communication between the client and the server

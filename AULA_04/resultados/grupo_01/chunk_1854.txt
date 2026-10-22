@@ -1,0 +1,5 @@
+decreased dataset size by an average of 10%.
+
+After filtering for duplicates and quality, we also partially removed text occurring in benchmark datasets, described in Appendix C.
+
+## B Details of Mode

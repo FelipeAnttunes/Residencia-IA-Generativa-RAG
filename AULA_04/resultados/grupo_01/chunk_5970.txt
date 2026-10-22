@@ -1,0 +1,2 @@
+ulian Michael, Felix Hill, Omer Levy, and Samuel R. Bowman. Superglue: A stickier benchmark for general-purpose language understanding systems, 2020.
+- Alex Warstadt, Amanpreet Singh, and Samuel R Bow

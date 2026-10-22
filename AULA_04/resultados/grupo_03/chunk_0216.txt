@@ -1,0 +1,8 @@
+## Language Models are Few-Shot Learners
+
+| Tom B. Brown ∗              | Tom B. Brown ∗              | Benjamin Mann ∗ Nick        | Benjamin Mann ∗ Nick   | Melanie Subbiah ∗   | Melanie Subbiah ∗   |
+|-----------------------------|-----------------------------|-----------------------------|------------------------|---------------------|---------------------|
+| Jared Kaplan †              | Prafulla Dhariwal           | Prafulla Dhariwal           | Arvind Neelakantan     | Pranav Shyam        | Girish Sastry       |
+| Amanda Askell               | Sandhini Agarwal            | Sandhini Agarwal            | Ariel Herbert-Voss     | Gretchen Krueger    | Tom Henighan        |
+| Rewon Child                 | Aditya Ramesh               | Aditya Ramesh               | Daniel M. Ziegler      | Jeffrey Wu          | Clemens Winter      |
+| Christopher Hesse           | Christopher Hesse           | Mark Chen                   | Eric Sigler            | Mateusz Litwin      | Scott Gray

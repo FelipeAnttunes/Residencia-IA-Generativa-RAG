@@ -1,0 +1,2 @@
+Radford, Karthik Narasimhan, Tim Salimans, and Ilya Sutskever. Improving language understanding by generative pre-training, 2018.
+- [Ros12] R.S. Ross. Guide for conducting risk assessments. NIST Speci

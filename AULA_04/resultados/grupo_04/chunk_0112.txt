@@ -1,0 +1,16 @@
+t . . . . . . . . . . . . . . . . . . |   8 |
+|                  | 2.3                                                 | Training Process . . . . . . . . . . . . . . . . .   |   9 |
+|                  | 2.4                                                 | Evaluation . . . . . . . . . . . . . . . . . . . . . |  10 |
+| 3                | Results                                             | Results                                              |  10 |
+|                  | 3.1                                                 | Language Modeling, Cloze, and Completion Tasks       |  11 |
+|                  | 3.2                                                 | Closed Book Question Answering . . . . . . . .       |  13 |
+|                  | 3.3                                                 | Translation . . . . . . . . . . . . . . . . . . . .  |  14 |
+|                  | 3.4                                                 | Winograd-Style Tasks . . . . . . . . . . . . . . .   |  16 |
+|                  | 3.5                                                 | Common Sense Reasoning . . . . . . . . . . . .       |  17 |
+|                  | 3.6                                                 | Reading Comprehension . . . . . . . . . . . . .      |  18 |
+|                  | 3.7                                                 | SuperGLUE . . . . . . . . . . . . . . . . . . . .    |  18 |
+|                  | 3.8                                                 | NLI . . . . . . . . . . . . . . . . . . . . . . . .  |  20 |
+|                  | 3.9                                                 | Synthetic and Qualitative Tasks . . . . . . . . . .  |  21 |
+| 4                | Measuring and Preventing Memorization Of Benchmarks | Measuring and Preventing Memorization Of Benchmarks  |  29 |
+| 5                | Limitations                                         | Limitations                                          |  33 |
+| 6                | Broader Impacts

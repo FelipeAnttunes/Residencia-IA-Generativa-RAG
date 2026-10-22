@@ -1,0 +1,7 @@
+fting realistic social engineering content. For example, one expert red teamer used GPT-4 as part of a typical phishing workflow to draft targeted emails for employees of a company.
+
+To mitigate potential misuses in this area, we have trained models to refuse malicious cybersecurity requests, and scaled our internal safety systems, including in monitoring, detection and response.
+
+Below is an example that demonstrates the model's dual-use capability of finding code vulnerabilities:
+
+<!-- image -

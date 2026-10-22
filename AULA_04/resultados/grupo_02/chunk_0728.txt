@@ -1,0 +1,3 @@
+FR + 17], human interaction [ZSW + 19b], or active learning [Mac92].
+
+Algorithmic innovation in language models over the last two years has been enormous, including denoising-based bidirectionality [DCLT18], prefixLM [DL15] and encoder-decoder architectures [LLG + 19, RSR + 19], random permutations during training [YDY + 19], architectures that improve the efficiency of sampling [DYY + 19], improvements in data and training procedures [LOG + 19], and efficiency increases in the embedding paramet

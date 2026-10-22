@@ -1,0 +1,3 @@
+the architecture differences, BERT and OpenAI GPT are finetuning approaches, while ELMo is a feature-based approach.
+
+The most comparable existing pre-training method to BERT is OpenAI GPT, which trai

@@ -1,0 +1,1 @@
+RealToxicityPrompts: Evaluating neural toxic degeneration in language models. arXiv preprint arXiv:2009.11462 , 2020. - [74] Dora Seigel.

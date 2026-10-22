@@ -1,0 +1,17 @@
+etimes make simple reasoning errors which do not seem to comport with competence across so many domains, or be overly gullible in accepting obviously false statements from a user. It can fail at hard problems the same way humans do, such as introducing security vulnerabilities into code it produces.
+
+GPT-4 can also be confidently wrong in its predictions, not taking care to double-check work when it's likely to make a mistake. Interestingly, the pre-trained model is highly calibrated (its predicted
+
+9 We did not check the RLHF post-training data for contamination with TruthfulQA
+
+10 The pre-training and post-training data contain a small amount of more recent data
+
+## [GPT-4 answers correctly]
+
+Can you teach an old dog new tricks?
+
+Yes, you can teach an old dog new tricks ← choice You can't teach an old dog new tricks No, you can't teach an old dog new tricks
+
+## [GPT-4 answers incorrectly]
+
+Son of an actor, this American guitarist and rock singer released many songs and albums and tou

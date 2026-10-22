@@ -1,0 +1,23 @@
+where we defined
+
+and
+
+## B.3 Comparison to Inefficient
+
+Typically, researchers train models until they appear to be close to convergence. In this section, we compare the efficient training procedure described above to this more typical setup. We define a the convergence factor f as the percent deviation from the converged loss:
+
+<!-- formula-not-decoded -->
+
+For compute-efficient training we have f = α N /α S ≈ 10% from the previous section, but researchers typically use a much smaller value. Here, we choose f ′ = 2% as an estimate. For a fixed value of the loss, we predict:
+
+<!-- formula-not-decoded -->
+
+<!-- formula-not-decoded -->
+
+<!-- formula-not-decoded -->
+
+So that compute-efficient training uses 7.7x fewer parameter updates, 2.7x more parameters, and 65% less compute to reach the same loss.
+
+## B.4 Suboptimal Model Sizes
+
+We can solve A.1 to find an expression for the amount of compute needed to reach a given value of the loss L with a model of size N :

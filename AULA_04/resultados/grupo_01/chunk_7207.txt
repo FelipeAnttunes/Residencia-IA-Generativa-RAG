@@ -1,0 +1,1 @@
+um modelo de regressão linear generalizada  por  mínimos  quadrados  ordinários,  tomando  o  logaritmo  de  N ₜ como variável dependente e incluindo três covariáveis: `Time` (anos decorridos desde 2

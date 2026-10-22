@@ -1,0 +1,19 @@
+revor Cai, Michael Petrov, Alethea Power
+
+## Data 11
+
+Jong Wook Kim, David Mély, Reiichiro Nakano, Hyeonwoo Noh, Long Ouyang, Raul Puri, Pranav Shyam, Tao Xu
+
+## Alignment data 11
+
+Long Ouyang
+
+## Training run babysitting 11
+
+Trevor Cai, Kyle Kosic, Daniel Levy, David Mély, Reiichiro Nakano, Hyeonwoo Noh, Mikhail Pavlov, Raul Puri, Amin Tootoonchian
+
+## Deployment &amp; post-training 11
+
+Ilge Akkaya, Mark Chen, Jamie Kiros, Rachel Lim, Reiichiro Nakano, Raul Puri, Jiayi Weng
+
+## Reinforcement Le

@@ -1,0 +1,3 @@
+## II.1. Fase 1: planejamento humano para o uso de IA
+
+A proteção de dados sensíveis que possam identificar participantes de uma pesquisa é uma consideração central ao utilizar inteligência artificial. A inserção de qualquer informação confidencial, como relatos pessoais ou dados que permitam a identificação de indivíduos, deve ser evitada em plataformas públicas de IA.

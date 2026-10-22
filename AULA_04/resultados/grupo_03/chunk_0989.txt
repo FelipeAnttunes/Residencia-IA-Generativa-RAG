@@ -1,0 +1,10 @@
+your highest attained level of education? |                                   |
+| Less than high school degree                      | 0%                                |
+| High school degree                                | 10.5%                             |
+| Undergraduate degree                              | 52.6%                             |
+| Master's degree                                   | 36.8%                             |
+| Doctorate degree                                  | 0%                                |
+
+## C Additional model details
+
+All model architectures use the GPT-3 architecture (Brown et al., 2020). For the reward models and value functions, the unembedding layer of the original model is replaced with a projection layer to output a scalar value. All models use fp16 weights and activations, with fp32 master copies of weights. The same byte pair encodings as in Brown et al. (2020) are used for all models. All our language models and RL policies have a context

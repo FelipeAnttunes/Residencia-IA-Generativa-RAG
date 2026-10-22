@@ -1,0 +1,1 @@
+Bowman, and David Sontag. 2017. Discourse-based objectives for fast unsupervised sentence representation learning.

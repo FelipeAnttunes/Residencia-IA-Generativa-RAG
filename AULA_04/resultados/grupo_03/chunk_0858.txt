@@ -1,0 +1,20 @@
+2021), different objective functions (Qian et al., 2019), or causal mediation analysis (Vig et al., 2020). There is also work on steering the generation of language models using a second (usually smaller) language model (Dathathri et al., 2019; Krause et al., 2020), and variants of this idea have been applied to reducing language model toxicity (Schick et al., 2021).
+
+Table 1: Distribution of use case categories from our API prompt dataset.
+
+Table 2: Illustrative prompts from our API prompt dataset. These are fictional examples inspired by real usage-see more examples in Appendix A.2.1.
+
+| Use-case       | (%)   |
+|----------------|-------|
+| Generation     | 45.6% |
+| Open QA        | 12.4% |
+| Brainstorming  | 11.2% |
+| Chat           | 8.4%  |
+| Rewrite        | 6.6%  |
+| Summarization  | 4.2%  |
+| Classification | 3.5%  |
+| Other          | 3.5%  |
+| Closed QA      | 2.6%  |
+| Extract        | 1.9%  |
+
+| Use-case      | Prompt

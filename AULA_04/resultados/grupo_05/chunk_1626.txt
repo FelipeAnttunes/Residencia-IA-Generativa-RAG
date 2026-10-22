@@ -1,0 +1,3 @@
+cymakers, and researchers not focus overly on just the current state of capabilities. We expect GPT-4 to accelerate development of new applications built on top of generative models, and that these applications will often solve more complex tasks than the model on its own. Indeed, as discussed in the Acceleration section, it is plausible that the overall pace of technological development will accelerate due to AI, especially the development of better AI systems.
+
+Research shows the role that AI

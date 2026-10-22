@@ -1,0 +1,23 @@
+Zhuk
+
+## Evaluation &amp; analysis
+
+## Core contributors 11
+
+Sandhini Agarwal System card co-lead
+
+Lama Ahmad Expert red teaming &amp; adversarial testing program lead
+
+Mo Bavarian Capability prediction co-lead
+
+Tyna Eloundou Safety evaluations co-lead
+
+Andrew Kondrich OpenAI Evals open-sourcing co-lead
+
+Gretchen Krueger System card co-lead
+
+Michael Lampe Privacy and PII evaluations lead
+
+Pamela Mishkin Economic impact &amp; overreliance evaluations lead
+
+Benjamin Sokolowsky Capability predicti

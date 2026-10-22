@@ -1,0 +1,5 @@
+orientação prática para estudantes e jovens pesquisadores sobre como utilizar a IA de forma ética, sem comprometer o desenvolvimento intelectual (Winberg et al., 2024). A ausência de um método claro agrava os perigos às fundações cognitivas e criativas da produção de conhecimento, manifestando-se em três áreas críticas.
+
+O primeiro risco diz respeito à diluição da autoria. A autoria manifesta a voz singular de um pesquisador, mas a colaboração com IA pode esvaziar o processo criativo ao transferir tarefas intelectuais para a máquina (Floridi, 2025). Estudos demonstram que, mesmo melhorando a qualidade textual, o uso de IA pode reduzir a satisfação intrínseca que alimenta a motivação acadêmica (Mei et al., 2025). Essa delegação pode levar à fixação de ideias e à redução da autoconfiança criativa, uma vez que a criatividade humana opera com base em associações idiossincráticas, enquanto a IA gera textos derivativos e estatisticamente prováveis (Lopes et al., 2024).
+
+O segundo risco envol

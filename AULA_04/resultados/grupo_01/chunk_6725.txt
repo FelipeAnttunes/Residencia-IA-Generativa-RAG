@@ -1,0 +1,3 @@
+les or fewer steps, respectively, and correcting for this inefficiency by standardizing to the critical batch size results in cleaner and more predictable trends.
+
+In this section we will adjust for t

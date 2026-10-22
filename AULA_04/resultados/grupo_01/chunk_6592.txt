@@ -1,0 +1,5 @@
+mber of non-embedding parameters
+
+<!-- formula-not-decoded -->
+
+where we have excluded biases and other sub-leading terms. Our models also have n vocab d model parameters in an embedding matrix, and u

@@ -1,0 +1,3 @@
+Therefore, if a value-aligned, safety-conscious project comes close to building AGI before we do, we commit to stop competing with and start assisting this project. We will work out specifics in case-by-case agreements, but a typical triggering condition might be 'a better-than-even chance of success in the next two years.''[93]
+
+25 We began certain safety workstreams even earlier such as safety testing of earlier checkpoints. 24 For more background, see [94].

@@ -1,0 +1,4 @@
+- [ADG + 16] Marcin Andrychowicz, Misha Denil, Sergio Gomez, Matthew W Hoffman, David Pfau, Tom Schaul, Brendan Shillingford, and Nando De Freitas. Learning to learn by gradient descent by gradient descent. In Advances in neural information processing systems , pages 3981-3989, 2016.
+- [AI19] WeChat AI. Tr-mt (ensemble), December 2019.
+- [AJF19] Roee Aharoni, Melvin Johnson, and Orhan Firat. Massively multilingual neural machine translation. In Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Volume 1 (Long and Short Papers) , 2019.
+- [BBDIW20] Su Lin Blodgett, Solon Barocas, Hal Daum´ e III, and Hanna Wallach. Language (technology) is power: A critical survey of 'bias' in nlp. arXiv preprint arXiv:2005.14050 , 2020.

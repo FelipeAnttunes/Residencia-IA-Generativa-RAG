@@ -1,0 +1,1 @@
+ppendix F for example translations and prompts). We find that GPT-4 outperforms the Englishlanguage performance of GPT 3.5 and existing language models (Chinchilla [2] and PaLM [3]) for the majority o

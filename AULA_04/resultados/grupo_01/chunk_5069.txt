@@ -1,0 +1,1 @@
+h the values in the sieve array, checking each value to see if it is True. If it is, the value is appended to the list prime. Finally, the value of start is incremented, and the loop reiterates until

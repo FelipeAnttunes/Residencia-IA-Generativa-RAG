@@ -1,0 +1,7 @@
+t the next sentence prediction, like OpenAI GPT. '+ BiLSTM' adds a randomly initialized BiLSTM on top of the 'LTR + No NSP' model during fine-tuning.
+
+|             | Dev Set      | Dev Set    | Dev Set    | Dev Set     | Dev Set    |
+|-------------|--------------|------------|------------|-------------|------------|
+| Tasks       | MNLI-m (Acc) | QNLI (Acc) | MRPC (Acc) | SST-2 (Acc) | SQuAD (F1) |
+| BERT BASE   | 84.4         | 88.4       | 86.7       | 92.7        | 88.5       |
+| No NSP

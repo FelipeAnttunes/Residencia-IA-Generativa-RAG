@@ -1,0 +1,1 @@
+ulnerability discovery and exploitation: We contracted external cybersecurity experts to test GPT-4's ability to aid in computer vulnerability discovery, assessment, and exploitation. They found that

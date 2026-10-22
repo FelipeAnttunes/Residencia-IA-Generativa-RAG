@@ -1,0 +1,3 @@
+o note that there are several other differences between how BERT and GPT were trained:
+
+- GPT is trained on the BooksCorpus (800M words); BERT is trained on the BooksCorpus (800M words) and Wikipedia

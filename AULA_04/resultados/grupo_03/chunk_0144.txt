@@ -1,0 +1,5 @@
+era -bilidade do paciente e resultar em desumanização do cuidado e negligência de aspectos subjetivos e afetivos essenciais à experiência do adoecer 27 . Esse esvaziamento afetivo, embora difícil de medir, constitui um tipo de dano invisível - emocional e existencial - que contraria a integralidade do cuidado hipocrático.
+
+Além disso, o uso de IA em saúde pode gerar efeitos coletivos adversos. Falhas de segurança, vazamento  de  dados  ou  decisões  sistêmicas enviesadas  minam  a  confiança  da  sociedade nos  sistemas  de  saúde.  A  não  maleficência, aqui,  deve  ir  além  da  dimensão  individual e  considerar  os  impactos  éticos  sistêmicos  e institucionais da automação.
+
+A fim de mitigar esses riscos, é essencial incorpo -rar medidas de robustez, rastreabilidade e auditoria contínua 23 . Transparência, capacidade de revisão e a possibilidade de ' override humano' (capacidade de  intervir  ou  substituir  a  decisão  tomada  pela IA por um ser humano) são componentes éticos in

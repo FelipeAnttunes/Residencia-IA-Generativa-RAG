@@ -1,0 +1,23 @@
+derstanding'
+
+We organize the appendix into three sections:
+
+- Additional implementation details for BERT are presented in Appendix A;
+- Additional details for our experiments are presented in Appendix B; and
+- Additional ablation studies are presented in Appendix C.
+
+We present additional ablation studies for BERT including:
+
+- -Effect of Number of Training Steps; and
+- -Ablation for Different Masking Procedures.
+
+## A Additional Details for BERT
+
+## A.1 Illustration of the Pre-training Tasks
+
+We provide examples of the pre-training tasks in the following.
+
+Masked LM and the Masking Procedure Assuming the unlabeled sentence is my dog is hairy , and during the random masking procedure we chose the 4-th token (which corresponding to hairy ), our masking procedure can be further illustrated by
+
+- 80% of the time: Replace the word with the [MASK] token, e.g., my dog is hairy → my dog is [MASK]
+- 10% of the time: Replace the word with a random word, e.g., my dog is hairy → my dog is apple

@@ -1,0 +1,28 @@
+ualities.
+
+Label:
+
+[positive / negative]
+
+## Dataset features
+
+- 872 binary multiple choice sentiment analysis questions
+- In the few-shot setting, there are 15 additional text / label pairs.
+
+Figure 23: SST: prompting, examples, and dataset features.
+
+## Hellaswag
+
+## Example prompt
+
+Translate the following sentences from French into English.
+
+French: Je suis payé de manière décente, mais pas de manière extravagante.
+
+English:
+
+[completion]
+
+## Dataset features
+
+- 1,500 French / English pairs.

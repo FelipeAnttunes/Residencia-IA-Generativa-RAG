@@ -1,0 +1,3 @@
+-----------|----------------------|----------------|----------------|----------------|
+|                               | Optimizer Warmup Ratio LR Schedule                                  |                |                |                | AdamW 0.06 Linear         | AdamW 0.06 Linear    |                |                |                |
+| RoBERTa base LoRA             | Batch Size # Epochs Learning Rate LoRA Config. LoRA α Max Seq. Len. | 16 30 5E-04    | 16 60 5E-04    | 16 30 4E-04    | 3

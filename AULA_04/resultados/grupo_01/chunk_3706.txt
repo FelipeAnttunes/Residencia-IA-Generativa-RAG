@@ -1,0 +1,2 @@
+, 'Deep reinforcement learning from human preferences,' Feb. 2023.
+- [14] M. Mitchell, S. Wu, A. Zaldivar, P. Barnes, L. Vasserman, B. Hutchinson, E. Spitzer, I. D. Raji, and T. Gebru, 'Model Cards fo

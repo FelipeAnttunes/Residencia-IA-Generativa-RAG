@@ -1,0 +1,3 @@
+<!-- image -->
+
+- GPT-4 The InstructGPT paper focuses on training large language models to follow instructions with human feedback. The authors note that making language models larger doesn't inherent

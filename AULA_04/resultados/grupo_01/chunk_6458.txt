@@ -1,0 +1,2 @@
+, and Murray Campbell. Evidence aggregation for answer reranking in open-domain question answering. In ICLR , 2018. URL https://openreview. net/forum?id=rJl3yM-Ab .
+- [64] Jason Weston, Sumit Chopra,

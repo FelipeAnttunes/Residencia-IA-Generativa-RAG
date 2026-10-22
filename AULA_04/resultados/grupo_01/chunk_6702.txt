@@ -1,0 +1,5 @@
+time in the infinite data limit. We will fit the stable, Adam-optimized training runs using Equation (1.6), repeated here for convenience:
+
+<!-- formula-not-decoded -->
+
+for the loss. We include all

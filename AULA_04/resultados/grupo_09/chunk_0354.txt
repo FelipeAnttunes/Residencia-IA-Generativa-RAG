@@ -1,0 +1,1 @@
+. Finally, in Section 3.9, we invent some additional tasks designed especially to probe in-context learning abilities these tasks focus on on-the-fly reasoning, adaptation skills, or open-ended text synthesis. We evaluate all tasks in the few-shot, one-shot, and zero-shot settings.

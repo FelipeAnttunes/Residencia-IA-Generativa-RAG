@@ -1,0 +1,5 @@
+d dataset example for Arithmetic 5D -
+
+| Context →           |   Q: What is 40649 minus 78746? A: |
+|---------------------|------------------------------------|
+| Target Completion → |

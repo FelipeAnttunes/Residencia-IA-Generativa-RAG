@@ -1,0 +1,1 @@
+approximate power law relationship -E P [log(pass \_ rate(C))] = α ∗ C -k Compute Compute where k and α are positive constants, and P is a subset of problems in the dataset. We hypothesize that this

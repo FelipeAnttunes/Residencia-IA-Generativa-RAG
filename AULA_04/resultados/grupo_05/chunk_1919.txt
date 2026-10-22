@@ -1,0 +1,3 @@
+epochs, using a cosine learning rate decay, and residual dropout of 0.2. We do our final SFT model selection based on the RM score on the validation set. Similarly to Wu et al. (2021), we find that our SFT models overfit on validation loss after 1 epoch; however, we find that training for more epochs helps both the RM score and human preference ratings, despite this overfitting.
+
+Reward modeling (RM). Starting from the SFT model with the final unembedding layer removed, we trained a model to tak

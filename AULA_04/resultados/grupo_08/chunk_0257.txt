@@ -1,0 +1,1 @@
+- Quoc Le and Tomas Mikolov. 2014. Distributed representations of sentences and documents.

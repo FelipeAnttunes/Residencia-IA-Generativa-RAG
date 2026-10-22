@@ -1,0 +1,3 @@
+## 6.2 Fairness, Bias, and Representation
+
+Biases present in training data may lead models to generate stereotyped or prejudiced content. This is concerning, since model bias could harm people in the

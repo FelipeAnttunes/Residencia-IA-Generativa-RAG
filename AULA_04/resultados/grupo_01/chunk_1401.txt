@@ -1,0 +1,2 @@
+| SuperGLUE Average   | BoolQ Accuracy   | CB Accuracy      | CB F1       | COPA Accuracy   | RTE Accuracy   |
+|-----------------------|---------------------|------------------|------

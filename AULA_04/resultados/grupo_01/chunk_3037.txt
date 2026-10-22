@@ -1,0 +1,3 @@
+he issue essay and argument essay prompts from a commercially-available prep book.
+
+Due to the longer iteration time of human expert grading, we did no methodology iteration on temperature or prompt,

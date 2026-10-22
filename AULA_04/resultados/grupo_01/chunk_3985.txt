@@ -1,0 +1,6 @@
+ctiveness score attractiveness_score /= 14 return attractiveness_score if __name__ == ""__main__"": gender = input(""Please enter your gender"
+```
+
+-------
+
+Note: Example E3 shows how responses for GP

@@ -1,0 +1,3 @@
+## 4 Capabilities
+
+We tested GPT-4 on a diverse set of benchmarks, including simulating exams that were originally designed for humans. 4 We did no specific training for these exams. A minority of the problems in the exams were seen by the model during training; for each exam we run a variant with these questions removed and report the lower score of the two.

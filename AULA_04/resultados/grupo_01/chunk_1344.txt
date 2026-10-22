@@ -1,0 +1,1 @@
+6 De ↔ En, and WMT'16 Ro ↔ En datasets as measured by multi-bleu.perl with XLM's tokenization in order to compare most closely with prior unsupervised NMT work. SacreBLEU f [Pos18] results reported in

@@ -1,0 +1,5 @@
+ns:
+
+<!-- formula-not-decoded -->
+
+We apply the same formula to OPT and BLOOM for fair comparison. For OPT, we assume training required 34 days on 992 A100-80B (see their logs 4 ). Finally, we estimat

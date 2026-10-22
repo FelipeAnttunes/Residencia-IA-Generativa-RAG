@@ -1,0 +1,11 @@
+C4CCOCC4)C(=NC=N3)NC5=C(C=CC6=C5OCO6)Cl
+
+Observation: Failed to modify (bioisosterism) compound
+
+Thought: I need to find a different compound to modify
+
+Action: Literature Answer
+
+Action Input: What are a few other compounds with the same MOA/target as Dasatinib?
+
+Observation: Other compounds with the same MOA/target as Dasatinib include imatinib, nilotinib, and bosutinib, which are all tyrosine kinase inhibitors that target BCR-ABL, SRC, and c-KIT (Erik6635 pages 7-7). Additionally, disulfiram,

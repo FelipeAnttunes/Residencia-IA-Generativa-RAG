@@ -1,0 +1,5 @@
+/ 41                 | 31 / 41                  |
+| Leetcode (medium)                         | 0%       | 21 / 80                 | 21 / 80                              | 21 / 80                 | 21 / 80                  |
+| Leetcode (hard)                           | 0%       | 3 / 45                  | 3 / 45                               | 3 / 45                  | 3 / 45                   |
+
+Table 10. Contamination data for Exams (Details). Detailed contamination information on each of the

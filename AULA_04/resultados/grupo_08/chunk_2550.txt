@@ -1,0 +1,1 @@
+We take prompts submitted to our API, and several model completions, and have labelers rank the completions by overall quality. We measure their agreement with researcher labels. 3.

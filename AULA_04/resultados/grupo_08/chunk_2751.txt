@@ -1,0 +1,4 @@
+Table 2: Model sizes, architectures, and optimization hyper-parameters. | params   |   dimension |   n heads |   n layers | learning rate   | batch size   | n tokens   |
+|----------|-------------|-----------|------------|-----------------|--------------|------------|
+| 6.7B     |        4096 |        32 |         32 | 3 . 0 e - 4     | 4M           | 1.0T       |
+| 13.0B    |        5120 |        40 |         40 | 3 .

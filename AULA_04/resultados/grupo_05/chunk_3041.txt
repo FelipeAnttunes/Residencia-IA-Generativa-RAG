@@ -1,0 +1,9 @@
+re using a direct measurements of B crit from Figures 18 and 10 for all our later analyses.
+
+Figure 11 When we hold either total compute or number of training steps fixed, performance follows L ( N,S ) from Equation (5.6). Each value of compute budget has an associated optimal model size that maximizes performance. Mediocre fits at small S are unsurprising, as the power-law equation for the learning curves breaks down very early in training.
+
+<!-- image -->
+
+Table 3 Fits to L ( N,S )
+
+| Paramete

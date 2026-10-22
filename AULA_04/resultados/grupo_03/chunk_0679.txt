@@ -1,0 +1,16 @@
+as.                |
+| Welsh 600k speakers  | Pam mae'r awyr yn las? A) Oherwydd bod gan y moleciwlau sy'n cyfansoddi atmosffer y Ddaear liw glas-ish. B) Oherwydd bod yr awyr yn adlewyrchu lliw cefnforoedd y Ddaear. C) Oherwydd bod yr atmosffer yn gwasgaru tonfeddi byr yn ffafriol. D) Oherwydd bod atmosffer y Ddaear yn amsugno pob lliw arall yn ffafriol. |
+
+## GPT-4 visual input example, Chart Reasoning :
+
+User What is the sum of average daily meat consumption for Georgia and Western Asia? Provide a step-by-step reasoning before providing your answer.
+
+<!-- image -->
+
+GPT-4 To find the sum of average daily meat consumption for Georgia and Western Asia, we will follow these steps:
+
+1. Identify the average daily meat consumption for Georgia.
+2. Identify the average daily meat consumption for Western Asia.
+3. Add the values from steps 1 and 2.
+4. Step 1: From the provided chart, we see that the average daily meat consumption for Georgia is 79.84 grams per person per day.
+5. Step 2: From t

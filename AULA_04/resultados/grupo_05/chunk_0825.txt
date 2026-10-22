@@ -1,0 +1,5 @@
+rtially removed text occurring in benchmark datasets, described in Appendix C.
+
+## B Details of Model Training
+
+To train all versions of GPT-3, we use Adam with β 1 = 0 . 9 , β 2 = 0 . 95 , and ϵ = 10 -8 , we clip the global norm of the gradient at 1.0, and we use cosine decay for learning rate down to 10% of its value, over 260 billion tokens (after 260 billion tokens, training continues at 10% of the original learning rate). There is a linear LR warmup over the first 375 million tokens. We als

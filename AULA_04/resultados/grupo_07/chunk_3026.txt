@@ -1,0 +1,1 @@
+## Write a regex to remove all the HTML tags in a python string.

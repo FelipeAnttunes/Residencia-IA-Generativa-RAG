@@ -1,0 +1,8 @@
+ension exams designed for middle and high school Chinese students. We follow the evaluation setup from Brown et al. (2020) and report results in Table 6. On these benchmarks, LLaMA-65B is competitive with PaLM-540B, and, LLaMA-13B outperforms GPT-3 by a few percents.
+
+Table 6: Reading Comprehension. Zero-shot accuracy.
+
+|       |      |   RACE-middle |   RACE-high |
+|-------|------|---------------|-------------|
+| GPT-3 | 175B |          58.4 |        45.5 |
+| PaLM  | 8B   |          57.9 |

@@ -1,0 +1,9 @@
+TPU, or a few hours on a GPU, starting from the exact same pre-trained model. 7 We describe the task-specific details in the corresponding subsections of Section 4. More details can be found in Appendix A.5.
+
+## 4 Experiments
+
+In this section, we present BERT fine-tuning results on 11 NLP tasks.
+
+## 4.1 GLUE
+
+The General Language Understanding Evaluation (GLUE) benchmark (Wang et al., 2018a) is a collection of diverse natural language understanding tasks. Detailed descriptions of GLUE datasets

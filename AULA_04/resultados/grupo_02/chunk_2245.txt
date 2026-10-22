@@ -1,0 +1,3 @@
+h evaluate on the test set of the unfiltered set for which the online evaluation server is not available anymore 5 .
+
+We generate answers using greedy decoding, and extract an answer from the generation by stopping at the first line break, final dot or comma. Generated answers are evaluated with the standard exact match metric: a generated answer is considered correct if it matches any answer of the list of answers after normalization. For this normalization step we lowercase generated answers a

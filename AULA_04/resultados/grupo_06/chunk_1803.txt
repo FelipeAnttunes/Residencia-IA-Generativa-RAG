@@ -1,0 +1,4 @@
+neural networks from simulation to the real world. In 2017 IEEE/RSJ international conference on intelligent robots and systems (IROS) , pages 23-30. IEEE, 2017.
+- [TL05] Peter D. Turney and Michael L. Littman. Corpus-based learning of analogies and semantic relations. CoRR , abs/cs/0508103, 2005.
+- [TL18] Trieu H. Trinh and Quoc V. Le. A simple method for commonsense reasoning. arXiv preprint arXiv:1806.02847 , 2018.
+- [TLBS03] Peter D. Turney, Michael L. Littman, Jeffrey Bigham, and Victor Shn

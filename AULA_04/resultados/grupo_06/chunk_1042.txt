@@ -1,0 +1,5 @@
+a plausible conjugation for the word 'screeg' (namely 'screeghed'), although the use of the word is slightly awkward ('screeghed at each other') despite being plausible in the sense that it could describe a toy sword fight. Overall, GPT-3 appears to be at least proficient at the task of using novel words in a sentence.
+
+## 3.9.6 Correcting English Grammar
+
+Another task well suited for few-shot learning is correcting English grammar. We test this with GPT-3 in the fewshot setting by giving promp

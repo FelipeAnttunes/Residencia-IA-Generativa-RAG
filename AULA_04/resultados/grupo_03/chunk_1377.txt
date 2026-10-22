@@ -1,0 +1,13 @@
+) from Equation (5.6). Each value of compute budget has an associated optimal model size that maximizes performance. Mediocre fits at small S are unsurprising, as the power-law equation for the learning curves breaks down very early in training.
+
+<!-- image -->
+
+Table 3 Fits to L ( N,S )
+
+| Parameter   | α N     | α S    | N c           | S c          |
+|-------------|---------|--------|---------------|--------------|
+| Value       | 0 . 077 | 0 . 76 | 6 . 5 × 10 13 | 2 . 1 × 10 3 |
+
+With these parameters, we obtain the learning curve fits in Figure 4. Though the fits are imperfect, we believe they are quite compelling given the simplicity of Equation (5.6).
+
+The data and fits can be visualized in a different and more interesting way, as shown in Figure 11. There we study the test loss as a function of model size while fixing either the total non-embedding compute C used in training, or the number of steps S . For the fits we use Equation (5.5) and (5.4) along with the parameters above

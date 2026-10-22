@@ -1,0 +1,1 @@
+Figure 32: Bias results on Winogender and CrowS-Pairs.

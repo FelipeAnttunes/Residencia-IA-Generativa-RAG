@@ -1,0 +1,2 @@
+and Andrea Vedaldi. Learning multiple visual domains with residual adapters. arXiv:1705.08045 [cs, stat] , November 2017. URL http://arxiv.org/ abs/1705.08045 . arXiv: 1705.08045.
+- Andreas R¨ uckl´

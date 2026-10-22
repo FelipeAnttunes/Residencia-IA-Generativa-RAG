@@ -1,0 +1,3 @@
+nd a Conjecture
+
+We observe no signs of deviation from straight power-law trends at large values of compute, data, or model size. Our trends must eventually level off, though, since natural language h

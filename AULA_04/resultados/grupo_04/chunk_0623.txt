@@ -1,0 +1,13 @@
+2E-04       |
+| RoBERTa large Adpt P (3M) †   | Batch Size # Epochs Learning Rate Bottleneck r Max Seq. Len.        | 10 3E-05       | 20 3E-05       | 20 3E-04       | 32 20 3E-04 64 128        | 10 3E-04             | 20 3E-04       | 20 3E-04       | 20 3E-04       |
+| RoBERTa large Adpt P (0.8M) † | Batch Size # Epochs Learning Rate Bottleneck r Max Seq. Len.        | 5 3E-04        | 20 3E-04       | 20 3E-04       | 32 20 3E-04 16 128        | 10 3E-04             | 20 3E-04       | 20 3E-04       | 20 3E-04       |
+| RoBERTa large Adpt H (6M) †   | Batch Size # Epochs Learning Rate Bottleneck r Max Seq. Len.        | 10 3E-05       | 5 3E-04        | 10 3E-04       | 32 10 3E-04 64 128        | 5 3E-04              | 20 3E-04       | 20 3E-04       | 10 3E-04       |
+| RoBERTa large Adpt H (0.8M) † | Batch Size # Epochs Learning Rate Bottleneck r Max Seq. Len.        | 10 3E-04       | 5 3E-04        | 10 3E-04       | 32 10 3E-04 8 128         | 5 3E-04              | 20 3E-04       | 20 3E-04       | 10 3E-04       |
+
+## D.3 GPT-2
+
+We train all of our GPT-2 models using AdamW (Loshchilov &amp; Hutter, 2017) with a linear learning rate schedule for 5 epochs. We use the batch size, learning rate, and beam search beam size described in Li &amp; Liang (2021). Accordingly, we also tune the above hyperparameters for LoRA. We report the mean over 3 random seeds; the result for each run is taken from the best epoch. The hyperparameters used for LoRA in GPT-2 are listed in Table 11. For those used for other baselines, see Li &amp; Liang (2021).
+
+## D.4 GPT-3
+
+For all GPT-3 experiments, we train using AdamW (Loshchilov &amp; Hutter, 2017) for 2 epochs with a batch size of 128 samples and a weight decay factor of 0.1. We use a sequence length of 384 for WikiSQL (Zhong et al., 2017), 768 for MNLI (Williams et al., 2018), and 2048 for SAMSum (Gliwa et al., 2019). We tune learning rate for all method-dataset combinations. See Section D.4 for more details on the hyperpar

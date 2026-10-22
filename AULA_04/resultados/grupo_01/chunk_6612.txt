@@ -1,0 +1,5 @@
+## 3 Empirical Results and Basic Power Laws
+
+To characterize language model scaling we train a wide variety of models, varying a number of factors including:
+
+- Model size (ranging in size from 768 to

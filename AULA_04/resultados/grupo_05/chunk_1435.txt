@@ -1,0 +1,8 @@
+|
+| AP Art History (MCQ)                           | 72.5%        | 66.2%        |
+| AP Biology (MCQ)                               | 98.3%        | 96.7%        |
+| AP Calculus BC (MCQ)                           | 66.7%        | 57.8%        |
+| AP Chemistry (MCQ)                             | 58.3%        | 71.7%        |
+| AP English Language and Composition (MCQ)      | 55.6%        | 51.1%        |
+| AP English Literature and Composition (MCQ)    | 63.6%        | 69.1%        |
+| AP En

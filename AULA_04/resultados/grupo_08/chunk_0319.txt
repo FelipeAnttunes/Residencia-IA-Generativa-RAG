@@ -1,0 +1,3 @@
+In the figure, E represents the input embedding, T i represents the contextual representation of token i , [CLS] is the special symbol for classification output, and [SEP] is the special symbol to separate non-consecutive token sequences. ## B Detailed Experimental Setup
+
+## B.1 Detailed Descriptions for the GLUE Benchmark Experiments. Our GLUE results in Table1 are obtained from https://gluebenchmark.com/ leaderboard and https://blog.

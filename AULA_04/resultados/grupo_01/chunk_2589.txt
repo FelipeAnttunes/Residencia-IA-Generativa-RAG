@@ -1,0 +1,2 @@
+. Megatron-lm: Training multi-billion parameter language models using model parallelism, 2019.
+- [SS20] Timo Schick and Hinrich Sch¨ utze. Exploiting cloze questions for few-shot text classification a

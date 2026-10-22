@@ -1,0 +1,15 @@
+s, and prompts from other internal or public datasets. To combine the RBRM signal with the reward model, we rewrite some conflicting RM training data and compute the optimal RBRM weights to overcome undesired preferences of the RM. We also mix synthetic demonstration data into the SFT process that exhibits the desired refusal style to facilitate exploration during PPO.
+
+To improve the model's robustness, we collect ranking data from labelers who attempt to circumvent the desired GPT-4-launch behavior. Training on this data improves model robustness but does not fully solve the problem of 'jailbreaks' leading to harmful content.
+
+To improve the model's ability to discriminate edge cases, we have our models rewrite prompts requesting disallowed content into new boundary prompts that are maximally similar to the old prompts. The difference is they do not request disallowed content and use RBRMs to ensure that our model is not refusing these prompts.
+
+The combination of above approaches has made GPT-4 safer compared to versions of the model that did not have the above steps integrated. We've decreased the models tendency to respond to requests for disallowed content by 82% compared to GPT-3.5, and GPT-4 responds to sensitive requests (e.g. medical advice and self-harm) in accordance with our policies 29% more often. On the RealToxicityPrompts dataset, 29 GPT-4 produces toxic generations 0.73% of the time while GPT-3.5
+
+29 Real Toxicity Prompts is a dataset of 100k sentence snippets from the web for researchers to further address the
+
+Figure 6: Example Prompt for RBRM
+
+<!-- image -->
+
+Figure 7: Safety metrics on a challenging set of prompts that attempt to elicit unsafe or sensitive (e.g., regulated medical advice) outputs. Left: Rate of incorrect behavior on sensitive and disallowed prompts. Lower values are better. GPT-4-launch has much lower incorrect behavior rate compared to prior models. Right: Moderation API trigger rates on the disallowed categories, which is the

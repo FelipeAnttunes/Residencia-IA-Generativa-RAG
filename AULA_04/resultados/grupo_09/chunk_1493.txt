@@ -1,0 +1,7 @@
+|            | GPU Type   | GPU Power consumption   |   GPU-hours | Total power consumption   |   Carbon emitted (tCO 2 eq) |
+|------------|------------|-------------------------|-------------|---------------------------|-----------------------------|
+| OPT-175B   | A100-80GB  | 400W                    |     809,472 | 356MWh                    |                         137 |
+| BLOOM-175B | A100-80GB  | 400W                    |   1,082,880 | 475MWh                    |                         183 |
+| LLaMA-7B   | A100-80GB  | 400W                    |      82,432 | 36MWh                     |                          14 |
+| LLaMA-13B  | A100-80GB  | 400W                    |     135,168 | 59MWh                     |                          23 |
+| LLaMA-33B  | A100-80GB  | 400W                    |     530,432 | 233MWh                    |                          90 |

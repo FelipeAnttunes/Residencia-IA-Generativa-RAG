@@ -1,0 +1,1 @@
+19b) and GPT-2 (Radford et al., b) - both are large Transformer language models trained on a large amount of text - where fine-tuning on task-specific data after pretraining on general domain data pro

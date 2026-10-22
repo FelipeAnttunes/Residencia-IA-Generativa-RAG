@@ -1,0 +1,1 @@
+gem estão  a  opacidade  e  a  não  explicabilidade  dos algoritmos - os chamados black boxes -, que difi -cultam a compreensão e a validação das decisões automatizadas por parte de médicos e paciente

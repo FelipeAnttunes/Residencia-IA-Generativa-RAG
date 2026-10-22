@@ -1,0 +1,1 @@
+Table H.1: Scores for every task, setting and model that we investigate in this paper.

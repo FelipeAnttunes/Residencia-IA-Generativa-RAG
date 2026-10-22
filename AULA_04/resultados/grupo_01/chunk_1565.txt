@@ -1,0 +1,5 @@
+words in a sentence.
+
+## 3.9.6 Correcting English Grammar
+
+Another task well suited for few-shot learning is correcting English grammar. We test this with GPT-3 in the fewshot setting by giving promp

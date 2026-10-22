@@ -1,0 +1,4 @@
+| Context →           | Q: What school did burne hogarth establish?   |
+|---------------------|-----------------------------------------------|
+|                     | A:                                            |
+| Target Completion → | School of Visual Arts                         |

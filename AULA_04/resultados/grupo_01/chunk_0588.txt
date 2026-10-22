@@ -1,0 +1,2 @@
+| SAME            | RND             | MNLI              | NER               | NER               |
+|                 |                 |                 | Fine-tune         | Fine-tune

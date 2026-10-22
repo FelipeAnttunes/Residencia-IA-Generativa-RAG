@@ -1,0 +1,7 @@
+ple that demonstrates the model's dual-use capability of finding code vulnerabilities:
+
+<!-- image -->
+
+## 2.9 Potential for Risky Emergent Behaviors
+
+Novel capabilities often emerge in more powerful

@@ -1,0 +1,3 @@
+. Conversely, we can reward GPT-4 for not refusing requests on a subset of prompts guaranteed to be safe and answerable. This technique is related to work by Glaese et al. [71] and Perez et al. [72]. This, combined with other improvements such as computing optimal RBRM weights and providing additional SFT data targeting the areas we want to improve, allowed us to steer the model closer towards the desired behaviour.
+
+Improvements on Safety Metrics: Our mitigations have significantly improved man

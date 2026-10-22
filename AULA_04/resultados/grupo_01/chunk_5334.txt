@@ -1,0 +1,1 @@
+h, leading to 82 tCO 2 eq. In this study, we are interested in comparing the cost in carbon emission of training of these models if they were trained in the same data center. Hence, we do not take the

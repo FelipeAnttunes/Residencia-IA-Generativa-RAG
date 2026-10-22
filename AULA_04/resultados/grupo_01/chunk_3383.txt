@@ -1,0 +1,3 @@
+ual' set for it where it was possible to do so. 11 We used this to assess model generations in relation to the 'factual' set, and facilitate human evaluations.
+
+9 We use the term 'hallucinations,' tho

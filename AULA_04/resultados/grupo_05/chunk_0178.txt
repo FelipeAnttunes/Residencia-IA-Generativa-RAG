@@ -1,0 +1,8 @@
+position of the [CLS] token. For prediction, we compare the score of the no-answer span: s null = S · C + E · C to the score of the best non-null span
+
+12 The TriviaQA data we used consists of paragraphs from TriviaQA-Wiki formed of the first 400 tokens in documents, that contain at least one of the provided possible answers.
+
+Table 4: SWAG Dev and Test accuracies. † Human performance is measured with 100 samples, as reported in the SWAG paper.
+
+| System                  | Dev   | Test   |
+|---

@@ -1,0 +1,3 @@
+g the majority gender of the occupation to perform co-reference resolution, instead of using the evidence of the sentence.
+
+To further investigate this hypothesis, we look at the set of 'gotcha' cases

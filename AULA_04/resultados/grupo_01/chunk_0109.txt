@@ -1,0 +1,5 @@
+the first warmup \_ steps training steps, and decreasing it thereafter proportionally to the inverse square root of the step number. We used warmup \_ steps = 4000 .
+
+## 5.4 Regularization
+
+We employ

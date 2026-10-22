@@ -1,0 +1,6 @@
+|
+| Gauss: That's right. I managed to do more with less.                                                                                                                                                                                                                                                                |
+
+## D Generations from LLaMA-I
+
+We show a few examples of generations with LLaMA-I, i.e. LLaMA-65B fine-tuned with the protocol and instruction dataset from Chung et al. (2022).

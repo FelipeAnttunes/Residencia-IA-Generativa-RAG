@@ -1,0 +1,11 @@
+46:28:2               |         37 | 216:195                            |
+| GPT-3 13.0B  |                       81 |                      13 | 46:28:2               |         37 | 216:209                            |
+| GPT-3 175B   |                       80 |                       9 | 42:29:0               |         37 | 216:216                            |
+
+## Average time spent trying to detect model generated news article
+
+Figure E.1: Participants spend more time trying to identify whether each news article is machine generated as model size increases. Duration on the control model is indicated with the dashed line. Line of best fit is a linear model on a log scale with 95% confidence intervals.
+
+<!-- image -->
+
+In each experiment, half of the participants were randomly assigned to quiz A and half were randomly assigned to quiz B. Each quiz consisted of 25 articles: half (12-13) were human written and half (12-13) were model generated: the articles with human written completions

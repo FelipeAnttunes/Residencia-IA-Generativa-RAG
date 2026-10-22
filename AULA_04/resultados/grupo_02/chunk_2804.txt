@@ -1,0 +1,9 @@
+in the loss, so averaging multiple runs is necessary to validate performance changes smaller than this level.
+
+<!-- image -->
+
+Figure 23 The trend for performance as a function of parameter count, L ( N ) , is fit better by a power law than by other functions such as a logarithm at a qualitative level.
+
+<!-- image -->
+
+We found that larger models require a smaller learning rate to prevent divergence, while smaller models can tolerate a larger learning rate. To implement this, the following rule

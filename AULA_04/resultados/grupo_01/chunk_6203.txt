@@ -1,0 +1,5 @@
+ment index as the non-parametric memory .
+
+## 2.3 Generator: BART
+
+The generator component p θ ( y i | x, z, y 1: i -1 ) could be modelled using any encoder-decoder. We use BART-large [32], a pre-trai

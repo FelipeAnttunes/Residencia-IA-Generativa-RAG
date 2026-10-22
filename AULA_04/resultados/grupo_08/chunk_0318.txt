@@ -1,0 +1,3 @@
+## A.5 Illustrations of Fine-tuning on Different Tasks
+
+The illustration of fine-tuning BERT on different tasks can be seen in Figure 4. Our task-specific models are formed by incorporating BERT with one additional output layer, so a minimal number of parameters need to be learned from scratch. Among the tasks, (a) and (b) are sequence-level tasks while (c) and (d) are token-level tasks.

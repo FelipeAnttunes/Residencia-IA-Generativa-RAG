@@ -1,0 +1,3 @@
+sspecified objectives. In concurrent work, Askell et al. (2021) propose language assistants as a testbed for alignment research, study some simple baselines, and their scaling properties.
+
+Training la

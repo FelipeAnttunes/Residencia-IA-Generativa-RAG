@@ -1,0 +1,8 @@
+anguage models.
+
+## 3.9.1 Arithmetic
+
+To test GPT-3's ability to perform simple arithmetic operations without task-specific training, we developed a small battery of 10 tests that involve asking GPT-3 a simple arithmetic problem in natural language:
+
+- 2 digit addition (2D+) - The model is asked to add two integers sampled uniformly from [0 , 100) , phrased in the form of a question, e.g. 'Q: What is 48 plus 76? A: 124.'
+- 2 digit subtraction (2D-) - The model is asked to subtract two integers s

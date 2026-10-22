@@ -1,0 +1,3 @@
+mum path length to O ( n/r ) . We plan to investigate this approach further in future work.
+
+A single convolutional layer with kernel width k &lt; n does not connect all pairs of input and output posi

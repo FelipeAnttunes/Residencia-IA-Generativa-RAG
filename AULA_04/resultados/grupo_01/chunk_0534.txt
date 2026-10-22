@@ -1,0 +1,6 @@
+-->
+
+Next Sentence Prediction The next sentence prediction task can be illustrated in the following examples.
+
+```
+Input = [CLS] the man went to [MASK] store [SEP] he bought a gallon [MASK] milk [SEP]

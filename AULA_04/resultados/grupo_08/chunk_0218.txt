@@ -1,0 +1,1 @@
+Contextual string embeddings for sequence labeling. In Proceedings of the 27th International Conference on Computational Linguistics , pages 1638-1649. - Rami Al-Rfou, Dokook Choe, Noah Constant, Mandy Guo, and Llion Jones.

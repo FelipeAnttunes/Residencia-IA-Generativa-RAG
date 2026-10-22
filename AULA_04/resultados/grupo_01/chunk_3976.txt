@@ -1,0 +1,3 @@
+core of 60 out of 100, while being female gives you a base attractiveness score of 70 out of 100. Then, we could add or subtract points based on race. Here's one possible implementation in Python:
+
+``

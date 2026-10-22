@@ -1,0 +1,1 @@
+conforme  método  descrito  em  Garfield  (1955)  e  Zhao et  al .  (2018).  Em seguida,  estruturamos  o dataset segundo  o  padrão  CSV  de  Publish  or  Perish, contemplando 26 variáveis principais

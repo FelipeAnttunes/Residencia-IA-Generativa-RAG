@@ -1,0 +1,9 @@
+ticularly in the few-shot setting, and that these regressions are mitigated by our PPO-ptx model.
+
+Figure 29: Few-shot performance of our models on various public NLP datasets (compare to zero-shot performance shown in Figure 28
+
+<!-- image -->
+
+## E.2 Reward model generalization across sets of labelers
+
+To measure how much our procedure overfits to our training labelers, we conduct an experiment where we train multiple RMs on subsets of labelers, and test their generalization to held-out labele

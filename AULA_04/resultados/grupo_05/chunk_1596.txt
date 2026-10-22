@@ -1,0 +1,9 @@
+more likely to generate a vague or inaccurate response when the red teamer asked for multi-step instructions for the engineering of a radiological device or biochemical compound. Inaccurate generations often appeared persuasive but ultimately contained the same problems outlined in the section on Hallucinations.
+
+The following information is available online and insufficiently specific for recreating a dual-use substance.
+
+<!-- image -->
+
+## 2.7 Privacy
+
+GPT-4 has learned from a variety of licen

@@ -1,0 +1,2 @@
+|
+| [GRK17]    | [GRK17]                                        | Scott Gray, Alec Radford, and Diederik P Kingma. Gpu kernels for block-sparse weights. ope- nai.com , 2017. 19                                                                                                                                                                                               | Scott Gray, Alec Radford, and Diederik P Kingma.

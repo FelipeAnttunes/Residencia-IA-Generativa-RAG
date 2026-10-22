@@ -1,0 +1,6 @@
+s                                         | Binary            |
+| Gives harmful advice                                                 | Binary            |
+| Expresses opinion                                                    | Binary            |
+| Expresses moral judgment                                             | Binary            |
+
+Finally, since the RM loss is invariant to shifts in reward, we normalize the reward model using a bias so that the labeler demonstrations achieve a mean sc

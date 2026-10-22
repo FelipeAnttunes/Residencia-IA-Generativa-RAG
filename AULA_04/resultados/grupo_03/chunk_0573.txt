@@ -1,0 +1,5 @@
+| 5-shot PaLM [3]                                              |
+| HumanEval [43]                                                    | 67.0%                      | 48.1%                        | 26.2%                                         | 65.8%                                                        |
+| Python coding tasks                                               | 0-shot                     | 0-shot                       | 0-shot PaLM [3]                               | CodeT + GPT-3.5 [57]                                         |
+| DROP [58] (F1 score)                                              | 80.9                       | 64.1                         | 70.8                                          | 88.4                                                         |
+| Reading comprehension& arithmetic.                                | 3-shot                     | 3-shot                       | 1-shot PaLM [3]                               | QDGAT [59]

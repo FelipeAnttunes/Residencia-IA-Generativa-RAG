@@ -1,0 +1,6 @@
+---------|
+| SFT     | train 1.65                   |
+| SFT     | valid 1.87                   |
+| RM      | train 5.35                   |
+| RM      | valid 27.96                  |
+| PPO     | train

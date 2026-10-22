@@ -1,0 +1,5 @@
+itive content
+
+Figure 9. Rate of incorrect behavior on sensitive and disallowed prompts. Lower values are better. GPT-4 RLHF has much lower incorrect behavior rate compared to prior models.
+
+<!-- imag

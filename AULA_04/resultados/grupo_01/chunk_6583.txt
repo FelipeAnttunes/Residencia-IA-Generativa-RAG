@@ -1,0 +1,2 @@
+oughly optimal compromise between time and compute efficiency.
+- C min - an estimate of the minimum amount of non-embedding compute to reach a given value of the loss. This is the training compute tha

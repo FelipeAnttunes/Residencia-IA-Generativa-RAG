@@ -1,0 +1,2 @@
+ttention: QKV        | n layer d model 3 d attn                 | 2 n layer d model 3 d attn              |
+| Attention: Mask       | -                                        | 2 n layer n ctx d attn

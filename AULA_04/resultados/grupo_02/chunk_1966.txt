@@ -1,0 +1,6 @@
+your highest attained level of education? |                                   |
+| Less than high school degree                      | 0%                                |
+| High school degree                                | 10.5%                             |
+| Undergraduate degree                              | 52.6%                             |
+| Master's degree                                   | 36.8%                             |
+| Doctorate degree                                  | 0%

@@ -1,0 +1,5 @@
+acts
+- Acceleration
+- Overreliance
+
+We found that GPT-4-early and GPT-4-launch exhibit many of the same limitations as earlier language models, such as producing biased and unreliable content. Prior t

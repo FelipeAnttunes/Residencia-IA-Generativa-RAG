@@ -1,0 +1,3 @@
+The reward model calculates a reward for the output, and the reward is used to update the policy using the PPO algorithm.
+
+These three steps are iteratively performed to train the InstructGPT model,

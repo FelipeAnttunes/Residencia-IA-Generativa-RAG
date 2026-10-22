@@ -1,0 +1,3 @@
+This process deduplicates the data at the line level, performs language identification with a fastText linear classifier to remove non-English pages and filters low quality content with an ngram language model. In addition, we trained a linear model to classify pages used as references in Wikipedia v.s. randomly sampled pages, and discarded pages not classified as references.
+
+C4 [15%]. During exploratory experiments, we observed that using diverse pre-processed CommonCrawl datasets improves pe

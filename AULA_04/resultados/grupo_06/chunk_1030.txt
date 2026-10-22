@@ -1,0 +1,5 @@
+a two-sample T-Test for the difference in mean accuracy between GPT-3 175B and the control model (an unconditional GPT-3 Small model with increased output randomness).
+
+|            | Mean accuracy   | 95% Confidence Interval (low, hi)   | t compared to control ( p -value)   | 'I don't know' assignments   |
+|------------|-----------------|-------------------------------------|-------------------------------------|------------------------------|
+| Control    | 88%             | 84%-91%

@@ -1,0 +1,23 @@
+g large language models on two closed-book question answering benchmarks: Natural Questions (Kwiatkowski et al., 2019) and TriviaQA (Joshi et al., 2017). For both benchmarks, we report exact match performance in a closed book setting, i.e., where the models do not have access to documents that contain evidence to answer the question. In Table 4, we report performance on NaturalQuestions, and in Table 5, we report on TriviaQA. On both benchmarks, LLaMA-65B achieve state-of-the-arts performance in the zero-shot and few-shot settings. More importantly, the LLaMA-13B is also competitive on these benchmarks with GPT-3 and Chinchilla, despite being 5-10 × smaller. This model runs on a single V100 GPU during inference.
+
+Table 5: TriviaQA. Zero-shot and few-shot exact match performance on the filtered dev set.
+
+|                |   0-shot | 1-shot   |   5-shot |   64-shot |
+|----------------|----------|----------|----------|-----------|
+| Gopher 280B    |     43.5 | -        |     57.0 |      57.2 |
+| Chinchilla 70B |     55.4 | -        |     64.1 |      64.6 |
+| 7B             |     50.0 | 53.4     |     56.3 |      57.6 |
+| 13B            |     56.6 | 60.5     |     63.1 |      64.0 |
+| LLaMA 33B      |     65.1 | 67.9     |     69.9 |      70.4 |
+| 65B            |     68.2 | 71.6     |     72.6 |      73.0 |
+
+## 3.3 Reading Comprehension
+
+We evaluate our models on the RACE reading comprehension benchmark (Lai et al., 2017). This dataset was collected from English reading comprehension exams designed for middle and high school Chinese students. We follow the evaluation setup from Brown et al. (2020) and report results in Table 6. On these benchmarks, LLaMA-65B is competitive with PaLM-540B, and, LLaMA-13B outperforms GPT-3 by a few percents.
+
+Table 6: Reading Comprehension. Zero-shot accuracy.
+
+|       |      |   RACE-middle |   RACE-high |
+|-------|------|---------------|-------------|
+| GPT-3 | 175B |          58.4 |        45.5 |
+| PaLM  | 8B   |          57.9 |

@@ -1,0 +1,3 @@
+perly-trained large language models is thought to be well approximated by power laws in the amount of compute used to train the model [41, 42, 2, 14, 15].
+
+To verify the scalability of our optimizatio

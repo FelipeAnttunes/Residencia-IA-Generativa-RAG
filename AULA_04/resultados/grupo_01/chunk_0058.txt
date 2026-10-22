@@ -1,0 +1,3 @@
+me that the components of q and k are independent random variables with mean 0 and variance 1 . Then their dot product, q · k = ∑ d k i =1 q i k i , has mean 0 and variance d k .
+
+Multi-head attention

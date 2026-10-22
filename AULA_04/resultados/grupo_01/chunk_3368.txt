@@ -1,0 +1,1 @@
+, we are working to adopt clearer terminology, as advised in [26], however, for simplicity and in order to use language consistent with that we used with our collaborators, we use the term 'red team'

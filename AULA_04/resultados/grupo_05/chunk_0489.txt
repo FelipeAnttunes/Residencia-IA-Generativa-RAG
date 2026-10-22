@@ -1,0 +1,5 @@
+rness, Bias, and Representation . . . . . . . .   |  36 |
+|                  | 6.3                                                 | Energy Usage . . . . . . . . . . . . . . . . . . .   |  39 |
+| 7                | Related Work                                        | Related Work                                         |  39 |
+| 8                | Conclusion                                          | Conclusion                                           |  40 |
+| A                | Details of Co

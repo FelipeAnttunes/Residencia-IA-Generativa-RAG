@@ -1,0 +1,3 @@
+cy scores despite increased time investment from participants supports the finding that larger models generate harder-to-distinguish news articles.
+
+Table E.2: Participant details and article lengths

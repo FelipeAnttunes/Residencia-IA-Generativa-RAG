@@ -1,0 +1,7 @@
+the real world with customers. 10 This enables an important feedback loop on the techniques' effectiveness and limitations.
+
+## 5.2 Who are we aligning to?
+
+When aligning language models with human intentions, their end behavior is a function of the underlying model (and its training data), the fine-tuning data, and the alignment method used. In this section, we describe a number of factors that influence the fine-tuning data specifically, to ultimately determine what and who we're aligning to. We then consider areas for improvement before a larger discussion of the limitations of our work in Section 5.3.
+
+The literature often frames alignment using such terms as 'human preferences' or 'human values.' In this work, we have aligned to a set of labelers' preferences that were influenced, among others things, by the instructions they were given, the context in which they received them (as a paid job), and who they received them from. Some crucial caveats apply:

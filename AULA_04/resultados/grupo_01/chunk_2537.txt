@@ -1,0 +1,2 @@
+ng He, Weizhu Chen, and Jianfeng Gao. Improving multi-task deep neural networks via knowledge distillation for natural language understanding. arXiv preprint arXiv:1904.09482 , 2019.
+- [LHCG19b] Xiaod

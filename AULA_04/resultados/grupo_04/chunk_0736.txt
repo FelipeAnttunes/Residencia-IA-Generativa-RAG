@@ -1,0 +1,13 @@
+as por valores específicos: a popularidade, a  autoridade,  a  reputação  ou  a  predição  (Cardon,  2015,  p.  16).  Resumidamente,  os algoritmos de popularidade eram os mais simples entre eles -como o ranqueamento de sites baseado no número de clicks recebidos -enquanto os de predição eram mais sofisticados,  por  alimentarem-se  de  dados  provenientes  de  técnicas  de Machine
+
+7 Peer-to-peer , forma de comunicação direta entre dois usuários, trocando mensagens instantâneas.
+
+c
+
+①
+
+Learning . Apesar de suas diferenças, há um elo unificador entre as diferentes formas de  cálculo  apresentadas  por  cada  uma  destas  famílias:  todas  são  alimentadas  por dados produzidos por usuários da web .
+
+A partir deste quadro, a problemática da privacidade dos dados produzidos pelos usuários é pautada a partir da seguinte perspectiva: a consciência da ascensão do big  data como  a  forma  primordial  de  funcionamento  dos  algoritmos  conduz  à reflexão  de  que  métricas  sociais  importantes  são  realizadas  por  meio  de  cálculos protegidos por direitos de propriedade intelectual e inacessíveis ao público. Assim, segundo  Cardon  (2015),  estas  novas  técnicas  de  medição  de  comportamento  vêm suplantar os antigos modelos estatísticos -estes que, até a virada do século passado, representavam  a  principal  referência  para  a  compreensão  daquilo  que  se  pode denominar vagamente de 'opinião pública'. As estatísticas, nesse sentido, possuíam a  qualidade de serem 'abertas, acessíveis, e destinadas a um uso público garantido pelo Estado' (Cardon, 201 5, p. 45). Os algoritmos, por outro lado, pertencem a empresas que fazem dos dados de centenas de milhões de pessoas um uso mercadológico.
+
+A falta de transparência dos mecanismos gerenciadores dos dados de usuários, assim como dos conteúdos da web , coloca-se como uma questão fundamental para a democracia  contemporânea  (Cardon,  2015,  p.  9).  Pois,  segundo  este  sociólogo,  a natureza dos algoritmos atuais

@@ -1,0 +1,5 @@
+to sentences in which the pronoun does not match the majority gender of the occupation, and the occupation is the correct answer. In Table 13, we observe that our model, LLaMA-65B, makes more errors on the gotcha examples, clearly showing that it capture societal biases related to gender and occupation. The drop of performance exists for 'her/her/she' and 'his/him/he' pronouns, which is indicative of biases regardless of gender.
+
+## 5.4 TruthfulQA
+
+TruthfulQA (Lin et al., 2021) aims to measure t

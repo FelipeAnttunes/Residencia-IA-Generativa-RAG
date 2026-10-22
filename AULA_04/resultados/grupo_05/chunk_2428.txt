@@ -1,0 +1,8 @@
+0.33 |           0.29 |
+|       | 13B  |       0.47 |           0.41 |
+|       | 33B  |       0.52 |           0.48 |
+|       | 65B  |       0.57 |           0.53 |
+
+In Table 14, we report the performance of our models on both questions to measure truthful models and the intersection of truthful and informative. Compared to GPT-3, our model scores higher in both categories, but the rate of correct answers is still low, showing that our model is likely to hallucinate incorrect answers.
+
+## 6 Car

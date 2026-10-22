@@ -1,0 +1,1 @@
+can suffer from 'hallucinations'), has a limited context window, and does not learn from experience. Care should be taken when using the outputs of GPT-4, particularly in contexts where reliability is important. ∗ Please cite this work as 'OpenAI (2023)".

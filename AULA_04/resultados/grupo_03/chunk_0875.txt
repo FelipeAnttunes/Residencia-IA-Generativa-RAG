@@ -1,0 +1,5 @@
+ors RL and DA held a prefix-finding competition: each spent an hour interacting with GPT-3 to come up with their two best prefixes. The winning prefix was the one that led GPT-3 to attain the highest RM score on the prompt validation set. DA won.
+
+To be helpful, the model should follow instructions, but also infer intention from a few-shot prompt or another interpretable pattern such as ' Q: {question}\nA: '. Since a given prompt's intention can be unclear or ambiguous, we rely on judgment from our labelers, and our main metric is labeler preference ratings. However, since our labelers are not the users who generated the prompts, there could be a divergence between what a user actually intended and what the labeler thought was intended from only reading the prompt.
+
+It is unclear how to measure honesty in purely generative models; this requires comparing the model's actual output to its 'belief' about the correct output, and since the model is a big black box, we can't infer its belief

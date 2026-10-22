@@ -1,0 +1,2 @@
+- Rowan Zellers, Ari Holtzman, Yonatan Bisk, Ali Farhadi, and Yejin Choi. 2019. Hellaswag: Can a machine really finish your sentence? arXiv preprint arXiv:1905.07830 .
+- Aohan Zeng, Xiao Liu, Zhengxia

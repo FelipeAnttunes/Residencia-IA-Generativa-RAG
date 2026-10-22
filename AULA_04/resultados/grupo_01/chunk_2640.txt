@@ -1,0 +1,1 @@
+aC b + c, from models trained using the same methodology but using at most 10,000x less compute than GPT-4. This prediction was made shortly after the run started, without use of any partial results.

@@ -1,0 +1,1 @@
+No NSP : A bidirectional model which is trained using the 'masked LM' (MLM) but without the 'next sentence prediction' (NSP) task.

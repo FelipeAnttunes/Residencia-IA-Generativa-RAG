@@ -1,0 +1,4 @@
+ts are seen less than once.
+
+| Dataset                 | Quantity (tokens)   | Weight in training mix   |   Epochs elapsed when training for 300B tokens |
+|-------------------------|------------------

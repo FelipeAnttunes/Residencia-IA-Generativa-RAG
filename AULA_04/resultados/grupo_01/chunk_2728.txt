@@ -1,0 +1,1 @@
+omprehension& arithmetic.                                | 3-shot                     | 3-shot                       | 1-shot PaLM [3]                               | QDGAT [59]

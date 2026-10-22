@@ -1,0 +1,11 @@
+10 - 4  |
+| GPT-3 2.7B            | 2.7B       |         32 |      2560 |        32 |       80 | 1M           | 1 . 6 × 10 - 4  |
+| GPT-3 6.7B            | 6.7B       |         32 |      4096 |        32 |      128 | 2M           | 1 . 2 × 10 - 4  |
+| GPT-3 13B             | 13.0B      |         40 |      5140 |        40 |      128 | 2M           | 1 . 0 × 10 - 4  |
+| GPT-3 175B or 'GPT-3' | 175.0B     |         96 |     12288 |        96 |      128 | 3.2M         | 0 . 6 × 10 - 4  |
+
+## 2.1 Model and Architectures
+
+We use the same model and architecture as GPT-2 [RWC + 19], including the modified initialization, pre-normalization, and reversible tokenization described therein, with the exception that we use alternating dense and locally banded sparse attention patterns in the layers of the transformer, similar to the Sparse Transformer [CGRS19]. To study the dependence of ML performance on model size, we train 8 different sizes of model, ranging over three orders of magnitude from 125 million parameters to 175 billion parameters, with the last being the model we call GPT-3. Previous work [KMH + 20] suggests that with enough training data, scaling of validation loss should be approximately a smooth power law as a function of size; training models of many different sizes allows us to test this hypothesis both for validation loss and for downstream language tasks.
+
+Table 2.1 shows the sizes and architectures of our 8 models. Here n params is the total number of trainable parameters, n layers is the total number of layers, d model is the number of units in each bottleneck layer (we always have the feedforward layer four times the size of the bottleneck layer, dff = 4 ∗ d model ), and d head is the dimension of each attention head. All models use a context window of n ctx = 2048 tokens. We partition the model across GPUs along both the depth and width dimension in order to minimize data-transfer between nodes. The precise architectural parameters for each model are cho

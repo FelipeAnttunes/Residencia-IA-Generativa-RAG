@@ -1,0 +1,2 @@
+. What Can ResNet Learn Efficiently, Going Beyond Kernels? In NeurIPS , 2019. Full version available at http://arxiv.org/abs/1905.10337 .
+- Zeyuan Allen-Zhu and Yuanzhi Li. Backward feature correction

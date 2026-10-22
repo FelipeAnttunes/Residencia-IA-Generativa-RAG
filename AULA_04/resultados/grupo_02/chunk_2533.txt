@@ -1,0 +1,5 @@
+for each document, which are then marginalized,
+
+<!-- formula-not-decoded -->
+
+RAG-Token Model In the RAG-Token model we can draw a different latent document for each target token and marginalize accordingly. This allows the generator to choose content from several documents when producing an answer. Concretely, the top K documents are retrieved using the retriever, and then the generator produces a distribution for the next output token for each document, before marginalizing, and repeating th

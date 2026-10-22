@@ -1,0 +1,1 @@
+(using GPT-4 as a zero-shot classifier) and human evaluations. For open domain hallucinations, we collected real-world data that had been flagged as not being factual, reviewed it, and created a 'fact

@@ -1,0 +1,3 @@
+atorio" &"Paradiso" |
+
+For 2-way classification, we compare against Thorne and Vlachos [57], who train RoBERTa [35] to classify the claim as true or false given the gold evidence sentence. RAG achieve

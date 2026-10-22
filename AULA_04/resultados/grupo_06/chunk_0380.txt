@@ -1,0 +1,5 @@
+e the goal is to predict whether an English sentence is linguistically 'acceptable' or not (Warstadt et al., 2018).
+
+STS-B The Semantic Textual Similarity Benchmark is a collection of sentence pairs drawn from news headlines and other sources (Cer et al., 2017). They were annotated with a score from 1 to 5 denoting how similar the two sentences are in terms of semantic meaning.
+
+MRPC Microsoft Research Paraphrase Corpus consists of sentence pairs automatically extracted from online news sources,

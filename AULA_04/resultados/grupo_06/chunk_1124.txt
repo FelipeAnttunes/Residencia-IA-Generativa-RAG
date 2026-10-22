@@ -1,0 +1,7 @@
+egard.
+
+## 6.1.2 Threat Actor Analysis
+
+Threat actors can be organized by skill and resource levels, ranging from low or moderately skilled and resourced actors who may be able to build a malicious product to 'advanced persistent threats' (APTs): highly skilled and well-resourced (e.g. state-sponsored) groups with long-term agendas [SBC + 19].
+
+To understand how low and mid-skill actors think about language models, we have been monitoring forums and chat groups where misinformation tactics, malw

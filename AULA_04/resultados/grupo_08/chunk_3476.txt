@@ -1,0 +1,1 @@
+URL https://s3-us-west-2.amazonaws.com/openai-assets/research-covers/ language-unsupervised/language\_understanding\_paper.pdf . - [50] Alec Radford, Jeff Wu, Rewon Child, David Luan, Dario Amodei, and Ilya Sutskever. Language models are unsupervised multitask learners, 2019.

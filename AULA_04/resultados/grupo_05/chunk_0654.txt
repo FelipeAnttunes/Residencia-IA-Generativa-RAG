@@ -1,0 +1,4 @@
+battery of 5 'character manipulation' tasks. Each task involves giving the model a word distorted by some combination of scrambling, addition, or deletion of characters, and asking it to recover the original word. The 5 tasks are:
+
+- Cycle letters in word (CL) - The model is given a word with its letters cycled, then the '=' symbol, and is expected to generate the original word. For example, it might be given 'lyinevitab' and should output 'inevitably'.
+- Anagrams of all but first and last char

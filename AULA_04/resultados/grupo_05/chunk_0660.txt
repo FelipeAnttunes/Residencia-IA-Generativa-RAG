@@ -1,0 +1,3 @@
+erformance by plotting 'in-context learning curves', which show task performance as a function of the number of in-context examples. We show in-context learning curves for the Symbol Insertion task in Figure 1.2. We can see that larger models are able to make increasingly effective use of in-context information, including both task examples and natural language task descriptions.
+
+Finally, it is worth adding that solving these tasks requires character-level manipulations, whereas our BPE encodin

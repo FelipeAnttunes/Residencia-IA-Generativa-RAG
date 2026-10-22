@@ -1,0 +1,3 @@
+g, as our methodology for sampling free-response answers likely benefits from the model's ability to do instruction following.
+
+Table 8. Comparison between GPT-4 base and GPT-4 post-RLHF on exam bench

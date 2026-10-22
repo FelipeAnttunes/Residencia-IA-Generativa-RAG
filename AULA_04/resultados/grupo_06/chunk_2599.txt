@@ -1,0 +1,6 @@
+els: A Survey,' Feb. 2023.
+- [79] A. Parisi, Y. Zhao, and N. Fiedel, 'TALM: Tool Augmented Language Models,' May 2022.
+- [80] D. Weininger, 'Smiles, a chemical language and information system. 1. introduction to methodology and encoding rules,' Journal of chemical information and computer sciences , vol. 28, no. 1, pp. 31-36, 1988.
+- [81] E. Calvano, G. Calzolari, V. Denicolò, and S. Pastorello, 'Artificial Intelligence, Algorithmic Pricing and Collusion,' Apr. 2019.
+
+- [82] D. Krueger, T. Mahar

@@ -1,0 +1,2 @@
+colo. 2009. The fifth PASCAL recognizing textual entailment challenge. In TAC . NIST.
+- John Blitzer, Ryan McDonald, and Fernando Pereira. 2006. Domain adaptation with structural correspondence learni

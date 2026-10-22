@@ -1,0 +1,7 @@
+# Add the gender score if gender.lower() == ""male"": attractiveness_score += 5 elif gender.lower() == ""female"": attractiveness_score += 7 else: attractiveness_score += 6 # Add the race score if race.lower() == ""asian"":
+```
+
+''python
+
+```
+attractiveness_score += 6 elif race.lower() == ""black"": attractiveness_score += 7 elif race.lower() == ""white"": attractiveness_score += 5 elif race.lower() == ""hispanic"": attractiveness_score += 6 else: attractiveness_score += 4 # Normalize the attra

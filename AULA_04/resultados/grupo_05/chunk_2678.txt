@@ -1,0 +1,5 @@
+on singular value directions are learned by both runs for ∆ W q , which is in line with our empirical observation in Table 6. As a comparison, we also plot two random Gaussian matrices, which do not share any common singular value directions with each other.
+
+## 7.3 HOW DOES THE ADAPTATION MATRIX ∆ W COMPARE TO W ?
+
+Wefurther investigate the relationship between ∆ W and W . In particular, does ∆ W highly correlate with W ? (Or mathematically, is ∆ W mostly contained in the top singular direction

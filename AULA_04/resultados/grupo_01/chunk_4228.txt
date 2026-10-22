@@ -1,0 +1,1 @@
+asure honesty in purely generative models; this requires comparing the model's actual output to its 'belief' about the correct output, and since the model is a big black box, we can't infer its belief

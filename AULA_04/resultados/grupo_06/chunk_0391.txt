@@ -1,0 +1,8 @@
+ons.
+
+Table 8: Ablation over different masking strategies.
+
+| Masking Rates   | Masking Rates   | Masking Rates   | Dev Set Results   | Dev Set Results   | Dev Set Results   |
+|-----------------|-----------------|-----------------|-------------------|-------------------|-------------------|
+| MASK            | SAME            | RND             | MNLI              | NER               | NER               |
+|                 |                 |                 | Fine-tune         | Fine-tune

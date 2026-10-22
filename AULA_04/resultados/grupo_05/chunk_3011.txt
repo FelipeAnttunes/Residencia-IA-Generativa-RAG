@@ -1,0 +1,7 @@
+ind that generalization depends almost exclusively on the in-distribution validation loss, and does not depend on the duration of training or proximity to convergence. We also observe no dependence on model depth (see Appendix D.8).
+
+## 3.3 Performance with Dataset Size and Compute
+
+We display empirical trends for the test loss as a function of dataset size D (in tokens) and training compute C in Figure 1.
+
+For the trend with D we trained a model with ( n layer , n embd ) = (36 , 1280) on fixed

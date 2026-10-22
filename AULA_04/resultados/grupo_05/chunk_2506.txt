@@ -1,0 +1,4 @@
+ring              | STEM                  | 50.0      | 60.0      | 62.1         | 26.9 40.7           | 49.7      | 53.8      | 60.7      |
+| Elementary Mathematics              | STEM                  | 30.0      | 33.6      | 41.5         | 24.3 24.9           | 36.0      | 37.8      | 42.9      |
+| Formal Logic                        | Humanities            | 29.0      | 35.7      | 33.3         | 27.0 33.3           | 34.1      | 44.4      | 47.6      |
+| Global Facts

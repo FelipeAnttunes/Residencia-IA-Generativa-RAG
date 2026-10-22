@@ -1,0 +1,3 @@
+etting         | LAMBADA (acc)   | LAMBADA (ppl)   | StoryCloze (acc)   | HellaSwag (acc)   |
+|-----------------|-----------------|-----------------|--------------------|-------------------|
+| SOTA

@@ -1,0 +1,3 @@
+web browsing.' https://openai.com/research/webgpt, Dec. 2021.
+- [4] 'ACT-1: Transformer for Actions - Adept.' https://www.adept.ai/blog/act-1.
+- [5] M. Chen, J. Tworek, H. Jun, Q. Yuan, H. P. d. O. Pi

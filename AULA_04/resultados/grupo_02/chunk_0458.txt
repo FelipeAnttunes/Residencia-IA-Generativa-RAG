@@ -1,0 +1,3 @@
+ong gains with scale.
+
+1 In the context of language models this has sometimes been called 'zero-shot transfer', but this term is potentially ambiguous: the method is 'zero-shot' in the sense that no gradient updates are performed, but it often involves providing inference-time demonstrations to the model, so is not truly learning from zero examples. To avoid this confusion, we use the term 'meta-learning' to capture the inner-loop / outer-loop structure of the general method, and the term 'in co

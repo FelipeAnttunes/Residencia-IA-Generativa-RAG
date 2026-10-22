@@ -1,0 +1,2 @@
+75.6             | 52.0        | 92.0            | 69.0           |
+|                       | WiC Accuracy        | WSC Accuracy     | MultiRC Accuracy | MultiRC F1a | ReCoRD Accuracy | ReCoRD F1

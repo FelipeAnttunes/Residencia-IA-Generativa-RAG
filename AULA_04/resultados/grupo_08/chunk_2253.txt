@@ -1,0 +1,5 @@
+5 Instead, we train on all ( K 2 ) comparisons from each prompt as a single batch element. This is much more computationally efficient because it only requires a single forward pass of the RM for each completion (rather than ( K 2 ) forward passes for K completions) and, because it no longer overfits, it achieves much improved validation accuracy and log loss. Specifically, the loss function for the reward model is:
+
+<!-- formula-not-decoded -->
+
+where r θ ( x, y ) is the scalar output of the reward model for prompt x and completion y with parameters θ , y w is the preferred completion out of the pair of y w and y l , and D is the dataset of human comparisons.

@@ -1,0 +1,9 @@
+]{˜
+
+∨]⌋]√˜̂]∐(̂√√]{˜(√√∐]{]{˜
+
+∨]⌋]√˜̂]∐(∐√(̂}{√˜√˜˜{̂˜
+
+⋂˜√√(⊕}√√(}{(⋂√∐]{]{˜(〈]√√√]̂√√]}{
+
+Figure 8 Left: Generalization performance to other data distributions improves smoothly with model size, w

@@ -1,0 +1,7 @@
+om the June-August 2022 period, covering 20
+
+Table 1: Pre-training data. Data mixtures used for pretraining, for each subset we list the sampling proportion, number of epochs performed on the subset when training on 1.4T tokens, and disk size. The pre-training runs on 1T tokens have the same sampling proportion.
+
+| Dataset       | Sampling prop.   |   Epochs | Disk size   |
+|---------------|------------------|----------|-------------|
+| CommonCrawl   | 67.0%            |     1.10 | 3.3 TB      |

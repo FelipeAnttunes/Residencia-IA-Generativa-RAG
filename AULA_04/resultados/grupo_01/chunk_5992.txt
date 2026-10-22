@@ -1,0 +1,1 @@
+ns: the original one by Houlsby et al. (2019), which we call Adapter H , and a recent, more efficient variant by Lin et al. (2020), which we call Adapter L . See Section 5.1 for more details on the de

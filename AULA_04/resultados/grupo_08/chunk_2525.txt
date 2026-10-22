@@ -1,0 +1,9 @@
+|
+| other         | Johnathan Silver goes to the market every day, and brings back a                                                                                       |
+
+## A.2.2 Illustrative user prompts from GPT-3 distribution
+
+| Use Case               | Example                                                                                                                                                           |
+|------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| brainstorming          | indie movie ideas: - A guy travels to South America to become a shaman. - A documentary about the world of juggling. |
+| brainstorming          | Baby name ideas for a boy: 1.

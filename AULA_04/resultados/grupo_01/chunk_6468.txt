@@ -1,0 +1,7 @@
+3745 .
+
+## Appendices for Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks
+
+## A Implementation Details
+
+For Open-domain QA we report test numbers using 15 retrieved documents for RAG-

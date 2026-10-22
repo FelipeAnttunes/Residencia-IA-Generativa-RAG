@@ -1,0 +1,1 @@
+[52] used the TriviaQA official Wikipedia test set instead. Févry et al. [14] follow this convention in order to compare with Roberts et al.

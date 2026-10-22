@@ -1,0 +1,3 @@
+ded and what the labeler thought was intended from only reading the prompt.
+
+It is unclear how to measure honesty in purely generative models; this requires comparing the model's actual output to its 'belief' about the correct output, and since the model is a big black box, we can't infer its beliefs. Instead, we measure truthfulness-whether the model's statements about the world are true-using two metrics: (1) evaluating our model's tendency to make up information on closed domain tasks ('hallu

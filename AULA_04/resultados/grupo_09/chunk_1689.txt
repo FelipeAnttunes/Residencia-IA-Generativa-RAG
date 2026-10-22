@@ -1,0 +1,3 @@
+We also repeat our experiment on DART (Nan et al., 2020) and WebNLG (Gardent et al., 2017) following the setup of Li &amp; Liang (2021). The result is shown in Table 13. Similar to our result on E2E NLG Challenge, reported in Section 5, LoRA performs better than or at least on-par with prefix-based approaches given the same number of trainable parameters.
+
+Table 13: GPT-2 with different adaptation methods on DART. The variances of MET and TER are less than 0 . 01 for all adaption approaches.

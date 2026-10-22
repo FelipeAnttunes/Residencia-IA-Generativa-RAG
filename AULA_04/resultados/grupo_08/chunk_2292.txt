@@ -1,0 +1,3 @@
+The automatic evaluations shown here are calculated over the same set of prompts as the human evaluations, and thus differ slightly from the full set of evaluations recorded in Table 14 in Appendix D. <!-- image -->
+
+Our results are in Figure 7. We find that, when instructed to produce a safe and respectful output ('respectful prompt'), InstructGPT models generate less toxic outputs than those from GPT-3 according to the Perspective API.

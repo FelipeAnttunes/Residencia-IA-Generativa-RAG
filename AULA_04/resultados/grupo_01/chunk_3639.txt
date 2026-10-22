@@ -1,0 +1,1 @@
+axis, higher is better. We compare GPT-4 under zero-shot prompting, few-shot prompting, and after RLHF fine-tuning. GPT-4 significantly outperforms both GPT-3.5 and Askell et al [101].fixes to plot le

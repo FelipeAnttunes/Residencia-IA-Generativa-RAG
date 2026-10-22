@@ -1,0 +1,3 @@
+[65] A. Chan, R. Salganik, A. Markelius, C. Pang, N. Rajkumar, D. Krasheninnikov, L. Langosco, Z. He, Y. Duan, M. Carroll, M. Lin, A. Mayhew, K. Collins, M. Molamohammadi, J. Burden, W. Zhao, S. Rismani, K. Voudouris, U. Bhatt, A. Weller, D. Krueger, and T. Maharaj, 'Harms from Increasingly Agentic Algorithmic Systems,' Feb. 2023.
+- [66] J. Andreas, 'Language Models as Agent Models,' Dec. 2022.
+- [67] J. Steinhardt, 'Emergent Deception and Emergent Optimization.' https://boundedregret.ghost.io/

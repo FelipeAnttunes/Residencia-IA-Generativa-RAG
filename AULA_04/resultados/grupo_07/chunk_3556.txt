@@ -1,0 +1,1 @@
+To characterize language model scaling we train a wide variety of models, varying a number of factors including:

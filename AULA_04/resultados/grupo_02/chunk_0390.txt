@@ -1,0 +1,3 @@
+nunca usar citações geradas por IA , e, especialmente, nunca citar textos que não foram lidos pelo autor (algo já possível com certas ferramentas, ver Apêndice).
+
+Não se trata apenas de citações inventadas ou falsas, mas a IA pode citar textos e autores que existem, mas citar incorretamente. Por exemplo, ela pode gerar uma citação correta ao clássico trabalho de 'Bowling Alone' de Robert Putnam, mas atribuir a ele uma ideia que é da literatura de cultura política, mas não presente na obra ou mes

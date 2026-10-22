@@ -1,0 +1,5 @@
+demonstrated the importance of transfer learning from large pre-trained models, where an effective recipe is to fine-tune models pre-trained with ImageNet (Deng et al., 2009; Yosinski et al., 2014).
+
+## 3 BERT
+
+We introduce BERT and its detailed implementation in this section. There are two steps in our framework: pre-training and fi ne-tuning . During pre-training, the model is trained on unlabeled data over different pre-training tasks. For finetuning, the BERT model is first initialized with

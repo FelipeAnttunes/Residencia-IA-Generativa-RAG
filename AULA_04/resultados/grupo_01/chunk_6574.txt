@@ -1,0 +1,9 @@
+at the optimal model size N , optimal batch size B , optimal number of steps S , and dataset size D should grow as
+
+<!-- formula-not-decoded -->
+
+with
+
+<!-- formula-not-decoded -->
+
+which closely matc

@@ -1,0 +1,5 @@
+<!-- image -->
+
+Figure 6 Left: When we include embedding parameters, performance appears to depend strongly on the number of layers in addition to the number of parameters. Right: When we exclude embedding parameters, the performance of models with different depths converge to a single trend. Only models with fewer than 2 layers or with extreme depth-to-width ratios deviate significantly from the trend.
+
+In this section we will display data along with empirically-motivated fits, deferring theore

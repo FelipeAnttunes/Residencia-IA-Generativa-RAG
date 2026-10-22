@@ -1,0 +1,3 @@
+79.84 g (Georgia) + 69.62 g (Western Asia) = 149.46 g
+
+So, the sum of average daily meat consumption for Georgia and Western Asia is 149.46 grams per person per day. Table 14. Example prompt demonstrating GPT-4's visual input capability.

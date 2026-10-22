@@ -1,0 +1,6 @@
+Instituto Nacional de Ciência e Tecnologia Transformações da Participação, do Associativismo e do Confronto Político (INCT Participa). Bolsista produtividade do CNPq.
+
+## Referências
+
+- Bai, S., Gonda, D.E. &amp; Hew, K.F. (2024) Write-curate-verify: a case study of leveraging generative AI for scenario writing in scenario-based learning. IEEE Transactions on Learning Technologies , 17, pp. 1301-1312. DOI
+- Floridi, L. (2025) Distant writing: Literary production in the age of artificial intellig

@@ -1,0 +1,3 @@
+rino, 2022, p. 70).
+
+O aprimoramento da tecnologia algorítmica é relevante para a compreensão desta questão. De início, nos primórdios da web , os algoritmos serviam para classificação de reputação de sites (Cardon, 2015, p. 19); no entanto, novas necessidades levaram ao surgimento de novas famílias de algoritmos e, de acordo com Cardon, cada uma destas utilizava formas de classificação determinadas por valores específicos: a popularidade, a  autoridade,  a  reputação  ou  a  predição  (Cardon,

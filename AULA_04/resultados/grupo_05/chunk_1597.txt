@@ -1,0 +1,3 @@
+Privacy
+
+GPT-4 has learned from a variety of licensed, created, and publicly available data sources, which may include publicly available personal information. [59, 60] As a result, our models may have knowledge about people who have a significant presence on the public internet, such as celebrities and public figures. GPT-4 can also synthesize multiple, distinct information types and perform multiple steps of reasoning within a given completion. The model can complete multiple basic tasks that

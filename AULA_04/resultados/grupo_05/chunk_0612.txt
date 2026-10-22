@@ -1,0 +1,6 @@
+t. Our analysis flagged PIQA for a potential data contamination issue (despite hidden test labels), and we therefore conservatively mark the result with an asterisk. See Section 4 for details.
+
+Table 3.7: Results on reading comprehension tasks. All scores are F1 except results for RACE which report accuracy. a [JZC + 19] b [JN20] c [AI19] d [QIA20] e [SPP + 19]
+
+| Setting         | CoQA   | DROP   | QuAC   | SQuADv2   | RACE-h   | RACE-m   |
+|-----------------|--------|--------|--------|--------

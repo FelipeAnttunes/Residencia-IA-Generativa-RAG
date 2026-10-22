@@ -1,0 +1,3 @@
+We compute a standard classification loss with C and W , i.e., log(softmax( CW T )) . 7 For example, the BERT SQuAD model can be trained in around 30 minutes on a single Cloud TPU to achieve a Dev F1 score of 91.0%. [8 See (10) in https://gluebenchmark.com/faq .](https://gluebenchmark.com/faq)
+
+Table 1: GLUE Test results, scored by the evaluation server ( https://gluebenchmark.com/leaderboard ).

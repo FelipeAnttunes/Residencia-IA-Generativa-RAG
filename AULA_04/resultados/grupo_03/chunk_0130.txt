@@ -1,0 +1,7 @@
+undamentais que regem a prática médica. A literatura recente reforça que princípios éticos isolados não são suficientes para garantir a inte -gridade moral das aplicações de IA: é necessário um sistema de governança robusto, transparente, participativo e que envolva múltiplos stakeholders, incluindo médicos, engenheiros, pacientes, juristas e representantes da sociedade civil 17,18 .
+
+Este artigo tem como objetivo revisar a lite -ratura  existente  sobre  os  principais  dilemas éticos  relacionados  à  aplicação  da  inteligência artificial na prática médica, resgatar os princípios hipocráticos e analisar como eles podem (ou não) ser preservados diante das transformações tec -nológicas em curso. Por meio de análise crítica e multidisciplinar, pretende-se contribuir para o debate sobre os rumos éticos da medicina contem -porânea em um cenário de crescente automação.
+
+## Método
+
+Este artigo caracteriza-se como pesquisa de natureza  qualitativa,  do  tipo  exploratória,  com abordagem  m

@@ -1,0 +1,2 @@
+. Journal of Machine Learning Research , 13(Apr):1063-1095, 2012. 18                                                                                                                                                                                         |
+| [CGRS19]   | [CGRS19]                                       | Rewon Child, Scott Gray, Alec Radford, and Ilya Sutskever. Generating long sequences with sparse transformers. CoRR , abs/1904.10509, 2019, 1904.10509. URL http://arxiv.org/ abs/190

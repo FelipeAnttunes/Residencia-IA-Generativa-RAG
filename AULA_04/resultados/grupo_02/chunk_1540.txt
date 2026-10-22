@@ -1,0 +1,4 @@
+ge Language Models,' July 2022.
+- [31] J. Maynez, S. Narayan, B. Bohnet, and R. McDonald, 'On Faithfulness and Factuality in Abstractive Summarization,' May 2020.
+- [32] S. Lin, J. Hilton, and O. Evans, 'TruthfulQA: Measuring How Models Mimic Human Falsehoods,' May 2022.
+- [33] J. A. Goldstein, G. Sastry, M. Musser, R. DiResta, M. Gentzel, and K. Sedova, 'Forecasting potential misuses of language models for disinformation campaigns and how to reduce risk.' https://openai.com/research/forecasting

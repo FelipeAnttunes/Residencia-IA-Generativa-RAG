@@ -1,0 +1,5 @@
+ndesired preferences of the RM. We also mix synthetic demonstration data into the SFT process that exhibits the desired refusal style to facilitate exploration during PPO.
+
+To improve the model's robustness, we collect ranking data from labelers who attempt to circumvent the desired GPT-4-launch behavior. Training on this data improves model robustness but does not fully solve the problem of 'jailbreaks' leading to harmful content.
+
+To improve the model's ability to discriminate edge cases, we h

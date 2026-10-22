@@ -1,0 +1,13 @@
+|             | Dev Set      | Dev Set    | Dev Set    | Dev Set     | Dev Set    |
+|-------------|--------------|------------|------------|-------------|------------|
+| Tasks       | MNLI-m (Acc) | QNLI (Acc) | MRPC (Acc) | SST-2 (Acc) | SQuAD (F1) |
+| BERT BASE   | 84.4         | 88.4       | 86.7       | 92.7        | 88.5       |
+| No NSP      | 83.9         | 84.9       | 86.5       | 92.6        | 87.9       |
+| LTR &No NSP | 82.1         | 84.3       | 77.5       | 92.1        | 77.8       |
+| + BiLSTM    | 82.1         | 84.1       | 75.7       | 91.6        | 84.9       |
+
+## 5.1 Effect of Pre-training Tasks
+
+We demonstrate the importance of the deep bidirectionality of BERT by evaluating two pretraining objectives using exactly the same pretraining data, fine-tuning scheme, and hyperparameters as BERTBASE:
+
+No NSP : A bidirectional model which is trained using the 'masked LM' (MLM) but without the 'next sentence prediction' (NSP) task.

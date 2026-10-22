@@ -1,0 +1,53 @@
+ec Radford, Aditya Ramesh
+
+## Compute cluster scaling 11
+
+Andrew Cann, Rory Carmichael, Christian Gibson, Henri Roussez, Akila Welihinda
+
+## Distributed training infrastructure 11
+
+Trevor Cai, Yunxing Dai, Chris Hesse, Brandon Houghton, Yongjik Kim, Łukasz Kondraciuk, Hyeonwoo Noh, Mikhail Pavlov, Raul Puri, Nikolas Tezak, Amin Tootoonchian, Tianhao Zheng
+
+## Hardware correctness 11
+
+Oleg Boiko, Trevor Cai, Michael Petrov, Alethea Power
+
+## Data 11
+
+Jong Wook Kim, David Mély, Reiichiro Nakano, Hyeonwoo Noh, Long Ouyang, Raul Puri, Pranav Shyam, Tao Xu
+
+## Alignment data 11
+
+Long Ouyang
+
+## Training run babysitting 11
+
+Trevor Cai, Kyle Kosic, Daniel Levy, David Mély, Reiichiro Nakano, Hyeonwoo Noh, Mikhail Pavlov, Raul Puri, Amin Tootoonchian
+
+## Deployment &amp; post-training 11
+
+Ilge Akkaya, Mark Chen, Jamie Kiros, Rachel Lim, Reiichiro Nakano, Raul Puri, Jiayi Weng
+
+## Reinforcement Learning &amp; Alignment
+
+## Core contributors 11
+
+Greg Brockman Core infrastructure author
+
+Arka Dhar Human data product manager
+
+Liam Fedus Data flywheel lead
+
+Tarun Gogineni Model creativity
+
+Rapha Gontijo-Lopes Synthetic data
+
+Joshua Gross Data collection engineering co-lead
+
+Johannes Heidecke Refusals &amp; model safety co-lead Joost Huizinga Initial fine-tuning derisking Teddy Lee Human data product manager Jan Leike Alignment co-lead Ryan Lowe Alignment co-lead Luke Metz Infrastructure lead, ChatML format lead Long Ouyang IF data collection lead John Schulman Overall lead Jerry Tworek Code lead Carroll Wainwright IF data infrastructure lead Jonathan Ward Data collection engineering co-lead Jiayi Weng RL Infrastructure author Sarah Yoo Human data operations manager Wojciech Zaremba Human data lead Chong Zhang Refusals &amp; model safety co-lead Shengjia Zhao Reward model lead
+
+Barret Zoph Overall training lead
+
+## Dataset contributions 11
+
+Diogo Almeida, Mo Bavarian, Juan Felipe Cerón Uribe, Tyna Eloundou, Liam Fedus, Tarun Gogineni, Rapha Gontijo-Lopes, Jonathan Gordon, Joost Hu

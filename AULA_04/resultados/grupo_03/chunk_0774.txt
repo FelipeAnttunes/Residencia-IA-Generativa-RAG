@@ -1,0 +1,5 @@
+Accountability, and Transparency , FAccT '22, (New York, NY, USA), pp. 214-229, Association for Computing Machinery, June 2022.
+
+- [25] I. Solaiman and C. Dennison, 'Process for Adapting Language Models to Society (PALMS) with Values-Targeted Datasets,' Nov. 2021.
+- [26] H. Khlaaf, 'Toward Comprehensive Risk Assessments and Assurance of AI-Based Systems,' Trail of Bits , 2023.
+- [27] M. Brundage, S. Avin, J. Wang, H. Belfield, G. Krueger, G. Hadfield, H. Khlaaf, J. Yang, H. Toner, R. Fong, T. Maharaj, P. W. Koh, S. Hooker, J. Leung, A. Trask, E. Bluemke, J. Lebensold, C. O'Keefe, M. Koren, T. Ryffel, J. B. Rubinovitz, T. Besiroglu, F. Carugati, J. Clark, P. Eckersley, S. de Haas, M. Johnson, B. Laurie, A. Ingerman, I. Krawczuk, A. Askell, R. Cammarota, A. Lohn, D. Krueger, C. Stix, P. Henderson, L. Graham, C. Prunkl, B. Martin, E. Seger, N. Zilberman, S. Ó. hÉigeartaigh, F. Kroeger, G. Sastry, R. Kagan, A. Weller, B. Tse, E. Barnes, A. Dafoe, P. Scharre, A. Herbert-Voss, M. Rasser, S.

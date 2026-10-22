@@ -1,0 +1,5 @@
+We provide some basic theoretical motivation for Equation (1.5), an analysis of learning curve fits and their implications for training time, and a breakdown of our results per token. We also make some brief comparisons to LSTMs and recurrent Transformers [DGV + 18]. ## 1.3 Notation
+
+We use the following notation:
+
+- L - the cross entropy loss in nats.

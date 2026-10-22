@@ -1,0 +1,15 @@
+pid frequency changes were introduced for X-Ger¨ at, whose wider band of frequencies and greater tactical flexibility ensured it remained effective at a time when British selective jamming was degrading the effectiveness of Y-Ger¨ at.
+
+Q: How many sorties were flown in March 1941?
+
+A:
+
+Q:
+
+A:
+
+Target Completion → only on moonlit nights
+
+Figure G.28: Formatted dataset example for SQuADv2
+
+| Context →           | Normal force -- In a simple case such as an object resting upon a table, the normal f

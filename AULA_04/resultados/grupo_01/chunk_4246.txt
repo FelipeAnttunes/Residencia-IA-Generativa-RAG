@@ -1,0 +1,3 @@
+e here: https://github.com/openai/following-instructions-human-feedback .](https://github.com/openai/following-instructions-human-feedback)
+
+Figure 3: Preference results of our models, measured by win

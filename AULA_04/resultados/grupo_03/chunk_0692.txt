@@ -1,0 +1,7 @@
+applied.
+
+To understand the extent of these risks, we engaged more than 50 experts to help us gain a more robust understanding of the GPT-4 model and potential deployment risks. We selected these areas based on a number of factors, including prior observed risks in language models and AI systems, and domains where we have observed increased user interest in the application of language models. Working with these experts enabled us to test model behavior in high-risk areas that require expertise to evaluate, as well as nascent risks that are poorly understood.
+
+1 This document takes inspiration from the concepts of model cards and system cards.[14, 15, 16] This document often takes the system level of analysis, with that system including non-model mitigations such as use policies, access controls, and monitoring for abuse
+
+3 We intentionally focus on these two versions instead of a comparison to the base GPT-4 model, since the base model proved challenging for domain expert red teamers t

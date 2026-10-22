@@ -1,0 +1,2 @@
+rhan Firat, Yanping Huang, Maxim Krikun, Noam Shazeer, and Zhifeng Chen. Gshard: Scaling giant models with conditional computation and automatic sharding, 2020.
+- Brian Lester, Rami Al-Rfou, and Noah

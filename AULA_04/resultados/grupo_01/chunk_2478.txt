@@ -1,0 +1,2 @@
+entivogli, Ido Dagan, Hoa Trang Dang, Danilo Giampiccolo, and Bernardo Magnini. The fifth PASCAL recognizing textual entailment challenge. 2009.
+- [BES10] Stefano Baccianella, Andrea Esuli, and Fabriz

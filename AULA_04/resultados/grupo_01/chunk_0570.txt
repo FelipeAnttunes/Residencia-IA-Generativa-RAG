@@ -1,0 +1,3 @@
+e the goal is to predict whether an English sentence is linguistically 'acceptable' or not (Warstadt et al., 2018).
+
+STS-B The Semantic Textual Similarity Benchmark is a collection of sentence pairs d

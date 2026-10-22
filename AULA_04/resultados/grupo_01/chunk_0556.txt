@@ -1,0 +1,3 @@
+re-training.
+- GPT was trained for 1M steps with a batch size of 32,000 words; BERT was trained for 1M steps with a batch size of 128,000 words.
+- GPT used the same learning rate of 5e-5 for all fine-

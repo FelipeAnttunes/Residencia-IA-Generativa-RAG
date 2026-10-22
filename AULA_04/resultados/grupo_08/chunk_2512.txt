@@ -1,0 +1,7 @@
+|
+| classification         | Take the following text and rate, on a scale from 1-10, how sarcastic the person is being (1 = not at all, 10 = extremely sarcastic). Also give an explanation {text}                                           |
+|                        | Rating:                                                                                                                                                                                                         |
+| classification         | This is a list of tweets and the sentiment categories they fall into. Tweet: {tweet_content1} Sentiment: {sentiment1} Tweet: {tweet_content2}                                                                   |
+|                        | Sentiment: {sentiment2}                                                                                                                                                                                         |
+| classification         | {java code}                                                                                                                                                                                                     |
+|                        | What language is the code above written in?

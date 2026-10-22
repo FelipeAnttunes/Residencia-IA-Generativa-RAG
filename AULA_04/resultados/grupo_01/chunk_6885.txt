@@ -1,0 +1,3 @@
+te efficiency. . . . . . . . . . . . . . . . . . .   |   4 |
+|   3 | How to scale up model size, batch size, and serial steps . . . . . . . . . . . . . . . . . .    |   4 |
+|   4 | Performance when va

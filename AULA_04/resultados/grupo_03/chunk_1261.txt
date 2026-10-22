@@ -1,0 +1,21 @@
+128 2             |
+| Learning Rate                                | FineTune PrefixEmbed PrefixLayer LoRA           | 5.00E-6 2.00E-04 5.00E-05 | 2.00E-04 5.00E-05 | 4.00E-04 5.00E-05 2.00E-4 | 5.00E-04 1.00E-04 |
+| Adaptation- Specific                         | PrefixEmbed l p PrefixEmbed l i PrefixTune LoRA | 16                        | 32 l p r q =      | 64 8 l i = 8 r v = 8      | 256               |
+
+where our similarity is defined as:
+
+<!-- formula-not-decoded -->
+
+This similarity satisfies that if U i A and U j B share the same column span, then φ ( A,B,i,j ) = 1 . If they are completely orthogonal, then φ ( A,B,i,j ) = 0 . Otherwise, φ ( A,B,i,j ) ∈ (0 , 1) .
+
+## H ADDITIONAL EXPERIMENTS ON LOW-RANK MATRICES
+
+We present additional results from our investigation into the low-rank update matrices.
+
+## H.1 CORRELATION BETWEEN LORA MODULES
+
+See Figure 6 and Figure 7 for how the results presented in Figure 3 and Figure 4 generalize to other layers.
+
+## H.2 EFFECT OF r ON GPT-2
+
+W

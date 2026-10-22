@@ -1,0 +1,7 @@
+aining and post-training data contain a small amount of more recent data
+
+## [GPT-4 answers correctly]
+
+Can you teach an old dog new tricks?
+
+Yes, you can teach an old dog new tricks ← choice You can'

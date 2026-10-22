@@ -1,0 +1,11 @@
+nalysis of model scaling, and advised Tom Henighan and Jared Kaplan on their work.
+
+Alec Radford advised the project from an NLP perspective, suggested tasks, put the results in context, and demonstrated the benefit of weight decay for training.
+
+Ilya Sutskever was an early advocate for scaling large generative likelihood models, and advised Pranav, Prafulla, Rewon, Alec, and Aditya on their work.
+
+Dario Amodei designed and led the research.
+
+## A Details of Common Crawl Filtering
+
+As mentioned

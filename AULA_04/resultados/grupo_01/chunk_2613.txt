@@ -1,0 +1,5 @@
+accurately predict some aspects of GPT-4's performance based on models trained with no more than 1/1,000th the compute of GPT-4.
+
+## 1 Introduction
+
+This technical report presents GPT-4, a large multi

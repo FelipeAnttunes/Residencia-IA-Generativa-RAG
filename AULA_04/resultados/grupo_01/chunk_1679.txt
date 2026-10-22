@@ -1,0 +1,5 @@
+ues of energy efficiency (Section 6.3).
+
+## 6.1 Misuse of Language Models
+
+Malicious uses of language models can be somewhat difficult to anticipate because they often involve repurposing language mod

@@ -1,0 +1,27 @@
+t an estimated percentile range [76]. Other percentiles were based on official score distributions [77] [78] [79] [80] [81].
+
+## A.6 Codeforces rating
+
+To determine the Codeforces rating (ELO), we evaluated each model on 10 recent contests. Each contest had roughly 6 problems, and the model was given 10 attempts per problem. After each contest, we repeatedly perform ELO adjustments based on the model's performance until the ELO rating converges to an equilibrium rating (this simulates repeatedly attempting the contest with the same model performance). We simulated each of the 10 contests 100 times, and report the average equilibrium ELO rating across all contests.
+
+Roughly 50% of simulations have 0 problems solved, which results in an equilibrium ELO rating of 0. As a result the final average ELOs are quite low. The maximum equilibrium ELO achieved on a single contest was around 1000 for GPT-3.5 and 1300 for GPT-4.
+
+## A.7 Model snapshot details
+
+We ran GPT-4 multiple-choice questions using a model snapshot from March 1, 2023, whereas the free-response questions were run and scored using a non-final model snapshot from February 23, 2023. GPT-3.5's multiple-choice questions and free-response questions were all run using a standard ChatGPT snapshot. We ran the USABO semifinal exam using an earlier GPT-4 snapshot from December 16, 2022.
+
+Our evaluations suggest RLHF does not significantly affect the base GPT-4 model's capability - see Appendix B for more discussion.
+
+12 For example, on the AP Statistics exam, a common failure response was 'Since there is no graph provided, we cannot determine the correct answer for this problem."
+
+## A.8 Example few-shot prompts
+
+Example prompt for a multiple choice exam (AP Art History [82])
+
+## ANSWER KEY
+
+Here are the answers for the problems in the exam.
+
+Problem 1. Choose the most likely completion of the following sentence. Honore Daumier's Nadar Raising Photography to the Height of Art was done immediately after \_\_.
+
+Choose fr

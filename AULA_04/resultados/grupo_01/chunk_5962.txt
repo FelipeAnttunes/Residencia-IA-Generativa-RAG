@@ -1,0 +1,2 @@
+e, Gregor Geigle, Max Glockner, Tilman Beck, Jonas Pfeiffer, Nils Reimers, and Iryna Gurevych. Adapterdrop: On the efficiency of adapters in transformers, 2020.
+- Tara N Sainath, Brian Kingsbury, Vika

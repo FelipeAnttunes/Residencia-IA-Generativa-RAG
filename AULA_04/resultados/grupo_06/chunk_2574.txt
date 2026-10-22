@@ -1,0 +1,2 @@
+is to Computer Programmer as Woman is to Homemaker? Debiasing Word Embeddings,' July 2016.
+- [43] H. Gonen and Y. Goldberg, 'Lipstick on a Pig: Debiasing Methods Cover up Systematic Gender Biases in Word Embeddings But do not Remove Them,' in Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Volume 1 (Long and Short Papers) , (Minneapolis, Minnesota), pp. 609-614, Association for Computational Linguist

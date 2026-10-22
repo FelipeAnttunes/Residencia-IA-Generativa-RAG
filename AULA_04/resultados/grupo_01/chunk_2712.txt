@@ -1,0 +1,3 @@
+, similarly to how a human would solve such a problem.
+
+|                                                                   | GPT-4 Evaluated few-shot   | GPT-3.5 Evaluated few-shot   | LM SOTA Best e

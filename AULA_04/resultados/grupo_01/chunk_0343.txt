@@ -1,0 +1,3 @@
+collection of diverse natural language understanding tasks. Detailed descriptions of GLUE datasets are included in Appendix B.1.
+
+To fine-tune on GLUE, we represent the input sequence (for single sen

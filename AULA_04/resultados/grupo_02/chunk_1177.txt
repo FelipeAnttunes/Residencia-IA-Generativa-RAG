@@ -1,0 +1,3 @@
+doing so is still possible. For example, there still exist 'jailbreaks' (e.g., adversarial system messages, see Figure 10 in the System Card for more details) to generate content which violate our usage guidelines. So long as these limitations exist, it's important to complement them with deployment-time safety techniques like monitoring for abuse as well as a pipeline for fast iterative model improvement.
+
+GPT-4 and successor models have the potential to significantly influence society in both

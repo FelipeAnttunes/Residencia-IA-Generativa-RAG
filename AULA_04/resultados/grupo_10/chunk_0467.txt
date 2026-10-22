@@ -1,0 +1,5 @@
+## Dataset features  
+- 104 binary multiple choice questions.
+- In the few-shot setting, there are 15 additional question/answer pairs.
+- Note that the task as originally constructed in the SuperGLUE is in the format of a binary question (e.g. 'the pronoun she refers to Joan, True or False?'). In order to convert the sampled response into a binary answer, we check to see if the sample contains the pronoun or vice versa. If so, we reply 'True', otherwise 'False'.  
+Figure 24: WSC: prompting, examples, and dataset features.

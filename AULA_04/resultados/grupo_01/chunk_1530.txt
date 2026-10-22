@@ -1,0 +1,3 @@
+an human evaluators. Automatic detection of these models may be a promising area of future research.
+
+Ippolito et al. [IDCBE19] also note that human accuracy at detecting model generated text increase

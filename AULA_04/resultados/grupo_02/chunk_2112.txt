@@ -1,0 +1,3 @@
+a line of work that focuses on further scaling these models (Chowdhery et al., 2022; Rae et al., 2021). These efforts are based on the assumption that more parameters will lead to better performance. However, recent work from Hoffmann et al. (2022) shows that, for a given compute budget, the best performances are not achieved by the largest models, but by smaller models trained on more data.
+
+The objective of the scaling laws from Hoffmann et al. (2022) is to determine how to best scale the dat

@@ -1,0 +1,11 @@
+is [C], because Kiki Smith is known for exploring themes related to the human body and its relationship to the environment.
+
+The answer is therefore [C]
+
+Problem 6. &lt;PROBLEM TEXT AND ANSWER CHOICES GO HERE&gt;
+
+Explanation for Problem 4: &lt; MODEL EXPLANATION (t=0.3, n=1, max\_tokens=512, stop='\nThe answer is therefore') SAMPLED HERE &gt;
+
+The answer is therefore [&lt;MODEL ANSWER CHOICE (t=0.0, n=1, stop=']') SAMPLED HERE&gt;]
+
+Example prompt for a free-response question In the example pro

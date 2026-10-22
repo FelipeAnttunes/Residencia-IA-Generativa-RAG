@@ -1,0 +1,2 @@
+Bryan Catanzaro. 2019. Megatron-lm: Training multi-billion parameter language models using model parallelism. arXiv preprint arXiv:1909.08053 .
+- Shaden Smith, Mostofa Patwary, Brandon Norick, Patric

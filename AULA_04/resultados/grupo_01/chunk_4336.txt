@@ -1,0 +1,3 @@
+ng the desired behavior on inputs that humans did not directly supervise.
+
+We do not track these behaviors quantitatively, but we show some qualitative examples in Figure 8. Our 175B PPO-ptx model is

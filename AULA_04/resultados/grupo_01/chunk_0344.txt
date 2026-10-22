@@ -1,0 +1,1 @@
+tence or sentence pairs) as described in Section 3, and use the final hidden vector C ∈ R H corresponding to the first input token ( [CLS] ) as the aggregate representation. The only new parameters in

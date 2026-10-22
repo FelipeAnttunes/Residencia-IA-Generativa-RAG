@@ -1,0 +1,11 @@
+primer la température T(x) en tout point du barreau conducteur repéré par son abscisse x ; on prendra T(0) = T0 et T(L) = Tb.
+
+To answer question I.1.a, we need to express the temperature T ( x ) in every point of the conductive bar, which is characterized by the abscissa x. We are given that T (0) = T 0 and T ( L ) = Tb .
+
+For a stationary regime, the heat equation for the one-dimensional heat conduction in the bar is:
+
+<!-- formula-not-decoded -->
+
+Integrating once, we get:
+
+<!-- formula-not-d

@@ -1,0 +1,15 @@
+yi Weng, Chong Zhang, Shengjia Zhao, Barret Zoph
+
+## Code capability 11
+
+Ilge Akkaya, Mo Bavarian, Jonathan Gordon, Shawn Jain, Haozhun Jin, Teddy Lee, Chak Ming Li, Oleg Murk, Ashvin Nair, Vitchyr Pong, Benjamin Sokolowsky, Jerry Tworek, Matt Wiethoff, Sarah Yoo, Kevin Yu, Wojciech Zaremba, William Zhuk
+
+## Evaluation &amp; analysis
+
+## Core contributors 11
+
+Sandhini Agarwal System card co-lead
+
+Lama Ahmad Expert red teaming &amp; adversarial testing program lead
+
+Mo Bavarian Capability predict

@@ -1,0 +1,3 @@
+( N,S min ) and Performance with Model Size and Compute
+
+Now we will use S min defined in Equation (5.4) to obtain a simple and universal fit for the dependence of the loss on model size and training

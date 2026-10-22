@@ -1,0 +1,2 @@
+s, compared to 3,640 petaflops/s-days for GPT-3 (Brown et al., 2020). At the same time, our results show that RLHF is very effective at making language models more helpful to users, more so than a 100x model size increase. This suggests that right now increasing investments in alignment of existing language models is more cost-effective than training larger models-at least for our customers' natural language task distribution.
+2. We've seen some evidence that InstructGPT generalizes 'following i

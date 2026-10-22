@@ -1,0 +1,1 @@
+Essa ambiguidade é conhecida na literatura como 'vácuo de responsabilidade' 23 e caracteriza-se pela dificuldade de atribuir responsabilidade em casos de erro médico assistido por IA. Por exemplo, se um algoritmo recomenda uma conduta baseada em evi -dência estatística e o médico, ao segui-la, causa dano ao paciente, quem responde?

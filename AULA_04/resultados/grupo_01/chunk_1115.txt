@@ -1,0 +1,3 @@
+of these tasks it is difficult to collect a large supervised training dataset, especially when the process must be repeated for every new task.
+
+Second, the potential to exploit spurious correlations

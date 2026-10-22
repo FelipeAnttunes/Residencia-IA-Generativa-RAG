@@ -1,0 +1,5 @@
+LM540B everywhere but on BoolQ and WinoGrande. LLaMA-13B model also outperforms GPT-3 on most benchmarks despite being 10 × smaller.
+
+## 3.2 Closed-book Question Answering
+
+We compare LLaMA to existin

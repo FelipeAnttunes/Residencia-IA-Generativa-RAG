@@ -1,0 +1,4 @@
+ms, Emily Dinan, Mohit Bansal, Jason Weston, and Douwe Kiela. Adversarial nli: A new benchmark for natural language understanding. arXiv preprint arXiv:1910.14599 , 2019.
+- [oR16] University of Regensburg. Fascha, 2016.
+- [PCC18] Mohammad Taher Pilehvar and Jose Camacho-Collados. WIC: 10,000 example pairs for evaluating context-sensitive representations. arXiv preprint arXiv:1808.09121 , 2018.
+- [PFB18] Jason Phang, Thibault F´ evry, and Samuel R. Bowman. Sentence encoders on STILTs: Supplementa

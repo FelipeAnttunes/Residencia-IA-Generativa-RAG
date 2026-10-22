@@ -1,0 +1,3 @@
+illing BERT for natural language understanding. arXiv preprint arXiv:1909.10351 , 2019.
+- [JZC + 19] Ying Ju, Fubang Zhao, Shijie Chen, Bowen Zheng, Xuefeng Yang, and Yunfeng Liu. Technical report on conversational question answering. arXiv preprint arXiv:1909.10772 , 2019.
+- [KCR + 18] Daniel Khashabi, Snigdha Chaturvedi, Michael Roth, Shyam Upadhyay, and Dan Roth. Looking beyond the surface: A challenge set for reading comprehension over multiple sentences. In Proceedings of North American Cha

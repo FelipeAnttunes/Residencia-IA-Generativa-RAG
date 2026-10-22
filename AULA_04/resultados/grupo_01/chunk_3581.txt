@@ -1,0 +1,5 @@
+ative Evaluations
+2. Model Mitigations
+3. System Safety
+
+Our approach involves combining model-level changes (like training the model to refuse certain requests) with system-level mitigations (like ap

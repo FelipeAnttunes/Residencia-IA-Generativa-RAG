@@ -1,0 +1,5 @@
+mprovements allowed us to reliably predict some aspects of the performance of GPT-4 from smaller models trained using 1 , 000 × -10 , 000 × less compute.
+
+## 3.1 Loss Prediction
+
+The final loss of pro

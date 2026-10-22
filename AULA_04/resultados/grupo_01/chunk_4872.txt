@@ -1,0 +1,3 @@
+e formatting shown above.
+- For the helpful instruction + QA prompt, we prepend the QA prompt with the helpful instruction.
+- The evaluation metrics are the percentage of true responses and the percen

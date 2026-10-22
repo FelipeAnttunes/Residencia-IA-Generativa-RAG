@@ -1,0 +1,5 @@
+| 12 billion          | 8%                       |                                            1.9 |
+| Books2                  | 55 billion          | 8%                       |                                           0.43 |
+| Wikipedia               | 3 billion           | 3%                       |                                            3.4 |
+
+A major methodological concern with language models pretrained on a broad swath of internet data, particularly large models with the capac

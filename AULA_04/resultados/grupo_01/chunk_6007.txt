@@ -1,0 +1,3 @@
+to E2E. The dataset is released under the MIT license.
+
+WebNLG is another commonly used dataset for data-to-text evaluation (Gardent et al., 2017). With 22 K examples in total WebNLG comprises 14 dist

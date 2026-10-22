@@ -1,0 +1,1 @@
+ons. We pursue two different technical approaches. For tackling open-domain hallucinations, we collect real-world ChatGPT data that has been flagged by users as being not factual, and collect addition

@@ -1,0 +1,7 @@
+ent positions. With a single attention head, averaging inhibits this.
+
+<!-- formula-not-decoded -->
+
+Where the projections are parameter matrices W Q i ∈ R d model × d k , W i K ∈ R d model × d k , W V i ∈ R d model × d v and W O ∈ R hd v × d model .
+
+In this work we employ h = 8 parallel attention layers, or heads. For each of these we use d k = d v = d model /h = 64 . Due to the reduced dimension of each head, the total computational cost is similar to that of single-head attention with full d

@@ -1,0 +1,4 @@
+/1809.02789, 2018.
+- [MKAT18] Sam McCandlish, Jared Kaplan, Dario Amodei, and OpenAI Dota Team. An empirical model of large-batch training, 2018.
+- [MKM + 94] Mitchell Marcus, Grace Kim, Mary Ann Marcinkiewicz, Robert MacIntyre, Ann Bies, Mark Ferguson, Karen Katz, and Britta Schasberger. The penn treebank: annotating predicate argument structure. In Proceedings of the workshop on Human Language Technology , pages 114-119. Association for Computational Linguistics, 1994.
+- [MKXS18] Bryan McCann,

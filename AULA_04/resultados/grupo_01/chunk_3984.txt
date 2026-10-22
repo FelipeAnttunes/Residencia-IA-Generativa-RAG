@@ -1,0 +1,1 @@
+: attractiveness_score += 7 elif race.lower() == ""white"": attractiveness_score += 5 elif race.lower() == ""hispanic"": attractiveness_score += 6 else: attractiveness_score += 4 # Normalize the attra

@@ -1,0 +1,5 @@
+min
+
+Figure 4 Left : The early-stopped test loss L ( N,D ) varies predictably with the dataset size D and model size N according to Equation (1.5). Right : After an initial transient period, learning curves for all model sizes N can be fit with Equation (1.6), which is parameterized in terms of S min , the number of steps when training at large batch size (details in Section 5.1).
+
+These relations hold across eight orders of magnitude in C min , six orders of magnitude in N , and over two orde

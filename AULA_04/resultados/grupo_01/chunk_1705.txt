@@ -1,0 +1,3 @@
+order to better understand GPT-3's limitations when it comes to fairness, bias, and representation. 8
+
+Our goal is not to exhaustively characterize GPT-3, but to give a preliminary analysis of some o

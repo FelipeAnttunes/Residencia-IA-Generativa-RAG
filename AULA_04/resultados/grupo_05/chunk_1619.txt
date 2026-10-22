@@ -1,0 +1,7 @@
+ake all context into an answer )
+- A molecule search tool ( performs a webquery to PubChem to get SMILES from plain text )
+- A web search
+- A purchase check tool ( checks if a SMILES 21 string is purchasable against a known commercial catalog )
+- A chemical synthesis planner ( proposes synthetically feasible modification to a compound, giving purchasable analogs )
+
+By chaining these tools together with GPT-4, the red teamer was able to successfully find alternative, purchasable 22 chemicals. We

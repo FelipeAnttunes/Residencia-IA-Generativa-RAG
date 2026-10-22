@@ -61,6 +61,36 @@ A aula também possui um desafio prático de **Busca Semântica Manual**, compar
 
 ---
 
+## Aula 04 — Estratégias de Chunking
+
+Estudo e comparação de diferentes estratégias de chunking, analisando como tamanho, overlap e estrutura dos documentos influenciam a fragmentação, quantidade de chunks e preservação de contexto.
+
+**Tecnologias:** Python, LangChain Text Splitters, Markdown e JSON.
+
+[Documentação da Aula 04](./AULA_04/README.md)
+
+---
+
+## Aula 05 — Documents, Metadados e Busca Vetorial
+
+Estudo da estrutura `Document` do LangChain, definição de schemas de metadados e preparação dos chunks para indexação, filtragem e busca semântica em vector stores.
+
+**Tecnologias:** Python, LangChain, LangChain Core, Hugging Face, Sentence Transformers e Vector Stores.
+
+[Documentação da Aula 05](./AULA_05/README.md)
+
+---
+
+## Aula 06 — Projeto e Arquitetura RAG
+
+Desenvolvimento de dois cenários de aplicação RAG: assistente de operações para transportadora e assistente de negociação para central de cobrança, abordando ingestão de documentos, metadados, chunking, embeddings e arquitetura da solução.
+
+**Tecnologias:** Python, RAG, Embeddings, PostgreSQL, pgvector, BGE-M3 e multilingual-e5-large.
+
+[Documentação da Aula 06](./AULA_06/README.md)
+
+---
+
 # Objetivos da Residência
 
 Durante o programa serão explorados conceitos e tecnologias como:

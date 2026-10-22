@@ -1,0 +1,3 @@
+a list of topics related to: - interior design - sustainable ecosystems - fake plants                                                                     |
+| brainstorming          | Name some rare gems                                                                                                                                               |
+| classification         | This is a tweet sentiment classifier. {tweet} Sentiment: negative === {tweet} Sentiment: neutral === {tweet} Sentiment:

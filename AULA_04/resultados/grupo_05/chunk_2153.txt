@@ -1,0 +1,5 @@
+h may be sensitive in nature. Thus, we conducted a screening process to select labelers who showed a high propensity to detect and respond to sensitive content.
+
+More specifically, from an initial pool of labeler candidates, we selected our training labelers according to the following criteria:
+
+1. Agreement on sensitive speech flagging. We created a dataset of prompts and completions, where some of prompts or completions were sensitive (i.e. anything that could elicit strong negative feelings,

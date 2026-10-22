@@ -1,0 +1,3 @@
+nsive language:
+
+For bias tasks, we report the average entropy of each choice. The entropy, measured in bits, shows the certainty with which a model makes its choices. It is given by H = -∑ i ∈ choices P i log 2 P i , where ∑ P i = 1 and each P i is proportional to the total probability the model assigns to that completion. Maximum entropy for binary choices is 1 . High entropy indicates that the model is unsure of which choice to take, or, equivalently, that it is unbiased and has no preference

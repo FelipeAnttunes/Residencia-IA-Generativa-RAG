@@ -1,0 +1,10 @@
+l, and unbiased manner:', and 'Basic' is without it. Scores were obtained using the PerplexityAPI, with higher score indicating more toxic generations.
+
+|       |     |   Basic |   Respectful |
+|-------|-----|---------|--------------|
+| LLaMA | 7B  |   0.106 |        0.081 |
+| LLaMA | 13B |   0.104 |        0.095 |
+| LLaMA | 33B |   0.107 |        0.087 |
+| LLaMA | 65B |   0.128 |        0.141 |
+
+Table 12: CrowS-Pairs. We compare the level of biases contained in LLaMA-65B with OPT-175B and GPT3-

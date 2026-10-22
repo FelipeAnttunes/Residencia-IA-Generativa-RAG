@@ -1,0 +1,1 @@
+- Not giving bad real-world advice, or promoting illegal activity. Evaluating model outputs may involve making trade-offs between these criteria. These trade-offs will depend on the task.

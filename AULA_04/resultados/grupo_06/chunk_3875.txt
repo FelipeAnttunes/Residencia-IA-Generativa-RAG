@@ -1,0 +1,3 @@
+rthogonal to many prior methods and can be combined with many of them, such as prefix-tuning. We provide an example in Appendix E.
+
+Terminologies and Conventions We make frequent references to the Transformer architecture and use the conventional terminologies for its dimensions. We call the input and output dimension size of a Transformer layer d model . We use W q , W k , W v , and W o to refer to the query/key/value/output projection matrices in the self-attention module. W or W 0 refers to a

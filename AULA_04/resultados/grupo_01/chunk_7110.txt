@@ -1,0 +1,1 @@
+a de uma tecnologia específica  da  rede  não  seria  ditada  pela  arquitetura  da  rede,  mas  poderia  antes  ser definida por um fornecedor, e em seguida essa rede poderia interligar-se a outras.

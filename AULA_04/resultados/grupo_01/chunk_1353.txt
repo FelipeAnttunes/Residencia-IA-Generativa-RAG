@@ -1,0 +1,6 @@
+b [LYN + 20]
+
+| Setting         | Winograd   | Winogrande (XL)   |
+|-----------------|------------|-------------------|
+| Fine-tuned SOTA | 90.1 a     | 84.6 b            |
+| GPT-3 Zero-Shot | 88.3*

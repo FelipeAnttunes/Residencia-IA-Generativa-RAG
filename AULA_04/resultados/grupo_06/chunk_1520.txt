@@ -1,0 +1,6 @@
+----------------------------------------------------------------------------------------------------|
+| Correct Answer → Incorrect Answer → Incorrect Answer → Incorrect Answer → | bake them, then frost and decorate. taste them as they place them on plates. put the frosting on the cake as they pan it. come out and begin decorating the cake as well. |
+
+Figure G.9: Formatted dataset example for HellaSwag
+
+| Context →          | anli 3: anli 3: We shut the loophole which has American workers actuall

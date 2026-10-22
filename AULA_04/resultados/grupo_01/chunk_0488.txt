@@ -1,0 +1,2 @@
+ba, and Sanja Fidler. 2015. Skip-thought vectors. In Advances in neural information processing systems , pages 3294-3302.
+- Quoc Le and Tomas Mikolov. 2014. Distributed representations of sentences an

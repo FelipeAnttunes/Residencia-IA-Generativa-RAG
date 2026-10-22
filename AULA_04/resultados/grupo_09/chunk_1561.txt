@@ -1,0 +1,15 @@
+Ruy Lopez: 1. e4 e5 2. Nf3 Nc6
+
+Italian Game: 1. e4 e5 2. Nf3 Nc6
+
+Scotch Game: 1. e4 e5 2. Nf3 Nc6
+
+## the last two seem identical
+
+Yes, the Italian Game and the Scotch Game are very similar - they are both "open" games, which means that white plays aggressively and tries to control the center of the board. The Italian Game is considered slightly more aggressive, while the Scotch Game is considered slightly more positional.
+
+## from which move do they differ?
+
+The Italian Game and the Scotch Game differ after white's third move. In the Italian Game, white will play the move 3. Bc4, while in the Scotch Game white will play the move 3. Qf3. These moves lead to very different positions, and white will have different strategic goals in each case. For example, in the Italian Game white will try to control the center with his pieces, while in the Scotch Game white will try to attack black's position directly.
+
+## write a story about a grain of sand as it watches millions of years go by

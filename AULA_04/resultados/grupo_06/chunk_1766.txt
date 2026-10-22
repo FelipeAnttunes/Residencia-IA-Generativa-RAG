@@ -1,0 +1,4 @@
+ight decay regularization. arXiv preprint arXiv:1711.05101 , 2017.
+- [LHCG19a] Xiaodong Liu, Pengcheng He, Weizhu Chen, and Jianfeng Gao. Improving multi-task deep neural networks via knowledge distillation for natural language understanding. arXiv preprint arXiv:1904.09482 , 2019.
+- [LHCG19b] Xiaodong Liu, Pengcheng He, Weizhu Chen, and Jianfeng Gao. Multi-task deep neural networks for natural language understanding. arXiv preprint arXiv:1901.11504 , 2019.
+- [Lin20] Tal Linzen. How can we accel

@@ -1,0 +1,5 @@
+nt learning from human feedback. arXiv preprint arXiv:2204.05862 , 2022.
+- [68] OpenAI. OpenAI: How should AI systems behave, and who should decide?, 2023. URL https://openai.com/blog/how-should-ai-systems-behave .
+- [69] Jan Leike, John Schulman, and Jeffrey Wu. OpenAI: Our approach to alignment research, 2022. URL https://openai.com/blog/our-approach-to-alignment-research .
+- [70] Joseph Carlsmith. Is power-seeking AI an existential risk? ArXiv , abs/2206.13353, 2022.
+- [71] Amelia Glaese, Nat

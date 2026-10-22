@@ -1,0 +1,1 @@
+Exploring the limits of language modeling. arXiv preprint arXiv:1602.02410 . - Jared Kaplan, Sam McCandlish, Tom Henighan, Tom B Brown, Benjamin Chess, Rewon Child, Scott Gray, Alec Radford, Jeffrey Wu, and Dario Amodei.

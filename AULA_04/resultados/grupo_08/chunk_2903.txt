@@ -1,0 +1,1 @@
+- Ilya Loshchilov and Frank Hutter. 2017. Decoupled weight decay regularization.

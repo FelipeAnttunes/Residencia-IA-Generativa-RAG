@@ -1,0 +1,7 @@
+ropic-LM from Bai et al. [67].
+
+<!-- image -->
+
+confidence in an answer generally matches the probability of being correct). However, after the post-training process, the calibration is reduced (Figure 8).
+
+GPT-4 has various biases in its outputs that we have taken efforts to correct but which will take some time to fully characterize and manage. We aim to make GPT-4 and other systems we build have reasonable default behaviors that reflect a wide swath of users' values, allow those systems to be

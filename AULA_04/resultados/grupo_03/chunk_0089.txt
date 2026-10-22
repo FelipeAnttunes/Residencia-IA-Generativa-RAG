@@ -1,0 +1,8 @@
+er encoder architecture, and therefore require a task-specific model architecture to be added. Second, there are major computational benefits to pre-compute an expensive representation of the training data once and then run many experiments with cheaper models on top of this representation.
+
+In this section, we compare the two approaches by applying BERT to the CoNLL-2003 Named Entity Recognition (NER) task (Tjong Kim Sang and De Meulder, 2003). In the input to BERT, we use a case-preserving WordPiece model, and we include the maximal document context provided by the data. Following standard practice, we formulate this as a tagging task but do not use a CRF
+
+Table 6: Ablation over BERT model size. #L = the number of layers; #H = hidden size; #A = number of attention heads. 'LM (ppl)' is the masked LM perplexity of held-out training data.
+
+| Hyperparams   | Hyperparams   | Hyperparams   | Dev Set Accuracy   | Dev Set Accuracy   | Dev Set Accuracy   | Dev Set Accuracy   |
+|--------------

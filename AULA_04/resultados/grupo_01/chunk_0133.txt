@@ -1,0 +1,3 @@
+nd should not be compared to per-word perplexities.
+
+|      | N                                         | d model                                   | d ff                                      | h

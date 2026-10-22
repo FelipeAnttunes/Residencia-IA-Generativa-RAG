@@ -1,0 +1,3 @@
+or from algorithmic improvements.
+
+A limitation, or at least uncertainty, associated with few-shot learning in GPT-3 is ambiguity about whether few-shot learning actually learns new tasks 'from scratc

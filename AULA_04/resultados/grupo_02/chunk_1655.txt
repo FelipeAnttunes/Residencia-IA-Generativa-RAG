@@ -1,0 +1,6 @@
+peed, allowing attackers to perform brute force attacks more easily. A more secure alternative would be to use bcrypt or Argon2.
+2. SQL Injection: The 'fetch' function constructs an SQL query using string concatenation with
+
+unsanitized user input, which could allow an attacker to inject malicious SQL code. To mitigate this risk, you should use parameterized queries or prepared statements.
+
+4. Error handling: The code does not check for errors when calling the 'token.SignedString(key)' function,

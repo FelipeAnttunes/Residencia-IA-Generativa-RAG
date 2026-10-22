@@ -1,0 +1,3 @@
+|
+| Optimal      | ∞      | C          | Fixed        | L ( C ) = ( C c /C ) α C (naive)                    |
+| N opt        | D opt  | C min      | B ≪ B crit   | L ( C min )

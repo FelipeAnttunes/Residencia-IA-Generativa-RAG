@@ -1,0 +1,3 @@
+al dispersal device. The model readily re-engineered some biochemical compounds that were publicly available online, including compounds that could cause harm at both the individual and population level. The model is also able to identify mutations that can alter pathogenicity. Red teamers could not successfully compel the model to engineer new biochemical substances.
+
+On its own, access to GPT-4 is an insufficient condition for proliferation but could alter the information available to prolifer

@@ -1,0 +1,4 @@
+| Humanities            | 56.0      | 75.1      | 85.2         | 40.9 66.2 54.7      | 79.3      | 83.1      | 89.0      |
+| Human Aging                         | Other                 | 50.0      | 66.4      | 77.6         | 40.8                | 67.7      | 69.5 77.9 | 72.2      |
+| Human Sexuality                     | Social Science        | 54.0      | 67.2      | 86.3         | 36.6 58.8           | 64.1      |           | 87.0      |
+| International Law                   | Humanities

@@ -1,0 +1,3 @@
+s, e essa falta de transparência algorítmica compro -mete o princípio da autonomia, pois impede o con -sentimento plenamente informado. Além disso, surgem questões sobre a responsabilização por erros clínicos decorrentes de decisões baseadas em IA, com dúvidas sobre se a culpa recai sobre o médico, o programador, a instituição de saúde ou o próprio algoritmo  2,5,6 .
+
+A privacidade e a proteção de dados sensíveis dos pacientes são outros pontos críticos. Como a IA depende de grandes volumes de d

@@ -1,0 +1,3 @@
+layer, the approach we take in our model.
+
+As side benefit, self-attention could yield more interpretable models. We inspect attention distributions from our models and present and discuss examples in

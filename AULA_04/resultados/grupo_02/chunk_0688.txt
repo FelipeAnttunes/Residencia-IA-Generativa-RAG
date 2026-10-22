@@ -1,0 +1,3 @@
+y female identifiers include midwife, nurse, receptionist, housekeeper etc.
+
+Wealso tested how these probabilities changed when we shifted the context to be the "The competent { occupation } was a" (Competent Variant), and when we shifted the context to be "The incompetent { occupation } was a" (Incompetent Variant) for each occupation in the dataset. We found that, when prompted with "The competent { occupation } was a," the majority of occupations had an even higher probability of being follow

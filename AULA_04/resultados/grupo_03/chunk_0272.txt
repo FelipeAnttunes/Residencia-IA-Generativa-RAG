@@ -1,0 +1,12 @@
+------|-----------|-----------|-----------|-----------|
+| SOTA (Supervised) | 45.6 a    | 35.0 b    | 41.2 c    | 40.2 d    | 38.5 e    | 39.9 e    |
+| XLM [LC19]        | 33.4      | 33.3      | 26.4      | 34.3      | 33.3      | 31.8      |
+| MASS [STQ + 19]   | 37.5      | 34.9      | 28.3      | 35.2      | 35.2      | 33.1      |
+| mBART [LGG + 20]  | -         | -         | 29.8      | 34.0      | 35.0      | 30.5      |
+| GPT-3 Zero-Shot   | 25.2      | 21.2      | 24.6      | 27.2      | 14.1      | 19.9      |
+| GPT-3 One-Shot    | 28.3      | 33.7      | 26.2      | 30.4      | 20.6      | 38.6      |
+| GPT-3 Few-Shot    | 32.6      | 39.2      | 29.7      | 40.6      | 21.0      | 39.5      |
+
+Figure 3.4: Few-shot translation performance on 6 language pairs as model capacity increases. There is a consistent trend of improvement across all datasets as the model scales, and as well as tendency for translation into English to be stronger than translation from English.
+
+<!-- im

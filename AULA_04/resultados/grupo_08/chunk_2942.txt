@@ -1,0 +1,3 @@
+https://github.com/kingoflolz/ mesh-transformer-jax . - Xuezhi Wang, Jason Wei, Dale Schuurmans, Quoc Le, Ed Chi, Sharan Narang, Aakanksha Chowdhery,
+
+and Denny Zhou. 2022.

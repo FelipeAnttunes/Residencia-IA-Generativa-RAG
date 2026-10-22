@@ -1,0 +1,5 @@
+ld article in 71% of cases, and a gold article is present in the top 10 retrieved articles in 90% of cases.
+
+## 4.5 Additional Results
+
+Generation Diversity Section 4.3 shows that RAG models are more

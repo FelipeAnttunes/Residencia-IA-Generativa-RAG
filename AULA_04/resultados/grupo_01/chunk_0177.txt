@@ -1,0 +1,2 @@
+ids | positional embedding instead of sinusoids | positional embedding instead of sinusoids |               |        4.92 |         25.7 |                 |
+| big  | 6

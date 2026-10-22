@@ -1,0 +1,9 @@
+fer to models available via the OpenAI API [47].
+
+<!-- image -->
+
+We believe that accurately predicting future capabilities is important for safety. Going forward we plan to refine these methods and register performance predictions across various capabilities before large model training begins, and we hope this becomes a common goal in the field.
+
+## 4 Capabilities
+
+We tested GPT-4 on a diverse set of benchmarks, including simulating exams that were originally designed for humans. 4 We did no sp

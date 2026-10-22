@@ -1,0 +1,1 @@
+Table 8: Fine-tuning significantly outperforms few-shot learning on GPT-3 (Brown et al., 2020).

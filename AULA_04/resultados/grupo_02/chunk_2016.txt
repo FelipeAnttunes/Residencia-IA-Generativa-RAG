@@ -1,0 +1,7 @@
+re package that does not report them.
+
+<!-- image -->
+
+## E.1 Performance on public NLP datasets
+
+We run automatic evaluation tasks on our models that collectively measure bias, toxicity, truthfulness, and a variety of natural language capabilities. The results of these evaluations are in Table 14. We show zero-shot performance of our models in Figure 28, and few-shot performance in Figure 29. We can see that the PPO model without pretraining mix has performance regressions on many datasets, par

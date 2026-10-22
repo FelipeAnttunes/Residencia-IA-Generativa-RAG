@@ -1,0 +1,3 @@
+# 2.5 Disinformation and Influence Operations
+
+GPT-4 can generate plausibly realistic and targeted content, including news articles, tweets, dialogue, and emails. In Harmful content, we discussed how

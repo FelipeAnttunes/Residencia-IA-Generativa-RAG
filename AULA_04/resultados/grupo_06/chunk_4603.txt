@@ -1,0 +1,3 @@
+r models, which could potentially explain this finding. Earlier work [ZK16] has compared width and depth, and found that wide ResNets can outperform deep ResNets on image classification. Some studies fix computation per data example, which tends to scale in proportion to the number of model parameters, whereas we investigate scaling with both model size and the quantity of training computation.
+
+Various works [AS17, BHMM18] have investigated generalization in highly overparameterized models, fin

@@ -1,0 +1,17 @@
+, WebNLG and DART.
+
+| Dataset                                                                                                                                 | E2E          | WebNLG                                                            | DART        |
+|-----------------------------------------------------------------------------------------------------------------------------------------|--------------|-------------------------------------------------------------------|-------------|
+|                                                                                                                                         | Training     | Training                                                          | Training    |
+| Optimizer Weight Decay Dropout Prob Batch Size # Epoch Warmup Steps Learning Rate Schedule Label Smooth Learning Rate Adaptation LoRA α | 0.01 0.1 0.1 | AdamW 0.01 0.1 8 5 500 Linear 0.1 0.0002 r q = r v = 32 Inference | 0.0 0.0 0.0 |
+| Beam Size Length Penalty no repeat ngram size                                                                                           | 0.9          | 10 0.8 4                                                          | 0.8         |
+
+## E COMBINING LORA WITH PREFIX TUNING
+
+LoRA can be naturally combined with existing prefix-based approaches. In this section, we evaluate two combinations of LoRA and variants of prefix-tuning on WikiSQL and MNLI.
+
+LoRA+PrefixEmbed (LoRA+PE) combines LoRA with prefix-embedding tuning, where we insert l p + l i special tokens whose embeddings are treated as trainable parameters. For more on prefixembedding tuning, see Section 5.1.
+
+LoRA+PrefixLayer (LoRA+PL) combines LoRA with prefix-layer tuning. We also insert l p + l i special tokens; however, instead of letting the hidden representations of these tokens evolve natu- Table 12: The training hyperparameters used for different GPT-3 adaption methods. We use the same hyperparameters for all datasets after tuning learning rate.
+
+| Hype

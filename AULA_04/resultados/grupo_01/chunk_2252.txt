@@ -1,0 +1,9 @@
+for QuAC
+
+Context →
+
+Please unscramble the letters into a word, and write that word: r e!c.i p r o.c a/l =
+
+Target Completion → reciprocal
+
+Figure G.26: Formatted dataset example for Symbol Insertion

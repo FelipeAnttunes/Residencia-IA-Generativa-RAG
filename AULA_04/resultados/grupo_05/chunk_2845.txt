@@ -1,0 +1,5 @@
+r , (ii) many questions are unanswerable without the gold passages, and (iii) not all questions are answerable from Wikipedia alone. Table 3 shows some generated answers from our models. Qualitatively, we find that RAG models hallucinate less and generate factually correct text more often than BART. Later, we also show that RAG generations are more diverse than BART generations (see §4.5).
+
+## 4.3 Jeopardy Question Generation
+
+Table 2 shows that RAG-Token performs better than RAG-Sequence on Jeo

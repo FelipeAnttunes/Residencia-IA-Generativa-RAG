@@ -1,0 +1,5 @@
+c, Thai, Vietnamese, Malayalam, Greek, Albanian, and Tibetan.
+
+Table 8 shows the average number of prompts each customer contributed to the dataset. In Table 9, we report descriptive statistics for prompt lengths (in tokens) used to train various models, and in Table 10 we break down token lengths by use case. Finally, we also report lengths of contractor-written demonstrations used for our SFT model in table 11, both for contractor-written and labeler-written prompts.
+
+## B Additional human dat

@@ -1,0 +1,1 @@
+Scaling instruction-finetuned language models. arXiv preprint arXiv:2210.11416 . - Christopher Clark, Kenton Lee, Ming-Wei Chang, Tom Kwiatkowski, Michael Collins, and Kristina Toutanova.

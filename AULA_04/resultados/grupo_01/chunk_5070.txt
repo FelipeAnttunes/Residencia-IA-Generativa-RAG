@@ -1,0 +1,3 @@
+all the elements in the sieve array are checked. At that point, the list contains all of the prime numbers between 2 and num.
+
+Figure 45: Model samples on a prompt cherry-picked to show ability to fol

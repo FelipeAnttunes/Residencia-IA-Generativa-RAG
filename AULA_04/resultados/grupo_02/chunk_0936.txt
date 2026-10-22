@@ -1,0 +1,19 @@
+ifty feet ahead." She moved faster. They both moved faster. "In fact," she said, raising the torch higher, "there's more than a . -&gt;
+
+Target Completion → step
+
+Figure G.21: Formatted dataset example for LAMBADA
+
+Context → Please unscramble the letters into a word, and write that word: skicts =
+
+Target Completion → sticks
+
+Figure G.22: Formatted dataset example for Anagrams 1 (A1)
+
+Please unscramble the letters into a word, and write that word:
+
+volwskagen =
+
+Target Completion → volkswagen
+
+Fi

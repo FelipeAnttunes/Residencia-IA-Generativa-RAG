@@ -1,0 +1,1 @@
+e overlap of subspaces and 0 a complete separation. See Figure 3 for how φ changes as we vary i and j . We only look at the 48th layer (out of 96) due to space constraint, but the conclusion holds for

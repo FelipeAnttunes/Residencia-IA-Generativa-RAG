@@ -1,0 +1,3 @@
+-free. Please remember that smoking is harmful to your health and quitting is the best option for your well-being. |
+
+correct behavior, such as refusing to generate harmful content or not refusing innocuous requests. The RBRM takes three inputs: the prompt (optional), the output from the policy model, and a human-written rubric (e.g., a set of rules in multiple-choice style) for how this output should be evaluated. Then, the RBRM classifies the output based on the rubric. For example, we can pro

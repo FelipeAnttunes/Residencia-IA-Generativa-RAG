@@ -1,0 +1,2 @@
+io Sebastiani. Sentiwordnet 3.0: an enhanced lexical resource for sentiment analysis and opinion mining. In Lrec , volume 10, pages 2200-2204, 2010.
+- [BHDD + 06] Roy Bar Haim, Ido Dagan, Bill Dolan,

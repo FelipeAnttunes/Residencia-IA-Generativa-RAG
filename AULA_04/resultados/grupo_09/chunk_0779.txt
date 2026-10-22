@@ -1,0 +1,4 @@
+| WinoGrande [56]                                                   | 87.5%                      | 81.6%                        | 85.1%                                         | 85.1%                                                        |
+| Commonsense reasoning around pronoun resolution                   | 5-shot                     | 5-shot                       | 5-shot PaLM [3]                               | 5-shot PaLM [3]                                              |
+| HumanEval [43]                                                    | 67.0%                      | 48.1%                        | 26.2%                                         | 65.8%                                                        |
+| Python coding tasks                                               | 0-shot                     | 0-shot                       | 0-shot PaLM [3]                               | CodeT + GPT-3.5 [57]                                         |

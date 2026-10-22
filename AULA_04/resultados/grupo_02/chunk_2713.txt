@@ -1,0 +1,15 @@
+use we can rescale N c , D c with changes in the vocabulary. This also implies that the values of N c , D c have no fundamental meaning.
+
+<!-- image -->
+
+∑∐√∐⌉˜√˜√√({{}{∖˜⌉̂˜̂̂]{˜}
+
+}}⌋√(̂√√]{˜(√√∐]{]{˜
+
+∨]⌋]√˜̂]∐(̂√√]{˜(√√∐]{]{˜
+
+∨]⌋]√˜̂]∐(∐√(̂}{√˜√˜˜{̂˜
+
+⋂˜√√(⊕}√√(}{(⋂√∐]{]{˜(〈]√√√]̂√√]}{
+
+Figure 8 Left: Generalization performance to other data distributions improves smoothly with model size, with only a small and very slowly growing offset from the WebText2 training distribution. Right: Gene

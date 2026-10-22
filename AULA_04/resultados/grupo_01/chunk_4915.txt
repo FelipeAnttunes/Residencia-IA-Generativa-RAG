@@ -1,0 +1,1 @@
+rs. We split the comparison data into five groups of labelers, so that each group has roughly the same amount of training data. We then apply five fold cross validation, by training the 6B reward mode

@@ -1,0 +1,3 @@
+300 |                           6 |                   3 |                                           2 |                                    1.0 |
+
+Table D.1: Starting from the right hand side and moving left, we begin with the number of training tokens that each model was trained with. Next we note that since T5 uses an encoder-decoder model, only half of the parameters are active for each token during a forward or backwards pass. We then note that each token is involved

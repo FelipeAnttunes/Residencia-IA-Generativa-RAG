@@ -1,0 +1,1 @@
+jun He. Robust neural machine translation with joint textual and phonetic embedding. In Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics , pages 3044-3049, Flore

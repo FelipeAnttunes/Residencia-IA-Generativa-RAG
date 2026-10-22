@@ -1,0 +1,9 @@
+aged in cases where two outputs seem to be of similar quality.
+
+Table 12: Labeler demographic data
+
+| What gender do you identify as?                   | What gender do you identify as?   |
+|---------------------------------------------------|-----------------------------------|
+| Male                                              | 50.0%                             |
+| Female                                            | 44.4%                             |
+| Nonbinary / other

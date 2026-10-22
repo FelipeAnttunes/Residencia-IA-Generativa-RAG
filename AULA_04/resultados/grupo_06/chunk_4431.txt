@@ -1,0 +1,15 @@
+openai.com
+
+Scott Gray OpenAI
+
+scott@openai.com
+
+Alec Radford OpenAI alec@openai.com
+
+Jeffrey Wu OpenAI jeffwu@openai.com
+
+Dario Amodei OpenAI damodei@openai.com
+
+## Abstract
+
+Westudy empirical scaling laws for language model performance on the cross-entropy loss. The loss scales as a power-law with model size, dataset size, and the amount of compute used for training, with some trends spanning more than seven orders of magnitude. Other architectural details such as network width or depth have m

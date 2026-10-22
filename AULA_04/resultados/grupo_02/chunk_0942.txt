@@ -1,0 +1,19 @@
+an unremarkable 1996 season with the London Monarchs of the World League of American Football (later NFL Europa).
+
+Q:
+
+A:
+
+Target Completion → the Chicago Bears
+
+Figure G.25: Formatted dataset example for QuAC
+
+Context →
+
+Please unscramble the letters into a word, and write that word: r e!c.i p r o.c a/l =
+
+Target Completion → reciprocal
+
+Figure G.26: Formatted dataset example for Symbol Insertion
+
+| Context →           | Please unscramble the letters into a word, and write that word: taefed =

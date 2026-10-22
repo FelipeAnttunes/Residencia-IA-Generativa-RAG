@@ -1,0 +1,6 @@
+etting         | LAMBADA (acc)   | LAMBADA (ppl)   | StoryCloze (acc)   | HellaSwag (acc)   |
+|-----------------|-----------------|-----------------|--------------------|-------------------|
+| SOTA            | 68.0 a          | 8.63 b          | 91.8 c             | 85.6 d            |
+| GPT-3 Zero-Shot | 76.2            | 3.00            | 83.2               | 78.9              |
+| GPT-3 One-Shot  | 72.5            | 3.35            | 84.7               | 78.1              |
+| GPT-3 Few-Shot

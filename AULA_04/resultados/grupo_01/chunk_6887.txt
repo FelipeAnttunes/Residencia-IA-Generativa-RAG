@@ -1,0 +1,2 @@
+6 | Comparison of performance trend when including or excluding embeddings . . . . . . .            |   8 |
+|   7 | LSTM and Transformer performance comparison . . . . . . . . . . . . . . . . . . . .

@@ -1,0 +1,2 @@
+data parallelism on neural network training, 2018, arXiv:1811.03600. 12
+- [SS18] Noam Shazeer and Mitchell Stern. Adafactor: Adaptive learning rates with sublinear memory cost. CoRR , abs/1804.04235,

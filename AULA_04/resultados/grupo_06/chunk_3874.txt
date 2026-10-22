@@ -1,0 +1,5 @@
+for most parameters. Instead, we only optimize the injected, much smaller low-rank matrices.
+- Our simple linear design allows us to merge the trainable matrices with the frozen weights when deployed, introducing no inference latency compared to a fully fine-tuned model, by construction.
+- LoRA is orthogonal to many prior methods and can be combined with many of them, such as prefix-tuning. We provide an example in Appendix E.
+
+Terminologies and Conventions We make frequent references to the Tra

@@ -1,0 +1,4 @@
+ly accurate responses. '?' indicates factually incorrect responses, * indicates partially correct responses.
+
+| Task                           | Input                            | Model            | Generation                                                                                                                                                                                                                                  |
+|--------------------------------|-----------------------------

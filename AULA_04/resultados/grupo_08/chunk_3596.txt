@@ -1,0 +1,3 @@
+## 4 Charting the Infinite Data Limit and Overfitting
+
+In Section 3 we found a number of basic scaling laws for language modeling performance. Here we will study the performance of a model of size N trained on a dataset with D tokens while varying N and D simultaneously. We will empirically demonstrate that the optimally trained test loss accords with the scaling law of Equation (1.5).

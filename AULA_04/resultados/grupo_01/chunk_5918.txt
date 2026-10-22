@@ -1,0 +1,2 @@
+Xiv preprint arXiv:2005.10190 , 2020b.
+- Zeyuan Allen-Zhu, Yuanzhi Li, and Zhao Song. A convergence theory for deep learning via overparameterization. In ICML , 2019. Full version available at http://

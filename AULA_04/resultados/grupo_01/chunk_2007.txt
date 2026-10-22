@@ -1,0 +1,5 @@
+tical tests mirror those of the previous experiments.
+
+## F Additional Samples from GPT-3
+
+GPT-3 adapts well to many tasks other than the ones explored in the main body of the paper. As an example, in

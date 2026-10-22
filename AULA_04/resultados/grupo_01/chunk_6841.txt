@@ -1,0 +1,2 @@
+ements in these could alter our results, quantitatively or qualitatively.
+- We used the estimated training compute C ≈ 6 NBS , which did not include contributions proportional to n ctx (see Section 2.

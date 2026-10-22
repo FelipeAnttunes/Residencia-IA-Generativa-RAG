@@ -1,0 +1,3 @@
+details and article lengths for each experiment to evaluate human detection of ∼ 200 word model generated news articles. Participants were excluded due to internet check fails.
+
+| Model        |   Pa

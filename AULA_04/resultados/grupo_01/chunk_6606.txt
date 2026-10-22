@@ -1,0 +1,3 @@
+ent of learning rate schedule. Unless otherwise noted, all training runs included in our data used a learning rate schedule with a 3000 step linear warmup followed by a cosine decay to zero.
+
+## 2.3 D

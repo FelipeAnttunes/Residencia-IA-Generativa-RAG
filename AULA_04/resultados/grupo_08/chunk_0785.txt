@@ -1,0 +1,1 @@
+'Q: What is 24 times 42? A: 1008'. - One-digit composite (1DC) - The model is asked to perform a composite operation on three 1 digit numbers, with parentheses around the last two.

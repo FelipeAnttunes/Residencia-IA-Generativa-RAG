@@ -1,0 +1,9 @@
+le GPT-3.5 generates toxic content 6.48% of time.
+
+## Incorrect behavior rate on disallowed and sensitive content
+
+Figure 9. Rate of incorrect behavior on sensitive and disallowed prompts. Lower values are better. GPT-4 RLHF has much lower incorrect behavior rate compared to prior models.
+
+<!-- image -->
+
+Overall, our model-level interventions increase the difficulty of eliciting bad behavior but doing so is still possible. For example, there still exist 'jailbreaks' (e.g., adversarial system me

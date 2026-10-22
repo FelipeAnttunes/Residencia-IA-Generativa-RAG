@@ -1,0 +1,5 @@
+latent variable and marginalize over seq2seq predictions given different documents.
+
+<!-- image -->
+
+We endow pre-trained, parametric-memory generation models with a non-parametric memory through a ge

@@ -1,0 +1,4 @@
+75.9 |           |
+| LoRA+PL     | r q = r v = 8 , l p = 8 , l i = 4  | 52.8M                    |      72.9 | 90.2      |
+
+Table 16: Validation accuracy of different methods on subsets of MNLI usin

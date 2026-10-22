@@ -1,0 +1,1 @@
+Wefirst examine the impact brought by the NSP task. In Table 5, we show that removing NSP hurts performance significantly on QNLI, MNLI, and SQuAD 1.1. Next, we evaluate the impact of training bidirectional representations by comparing 'No NSP' to 'LTR &amp; No NSP'. The LTR model performs worse than the MLM model on all tasks, with large drops on MRPC and SQuAD.

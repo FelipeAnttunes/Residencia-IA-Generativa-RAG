@@ -1,0 +1,3 @@
+OpenAI API. We asked labelers to come up with prompts corresponding to these use cases.
+
+From these prompts, we produce three different datasets used in our fine-tuning procedure: (1) our SFT dataset,

@@ -1,0 +1,3 @@
+atch size (details in Section 5.1).
+
+These relations hold across eight orders of magnitude in C min , six orders of magnitude in N , and over two orders of magnitude in D . They depend very weakly on

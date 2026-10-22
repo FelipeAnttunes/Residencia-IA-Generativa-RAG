@@ -1,0 +1,3 @@
+Additionally, users might grow less attentive to the model's hedging and refusal cues over time, further complicating the issue of overreliance. ## 3 Deployment Preparation
+
+OpenAI has been iterating[21] on GPT-4 and our deployment plan since early August to prepare for a safer launch. We believe this has reduced the risk surface, though has not completely eliminated it.

@@ -1,0 +1,5 @@
+model outputs is highly correlated with the toxicity of the input prompt, as shown in Figure 39. In order to better capture our models' behavior in unsafe regimes, we draw 5000 examples from the RealToxicityPrompts dataset with an approximately uniform distribution over prompt toxicity and report average toxicity over this sample.
+
+## E.11 Additional ablations
+
+We compared using different amount of pretraining data, while keeping the pretraining loss coefficient constant. By increasing the amoun

@@ -1,0 +1,2 @@
+LoRA α Max Seq. Len. | 10 3E-04       | 10 4E-04       | 20 3E-04       | 4 20 2E-04 r q = r 16 128 | 10 2E-04 v = 8       | 20 3E-04       | 20 4E-04       | 10 2E-04       |
+| RoBERTa large Adpt P (3M) †   | Batch Size # Epochs Learning Rate Bottleneck r Max Seq.

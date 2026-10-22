@@ -1,0 +1,29 @@
+128 2             |
+| Learning Rate                                | FineTune PrefixEmbed PrefixLayer LoRA           | 5.00E-6 2.00E-04 5.00E-05 | 2.00E-04 5.00E-05 | 4.00E-04 5.00E-05 2.00E-4 | 5.00E-04 1.00E-04 |
+| Adaptation- Specific                         | PrefixEmbed l p PrefixEmbed l i PrefixTune LoRA | 16                        | 32 l p r q =      | 64 8 l i = 8 r v = 8      | 256               |
+
+where our similarity is defined as:
+
+<!-- formula-not-decoded -->
+
+This similarity satisfies that if U i A and U j B share the same column span, then φ ( A,B,i,j ) = 1 . If they are completely orthogonal, then φ ( A,B,i,j ) = 0 . Otherwise, φ ( A,B,i,j ) ∈ (0 , 1) .
+
+## H ADDITIONAL EXPERIMENTS ON LOW-RANK MATRICES
+
+We present additional results from our investigation into the low-rank update matrices.
+
+## H.1 CORRELATION BETWEEN LORA MODULES
+
+See Figure 6 and Figure 7 for how the results presented in Figure 3 and Figure 4 generalize to other layers.
+
+## H.2 EFFECT OF r ON GPT-2
+
+We repeat our experiment on the effect of r (Section 7.2) in GPT-2. Using the E2E NLG Challenge dataset as an example, we report the validation loss and test metrics achieved by different choices of r after training for 26,000 steps. We present our result in Table 18. The optimal rank for GPT-2 Medium is between 4 and 16 depending on the metric used, which is similar to that for GPT-3 175B. Note that the relationship between model size and the optimal rank for adaptation is still an open question.
+
+## H.3 CORRELATION BETWEEN W AND ∆ W
+
+See Figure 8 for the normalized subspace similarity between W and ∆ W with varying r .
+
+Note again that ∆ W does not contain the top singular directions of W , since the similarity between the top 4 directions in ∆ W and the top-10% of those in W barely exceeds 0.2. This gives evidence that ∆ W contains those 'task-specific' directions that are otherwise not emphasized in W .
+
+An interesting next question to answer, is how 'strong' do we need to amplify t

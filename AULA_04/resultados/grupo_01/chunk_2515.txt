@@ -1,0 +1,1 @@
+Mohit Iyyer, Jordan Boyd-Graber, Leonardo Claudino, Richard Socher, and Hal Daum´ e III. A neural network for factoid question answering over paragraphs. In Empirical Methods in Natural Language Proce

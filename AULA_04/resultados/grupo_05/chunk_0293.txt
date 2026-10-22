@@ -1,0 +1,3 @@
+ca, responsabilidade  por  decisões  automatizadas, explicabilidade algorítmica e equidade no acesso a tecnologias baseadas em IA.
+
+A  metodologia  adotada  visa  não  apenas mapear o estado da arte dos dilemas bioéticos da IA médica, mas também contextualizá-los à luz dos princípios hipocráticos clássicos - como beneficência, não maleficência e confidencialidade - e, com isso, identificar pontos de convergência e tensão com nossos paradigmas tecnológicos. Tal abordagem contribui para o amadurec

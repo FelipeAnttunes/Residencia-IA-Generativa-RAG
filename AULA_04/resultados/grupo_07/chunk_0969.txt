@@ -1,0 +1,1 @@
+Figure G.2: Formatted dataset example for ANLI R2

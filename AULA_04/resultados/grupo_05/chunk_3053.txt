@@ -1,0 +1,3 @@
+is that it depends not only on the model but also on the target value of the loss we wish to achieve, and so is a moving target.
+
+Figure 14 Left: Each value of the compute budget C min has an associated optimal model size N . Optimal model size grows very rapidly with C min , increasing by 5x for each 10x increase in compute. The number of data examples processed makes up the remainder of the increase, growing relatively modestly by only 2x. Right: The batch-adjusted number of optimization steps

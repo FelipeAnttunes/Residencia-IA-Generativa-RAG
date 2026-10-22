@@ -1,0 +1,5 @@
+s derived in Section 5.3. Right: We display train and test loss for a series of 300M parameter models trained on different sized dataset subsamples. The test loss typically follows that of a run done with unrestricted data until diverging. Note that the degree of overfitting (as compared to the infinite data limit) is significantly overestimated by L test -L train (denoted by a black bar for each run).
+
+<!-- image -->
+
+- We are not especially confident in the prediction of B crit ( L ) for value

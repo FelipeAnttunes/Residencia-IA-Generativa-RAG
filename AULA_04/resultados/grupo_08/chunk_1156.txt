@@ -1,0 +1,1 @@
+Train large, then compress: Rethinking model size for efficient training and inference of transformers, 2020. - [LXL + 17] Guokun Lai, Qizhe Xie, Hanxiao Liu, Yiming Yang, and Eduard Hovy. Race: Large-scale reading comprehension dataset from examinations.

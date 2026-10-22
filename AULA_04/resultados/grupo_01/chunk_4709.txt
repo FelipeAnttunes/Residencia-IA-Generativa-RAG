@@ -1,0 +1,5 @@
+e content.
+
+More specifically, from an initial pool of labeler candidates, we selected our training labelers according to the following criteria:
+
+1. Agreement on sensitive speech flagging. We created

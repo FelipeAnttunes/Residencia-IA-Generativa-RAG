@@ -1,0 +1,1 @@
+Courville. Estimating or propagating gradients through stochastic neurons for conditional computation. Arxiv , 2013.

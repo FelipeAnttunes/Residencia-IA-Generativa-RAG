@@ -1,0 +1,3 @@
+29] Alec Radford, Rafal Józefowicz, and Ilya Sutskever. Learning to generate reviews and discovering sentiment. arXiv preprint arXiv:1704.01444 , 2017.
+
+- [30] Guillaume Lample and Alexis Conneau. Cro

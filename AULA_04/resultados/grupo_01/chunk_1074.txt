@@ -1,0 +1,5 @@
+| OpenAI                 | OpenAI              | OpenAI              |
+
+## Abstract
+
+Recent work has demonstrated substantial gains on many NLP tasks and benchmarks by pre-training

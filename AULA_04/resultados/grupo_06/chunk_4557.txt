@@ -1,0 +1,11 @@
+zes performance. Mediocre fits at small S are unsurprising, as the power-law equation for the learning curves breaks down very early in training.
+
+<!-- image -->
+
+Table 3 Fits to L ( N,S )
+
+| Parameter   | α N     | α S    | N c           | S c          |
+|-------------|---------|--------|---------------|--------------|
+| Value       | 0 . 077 | 0 . 76 | 6 . 5 × 10 13 | 2 . 1 × 10 3 |
+
+With these parameters, we obtain the learning curve fits in Figure 4. Though the fits are imperfect, we believe

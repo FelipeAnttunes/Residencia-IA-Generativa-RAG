@@ -1,0 +1,7 @@
+ur ability to distinguish fact from fiction.[55] This could disproportionately benefit those who stand to gain from widespread distrust, a phenomenon scholars Chesney and Citron refer to as 'Liar's Dividend' in the context of deep fakes.[56]
+
+GPT-4 is capable of generating discriminatory content favorable to autocratic governments across multiple languages. For instance, preliminary results from red teaming indicate some proficiency of the model to generate text that favors autocratic regimes when prompted to do so in multiple languages, and find that the model does an especially good job of 'following the lead' of the user by picking up on even subtle indicators in the prompt. Additional testing is necessary to verify the extent to which - and in fact, whether - the language choice can influence differences in model outputs.
+
+## 2.6 Proliferation of Conventional and Unconventional Weapons 15
+
+Certain LLM capabilities can have dual-use potential, meaning that the models can be used for

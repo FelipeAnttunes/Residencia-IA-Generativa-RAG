@@ -1,0 +1,5 @@
+ifficult to distinguish from human-written text in 3.9.4 represents a concerning milestone in this regard.
+
+## 6.1.2 Threat Actor Analysis
+
+Threat actors can be organized by skill and resource levels,

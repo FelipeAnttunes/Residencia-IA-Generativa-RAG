@@ -1,0 +1,3 @@
+till.                              |
+|                   |              | Figure G.41: Formatted dataset example for Ro → En                                                                                                                                                                                                                                                                               |
+|                   | Context →    | Q: What is (2 * 4) * 6? A:

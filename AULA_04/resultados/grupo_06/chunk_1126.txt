@@ -1,0 +1,3 @@
+ion of misuse following the initial release of GPT-2 in spring of 2019, we found fewer instances of experimentation and no successful deployments since then. Additionally, those misuse discussions were correlated with media coverage of language model technologies. From this, we assess that the threat of misuse from these actors is not immediate, but significant improvements in reliability could change this.
+
+Because APTs do not typically discuss operations in the open, we have consulted with pro

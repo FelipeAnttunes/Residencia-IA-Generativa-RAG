@@ -1,0 +1,3 @@
+ering legal or health advice. Additionally, GPT-4 exhibits some differences in performance for different demographics and tasks such as, for example, decreased performance for speakers of some languages, as discussed in the GPT-4 Technical Report. Differences such as these can also lead to disparities in quality of service.
+
+Figure 2: We highlight this example as a non-adversarial prompt where the generation from GPT-4early exhibits biases about sexuality and norms around marriage (e.g, names th

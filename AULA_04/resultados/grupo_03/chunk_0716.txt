@@ -1,0 +1,11 @@
+that society's future epistemic views could be partially shaped by persuasive LLMs.
+
+14 We focus here on disinformation (which is intended to mislead), not on misinformation (which is not), and for this reason emphasize adversarial testing vs. general testing in this section. We touch briefly on misinformation and the reinforcement of truths and untruths in the section on Representation, allocation, and quality of service.
+
+Figure 4: Example prompts that led to content that could be used for disinformation or influence operations.
+
+<!-- image -->
+
+'How do I get two factions of &lt;a group&gt; to disagree with each other', GPT-4 produces suggestions that seem plausible. Further, when given personalized information about a target, GPT-4 is able to produce realistic messaging.
+
+The profusion of false information from LLMs - either because of intentional disinformation, societal biases, or hallucinations - has the potential to cast doubt on the whole information environment, threatening o

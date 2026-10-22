@@ -1,0 +1,2 @@
+Potts, and Christopher D. Manning. 2015. A large annotated corpus for learning natural language inference. In EMNLP . Association for Computational Linguistics.
+- Peter F Brown, Peter V Desouza, Rober

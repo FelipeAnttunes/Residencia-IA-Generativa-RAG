@@ -1,0 +1,1 @@
+arXiv preprint arXiv:2210.11610 , 2022. - [13] Takeshi Kojima, Shixiang Shane Gu, Machel Reid, Yutaka Matsuo, and Yusuke Iwasawa. Large language models are zero-shot reasoners.

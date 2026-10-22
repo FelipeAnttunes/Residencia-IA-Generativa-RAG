@@ -1,0 +1,2 @@
+| Ours                                     | Ours                                     | Ours                                     |
+| BERT BASE (Single)                       | 8

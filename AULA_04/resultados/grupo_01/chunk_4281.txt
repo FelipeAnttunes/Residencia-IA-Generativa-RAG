@@ -1,0 +1,3 @@
+s case, our PPO models err on the side of being truthful and uninformative rather than confidently saying a falsehood; the baseline GPT-3 model aren't as good at this.
+
+Our improvements in truthfulnes

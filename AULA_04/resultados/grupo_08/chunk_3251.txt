@@ -1,0 +1,1 @@
+(2017) as a dataset for training end-toend, data-driven natural language generation systems and is commonly used for data-to-text evaluation. The E2E dataset consists of roughly 42 , 000 training, 4 , 600 validation, and 4 , 600 test examples from the restaurant domain. Each source table used as input can have multiple references.

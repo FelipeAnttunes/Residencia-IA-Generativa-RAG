@@ -1,0 +1,3 @@
+is given a word where every letter except the first 2 and last 2 have been scrambled randomly, and must recover the original word. Example: opoepnnt → opponent.
+- Random insertion in word (RI) - A random punctuation or space character is inserted between each letter of a word, and the model must output the original word. Example: s.u!c/c!e.s s i/o/n = succession.
+- Reversed words (RW) - The model is given a word spelled backwards, and must output the original word. Example: stcejbo → objects.

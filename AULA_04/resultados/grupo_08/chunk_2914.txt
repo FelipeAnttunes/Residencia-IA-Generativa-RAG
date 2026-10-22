@@ -1,0 +1,1 @@
+Selfattention does not need o ( n 2 ) memory. arXiv preprint arXiv:2112.05682 . - Alec Radford, Karthik Narasimhan, Tim Salimans, Ilya Sutskever, et al.

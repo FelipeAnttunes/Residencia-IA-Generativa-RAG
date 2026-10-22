@@ -1,0 +1,6 @@
+dapter with a picture of a VGA connector on it.
+- Panel 3: A close-up of the VGA connector with a small Lightning connector (used for charging iPhones and other Apple devices) at the end.
+
+The humor in this image comes from the absurdity of plugging a large, outdated VGA connector into a small, modern smartphone charging port.
+
+Table 3. Example prompt demonstrating GPT-4's visual input capability. The prompt consists of a question about an image with multiple panels which GPT-4 is able to answer

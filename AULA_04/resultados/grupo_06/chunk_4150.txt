@@ -1,0 +1,7 @@
+ing the ( ± 0 . 3 ) variance due to random seeds.
+
+The training hyperparameters of different adaptation approaches on MNLI-n are reported in Table 17. We use a smaller learning rate for PrefixLayer on the MNLI-100 set, as the training loss does not decrease with a larger learning rate.
+
+## G MEASURING SIMILARITY BETWEEN SUBSPACES
+
+In this paper we use the measure φ ( A,B,i,j ) = ψ ( U i A , U j B ) = ‖ U i ⊤ A U B ‖ 2 F min { i,j } to measure the subspace similarity between two column orthonorma

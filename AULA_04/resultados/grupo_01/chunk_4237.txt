@@ -1,0 +1,5 @@
+., 2020).
+
+To summarize, we can divide our quantitative evaluations into two separate parts:
+
+Evaluations on API distribution. Our main metric is human preference ratings on a held out set of prompts

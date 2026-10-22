@@ -1,0 +1,1 @@
+Directions corresponding to the top singular vector overlap significantly between A r =8 and A r =64 , while others do not. Specifically, ∆ W v (resp. ∆ W q ) of A r =8 and ∆ W v (resp. ∆ W q ) of A r =64 share a subspace of dimension 1 with normalized similarity &gt; 0 . 5 , providing an explanation of why r = 1 performs quite well in our downstream tasks for GPT-3.

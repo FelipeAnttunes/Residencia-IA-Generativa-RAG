@@ -1,0 +1,2 @@
+t L Mercer, Vincent J Della Pietra, and Jenifer C Lai. 1992. Class-based n-gram models of natural language. Computational linguistics , 18(4):467-479.
+- Daniel Cer, Mona Diab, Eneko Agirre, Inigo Lope

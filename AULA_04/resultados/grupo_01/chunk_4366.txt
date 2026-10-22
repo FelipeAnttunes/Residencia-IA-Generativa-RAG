@@ -1,0 +1,2 @@
+ralization scales with increased capabilities; see Christiano et al. (2021) for recent research in this direction.
+3. We were able to mitigate most of the performance degradations introduced by our fi

@@ -1,0 +1,2 @@
+|   #questions | Contamination   | GPT-4         | GPT-4 (non- contaminated)   | GPT-4 (contaminated only)   | Degradation   |
+|------------------------------------------

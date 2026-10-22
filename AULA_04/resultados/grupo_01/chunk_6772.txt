@@ -1,0 +1,1 @@
+dth exponentially (with different coefficients) for optimal performance of image models, resulting in a power-law scaling of width as a function of depth. We find that for language models this power s

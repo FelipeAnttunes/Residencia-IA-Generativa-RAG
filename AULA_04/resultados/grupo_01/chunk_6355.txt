@@ -1,0 +1,2 @@
+ink.springer.com/chapter/10.1007% 2F978-3-319-24027-5\_20 .
+- [3] Jonathan Berant, Andrew Chou, Roy Frostig, and Percy Liang. Semantic Parsing on Freebase from Question-Answer Pairs. In Proceedings of

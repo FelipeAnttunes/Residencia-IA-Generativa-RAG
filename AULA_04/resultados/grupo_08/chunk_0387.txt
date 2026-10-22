@@ -1,0 +1,3 @@
+## Responsabilidade moral e accountability em sistemas híbridos
+
+Com a introdução da inteligência artificial na prática clínica, a noção tradicional de responsa -bilidade moral - centrada na figura do médico como decisor autônomo - passa por profunda transformação. Em ambientes onde decisões clíni -cas são compartilhadas entre humanos e algorit -mos, a linha entre causalidade, responsabilidade e culpa torna-se nebulosa  4,6 . Essa ambiguidade é conhecida na literatura como 'vácuo de responsabilidade' 23 e caracteriza-se pela dificuldade de atribuir responsabilidade em casos de erro médico assistido por IA.

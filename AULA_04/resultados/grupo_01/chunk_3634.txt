@@ -1,0 +1,3 @@
+(original response with hallucinations, new response without hallucinations according to GPT-4), which we also mix into our RM dataset.
+
+We find that our mitigations on hallucinations improve perform

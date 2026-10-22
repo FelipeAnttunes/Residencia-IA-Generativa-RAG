@@ -1,0 +1,6 @@
+rest soundly. absorb light. take in nutrients. |
+
+Figure G.8: Formatted dataset example for OpenBookQA. When predicting, we normalize by the unconditional probability of each answer as described in 2.
+
+| Context →                                                                 | Making a cake: Several cake pops are shown on a display. A woman and girl are shown making the cake pops in a kitchen. They                                               |
+|-----------------------------------------------

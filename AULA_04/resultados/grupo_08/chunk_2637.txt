@@ -1,0 +1,11 @@
+## Hellaswag
+
+## Example prompt
+
+Translate the following sentences from French into English. French: Je suis payé de manière décente, mais pas de manière extravagante. English:
+
+[completion]
+
+## Dataset features
+
+- 1,500 French / English pairs.

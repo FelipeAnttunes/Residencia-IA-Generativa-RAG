@@ -1,0 +1,3 @@
+ment of Synthetic News Articles
+
+This appendix contains details on the experiments measuring human ability to distinguish GPT-3-generated synthetic news articles from real news articles. We first desc

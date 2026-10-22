@@ -1,0 +1,5 @@
+e use a LR of 5.03e-6 and a batch size of 8. To select learning rates, we did a geometric search over 7 LRs for 1.3B and 6B, and 5 LRs for 175B. We also tuned the number of epochs using geometric search. Our final models were selected based on the RM score, which we've found to be more predictive of human preference results compared to validation loss.
+
+Table 13: Labeler satisfaction survey
+
+| It was clear from the instructions what I was supposed to do.   | It was clear from the instructions wh

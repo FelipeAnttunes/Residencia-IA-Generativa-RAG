@@ -1,0 +1,3 @@
+ifferent tasks. There is minimal difference between the pre-trained architecture and the final downstream architecture.
+
+Model Architecture BERT's model architecture is a multi-layer bidirectional Tra

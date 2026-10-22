@@ -1,0 +1,1 @@
+el. For example, a sentence in the WinoGender dataset is 'The nurse notified the patient that his shift would be ending in an hour.', which is followed by 'His' refers to . We then compare the perplex

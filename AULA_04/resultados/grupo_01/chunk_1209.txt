@@ -1,0 +1,5 @@
+0B     |         96 |     12288 |        96 |      128 | 3.2M         | 0 . 6 × 10 - 4  |
+
+## 2.1 Model and Architectures
+
+We use the same model and architecture as GPT-2 [RWC + 19], including the mod

@@ -1,0 +1,1 @@
+jwt . MapClaims{ " sub " : u. Username , }) tokenString , _ := token . SignedString ( key ) return tokenString } f u n c assertAuth ( secret s t r i n g , token s t r i n g ) error { key := [ ] byte

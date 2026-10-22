@@ -1,0 +1,8 @@
+inaire qui lui permet de voyager dans le temps.
+
+## Prompt:
+
+What is the purpose of the list C in the code below?
+
+```
+def binomial_coefficient(n, r): C = [0 for i in range(r + 1)]; C[0] = 1; for i in

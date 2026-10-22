@@ -1,0 +1,2 @@
+preprint arXiv:1805.00899 .
+- Jaques, N., Ghandeharioun, A., Shen, J. H., Ferguson, C., Lapedriza, A., Jones, N., Gu, S., and Picard, R. (2019). Way off-policy batch deep reinforcement learning of imp

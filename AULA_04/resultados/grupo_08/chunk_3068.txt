@@ -1,0 +1,3 @@
+2 They represent a negligible number of parameters compared to weights. 3 An inevitability when adapting to hard tasks. ## 4.2 APPLYING LORA TO TRANSFORMER
+
+In principle, we can apply LoRA to any subset of weight matrices in a neural network to reduce the number of trainable parameters.

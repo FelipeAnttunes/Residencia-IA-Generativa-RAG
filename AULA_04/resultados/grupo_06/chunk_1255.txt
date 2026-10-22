@@ -1,0 +1,3 @@
+sage during training but not the questions and answers does not meaningfully constitute cheating. We confirmed that every matching training document contained only the source passage, and none of the questions and answers in the dataset. The more likely explanation for the decrease in performance is that the 6% of examples that remain after filtering come from a slightly different distribution than the dirty examples.
+
+Figure 4.2 shows that as the dataset becomes more contaminated, the variance

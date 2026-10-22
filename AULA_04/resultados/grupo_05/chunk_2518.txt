@@ -1,0 +1,4 @@
+38.0 50.4      | 45.9 54.0 | 49.1      | 54.4      |
+| Professional Medicine               | Other Science         | 36.0      | 64.0      | 75.4         | 44.5                |           | 61.4      | 70.6      |
+| Professional Psychology             | Social                | 44.5      | 68.1      | 75.7         | 35.1 47.7           | 62.9      | 65.7      | 71.4      |
+| Public Relations                    | Social Science        | 48.0      | 71.8      | 73.6         | 40.9                |

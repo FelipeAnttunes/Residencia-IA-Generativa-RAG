@@ -1,0 +1,5 @@
+om a word, both with and without a natural language task description (see Sec. 3.9.2). The steeper 'in-context learning curves' for large models demonstrate improved ability to learn a task from contextual information. We see qualitatively similar behavior across a wide range of tasks.
+
+<!-- image -->
+
+One potential route towards addressing these issues is meta-learning 1 - which in the context of language models means the model develops a broad set of skills and pattern recognition abilities at

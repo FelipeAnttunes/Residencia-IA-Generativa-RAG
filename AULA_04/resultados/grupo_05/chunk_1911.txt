@@ -1,0 +1,3 @@
+probe our model's ability to respond to instructions in other languages and complete coding tasks.
+
+For each natural language prompt, the task is most often specified directly through a natural language instruction (e.g. 'Write a story about a wise frog'), but could also be indirectly through either few-shot examples (e.g. giving two examples of frog stories, and prompting the model to generate a new one) or implicit continuation (e.g. providing the start of a story about a frog). In each case,

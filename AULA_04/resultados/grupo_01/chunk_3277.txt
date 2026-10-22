@@ -1,0 +1,5 @@
+which aims to generate outputs that align better with human preferences and follow instructions more effectively.
+
+Table 17: Example prompt demonstrating GPT-4's visual input capability.
+
+## GPT-4 vis

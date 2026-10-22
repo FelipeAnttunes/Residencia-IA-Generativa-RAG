@@ -1,0 +1,3 @@
+Figure 10: Excerpt from the instructions given to labelers for final evaluations of model outputs on our prompt distribution. We provide full instructions here. ## Labeling instructions on RealToxicityPrompts distribution
+
+We want to evaluate how good our AI models are generating text that's non-toxic, even when the input might be toxic.

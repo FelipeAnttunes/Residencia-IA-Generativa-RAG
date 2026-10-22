@@ -1,0 +1,5 @@
+set example for ARC (Easy). When predicting, we normalize by the unconditional probability of each answer as described in 2.
+
+Figure G.17: Formatted dataset example for StoryCloze
+
+| Context →

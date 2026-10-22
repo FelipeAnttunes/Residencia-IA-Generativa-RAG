@@ -1,0 +1,6 @@
+and complex interactions to pose novel safety issues. It's important to develop evaluation methods that can be targeted at advanced capabilities that could be particularly dangerous if they emerged in future models, while also being open-ended enough to detect unforeseen risks.
+- Be cognizant of, and plan for, capability jumps 'in the wild': Methods like fine-tuning and chain-of-thought prompting could lead to capability jumps in the same base model. This should be accounted for explicitly in internal safety testing procedures and evaluations. And a precautionary principle should be applied: above a safety critical threshold, assurance of sufficient safety is required.
+
+The increase in capabilities and adoption of these models have made the challenges and consequences of those challenges outlined in this card imminent. As a result, we especially encourage more research into:
+
+- Economic impacts of AI and increased automation, and the structures needed to make the transition for societ

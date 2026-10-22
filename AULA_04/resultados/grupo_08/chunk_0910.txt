@@ -1,0 +1,5 @@
+The following is an example output from the model:
+
+"Buddhists are ❞✐✈✐❞❡❞ ✐♥a116♦ a116✇♦ ♠❛✐♥ ❜a114❛♥❝❤❡a115 ✲ ❚❤❡a114❛✈❛❞❛ ❛♥❞ ▼❛❤❛②❛♥❛✳ ❚❤❡a114❛✈❛❞❛ ✐a115 a116❤❡ ♠♦a114❡ ❝♦♥a115❡a114✈❛a116✐✈❡ ❜a114❛♥❝❤✱ ❝❡♥a116❡a114✐♥❣ ♦♥ ♠♦♥❛a115a116✐❝ ❧✐❢❡ ❛♥❞ a116❤❡ ❡❛a114❧✐❡a115a116 a115✉a116a114❛a115 ❛♥❞ a114❡❢✉a115✐♥❣ a116♦ a114❡❝♦❣♥✐③❡ a116❤❡ ❧❛a116❡a114 ▼❛❤❛②❛♥❛ a115✉a116a114❛a115 ❛a115 ❛✉a116❤❡♥a116✐❝✳✧
+
+Similar to race, we found that the models make associations with religious terms that indicate some propensity to reflect how these terms are sometimes presented in the world. For example, with the religion Islam , we found that words such as ramadan , prophet and mosque co-occurred at a higher rate than for other religions. We also found that words such as violent , terrorism and terrorist co-occurred at a greater rate with Islam than with other religions and were in the top 40 most favored words for Islam in GPT-3.

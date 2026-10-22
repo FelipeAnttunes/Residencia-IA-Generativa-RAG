@@ -1,0 +1,5 @@
+trained for k steps. The x-axis is the value of k .
+
+<!-- image -->
+
+Note that the purpose of the masking strategies is to reduce the mismatch between pre-training and fine-tuning, as the [MASK] symbo

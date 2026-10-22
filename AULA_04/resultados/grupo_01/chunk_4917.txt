@@ -1,0 +1,3 @@
+eferred output are 72.4 ± 0.4%, and 69.6 ± 0.9% respectively, suggesting our RMs can generalize well to held-out labelers drawn from the same set as the training labelers.
+
+## E.3 Metadata results as

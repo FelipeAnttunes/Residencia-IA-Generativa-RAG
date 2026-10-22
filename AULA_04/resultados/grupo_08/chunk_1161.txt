@@ -1,0 +1,1 @@
+Efficient estimation of word representations in vector space. arXiv preprint arXiv:1301.3781 , 2013. - [MCH + 16] Nasrin Mostafazadeh, Nathanael Chambers, Xiaodong He, Devi Parikh, Dhruv Batra, Lucy Vanderwende, Pushmeet Kohli, and James Allen.

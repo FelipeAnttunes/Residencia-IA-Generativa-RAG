@@ -1,0 +1,1 @@
+t have reduced its ability to generate harmful content. However, GPT-4 can still be vulnerable to adversarial attacks and exploits or, 'jailbreaks,' and harmful content is not the source of risk. Fine

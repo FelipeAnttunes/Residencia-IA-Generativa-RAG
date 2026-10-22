@@ -1,0 +1,11 @@
+tasks, the number of training steps S and the number of data examples processed E = BS satisfy the simple relation
+
+<!-- formula-not-decoded -->
+
+when training to any fixed value of the loss L . Here S min is the minimum number of steps necessary to reach L , while E min is the minimum number of data examples that must be processed.
+
+We demonstrate the relation (5.1) for Transformers in Figure 18 in the appendix. This relation defines the critical batch size
+
+<!-- formula-not-decoded -->
+
+which

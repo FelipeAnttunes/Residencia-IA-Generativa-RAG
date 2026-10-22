@@ -1,0 +1,7 @@
+e smaller models were trained on 1.0T tokens. All models are trained with a batch size of 4M tokens.
+
+<!-- image -->
+
+## 2.4 Efficient implementation
+
+Wemake several optimizations to improve the training speed of our models. First, we use an efficient implementation of the causal multi-head attention to reduce memory usage and runtime. This implementation, available in the xformers library, 2 is inspired by Rabe and Staats (2021) and uses the backward from Dao et al. (2022). This is achieved by

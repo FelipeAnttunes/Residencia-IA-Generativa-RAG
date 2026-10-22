@@ -1,0 +1,3 @@
+---------------------------------------------------------|
+| chat          | This is a conversation with Steven. Steven likes to watch Netflix and hasn't left his home in 2 weeks. John: Hey man what's up? Steven: Exactly the same thing as yesterday. you know. John: So we're going to go see a movie on Thursday, want to come? Steven: Ummmmdon't think so.... |
+| closed qa     | When you drop a heavy stone from a tree, what happens? A. The stone falls to the ground. B: The stone stays in the tree. C

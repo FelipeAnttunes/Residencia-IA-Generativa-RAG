@@ -1,0 +1,1 @@
+sequence-to-sequence (seq2seq) models. Figure 1: Overview of our approach. We combine a pre-trained retriever ( Query Encoder + Document Index ) with a pre-trained seq2seq model ( Generator ) and fine-tune end-to-end.

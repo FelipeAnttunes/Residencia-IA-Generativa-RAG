@@ -1,0 +1,3 @@
+otential benefits, 2 but because we wish to motivate further work in safety measurement, mitigation, and assurance. The scope of this system card is narrower than the potential scope of abilities GPT-4 can be used to unlock; notably, both custom fine-tuning and image capabilities are explicitly out of scope.
+
+Known risks associated with smaller language models are also present with GPT-4. GPT-4 can generate potentially harmful content, such as advice on planning attacks or hate speech. It can re

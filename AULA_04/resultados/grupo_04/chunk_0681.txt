@@ -1,0 +1,21 @@
+parameters) were trained with Adafactor [SS18]. We experimented with a variety of learning rates and schedules, as discussed in Appendix D.6. We found that results at convergence were largely independent of learning rate schedule. Unless otherwise noted, all training runs included in our data used a learning rate schedule with a 3000 step linear warmup followed by a cosine decay to zero.
+
+## 2.3 Datasets
+
+We train our models on an extended version of the WebText dataset described in [RWC + 19]. The original WebText dataset was a web scrape of outbound links from Reddit through December 2017 which received at least 3 karma. In the second version, WebText2, we added outbound Reddit links from the period of January to October 2018, also with a minimum of 3 karma. The karma threshold served as a heuristic for whether people found the link interesting or useful. The text of the new links was extracted with the Newspaper3k python library. In total, the dataset consists of 20.3M documents containing 96 GB of text and 1 . 62 × 10 10 words (as defined by wc ). We then apply the reversible tokenizer described in [RWC + 19], which yields 2 . 29 × 10 10 tokens. We reserve 6 . 6 × 10 8 of these tokens for use as a test set, and we also test on similarlyprepared samples of Books Corpus [ZKZ + 15], Common Crawl [Fou], English Wikipedia, and a collection of publicly-available Internet Books.
+
+## 3 Empirical Results and Basic Power Laws
+
+To characterize language model scaling we train a wide variety of models, varying a number of factors including:
+
+- Model size (ranging in size from 768 to 1.5 billion non-embedding parameters)
+- Dataset size (ranging from 22 million to 23 billion tokens)
+- Shape (including depth, width, attention heads, and feed-forward dimension)
+- Context length (1024 for most runs, though we also experiment with shorter contexts)
+- Batch size ( 2 19 for most runs, but we also vary it to measure the critical batch size)
+
+<!-- image -->
+
+50M Parameters
+
+25M Parame

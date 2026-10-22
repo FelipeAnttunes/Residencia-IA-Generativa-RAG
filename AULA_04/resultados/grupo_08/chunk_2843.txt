@@ -1,0 +1,1 @@
+- Yoshua Bengio, Réjean Ducharme, and Pascal Vincent. 2000. A neural probabilistic language model.

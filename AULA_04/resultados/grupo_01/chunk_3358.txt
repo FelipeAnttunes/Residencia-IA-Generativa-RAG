@@ -1,0 +1,3 @@
+kely that our approach to sourcing researchers privileges the kinds of risks that are top of mind in academic communities and at AI firms.
+
+Red teaming in general, and the type of red teaming we call

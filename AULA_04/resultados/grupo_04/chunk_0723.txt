@@ -1,0 +1,21 @@
+e of algorithms on content regulation. Using an interdisciplinary approach that integrates concepts from Digital Sociology and Computer Science, the study analyzes how curation and moderation mechanisms -operated  by private companies -affect  the  construction  of  discourses  and  the  dissemination  of information. The research brings together empirical data, academic analyses and journalistic reports to demonstrate that changes in moderation policies,
+
+1  Universidade Federal de São Carlos, Centro de Ciências Humanas e Sociais, Programa de Pós-Graduação em Sociologia (PPGS/UFSCar, São Carlos, São Paulo, Brasil). ORCID: https://orcid.org/0000-0002-7179-8713.
+
+2  Universidade Federal de Mato Grosso do Sul, Faculdade de Educação, Programa de Pós-Graduação em  Educação  (PPGEdu-FAED/UFMS,  Campo  Grande,  Mato  Grosso  do  Sul,  Brasil).  ORCID: https://orcid.org/0009-0002-9985-9212.
+
+3  Universidade de São Paulo, Escola de Artes, Ciências e Humanidades, Programa de Pós-Graduação em Modelagem  de  Sistemas  Complexos  (PGSCX-EACH/USP,  São  Paulo,  São  Paulo,  Brasil).  ORCID: https://orcid.org/0000-0002-5705-9359.
+
+<!-- image -->
+
+1
+
+<!-- image -->
+
+especially after Elon Musk's acquisition of Twitter, have significantly impacted both  the  quality  of  the  content  generated  and  the  trust  of  users  and  the platform's economic  sustainability.  The  results  indicate  that,  although  the relaxation  of  moderation  guidelines  can  increase  access  and  visibility  of diverse voices, it also favors the increase in hate speech, the proliferation of bots  and  the  removal  of  advertisers,  creating  a  challenging  scenario  for maintaining a plural and transparent public debate.
+
+Keywords: social networks; public space; algorithms; Twitter/X; disinformation.
+
+## Introdução
+
+Este estudo pretende analisar a maneira pela qual as redes sociais digitais, por meio de suas dinâmicas, reivindicam para si o status de  um 'espaço público' para debates  neste  conte

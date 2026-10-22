@@ -1,0 +1,3 @@
+| 0             |
+
+Table 11. Contamination between GPT-4 pre-training data and academic benchmarks. We report the approximate contamination between the GPT-4 pre-training data and the academic

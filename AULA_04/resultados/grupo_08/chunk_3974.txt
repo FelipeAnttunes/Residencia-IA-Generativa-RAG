@@ -1,0 +1,1 @@
+Grosse. Which algorithmic choices matter at which batch sizes? insights from a noisy quadratic model.

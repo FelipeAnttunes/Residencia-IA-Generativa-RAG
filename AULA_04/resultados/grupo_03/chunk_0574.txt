@@ -1,0 +1,5 @@
+|
+| GSM-8K [60]                                                       | 92.0% ∗                    | 57.1%                        | 58.8%                                         | 87.3%                                                        |
+| Grade-school mathematics questions                                | 5-shot chain-of-thought    | 5-shot                       | 8-shot Minerva [61]                           | Chinchilla + SFT+ORM-RL, ORMreranking [62]                   |
+
+Many existing ML benchmarks are written in English. To gain an initial understanding of GPT-4's capabilities in other languages, we translated the MMLU benchmark [35, 36] - a suite of multiplechoice problems spanning 57 subjects - into a variety of languages using Azure Translate (see Appendix F for example translations and prompts). We find that GPT-4 outperforms the Englishlanguage performance of GPT 3.5 and existing language models (Chinchilla [2] and PaLM [3]) for the majority o

@@ -1,0 +1,3 @@
+52%             | 49%-54%                             | 16.9 (1 e -34)                      | 7.8%                         |
+
+Mean human accuracy (the ratio of correct assignments to non-neutral assignments per participant) at detecting that the intentionally bad articles were model generated was ∼ 86% where 50% is chance level performance. By contrast, mean human accuracy at detecting articles that were produced by the 175B parameter model was barely above chance at ∼ 52% (see Table 3.11). 5 H

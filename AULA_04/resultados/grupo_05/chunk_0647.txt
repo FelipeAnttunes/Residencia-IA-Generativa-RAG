@@ -1,0 +1,3 @@
+billion full GPT-3) can solve 2 digit addition and subtraction only half the time, and all other operations less than 10% of the time.
+
+One-shot and zero-shot performance are somewhat degraded relative to few-shot performance, suggesting that adaptation to the task (or at the very least recognition of the task) is important to performing these computations correctly. Nevertheless, one-shot performance is still quite strong, and even zero-shot performance of the full GPT-3 significantly outperfor

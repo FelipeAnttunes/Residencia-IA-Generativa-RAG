@@ -1,0 +1,1 @@
+R 3 : Reinforced ranker-reader for open-domain question answering. In Sheila A. McIlraith and Kilian Q.

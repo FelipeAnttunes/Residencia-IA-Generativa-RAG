@@ -1,0 +1,12 @@
+lish pairs.
+- Summaries are judged via their ROUGE-L scores with respect to a set of reference summaries.
+
+Figure 26: CNN/DM: prompting, examples, and dataset features.
+
+## WSC(Winograd Schema Challenge)
+
+## Example prompt
+
+Final Exam with Answer Key
+
+Instructions: Please carefully read the following passages. For each passage, you must identify which noun the pronoun marked in bold refers to. Passage: Jane gave Joan candy because she was hungry. Question: In the passage above, what does the pro

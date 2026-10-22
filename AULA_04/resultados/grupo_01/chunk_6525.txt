@@ -1,0 +1,4 @@
+nd Overfitting |  10 |
+| 5          | Scaling Laws with Model Size and Training Time   |  12 |
+| 6          | Optimal Allocation of the Compute Budget         |  14 |
+| 7          | Related Work

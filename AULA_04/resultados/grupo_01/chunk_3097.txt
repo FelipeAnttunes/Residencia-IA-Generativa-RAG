@@ -1,0 +1,5 @@
+stop='&lt;|endofreply|&gt;') SAMPLED HERE&gt;
+
+## B Impact of RLHF on capability
+
+To test the impact of RLHF on the capability of our base model, we ran the multiple-choice question portions of our e

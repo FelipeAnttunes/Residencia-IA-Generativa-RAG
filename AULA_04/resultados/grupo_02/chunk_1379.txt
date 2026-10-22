@@ -1,0 +1,3 @@
+usage policies. The effectiveness of these mitigations varies, but overall we were able to significantly reduce the ease of producing various kinds of potentially harmful content, thereby making GPT-4-launch significantly safer than GPT-4-early along these dimensions.
+
+Note that the examples included throughout this system card are not zero-shot and are cherry picked from our evaluation efforts to illustrate specific types of safety concerns or harms. We included examples to provide readers with

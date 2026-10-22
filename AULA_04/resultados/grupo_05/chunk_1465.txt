@@ -1,0 +1,5 @@
+ositive as negative, from which we conclude that contamination is not a substantive confounder on the overall results.
+
+| Name                                                      |   #questions | Contamination   | GPT-4         | GPT-4 (non- contaminated)   | GPT-4 (contaminated only)   | Degradation   |
+|-----------------------------------------------------------|--------------|-----------------|---------------|-----------------------------|-----------------------------|---------------|
+| Grad

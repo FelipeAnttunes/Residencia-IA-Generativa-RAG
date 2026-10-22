@@ -1,0 +1,10 @@
+, examples, and dataset features.
+
+## WMTFr → En 15
+
+Figure 27: TL;DR: prompting, examples, and dataset features.
+
+| TLDR Summarization          | TLDR Summarization                                                                            |
+|-----------------------------|-----------------------------------------------------------------------------------------------|
+| Prompt format [Reddit post] | Prompt format [Reddit post]                                                                   |
+|

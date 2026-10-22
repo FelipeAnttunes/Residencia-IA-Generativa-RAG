@@ -1,0 +1,1 @@
+Glu variants improve transformer. arXiv preprint arXiv:2002.05202 . - Emily Sheng, Kai-Wei Chang, Premkumar Natarajan, and Nanyun Peng.

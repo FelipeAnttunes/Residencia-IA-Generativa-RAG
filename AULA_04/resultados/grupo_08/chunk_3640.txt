@@ -1,0 +1,7 @@
+Given our equation for L ( N,S min ) , we can substitute S min = C min 6 NB and then find the minimum of the loss as a function of N , while fixing the training compute. We carry out this procedure in detail in Appendix B, where we also provide some additional predictions. For the loss as a function of training compute, we predict that
+
+<!-- formula-not-decoded -->
+
+<!-- formula-not-decoded -->
+
+in excellent agreement with the exponent of Figure 13.

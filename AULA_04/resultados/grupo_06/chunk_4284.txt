@@ -1,0 +1,3 @@
+m, we run ablations where we freeze the retriever during training. As shown in Table 6, learned retrieval improves results for all tasks.
+
+We compare RAG's dense retriever to a word overlap-based BM25 retriever [53]. Here, we replace RAG's retriever with a fixed BM25 system, and use BM25 retrieval scores as logits when calculating p ( z | x ) . Table 6 shows the results. For FEVER, BM25 performs best, perhaps since FEVER claims are heavily entity-centric and thus well-suited for word overlap-bas

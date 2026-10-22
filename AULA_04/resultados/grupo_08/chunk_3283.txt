@@ -1,0 +1,1 @@
+The variances of MET and TER are less than 0 . 01 for all the experiments we ran. 'U' indicates unseen categories, 'S' indicates seen categories, and 'A' indicates all categories in the test set of WebNLG.

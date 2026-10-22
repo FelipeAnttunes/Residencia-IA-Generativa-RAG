@@ -1,0 +1,5 @@
+ance during training on a deduplicated validation split of our training distribution. Though there is some gap between training and validation performance, the gap grows only minimally with model size and training time, suggesting that most of the gap comes from a difference in difficulty rather than overfitting.
+
+<!-- image -->
+
+although models did perform moderately better on data that overlapped between training and testing, this did not significantly impact reported results due to the small

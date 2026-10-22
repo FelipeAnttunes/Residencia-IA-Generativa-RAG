@@ -1,0 +1,5 @@
+I.1.a. Think step-by-step.
+
+I. Principe de la détection de rayonnement avec un bolomètre
+
+Comme illustré sur la figure 1 un bolomètre est constitué d'un absorbeur qui reçoit le rayonnement que l'on d

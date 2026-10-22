@@ -1,0 +1,5 @@
+tz, and K. Crawford, 'Dirty Data, Bad Predictions: How Civil Rights Violations Impact Police Data, Predictive Policing Systems, and Justice,' Feb. 2019.
+
+- [49] W. MacAskill, What We Owe The Future . Basic Books, Aug. 2022.
+- [50] OpenAI, 'GPT-2: 1.5B release.' https://openai.com/research/gpt-2-1-5b-release, Nov. 2019.
+- [51] S. Kreps, R. M. McCain, and M. Brundage, 'All the News That's Fit to Fabricate: AIGenerated Text as a Tool of Media Misinformation,' Journal of Experimental Political Scien

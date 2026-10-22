@@ -1,0 +1,8 @@
+GPT-2 Large  | GPT-2 Large  |
+| Fine-Tune    | 774M                     | 47.0         | 0.39         | 0.46         |
+| Adapter L    | 0.88M                    | 45.7 ± .1    | 0.38         | 0.46         |
+| Adapter L    | 23M                      | 47.1 ± .1    | 0.39         | 0.45         |
+| PrefLayer    | 0.77M                    | 46.7         | 0.38         | 0.45         |
+| LoRA         | 0.77M                    | 47.5 ± .1    | 0.39         | 0.45         |
+
+| Method            | We

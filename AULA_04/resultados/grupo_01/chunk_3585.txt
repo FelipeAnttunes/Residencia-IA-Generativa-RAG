@@ -1,0 +1,3 @@
+ons and interventions after pre-training to mitigate harms at the model level.
+
+After the pre-training stage, our primary method for shaping GPT-4-launch behavior was RLHF. We used methods outlined in

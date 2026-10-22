@@ -1,0 +1,2 @@
+ong, Rui Zhao, Kai Chen, Mohammad Norouzi, and Quoc V Le. 2018. QANet: Combining local convolution with global self-attention for reading comprehension. In ICLR .
+- Rowan Zellers, Yonatan Bisk, Roy Sc

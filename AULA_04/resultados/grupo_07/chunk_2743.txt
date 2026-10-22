@@ -1,0 +1,1 @@
+sieve = [True] * (num + 1)

@@ -1,0 +1,5 @@
+ibution incurs a constant penalty but otherwise improves roughly in line with performance on the training set. (Section 3.2.2)
+
+Sample efficiency: Large models are more sample-efficient than small models, reaching the same level of performance with fewer optimization steps (Figure 2) and using fewer data points (Figure 4).
+
+Convergence is inefficient: When working within a fixed compute budget C but without any other restrictions on the model size N or available data D , we attain optimal perfor

@@ -1,0 +1,19 @@
+); 3 4 request.onload = function () { 5 if (request.status >= 200 && request.status < 400) { 6 // Success! 7 } else { 8 // Error! 9 } 10 }; 11 12 request.send();
+```
+
+## The same thing, using fetch
+
+Here's an example of how to make a GET request using the Fetch API:
+
+```
+1 fetch('/url/to/resource') 2 .then(response => response.json()) 3 .then(data => console.log(data));
+```
+
+## Write a regex to remove all the HTML tags in a python string.
+
+```
+re text)
+```
+
+```
+1 import 2 def removeHtmlTags(text

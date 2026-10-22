@@ -1,0 +1,9 @@
+mble the letters into a word, and write that word:
+
+volwskagen =
+
+Target Completion → volkswagen
+
+Figure G.23: Formatted dataset example for Anagrams 2
+
+Context → Q: Who played tess on touched by an a

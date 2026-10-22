@@ -1,0 +1,3 @@
+arametric memory to the 'workhorse of NLP,' i.e. sequence-to-sequence (seq2seq) models.
+
+Figure 1: Overview of our approach. We combine a pre-trained retriever ( Query Encoder + Document Index ) with

@@ -1,0 +1,1 @@
+-comparable split for TQA). RAG combines the generation flexibility of the 'closed-book' (parametric only) approaches and the performance of "open-book" retrieval-based approaches. Unlike REALM and T5

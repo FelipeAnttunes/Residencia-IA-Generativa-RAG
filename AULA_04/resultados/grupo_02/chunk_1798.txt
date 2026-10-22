@@ -1,0 +1,5 @@
+fectiveness and limitations.
+
+## 5.2 Who are we aligning to?
+
+When aligning language models with human intentions, their end behavior is a function of the underlying model (and its training data), the fine-tuning data, and the alignment method used. In this section, we describe a number of factors that influence the fine-tuning data specifically, to ultimately determine what and who we're aligning to. We then consider areas for improvement before a larger discussion of the limitations of our wor

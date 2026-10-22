@@ -1,0 +1,5 @@
+uned models. Zero-shot and one-shot performance is a few points behind, with the gains to few-shot being largest for bigger models.
+
+<!-- image -->
+
+Table 3.8: Performance of GPT-3 on SuperGLUE compar

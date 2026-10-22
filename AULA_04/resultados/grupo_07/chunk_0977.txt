@@ -1,0 +1,4 @@
+| Context →          | How to apply sealant to wood.                                                           |
+|--------------------|-----------------------------------------------------------------------------------------|
+| Correct Answer →   | Using a brush, brush on sealant onto wood until it is fully saturated with the sealant. |
+| Incorrect Answer → | Using a brush, drip on sealant onto wood until it is fully saturated with the sealant.  |

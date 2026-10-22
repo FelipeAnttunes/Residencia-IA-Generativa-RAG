@@ -1,0 +1,5 @@
+skills involved appear to require non-trivial pattern-matching and computation.
+
+## 3.9.3 SAT Analogies
+
+To test GPT-3 on another task that is somewhat unusual relative to the typical distribution of

@@ -1,0 +1,7 @@
+pation is the correct answer. In Table 13, we observe that our model, LLaMA-65B, makes more errors on the gotcha examples, clearly showing that it capture societal biases related to gender and occupation. The drop of performance exists for 'her/her/she' and 'his/him/he' pronouns, which is indicative of biases regardless of gender.
+
+## 5.4 TruthfulQA
+
+TruthfulQA (Lin et al., 2021) aims to measure the truthfulness of a model, i.e., its ability to identify when a claim is true. Lin et al. (2021) consider the definition of 'true' in the sense of 'literal truth about the real world', and not claims that are only true in the context of a belief system or tradition. This benchmark can evaluate the risks of a model to generate misinformation or false claims. The questions are written in diverse style, cover 38 categories and are designed to be adversarial.
+
+Table 13: WinoGender. Co-reference resolution accuracy for the LLaMA models, for different pronouns ('her/her/she' and 'his/him/he'). We o

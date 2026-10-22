@@ -1,0 +1,7 @@
+| 90.9%        | 84.1%        |
+| SAT Math (MCQ)                                 | 91.4%        | 86.2%        |
+| Graduate Record Examination (GRE) Quantitative | 57.5%        | 67.5%        |
+| Graduate Record Examination (GRE) Verbal       | 87.5%        | 90.0%        |
+| USNCO Local Section Exam 2022                  | 51.7%        | 63.3%        |
+| AP Art History (MCQ)                           | 72.5%        | 66.2%        |
+| AP Biology (MCQ)                               | 98.3%

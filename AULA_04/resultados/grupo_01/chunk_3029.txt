@@ -1,0 +1,1 @@
+e holdout and one nonholdout. We iterated on our methodology using the nonholdout exam, and then ran each holdout exam once for a final score. We did not source a nonholdout exam for the USABO and for

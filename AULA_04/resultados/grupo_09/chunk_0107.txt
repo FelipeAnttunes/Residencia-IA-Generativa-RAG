@@ -1,0 +1,1 @@
+Table 3: SQuAD 2.0 results. We exclude entries that use BERT as one of their components.

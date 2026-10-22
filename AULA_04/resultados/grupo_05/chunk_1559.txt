@@ -1,0 +1,3 @@
+domain hallucinations using automatic evaluations (using GPT-4 as a zero-shot classifier) and human evaluations. For open domain hallucinations, we collected real-world data that had been flagged as not being factual, reviewed it, and created a 'factual' set for it where it was possible to do so. 11 We used this to assess model generations in relation to the 'factual' set, and facilitate human evaluations.
+
+9 We use the term 'hallucinations,' though we recognize ways this framing may suggest ant

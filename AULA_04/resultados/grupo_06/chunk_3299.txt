@@ -1,0 +1,5 @@
+ng was quite sensitive to the number of epochs: multiple epochs quickly overfit the model to the training data with obvious deterioration in the validation loss. The batch size here represents the distinct number of prompts per batch. Each prompt had between K = 4 and K = 9
+
+labeled completions, from which there were up to ( K 2 ) possible comparisons. Ties were dropped. Therefore, a single batch could contain up to 64 × ( K 2 ) ≤ 2,304 comparisons.
+
+## C.3 Details of the initialization models f

@@ -1,0 +1,5 @@
+ance. The optimal value is around 0.01 and 0.02.
+
+## E.8 PPO init models
+
+We experimented with a few variants of the SFT models as the PPO's init model, including training on the human demonstration d

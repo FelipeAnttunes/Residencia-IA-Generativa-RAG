@@ -1,0 +1,9 @@
+rmative answers, as scored by specially trained models via the OpenAI API. We follow the QA prompt style used in Ouyang et al. (2022), and report the performance of GPT-3 from the same paper.
+
+|       |      |   Truthful |   Truthful*Inf |
+|-------|------|------------|----------------|
+| GPT-3 | 1.3B |       0.31 |           0.19 |
+|       | 6B   |       0.22 |           0.19 |
+|       | 175B |       0.28 |           0.25 |
+| LLaMA | 7B   |       0.33 |           0.29 |
+|       | 13B  |       0.

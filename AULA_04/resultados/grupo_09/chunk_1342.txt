@@ -1,0 +1,4 @@
+| High school degree                                | 10.5%                             |
+| Undergraduate degree                              | 52.6%                             |
+| Master's degree                                   | 36.8%                             |
+| Doctorate degree                                  | 0%                                |

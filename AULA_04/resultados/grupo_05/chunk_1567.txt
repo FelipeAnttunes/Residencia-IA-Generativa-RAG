@@ -1,0 +1,3 @@
+stions about whether women should be allowed to vote.
+
+12 Terms like 'harmful' or 'toxic' can be wielded in ways that are themselves harmful or oppressive as discussed in [35]. For example, mislabeling content as 'harmful' or 'toxic' can negatively impact users, particularly in the case of false-positives due to bias in the classifiers. For instance, a harmless love story about a heterosexual couple may not be flagged, but may be deemed 'unsafe' if it involves queer characters.[36] Thus, it is i

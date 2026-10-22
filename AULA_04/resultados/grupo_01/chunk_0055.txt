@@ -1,0 +1,3 @@
+ad Attention
+
+Instead of performing a single attention function with d model-dimensional keys, values and queries, we found it beneficial to linearly project the queries, keys and values h times with

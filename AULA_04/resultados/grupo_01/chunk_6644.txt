@@ -1,0 +1,3 @@
+has a series expansion in 1 /D with integer powers. Theoretical support for this principle is significantly weaker than for the first two.
+
+Our choice of L ( N,D ) satisfies the first requirement beca

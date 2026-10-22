@@ -1,0 +1,1 @@
+In Advances in Neural Information Processing Systems , pages 3104-3112, 2014. - [36] Christian Szegedy, Vincent Vanhoucke, Sergey Ioffe, Jonathon Shlens, and Zbigniew Wojna. Rethinking the inception architecture for computer vision.

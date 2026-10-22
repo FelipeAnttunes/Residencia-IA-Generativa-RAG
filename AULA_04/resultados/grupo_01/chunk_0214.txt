@@ -1,0 +1,2 @@
+coni, and Jürgen Schmidhuber. Gradient flow in recurrent nets: the difficulty of learning long-term dependencies, 2001.
+- [13] Sepp Hochreiter and Jürgen Schmidhuber. Long short-term memory. Neural co

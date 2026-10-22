@@ -1,0 +1,5 @@
+example, the BERT SQuAD model can be trained in around 30 minutes on a single Cloud TPU to achieve a Dev F1 score of 91.0%.
+
+[8 See (10) in https://gluebenchmark.com/faq .](https://gluebenchmark.com/faq)
+
+Table 1: GLUE Test results, scored by the evaluation server ( https://gluebenchmark.com/leaderboard ). The number below each task denotes the number of training examples. The 'Average' column is slightly different than the official GLUE score, since we exclude the problematic WNLI set. 8 BERT

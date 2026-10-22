@@ -1,0 +1,7 @@
+|
+| 55-64                                             | 5.3%                              |
+| 65+                                               | 0%                                |
+| What is your highest attained level of education? |                                   |
+| Less than high school degree                      | 0%                                |
+| High school degree                                | 10.5%                             |
+| Undergraduate degree

@@ -1,0 +1,4 @@
+ey points I should know when studying Ancient Greece?                                                |
+| brainstorming | What are 4 questions a user might have after reading the instruction manual for a trash compactor? {user manual} 1. |
+
+Continued on next page Next, we list some schematic examples of API requests for each use-case category, for prompts submitted to GPT-3 models. These are generally less 'instruction-style', and contain more explicit prompting. Note that there are some prompts

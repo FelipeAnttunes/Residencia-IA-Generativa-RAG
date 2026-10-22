@@ -1,0 +1,2 @@
+Sodhani, C. Flynn, T. K. Gilbert, L. Dyer, S. Khan, Y. Bengio, and M. Anderljung, 'Toward Trustworthy AI Development: Mechanisms for Supporting Verifiable Claims,' Apr. 2020.
+- [28] D. Ganguli, L. Lov

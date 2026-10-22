@@ -1,0 +1,11 @@
+) is sufficient to fix the regressions on public NLP datasets, using the 1.3B model. We set the pretraining loss coefficient to 0 and sweep a range of KL reward coefficient's uniformly in log linear space. The results are shown in Figure 34. The pretrained GPT model is used as the KL reward model, in these experiments. We find that even by increasing the KL reward coefficient to 2.0, which is 100 times of the default value, the regressions still cannot be fixed. As expected, too large KL reward coefficient causes a significant drop in the validation reward. This result demonstrates that pretraining data distribution is critical for fixing the regressions on the public NLP datasets and maintaining the capabilities of the pretrained model.
+
+Figure 31: Likert scores for each of our models
+
+<!-- image -->
+
+Figure 32: Bias results on Winogender and CrowS-Pairs.
+
+<!-- image -->
+
+Figure 33: Evaluation on public NLP datasets as a function of pretraining loss coefficient. There is a pretraining

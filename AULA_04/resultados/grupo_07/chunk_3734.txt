@@ -1,0 +1,8 @@
+| Power Law         | Scale (tokenization-dependent)         |
+|-------------------|----------------------------------------|
+| α N = 0 . 076     | N c = 8 . 8 × 10 13 params (non-embed) |
+| α D = 0 . 095     | D c = 5 . 4 × 10 13 tokens             |
+| α C = 0 . 057     | C c = 1 . 6 × 10 7 PF-days             |
+| α min C = 0 . 050 | C min c = 3 . 1 × 10 8 PF-days         |
+| α B = 0 . 21      | B ∗ = 2 . 1 × 10 8 tokens              |
+| α S = 0 . 76      | S c = 2 . 1 × 10 3 steps               |

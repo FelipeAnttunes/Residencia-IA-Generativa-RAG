@@ -1,0 +1,5 @@
+ese findings to deep bidirectional architectures, allowing the same pre-trained model to successfully tackle a broad set of NLP tasks.
+
+## References
+
+- Alan Akbik, Duncan Blythe, and Roland Vollgraf.

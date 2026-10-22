@@ -1,0 +1,5 @@
+s-entropy loss lead to consistent performance gains across a broad spectrum of natural language tasks.
+
+Below, we evaluate the 8 models described in Section 2 (the 175 billion parameter parameter GPT-3 and 7 smaller models) on a wide range of datasets. We group the datasets into 9 categories representing roughly similar tasks.
+
+In Section 3.1 we evaluate on traditional language modeling tasks and tasks that are similar to language modeling, such as Cloze tasks and sentence/paragraph completion t

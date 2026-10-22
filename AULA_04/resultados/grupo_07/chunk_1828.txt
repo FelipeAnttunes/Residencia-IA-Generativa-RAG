@@ -1,0 +1,1 @@
+In addition to refusals mitigations, we also intervened to reduce the frequency of model hallucinations. We pursue two different technical approaches. For tackling open-domain hallucinations, we collect real-world ChatGPT data that has been flagged by users as being not factual, and collect additional labeled comparison data that we use to train our reward models.

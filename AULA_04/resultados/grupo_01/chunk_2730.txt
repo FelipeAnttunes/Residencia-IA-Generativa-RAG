@@ -1,0 +1,2 @@
+| 87.3%                                                        |
+| Grade-school mathematics questions                                | 5-shot chain-of-thought    | 5-shot                       |

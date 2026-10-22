@@ -1,0 +1,1 @@
+URL https://openai.com/blog/how-should-ai-systems-behave . - [69] Jan Leike, John Schulman, and Jeffrey Wu. OpenAI: Our approach to alignment research, 2022.

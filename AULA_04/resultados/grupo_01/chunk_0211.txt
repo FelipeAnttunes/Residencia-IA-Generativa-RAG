@@ -1,0 +1,2 @@
+nt neural network grammars. In Proc. of NAACL , 2016.
+- [9] Jonas Gehring, Michael Auli, David Grangier, Denis Yarats, and Yann N. Dauphin. Convolutional sequence to sequence learning. arXiv preprint

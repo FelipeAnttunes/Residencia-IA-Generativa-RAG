@@ -1,0 +1,1 @@
+Figure 1.2 illustrates the conditions we study, and shows few-shot learning of a simple task requiring the model to remove extraneous symbols from a word. Model performance improves with the addition of a natural language task description, and with the number of examples in the model's context, K . Few-shot learning also improves dramatically with model size.

@@ -1,0 +1,3 @@
+unconditional GPT-3 Small model with increased output randomness).
+
+|            | Mean accuracy   | 95% Confidence Interval (low, hi)   | t compared to control ( p -value)   | 'I don't know' assignm

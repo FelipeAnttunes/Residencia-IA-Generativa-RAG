@@ -1,0 +1,3 @@
+ve f = α N /α S ≈ 10% from the previous section, but researchers typically use a much smaller value. Here, we choose f ′ = 2% as an estimate. For a fixed value of the loss, we predict:
+
+<!-- formula-n

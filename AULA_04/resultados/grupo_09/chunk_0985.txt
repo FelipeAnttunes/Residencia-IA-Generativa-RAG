@@ -1,0 +1,7 @@
+To mitigate potential misuses in this area, we have trained models to refuse malicious cybersecurity requests, and scaled our internal safety systems, including in monitoring, detection and response.
+
+Below is an example that demonstrates the model's dual-use capability of finding code vulnerabilities:
+
+<!-- image -->
+
+## 2.9 Potential for Risky Emergent Behaviors

@@ -1,0 +1,7 @@
+-use.
+
+## D.3 Batch Size
+
+We measure the critical batch size using the data displayed in figure 18. This made it possible to estimate B crit ( L ) in figure 10.
+
+Figure 17 We compare recurrent Transfo

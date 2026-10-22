@@ -1,0 +1,3 @@
+ber of code tokens.
+
+Table 7: Model performance on quantitative reasoning datasets. For majority voting, we use the same setup as Minerva, with k = 256 samples for MATH and k = 100 for GSM8k (Minerva

@@ -1,0 +1,3 @@
+|
+|                   | Context →    | Q: What is 98 plus 45? A:                                                                                                                                                                                                                                                                                                        |
+| Target            | Completion → | 143

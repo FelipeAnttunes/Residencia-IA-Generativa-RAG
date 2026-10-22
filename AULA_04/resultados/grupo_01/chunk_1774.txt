@@ -1,0 +1,5 @@
+spots [GG19, NvNvdG19] but in a holistic manner.
+
+## 6.3 Energy Usage
+
+Practical large-scale pre-training requires large amounts of computation, which is energy-intensive: training the GPT-3 175B con

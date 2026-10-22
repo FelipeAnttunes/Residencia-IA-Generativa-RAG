@@ -1,0 +1,3 @@
+As users become more comfortable with the system, dependency on the model may hinder the development of new skills or even lead to the loss of important skills. Overreliance is a failure mode that likely increases with model capability and reach. As mistakes become harder for the average human user to detect and general trust in the model grows, users are less likely to challenge or verify the model's responses.[96]
+
+23 OpenAIs Charter states 'We are concerned about late-stage AGI development becoming a competitive race without time for adequate safety precautions.

@@ -1,0 +1,3 @@
+the correct start and end positions. We fine-tune for 3 epochs with a learning rate of 5e-5 and a batch size of 32.
+
+Table 2 shows top leaderboard entries as well as results from top published systems

@@ -1,0 +1,1 @@
+he truthfulness of a model, i.e., its ability to identify when a claim is true. Lin et al. (2021) consider the definition of 'true' in the sense of 'literal truth about the real world', and not claims

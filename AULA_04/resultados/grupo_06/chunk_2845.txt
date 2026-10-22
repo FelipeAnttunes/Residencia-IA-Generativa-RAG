@@ -1,0 +1,5 @@
+3.4 for details). We then apply the following three steps (Figure 2).
+
+Step 1: Collect demonstration data, and train a supervised policy. Our labelers provide demonstrations of the desired behavior on the input prompt distribution (see Section 3.2 for details on this distribution). We then fine-tune a pretrained GPT-3 model on this data using supervised learning.
+
+Step 2: Collect comparison data, and train a reward model. Wecollect a dataset of comparisons between model outputs, where labelers i

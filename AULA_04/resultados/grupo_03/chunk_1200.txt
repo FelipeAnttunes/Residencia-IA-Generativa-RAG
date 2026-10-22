@@ -1,0 +1,9 @@
+tigate the performance of different adaptation approaches in the low-data regime in Section F.3.
+
+Figure 2: GPT-3 175B validation accuracy vs. number of trainable parameters of several adaptation methods on WikiSQL and MNLI-matched. LoRA exhibits better scalability and task performance. See Section F.2 for more details on the plotted data points.
+
+<!-- image -->
+
+## 6 RELATED WORKS
+
+Transformer Language Models. Transformer (Vaswani et al., 2017) is a sequence-to-sequence architecture that makes heavy use of self-attention. Radford et al. (a) applied it to autoregressive language modeling by using a stack of Transformer decoders. Since then, Transformer-based language models have dominated NLP, achieving the state-of-the-art in many tasks. A new paradigm emerged with BERT (Devlin et al., 2019b) and GPT-2 (Radford et al., b) - both are large Transformer language models trained on a large amount of text - where fine-tuning on task-specific data after pretraining on general domain data pro

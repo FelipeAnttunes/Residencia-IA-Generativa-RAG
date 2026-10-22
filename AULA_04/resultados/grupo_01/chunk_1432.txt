@@ -1,0 +1,7 @@
+nds 1 and 2 are shown in the appendix.
+
+<!-- image -->
+
+## 3.9 Synthetic and Qualitative Tasks
+
+One way to probe GPT-3's range of abilities in the few-shot (or zero- and one-shot) setting is to give i

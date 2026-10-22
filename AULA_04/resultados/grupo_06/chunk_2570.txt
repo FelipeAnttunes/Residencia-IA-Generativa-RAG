@@ -1,0 +1,5 @@
+7-73, Association for Computing Machinery, Dec. 2018.
+- [37] T. Markov, C. Zhang, S. Agarwal, T. Eloundou, T. Lee, S. Adler, A. Jiang, and L. Weng, 'A Holistic Approach to Undesired Content Detection in the Real World,' Feb. 2023.
+
+- [38] OpenAI, 'How should AI systems behave, and who should decide?.' https://openai.com/blog/how-should-ai-systems-behave, Feb. 2023.
+- [39] M. Rauh, J. Mellor, J. Uesato, P.-S. Huang, J. Welbl, L. Weidinger, S. Dathathri, A. Glaese, G. Irving, I. Gabriel, W. Isaac,

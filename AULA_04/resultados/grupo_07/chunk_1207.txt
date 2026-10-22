@@ -1,0 +1,1 @@
+Table 1. GPT performance on academic and professional exams. In each case, we simulate the conditions and scoring of the real exam. We report GPT-4's final score graded according to examspecific rubrics, as well as the percentile of test-takers achieving GPT-4's score.

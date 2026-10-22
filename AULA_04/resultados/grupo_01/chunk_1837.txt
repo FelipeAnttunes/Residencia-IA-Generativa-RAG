@@ -1,0 +1,5 @@
+ntan implemented, experimented with, and tested beam search.
+
+Pranav Shyam worked on SuperGLUE and assisted with connections to few-shot learning and meta-learning literature.
+
+Sandhini Agarwal conduc

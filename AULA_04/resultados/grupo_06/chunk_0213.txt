@@ -1,0 +1,3 @@
+08), we only predict the masked words rather than reconstructing the entire input.
+
+Although this allows us to obtain a bidirectional pre-trained model, a downside is that we are creating a mismatch between pre-training and fine-tuning, since the [MASK] token does not appear during fine-tuning. To mitigate this, we do not always replace 'masked' words with the actual [MASK] token. The training data generator chooses 15% of the token positions at random for prediction. If the i -th token is chose

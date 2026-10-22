@@ -1,0 +1,5 @@
+bly. In particular, we recommend that you be mindful of the potential for language models to be used for deceptive or malicious purposes, and avoid spreading such models without appropriate precautions and warnings.
+
+We also recommend that you consider the ethical implications of your work, and encourage you to take care to ensure that your use of these tools is aligned with your values.
+
+Finally, we remind you that the use of these tools may be subject to certain legal and policy constraints, a

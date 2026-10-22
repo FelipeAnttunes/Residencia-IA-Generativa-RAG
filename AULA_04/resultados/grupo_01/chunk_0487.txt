@@ -1,0 +1,2 @@
+2017. Triviaqa: A large scale distantly supervised challenge dataset for reading comprehension. In ACL .
+- Ryan Kiros, Yukun Zhu, Ruslan R Salakhutdinov, Richard Zemel, Raquel Urtasun, Antonio Torral

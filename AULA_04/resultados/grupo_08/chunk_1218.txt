@@ -1,0 +1,1 @@
+Learning and evaluating general linguistic intelligence. arXiv preprint arXiv:1901.11373 , 2019. - [YDY + 19] Zhilin Yang, Zihang Dai, Yiming Yang, Jaime Carbonell, Ruslan Salakhutdinov, and Quoc V.

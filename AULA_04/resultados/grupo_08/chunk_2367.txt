@@ -1,0 +1,1 @@
+Ext5: Towards extreme multi-task scaling for transfer learning. arXiv preprint arXiv:2111.10952 . - Askell, A., Bai, Y., Chen, A., Drain, D., Ganguli, D., Henighan, T., Jones, A., Joseph, N., Mann, B., DasSarma, N., et al.

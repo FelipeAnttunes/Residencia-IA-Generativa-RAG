@@ -1,0 +1,3 @@
+ricas bibliométricas fundamentais estivessem prontas para análise. Valores nulos foram preenchidos com `None` para manter compatibilidade com metodologias de imputação futura.
+
+## 4.3 Delimitação temp

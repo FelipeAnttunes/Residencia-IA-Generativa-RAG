@@ -1,0 +1,1 @@
+Here's an example of how to make a GET request using the JS HTTP API:

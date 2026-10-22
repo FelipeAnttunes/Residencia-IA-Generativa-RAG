@@ -1,0 +1,5 @@
+---------------------------------------------------------------------|
+| Prompt format [Reddit post] | Prompt format [Reddit post]                                                                   |
+| TL;DR:                      | [completion]                                                                                  |
+| Dataset features            | Dataset features                                                                              |
+|                             | • 2,500 Reddi

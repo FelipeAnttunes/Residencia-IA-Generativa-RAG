@@ -1,0 +1,2 @@
+d sequence modeling with cross-view training. In Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing , pages 19141925.
+- Ronan Collobert and Jason Weston. 2008. A un

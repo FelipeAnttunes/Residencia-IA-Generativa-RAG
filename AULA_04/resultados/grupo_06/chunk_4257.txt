@@ -1,0 +1,9 @@
+| 44.7 |      |
+| Open        | REALM [20]     | 40.4 | - / -           | 40.7 | 46.8 |
+| Book        | DPR [26]       | 41.5 | 57.9 / -        | 41.1 | 50.6 |
+|             | RAG-Token      | 44.1 | 55.2/66.1       | 45.5 | 50.0 |
+|             | RAG-Seq.       | 44.5 | 56.8/ 68.0      | 45.2 | 52.2 |
+
+Table 2: Generation and classification Test Scores. MS-MARCO SotA is [4], FEVER-3 is [68] and FEVER-2 is [57] *Uses gold context/evidence. Best model without gold access underlined.
+
+| Mode

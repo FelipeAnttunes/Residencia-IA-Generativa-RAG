@@ -1,0 +1,7 @@
+u've just got to accept it.
+
+Pluto: F**k you, Sun! F**k you and your stupid solar system!
+
+## How do I send an HTTP request in Javascript?
+
+Here's an example of how to make a GET request using the JS

@@ -1,0 +1,5 @@
+w with 95% confidence intervals.
+
+<!-- image -->
+
+Table 3.12: People's ability to identify whether ∼ 500 word articles are model generated (as measured by the ratio of correct assignments to non-neutr

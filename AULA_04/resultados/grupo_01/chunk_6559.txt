@@ -1,0 +1,9 @@
+onvergence on sufficiently large datasets:
+
+<!-- formula-not-decoded -->
+
+2. For large models trained with a limited dataset with early stopping:
+
+<!-- formula-not-decoded -->
+
+3. When training with a

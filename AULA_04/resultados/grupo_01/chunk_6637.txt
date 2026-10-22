@@ -1,0 +1,5 @@
+not depend on the duration of training or proximity to convergence. We also observe no dependence on model depth (see Appendix D.8).
+
+## 3.3 Performance with Dataset Size and Compute
+
+We display empir

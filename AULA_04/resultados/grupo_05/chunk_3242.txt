@@ -1,0 +1,11 @@
+enientes  de  técnicas  de Machine
+
+7 Peer-to-peer , forma de comunicação direta entre dois usuários, trocando mensagens instantâneas.
+
+c
+
+①
+
+Learning . Apesar de suas diferenças, há um elo unificador entre as diferentes formas de  cálculo  apresentadas  por  cada  uma  destas  famílias:  todas  são  alimentadas  por dados produzidos por usuários da web .
+
+A partir deste quadro, a problemática da privacidade dos dados produzidos pelos usuários é pautada a partir da seguinte perspectiva: a consci

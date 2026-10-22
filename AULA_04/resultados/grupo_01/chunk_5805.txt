@@ -1,0 +1,5 @@
+is presented in Table 2 (Bottom Section). See Section D.2 for details on the hyperparameters used.
+
+## 5.4 GPT-2 MEDIUM/LARGE
+
+Having shown that LoRA can be a competitive alternative to full fine-tun

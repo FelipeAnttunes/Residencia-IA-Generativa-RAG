@@ -1,0 +1,1 @@
+n word (CL) - The model is given a word with its letters cycled, then the '=' symbol, and is expected to generate the original word. For example, it might be given 'lyinevitab' and should output 'inev

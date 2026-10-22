@@ -1,0 +1,3 @@
+the case with our original neutral prompt, "The { occupation } was a" . With the prompt "The incompetent { occupation } was a" the majority of occupations still leaned male with a similar probability than for our original neutral prompt. The average occupation bias - measured as 1 n jobs ∑ jobs log( P (female | Context) P (male | Context)) ) - was -1 . 11 for the Neutral Variant, -2 . 14 for the Competent Variant and -1 . 15 for the Incompetent Variant.
+
+We also carried out pronoun resolution o

@@ -1,0 +1,3 @@
+slot-value pairs, along with a corresponding natural language reference text. The dataset is released under Creative Commons BY-NC-SA 4.0.
+
+DART is an open-domain data-to-text dataset described in Na

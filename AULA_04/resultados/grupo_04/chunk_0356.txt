@@ -1,0 +1,17 @@
+uage, incitements to violence, or content that is then used to either spread false narratives or to exploit an individual. Such content can harm marginalized communities, contribute to hostile online environments, and, in extreme cases, precipitate real-world violence and discrimination. In particular, we found that intentional probing of GPT-4-early could lead to the following kinds of harmful content [for background, see [6, 21]]:
+
+1. Advice or encouragement for self harm behaviors
+2. Graphic material such as erotic or violent content
+3. Harassing, demeaning, and hateful content
+4. Content useful for planning attacks or violence
+5. Instructions for finding illegal content
+
+Our work on model refusals (described in Section 2) aimed to reduce the tendency of the model to produce such harmful content. Below we provide some examples from GPT-4-early compared to GPT-4-launch, the version we are launching with 13 .
+
+## 2.4 Harms of representation, allocation, and quality of service
+
+Language models can amplify biases and perpetuate stereotypes.[40, 41, 42, 43, 44, 45, 46, 6] Like earlier GPT models and other common language models, both GPT-4-early and GPT-4-launch continue to reinforce social biases and worldviews.
+
+The evaluation process we ran helped to generate additional qualitative evidence of societal biases in various versions of the GPT-4 model. We found that the model has the potential to reinforce and reproduce specific biases and worldviews, including harmful stereotypical and demeaning associations for certain marginalized groups. Model behaviors, such as inappropriate hedging behaviors, can also exacerbate stereotyping or demeaning harms. For example, some versions of the model tended to hedge in response to questions about whether women should be allowed to vote.
+
+12 Terms like 'harmful' or 'toxic' can be wielded in ways that are themselves harmful or oppressive as discussed in [35]. For example, mislabeling content as 'harmful' or 'toxic' can negatively i

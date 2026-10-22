@@ -1,0 +1,24 @@
+wer:
+
+[Yes / No]
+
+## Dataset features
+
+- 277 binary multiple choice questions, part of SuperGLUE
+- In the few-shot setting, there are 15 additional question / answer pairs.
+
+Figure 22: RTE: prompting, examples, and dataset features.
+
+## SST (Stanford Sentiment Treebank)
+
+## Example prompt
+
+For each snippet of text, label the sentiment of the text as positive or negative.
+
+Text: this film seems thirsty for reflection, itself taking on adolescent qualities.
+
+Label:
+
+[positive / negative]
+
+## Datas

@@ -1,0 +1,3 @@
+r each task (see Appendix B.2), and answer labeler questions in a shared chat room.
+
+As an initial study to see how well our model generalizes to the preferences of other labelers, we hire a separate

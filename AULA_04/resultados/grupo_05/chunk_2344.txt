@@ -1,0 +1,3 @@
+h open-sourcing, while most existing models rely on data which is either not publicly available or undocumented (e.g. 'Books - 2TB' or 'Social media conversations'). There exist some exceptions, notably OPT (Zhang et al., 2022), GPT-NeoX (Black et al., 2022), BLOOM (Scao et al., 2022) and GLM (Zeng et al., 2022), but none that are competitive with PaLM-62B or Chinchilla.
+
+In the rest of this paper, we present an overview of the modifications we made to the transformer architecture (Vaswani et al

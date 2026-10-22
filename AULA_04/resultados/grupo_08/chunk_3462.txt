@@ -1,0 +1,1 @@
+Towards a better metric for evaluating question generation systems. In Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing , pages 3950-3959, Brussels, Belgium, October-November 2018. Association for Computational Linguistics.

@@ -1,0 +1,1 @@
+This represents a linear temperature profile along the conductive bar, with a slope of ( Tb -T 0) /L .

@@ -1,0 +1,1 @@
+Red teaming language models with language models. arXiv preprint arXiv:2202.03286 , 2022. - [73] Samuel Gehman, Suchin Gururangan, Maarten Sap, Yejin Choi, and Noah A Smith.

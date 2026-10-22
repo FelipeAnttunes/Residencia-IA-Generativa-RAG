@@ -1,0 +1,5 @@
+2, we describe our approach and methods for training GPT-3 and evaluating it. Section 3 presents results on the full range of tasks in the zero-, one- and few-shot settings. Section 4 addresses questions of data contamination (train-test overlap). Section 5 discusses limitations of GPT-3. Section 6 discusses broader impacts. Section 7 reviews related work and Section 8 concludes.
+
+## 2 Approach
+
+Our basic pre-training approach, including model, data, and training, is similar to the process descr

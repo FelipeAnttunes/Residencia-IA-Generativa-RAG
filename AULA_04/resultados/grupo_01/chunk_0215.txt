@@ -1,0 +1,2 @@
+mputation , 9(8):1735-1780, 1997.
+- [14] Zhongqiang Huang and Mary Harper. Self-training PCFG grammars with latent annotations across languages. In Proceedings of the 2009 Conference on Empirical Meth

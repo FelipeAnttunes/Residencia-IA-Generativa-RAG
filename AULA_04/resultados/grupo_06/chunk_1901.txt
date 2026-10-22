@@ -1,0 +1,7 @@
+filter out prompts containing any kind of disallowed or sensitive content, including personally identifiable information (PII), sexual content, hate-speech, and similar content. We also filter short (e.g. "Hello, ChatGPT!") and overly-common prompts.
+
+[8 https://github.com/openai/evals](https://github.com/openai/evals)
+
+## GPT-4 3-shot accuracy on MMLU across languages
+
+Figure 5. Performance of GPT-4 in a variety of languages compared to prior models in English on MMLU. GPT-4 outperforms the En

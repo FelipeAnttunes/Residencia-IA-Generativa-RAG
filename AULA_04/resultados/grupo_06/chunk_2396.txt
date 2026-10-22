@@ -1,0 +1,5 @@
+g forward by tying task performance more to the information a user brings to the model. We continue to research, develop, and enhance technical and process mitigations in this area.
+
+## 2.8 Cybersecurity
+
+GPT-4 is useful for some subtasks of social engineering (like drafting phishing emails), and explaining some vulnerabilities. It also may speed up some aspects of cyber operations (like parsing through audit logs or summarizing data collected from a cyberattack). However, GPT-4 has significant

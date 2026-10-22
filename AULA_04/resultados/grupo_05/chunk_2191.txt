@@ -1,0 +1,7 @@
+score, which we've found to be more predictive of human preference results compared to validation loss.
+
+Table 13: Labeler satisfaction survey
+
+| It was clear from the instructions what I was supposed to do.   | It was clear from the instructions what I was supposed to do.   |
+|-----------------------------------------------------------------|-----------------------------------------------------------------|
+| Strongly agree                                                  | 57.9%

@@ -1,0 +1,3 @@
+take in nutrients. |
+
+Figure G.8: Formatted dataset example for OpenBookQA. When predicting, we normalize by the unconditional probability of each answer as described in 2.

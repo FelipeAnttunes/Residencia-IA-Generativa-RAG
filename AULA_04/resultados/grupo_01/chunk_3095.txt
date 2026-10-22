@@ -1,0 +1,4 @@
+prompt like an official sample GRE essay task, and the essay response with an example of a high-scoring essay [83].
+
+```
+<|endofreply|>Analytical Writing: Issue Essay <TEXT OF SAMPLE ISSUE TASK PROMPT

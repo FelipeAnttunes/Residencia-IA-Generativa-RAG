@@ -1,0 +1,4 @@
+iv preprint arXiv:2005.14050 , 2020.
+- [BCFL13] Jonathan Berant, Andrew Chou, Roy Frostig, and Percy Liang. Semantic parsing on freebase from question-answer pairs. In Proceedings of the 2013 conference on empirical methods in natural language processing , pages 1533-1544, 2013.
+- [BDD + 09] Luisa Bentivogli, Ido Dagan, Hoa Trang Dang, Danilo Giampiccolo, and Bernardo Magnini. The fifth PASCAL recognizing textual entailment challenge. 2009.
+- [BES10] Stefano Baccianella, Andrea Esuli, and Fabriz

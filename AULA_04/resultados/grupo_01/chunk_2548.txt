@@ -1,0 +1,4 @@
+ing winogrande schemas. arXiv preprint arXiv:2003.08380 , 2020.
+- [Mac92] David. MacKay. Information-based objective functions for active data selection. Neural Computation , 1992.
+
+- [MBXS17] Bryan M

@@ -1,0 +1,7 @@
+23 OpenAIs Charter states 'We are concerned about late-stage AGI development becoming a competitive race without time for adequate safety precautions. Therefore, if a value-aligned, safety-conscious project comes close to building AGI before we do, we commit to stop competing with and start assisting this project. We will work out specifics in case-by-case agreements, but a typical triggering condition might be 'a better-than-even chance of success in the next two years.''[93]
+
+25 We began certain safety workstreams even earlier such as safety testing of earlier checkpoints.
+
+24 For more background, see [94].
+
+26 'Expertise' here is determined empirically, with reference to the forecasters quantitative track record in competitive forecasting environments.[95]

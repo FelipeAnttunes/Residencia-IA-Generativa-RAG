@@ -1,0 +1,3 @@
+e final answer
+
+Final Answer: The compound Cc1ccc(NC(=O)c2ccc(CN3CCNCC3)cc2)cc1Nc1nccc(-c2cccnc2)n1 is a novel com- pound with similar properties to Dasatinib and has been purchased from ZINC.

@@ -1,0 +1,5 @@
+nts can be jointly pre-trained from scratch, either with a denoising objective similar to BART or some another objective. Our work opens up new research directions on how parametric and non-parametric memories interact and how to most effectively combine them, showing promise in being applied to a wide variety of NLP tasks.
+
+## Broader Impact
+
+This work offers several positive societal benefits over previous work: the fact that it is more strongly grounded in real factual knowledge (in this case

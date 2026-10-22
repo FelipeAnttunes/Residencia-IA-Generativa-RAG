@@ -1,0 +1,8 @@
+-release, Nov. 2019.
+- [51] S. Kreps, R. M. McCain, and M. Brundage, 'All the News That's Fit to Fabricate: AIGenerated Text as a Tool of Media Misinformation,' Journal of Experimental Political Science , vol. 9, no. 1, pp. 104-117, 2022/ed.
+- [52] B. Buchanan, A. Lohn, M. Musser, and K. Sedova, 'Truth, Lies, and Automation,' tech. rep., Center for Security and Emerging Technology, May 2021.
+- [53] A. Myers, 'AI's Powers of Political Persuasion.' https://hai.stanford.edu/news/ais-powerspolitical-persuasion, Feb. 2023.
+- [54] H. Bai, J. Voelkel, J. Eichstaedt, and R. Willer, 'Artificial intelligence can persuade humans on political issues,' 2023.
+- [55] E. Horvitz, 'On the Horizon: Interactive and Compositional Deepfakes,' in INTERNATIONAL CONFERENCE ON MULTIMODAL INTERACTION , pp. 653-661, Nov. 2022.
+- [56] R. Chesney and D. K. Citron, 'Deep Fakes: A Looming Challenge for Privacy, Democracy, and National Security,' July 2018.
+- [57] U.S. Department of Commerce, 'Dual use export license

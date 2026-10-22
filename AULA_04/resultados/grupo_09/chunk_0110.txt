@@ -1,0 +1,15 @@
+| System                  | Dev   | Test   |
+|-------------------------|-------|--------|
+| ESIM+GloVe              | 51.9  | 52.7   |
+| ESIM+ELMo               | 59.1  | 59.2   |
+| OpenAI GPT              | -     | 78.0   |
+| BERT BASE               | 81.6  | -      |
+| BERT LARGE              | 86.6  | 86.3   |
+| Human (expert) †        | -     | 85.0   |
+| Human (5 annotations) † | -     | 88.0   |
+
+ˆ s i,j = max j ≥ i S · T i + E · T j . We predict a non-null answer when ˆ s i,j &gt; s null + τ , where the threshold τ is selected on the dev set to maximize F1. We did not use TriviaQA data for this model. We fine-tuned for 2 epochs with a learning rate of 5e-5 and a batch size of 48.
+
+The results compared to prior leaderboard entries and top published work (Sun et al., 2018; Wang et al., 2018b) are shown in Table 3, excluding systems that use BERT as one of their components. We observe a +5.1 F1 improvement over the previous best system.
+
+## 4.4 SWAG

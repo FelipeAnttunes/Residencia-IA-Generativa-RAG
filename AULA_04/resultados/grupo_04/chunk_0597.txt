@@ -1,0 +1,12 @@
+| 90.3 ± .3 | 96.3 ± .5 | 87.7 ± 1.7 | 66.3 ± 2.0 | 94.7 ± .2 | 91.5 ± .1 | 72.9 ± 2.9 | 91.5 ± .5  |   86.4 |
+| RoB large (LoRA) †    | 0.8M                     | 90.6 ± .2 | 96.2 ± .5 | 90.2 ± 1.0 | 68.2 ± 1.9 | 94.8 ± .3 | 91.6 ± .2 | 85.2 ± 1.1 | 92.3 ± .5  |   88.6 |
+| DeB XXL (FT)*         | 1500.0M                  | 91.8      | 97.2      | 92.0       | 72.0       | 96.0      | 92.7      | 93.9       | 92.9       |   91.1 |
+| DeB XXL (LoRA)        | 4.7M                     | 91.9 ± .2 | 96.9 ± .2 | 92.6 ± .6  | 72.4 ± 1.1 | 96.0 ± .1 | 92.9 ± .1 | 94.9 ± .4  | 93.0 ± .2  |   91.3 |
+
+Bias-only or BitFit is a baseline where we only train the bias vectors while freezing everything else. Contemporarily, this baseline has also been studied by BitFit (Zaken et al., 2021).
+
+Prefix-embedding tuning (PreEmbed) inserts special tokens among the input tokens. These special tokens have trainable word embeddings and are generally not in the model's vocabulary. Where to place such tokens can have an impact on performance. We focus on 'prefixing', which prepends such tokens to the prompt, and 'infixing', which appends to the prompt; both are discussed in Li &amp; Liang (2021). We use l p (resp. l i ) denote the number of prefix (resp. infix) tokens. The number of trainable parameters is | Θ | = d model × ( l p + l i ) .
+
+Prefix-layer tuning (PreLayer) is an extension to prefix-embedding tuning. Instead of just learning the word embeddings (or equivalently, the activations after the embedding layer) for some special tokens, we learn the activations after every Transformer layer. The activations computed from previous layers are simply replaced by trainable ones. The resulting number of trainable parameters is | Θ | = L × d model × ( l p + l i ) , where L is the number of Transformer layers.
+
+Adapter tuning as proposed in Houlsby et al. (2019) inserts adapter layers between the selfattention module (and the MLP module) and the subsequent residual connecti

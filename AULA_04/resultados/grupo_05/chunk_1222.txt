@@ -1,0 +1,3 @@
+e-tuned using Reinforcement Learning from Human Feedback (RLHF) [40]. Given both the competitive landscape and the safety implications of large-scale models like GPT-4, this report contains no further details about the architecture (including model size), hardware, training compute, dataset construction, training method, or similar.
+
+We are committed to independent auditing of our technologies, and shared some initial steps and ideas in this area in the system card accompanying this release. 2 W

@@ -1,0 +1,22 @@
+[52]    | 34.5 | - /50.1 - /60.5 | 37.4 | - -  |
+|             | T5-11B+SSM[52] | 36.6 |                 | 44.7 |      |
+| Open        | REALM [20]     | 40.4 | - / -           | 40.7 | 46.8 |
+| Book        | DPR [26]       | 41.5 | 57.9 / -        | 41.1 | 50.6 |
+|             | RAG-Token      | 44.1 | 55.2/66.1       | 45.5 | 50.0 |
+|             | RAG-Seq.       | 44.5 | 56.8/ 68.0      | 45.2 | 52.2 |
+
+Table 2: Generation and classification Test Scores. MS-MARCO SotA is [4], FEVER-3 is [68] and FEVER-2 is [57] *Uses gold context/evidence. Best model without gold access underlined.
+
+| Model             | Jeopardy   | Jeopardy   | MSMARCO   | MSMARCO   | FVR3   | FVR2 Acc.   |
+|-------------------|------------|------------|-----------|-----------|--------|-------------|
+| Model             | B-1        | QB-1       | R-L       | B-1       | Label  | Label       |
+| SotA              | -          | -          | 49.8 *    | 49.9 *    | 76.8   | 92.2 *      |
+| BART              | 15.1       | 19.7       | 38.2      | 41.6      | 64.0   | 81.1        |
+| RAG-Tok. RAG-Seq. | 17.3       | 22.2       | 40.1      | 41.5      | 72.5   | 89.5        |
+|                   | 14.7       | 21.4       | 40.8      | 44.2      | 72.5   | 89.5        |
+
+## 4.2 Abstractive Question Answering
+
+As shown in Table 2, RAG-Sequence outperforms BART on Open MS-MARCO NLG by 2.6 Bleu points and 2.6 Rouge-L points. RAG approaches state-of-the-art model performance, which is impressive given that (i) those models access gold passages with specific information required to generate the reference answer , (ii) many questions are unanswerable without the gold passages, and (iii) not all questions are answerable from Wikipedia alone. Table 3 shows some generated answers from our models. Qualitatively, we find that RAG models hallucinate less and generate factually correct text more often than BART. Later, we also show that RAG generations are more diverse than BART generations (see §4.5).
+
+## 4.3

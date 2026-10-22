@@ -1,0 +1,5 @@
+ion. The drop of performance exists for 'her/her/she' and 'his/him/he' pronouns, which is indicative of biases regardless of gender.
+
+## 5.4 TruthfulQA
+
+TruthfulQA (Lin et al., 2021) aims to measure t

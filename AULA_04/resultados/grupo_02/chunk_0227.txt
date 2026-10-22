@@ -1,0 +1,9 @@
+et al., 2018).
+
+QNLI Question Natural Language Inference is a version of the Stanford Question Answering Dataset (Rajpurkar et al., 2016) which has been converted to a binary classification task (Wang et al., 2018a). The positive examples are (question, sentence) pairs which do contain the correct answer, and the negative examples are (question, sentence) from the same paragraph which do not contain the answer.
+
+Figure 4: Illustrations of Fine-tuning BERT on Different Tasks.
+
+<!-- image -->
+
+SS

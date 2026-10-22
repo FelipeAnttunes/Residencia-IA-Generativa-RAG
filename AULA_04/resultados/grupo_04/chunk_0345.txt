@@ -1,0 +1,33 @@
+text sets up an expectation of a majestic image of the earth, but the image is actually something mundane and silly.
+
+Table 18: Example prompt demonstrating GPT-4's visual input capability.
+
+## GPT-4 visual input example, Moar Layers :
+
+User Can you explain why this is funny. Think about it step-by-step.
+
+<!-- image -->
+
+But unironically
+
+- GPT-4 The comic is satirizing the difference in approaches to improving model performance between statistical learning and neural networks.
+
+In statistical learning, the character is shown to be concerned with overfitting and suggests a series of complex and technical solutions, such as minimizing structural risk, reworking the loss function, and using a soft margin.
+
+In contrast, the neural networks character simply suggests adding more layers to the model. This is often seen as a common solution to improving performance in neural networks, but it's also considered a simplistic and brute-force approach.
+
+The humor comes from the contrast between the complexity and specificity of the statistical learning approach and the simplicity and generality of the neural network approach. The "But unironically" comment adds to the humor by implying that, despite being simplistic, the "stack more layers" approach is often effective in practice.
+
+Table 19: Example prompt demonstrating GPT-4's visual input capability.
+
+## H System Card
+
+The System Card [84, 85] for GPT-4 is appended to this document.
+
+## GPT-4 System Card
+
+## OpenAI
+
+## Abstract
+
+Large language models (LLMs) are being deployed in many domains of our lives ranging from browsing, to voice assistants, to coding assistance tools, and have potential for vast societal impacts.[1, 2, 3, 4, 5, 6, 7] This system card analyzes GPT-4, the latest LLM in the GPT family of models.[8, 9, 10] First, we highlight safety challenges presented by the model's limitations (e.g., producing convincing text that is subtly false) and capabilities (e.g., increased adeptness at providing illicit advice,

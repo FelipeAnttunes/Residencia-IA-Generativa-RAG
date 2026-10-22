@@ -1,0 +1,1 @@
+The standard test-time techniques developed for language models (e.g. few-shot prompting, chain-ofthought, etc) are similarly effective when using both images and text - see Appendix G for examples. Preliminary results on a narrow set of academic vision benchmarks can be found in the GPT-4 blog post [65].

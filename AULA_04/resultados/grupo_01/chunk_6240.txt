@@ -1,0 +1,3 @@
+Verification
+
+FEVER [56] requires classifying whether a natural language claim is supported or refuted by Wikipedia, or whether there is not enough information to decide. The task requires retrieving

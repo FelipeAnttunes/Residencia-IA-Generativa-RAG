@@ -1,0 +1,3 @@
+annes Welbl, Jack Rae, Vishal Maini, Dani Yogatama, and Pushmeet Kohli. Reducing sentiment bias in language models via counterfactual evaluation. arXiv preprint arXiv:1911.03064 , 2019.
+- [IBGC + 14] Mohit Iyyer, Jordan Boyd-Graber, Leonardo Claudino, Richard Socher, and Hal Daum´ e III. A neural network for factoid question answering over paragraphs. In Empirical Methods in Natural Language Processing , 2014.
+- [IDCBE19] Daphne Ippolito, Daniel Duckworth, Chris Callison-Burch, and Douglas Eck.

@@ -1,0 +1,3 @@
+s in several other ways. We use prompts written by our red teamers, model-generated synthetic prompts, and prompts from other internal or public datasets. To combine the RBRM signal with the reward model, we rewrite some conflicting RM training data and compute the optimal RBRM weights to overcome undesired preferences of the RM. We also mix synthetic demonstration data into the SFT process that exhibits the desired refusal style to facilitate exploration during PPO.
+
+To improve the model's robu

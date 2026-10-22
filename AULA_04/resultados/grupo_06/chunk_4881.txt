@@ -1,0 +1,5 @@
+nhada para assegurar rigor, transparência e reprodutibilidade.
+
+## 4.1 Seleção e integração de fontes
+
+Inicialmente, conduzimos buscas exaustivas em três repositórios eletrônicos e uma ferramenta de indexação acadêmica: OpenAlex, Crossref Metadata API e SciELO ArticleMeta  API,  além  do  software  Publish  or  Perish  (Harzing,  2007).  Nas  APIs, utilizou-se paginação via cursor -capaz de retornar centenas de milhares de registros sem incursões manuais -,  garantindo cobertura completa de ocor

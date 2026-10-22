@@ -1,0 +1,10 @@
+| 91.0     | -         |
+| Second-to-Last Hidden               | 95.6     | -         |
+| Last Hidden                         | 94.9     | -         |
+| Weighted Sum Last Four Hidden       | 95.9     | -         |
+| Concat Last Four Hidden             | 96.1     | -         |
+| Weighted Sum All 12 Layers          | 95.5     | -         |
+
+layer in the output. We use the representation of the first sub-token as the input to the token-level classifier over the NER label set.
+
+To abl

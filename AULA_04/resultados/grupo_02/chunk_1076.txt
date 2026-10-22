@@ -1,0 +1,5 @@
+rme. Gender bias in coreference resolution. arXiv preprint arXiv:1804.09301 , 2018.
+- [RNSS18] Alec Radford, Karthik Narasimhan, Tim Salimans, and Ilya Sutskever. Improving language understanding by generative pre-training, 2018.
+- [Ros12] R.S. Ross. Guide for conducting risk assessments. NIST Special Publication , 2012.
+- [RRBS19] Jonathan S. Rosenfeld, Amir Rosenfeld, Yonatan Belinkov, and Nir Shavit. A constructive prediction of the generalization error across scales, 2019.
+- [RRS20] Adam Rob

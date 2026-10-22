@@ -1,0 +1,9 @@
+r architecture [VSP + 17, LSP + 18]. The high ceiling and low floor for performance on language tasks allows us to study trends over more than seven orders of magnitude in scale.
+
+Throughout we will observe precise power-law scalings for performance as a function of training time, context length, dataset size, model size, and compute budget.
+
+## 1.1 Summary
+
+Our key findings for Transformer language models are are as follows:
+
+2 Here we display predicted compute when using a sufficiently small b

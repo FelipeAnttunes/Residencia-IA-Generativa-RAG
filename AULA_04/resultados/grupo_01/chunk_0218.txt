@@ -1,0 +1,2 @@
+er and Ilya Sutskever. Neural GPUs learn algorithms. In International Conference on Learning Representations (ICLR) , 2016.
+- [18] Nal Kalchbrenner, Lasse Espeholt, Karen Simonyan, Aaron van den Oord,

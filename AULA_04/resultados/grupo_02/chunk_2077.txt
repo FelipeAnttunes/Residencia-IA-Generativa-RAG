@@ -1,0 +1,15 @@
+t) for i in range(start * start, num + 1, start): if sieve[i] is True: sieve[i] = False start += 1
+
+for j in range(end + 1, num + 1): if sieve[j] is True: prime.append(j)
+
+return prime
+
+Description:
+
+## GPT-3 175B completion:
+
+This code is the classic "prime sieve". It generates a list of all the integers that are prime by successively eliminating all the multiples of all the primes up through a given integer. Solution:
+
+We start by defining a function that will generate the list of primes:
+
+def

@@ -1,0 +1,5 @@
+dicated with the dashed line. Line of best fit is a linear model on a log scale with 95% confidence intervals.
+
+<!-- image -->
+
+In each experiment, half of the participants were randomly assigned to q

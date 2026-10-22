@@ -1,0 +1,1 @@
+This is a preliminary analysis and does not reflect all of the model's biases even within the studied categories. Broadly, our analysis indicates that internet-trained models have internet-scale biases; models tend to reflect stereotypes present in their training data. Below we discuss our preliminary findings of bias along the dimensions of gender, race, and religion.

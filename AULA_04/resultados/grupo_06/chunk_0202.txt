@@ -1,0 +1,13 @@
+context to its left. 4
+
+1 https://github.com/tensorflow/tensor2tensor
+
+2 http://nlp.seas.harvard.edu/2018/04/03/attention.html
+
+3
+
+In all cases we set the feed-forward/filter size to be 4 H , i.e., 3072 for the H = 768 and 4096 for the H = 1024 .
+
+4 We note that in the literature the bidirectional Trans-
+
+Input/Output Representations To make BERT handle a variety of down-stream tasks, our input representation is able to unambiguously represent both a single sentence and a pair of sentences (e.g.

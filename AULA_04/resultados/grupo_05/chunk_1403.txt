@@ -1,0 +1,5 @@
+ected post-evaluation, and we believe their impact on the results to be minimal.
+
+## A.3 Prompting: free-response
+
+For each free-response section, we gave the model the free-response question's prompt as a simple instruction-following-style request, and we sampled a response using temperature 0.6. For AP exams, we used the most recent 2022 prompts, which are all publicly-available; for the SAT, we used three prompts - Sample Essay Prompt 1 and Sample Essay Prompt 2 from Test Specifications for t

@@ -1,0 +1,3 @@
+of the task) is important to performing these computations correctly. Nevertheless, one-shot performance is still quite strong, and even zero-shot performance of the full GPT-3 significantly outperforms few-shot learning for all smaller models. All three settings for the full GPT-3 are shown in Table 3.9, and model capacity scaling for all three settings is shown in Appendix H.
+
+Table 3.9: Results on basic arithmetic tasks for GPT-3 175B. { 2,3,4,5 } D { +,-} is 2, 3, 4, and 5 digit addition or

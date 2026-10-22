@@ -1,0 +1,15 @@
+s, Christine McLeavey, Hyeonwoo Noh, Raul Puri, Alec Radford, Aditya Ramesh
+
+## Compute cluster scaling 11
+
+Andrew Cann, Rory Carmichael, Christian Gibson, Henri Roussez, Akila Welihinda
+
+## Distributed training infrastructure 11
+
+Trevor Cai, Yunxing Dai, Chris Hesse, Brandon Houghton, Yongjik Kim, Łukasz Kondraciuk, Hyeonwoo Noh, Mikhail Pavlov, Raul Puri, Nikolas Tezak, Amin Tootoonchian, Tianhao Zheng
+
+## Hardware correctness 11
+
+Oleg Boiko, Trevor Cai, Michael Petrov, Alethea Power
+
+## Data

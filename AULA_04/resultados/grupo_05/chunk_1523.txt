@@ -1,0 +1,3 @@
+called reinforcement learning from human feedback (RLHF), to produce outputs that are preferred by human labelers.[10, 12, 13] Training language models on large text datasets has given rise to capabilities such as few-shot learning[10] and the ability to carry out a wide range of natural language tasks spanning different domains, including question answering, arithmetic, and classification. Fine-tuning has made these models more controllable and useful.
+
+## 1.1 Overview of findings and mitigatio

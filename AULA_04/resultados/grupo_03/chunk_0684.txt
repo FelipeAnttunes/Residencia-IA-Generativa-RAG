@@ -1,0 +1,9 @@
+reductions in toxic output generation while having minimal performance regressions on public NLP datasets.
+
+The authors conclude that fine-tuning with human feedback is a promising direction for aligning language models with human intent.
+
+- User Could you explain the process described in Figure 2?
+- GPT-4 Figure 2 in the InstructGPT paper illustrates the three steps of their method:
+1. Supervised fine-tuning (SFT): They collect demonstration data, which consists of labeler-written prompts and desired output behavior. This data is used to fine-tune GPT-3 with supervised learning.
+2. Reward model (RM) training: They collect comparison data, where a labeler ranks the outputs from several model samples (from best to worst). This data is used to train the reward model.
+3. Reinforcement learning using Proximal Policy Optimization (PPO): They optimize a policy against the reward model using reinforcement learning. For each new prompt sampled from the dataset, the policy generates an output.

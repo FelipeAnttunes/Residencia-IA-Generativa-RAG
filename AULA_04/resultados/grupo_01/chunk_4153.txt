@@ -1,0 +1,3 @@
+of the RM as a scalar reward. We fine-tune the supervised policy to optimize this reward using the PPO algorithm (Schulman et al., 2017).
+
+Steps 2 and 3 can be iterated continuously; more comparison

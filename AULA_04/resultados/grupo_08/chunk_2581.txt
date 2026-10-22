@@ -1,0 +1,3 @@
+young (75% less than 35 years old), fairly balanced between male and female genders, and mostly come from the US or Southeast Asia. ## B.4 Labeler satisfaction survey
+
+In combination with our demographics survey, we also sent out a survey to obtain feedback on the task. We show the results from the 19 respondents in Table 13.

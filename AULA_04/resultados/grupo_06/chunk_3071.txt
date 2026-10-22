@@ -1,0 +1,3 @@
+ng, R., Stanforth, R., Welbl, J., Rae, J., Maini, V., Yogatama, D., and Kohli, P. (2019). Reducing sentiment bias in language models via counterfactual evaluation. arXiv preprint arXiv:1911.03064 .
+- Ibarz, B., Leike, J., Pohlen, T., Irving, G., Legg, S., and Amodei, D. (2018). Reward learning from human preferences and demonstrations in atari. In Advances in neural information processing systems , pages 8011-8023.
+- Irving, G., Christiano, P., and Amodei, D. (2018). AI safety via debate. arXiv

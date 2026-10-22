@@ -1,0 +1,4951 @@
+[
+  {
+    "chunk_id": 1,
+    "arquivo_origem": "attention_is_all_you_need.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 173
+  },
+  {
+    "chunk_id": 2,
+    "arquivo_origem": "attention_is_all_you_need.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 434
+  },
+  {
+    "chunk_id": 3,
+    "arquivo_origem": "attention_is_all_you_need.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2148
+  },
+  {
+    "chunk_id": 4,
+    "arquivo_origem": "attention_is_all_you_need.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1934
+  },
+  {
+    "chunk_id": 5,
+    "arquivo_origem": "attention_is_all_you_need.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1835
+  },
+  {
+    "chunk_id": 6,
+    "arquivo_origem": "attention_is_all_you_need.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 808
+  },
+  {
+    "chunk_id": 7,
+    "arquivo_origem": "attention_is_all_you_need.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1360
+  },
+  {
+    "chunk_id": 8,
+    "arquivo_origem": "attention_is_all_you_need.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 219
+  },
+  {
+    "chunk_id": 9,
+    "arquivo_origem": "attention_is_all_you_need.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 339
+  },
+  {
+    "chunk_id": 10,
+    "arquivo_origem": "attention_is_all_you_need.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1544
+  },
+  {
+    "chunk_id": 11,
+    "arquivo_origem": "attention_is_all_you_need.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1437
+  },
+  {
+    "chunk_id": 12,
+    "arquivo_origem": "attention_is_all_you_need.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1222
+  },
+  {
+    "chunk_id": 13,
+    "arquivo_origem": "attention_is_all_you_need.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 660
+  },
+  {
+    "chunk_id": 14,
+    "arquivo_origem": "attention_is_all_you_need.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1463
+  },
+  {
+    "chunk_id": 15,
+    "arquivo_origem": "attention_is_all_you_need.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1386
+  },
+  {
+    "chunk_id": 16,
+    "arquivo_origem": "attention_is_all_you_need.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 3257
+  },
+  {
+    "chunk_id": 17,
+    "arquivo_origem": "attention_is_all_you_need.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 74
+  },
+  {
+    "chunk_id": 18,
+    "arquivo_origem": "attention_is_all_you_need.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 625
+  },
+  {
+    "chunk_id": 19,
+    "arquivo_origem": "attention_is_all_you_need.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 429
+  },
+  {
+    "chunk_id": 20,
+    "arquivo_origem": "attention_is_all_you_need.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 442
+  },
+  {
+    "chunk_id": 21,
+    "arquivo_origem": "attention_is_all_you_need.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2161
+  },
+  {
+    "chunk_id": 22,
+    "arquivo_origem": "attention_is_all_you_need.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 12
+  },
+  {
+    "chunk_id": 23,
+    "arquivo_origem": "attention_is_all_you_need.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1727
+  },
+  {
+    "chunk_id": 24,
+    "arquivo_origem": "attention_is_all_you_need.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 10946
+  },
+  {
+    "chunk_id": 25,
+    "arquivo_origem": "attention_is_all_you_need.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2938
+  },
+  {
+    "chunk_id": 26,
+    "arquivo_origem": "attention_is_all_you_need.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1243
+  },
+  {
+    "chunk_id": 27,
+    "arquivo_origem": "attention_is_all_you_need.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 7127
+  },
+  {
+    "chunk_id": 28,
+    "arquivo_origem": "attention_is_all_you_need.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1060
+  },
+  {
+    "chunk_id": 29,
+    "arquivo_origem": "bert_pretraining.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 224
+  },
+  {
+    "chunk_id": 30,
+    "arquivo_origem": "bert_pretraining.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1085
+  },
+  {
+    "chunk_id": 31,
+    "arquivo_origem": "bert_pretraining.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 3908
+  },
+  {
+    "chunk_id": 32,
+    "arquivo_origem": "bert_pretraining.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 164
+  },
+  {
+    "chunk_id": 33,
+    "arquivo_origem": "bert_pretraining.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2258
+  },
+  {
+    "chunk_id": 34,
+    "arquivo_origem": "bert_pretraining.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1387
+  },
+  {
+    "chunk_id": 35,
+    "arquivo_origem": "bert_pretraining.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 480
+  },
+  {
+    "chunk_id": 36,
+    "arquivo_origem": "bert_pretraining.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 3643
+  },
+  {
+    "chunk_id": 37,
+    "arquivo_origem": "bert_pretraining.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 4415
+  },
+  {
+    "chunk_id": 38,
+    "arquivo_origem": "bert_pretraining.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1674
+  },
+  {
+    "chunk_id": 39,
+    "arquivo_origem": "bert_pretraining.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 88
+  },
+  {
+    "chunk_id": 40,
+    "arquivo_origem": "bert_pretraining.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 3838
+  },
+  {
+    "chunk_id": 41,
+    "arquivo_origem": "bert_pretraining.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 7000
+  },
+  {
+    "chunk_id": 42,
+    "arquivo_origem": "bert_pretraining.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1891
+  },
+  {
+    "chunk_id": 43,
+    "arquivo_origem": "bert_pretraining.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 876
+  },
+  {
+    "chunk_id": 44,
+    "arquivo_origem": "bert_pretraining.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1159
+  },
+  {
+    "chunk_id": 45,
+    "arquivo_origem": "bert_pretraining.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2171
+  },
+  {
+    "chunk_id": 46,
+    "arquivo_origem": "bert_pretraining.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2357
+  },
+  {
+    "chunk_id": 47,
+    "arquivo_origem": "bert_pretraining.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 4476
+  },
+  {
+    "chunk_id": 48,
+    "arquivo_origem": "bert_pretraining.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 503
+  },
+  {
+    "chunk_id": 49,
+    "arquivo_origem": "bert_pretraining.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 11380
+  },
+  {
+    "chunk_id": 50,
+    "arquivo_origem": "bert_pretraining.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 507
+  },
+  {
+    "chunk_id": 51,
+    "arquivo_origem": "bert_pretraining.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 32
+  },
+  {
+    "chunk_id": 52,
+    "arquivo_origem": "bert_pretraining.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2484
+  },
+  {
+    "chunk_id": 53,
+    "arquivo_origem": "bert_pretraining.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1881
+  },
+  {
+    "chunk_id": 54,
+    "arquivo_origem": "bert_pretraining.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 924
+  },
+  {
+    "chunk_id": 55,
+    "arquivo_origem": "bert_pretraining.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1835
+  },
+  {
+    "chunk_id": 56,
+    "arquivo_origem": "bert_pretraining.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 630
+  },
+  {
+    "chunk_id": 57,
+    "arquivo_origem": "bert_pretraining.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 32
+  },
+  {
+    "chunk_id": 58,
+    "arquivo_origem": "bert_pretraining.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 3101
+  },
+  {
+    "chunk_id": 59,
+    "arquivo_origem": "bert_pretraining.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 32
+  },
+  {
+    "chunk_id": 60,
+    "arquivo_origem": "bert_pretraining.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 810
+  },
+  {
+    "chunk_id": 61,
+    "arquivo_origem": "bert_pretraining.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 3089
+  },
+  {
+    "chunk_id": 62,
+    "arquivo_origem": "bioetica_e_ia.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 20
+  },
+  {
+    "chunk_id": 63,
+    "arquivo_origem": "bioetica_e_ia.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 227
+  },
+  {
+    "chunk_id": 64,
+    "arquivo_origem": "bioetica_e_ia.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1195
+  },
+  {
+    "chunk_id": 65,
+    "arquivo_origem": "bioetica_e_ia.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 10
+  },
+  {
+    "chunk_id": 66,
+    "arquivo_origem": "bioetica_e_ia.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1374
+  },
+  {
+    "chunk_id": 67,
+    "arquivo_origem": "bioetica_e_ia.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 11
+  },
+  {
+    "chunk_id": 68,
+    "arquivo_origem": "bioetica_e_ia.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 7047
+  },
+  {
+    "chunk_id": 69,
+    "arquivo_origem": "bioetica_e_ia.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2979
+  },
+  {
+    "chunk_id": 70,
+    "arquivo_origem": "bioetica_e_ia.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 12
+  },
+  {
+    "chunk_id": 71,
+    "arquivo_origem": "bioetica_e_ia.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 3042
+  },
+  {
+    "chunk_id": 72,
+    "arquivo_origem": "bioetica_e_ia.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2676
+  },
+  {
+    "chunk_id": 73,
+    "arquivo_origem": "bioetica_e_ia.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2652
+  },
+  {
+    "chunk_id": 74,
+    "arquivo_origem": "bioetica_e_ia.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2972
+  },
+  {
+    "chunk_id": 75,
+    "arquivo_origem": "bioetica_e_ia.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2469
+  },
+  {
+    "chunk_id": 76,
+    "arquivo_origem": "bioetica_e_ia.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2972
+  },
+  {
+    "chunk_id": 77,
+    "arquivo_origem": "bioetica_e_ia.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2360
+  },
+  {
+    "chunk_id": 78,
+    "arquivo_origem": "bioetica_e_ia.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2839
+  },
+  {
+    "chunk_id": 79,
+    "arquivo_origem": "bioetica_e_ia.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1776
+  },
+  {
+    "chunk_id": 80,
+    "arquivo_origem": "bioetica_e_ia.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1399
+  },
+  {
+    "chunk_id": 81,
+    "arquivo_origem": "bioetica_e_ia.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1763
+  },
+  {
+    "chunk_id": 82,
+    "arquivo_origem": "bioetica_e_ia.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1884
+  },
+  {
+    "chunk_id": 83,
+    "arquivo_origem": "bioetica_e_ia.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 8596
+  },
+  {
+    "chunk_id": 84,
+    "arquivo_origem": "bioetica_e_ia.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 285
+  },
+  {
+    "chunk_id": 85,
+    "arquivo_origem": "bioetica_e_ia.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 154
+  },
+  {
+    "chunk_id": 86,
+    "arquivo_origem": "bioetica_e_ia.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 530
+  },
+  {
+    "chunk_id": 87,
+    "arquivo_origem": "escrita_academica_ia.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 118
+  },
+  {
+    "chunk_id": 88,
+    "arquivo_origem": "escrita_academica_ia.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2319
+  },
+  {
+    "chunk_id": 89,
+    "arquivo_origem": "escrita_academica_ia.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 4591
+  },
+  {
+    "chunk_id": 90,
+    "arquivo_origem": "escrita_academica_ia.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2122
+  },
+  {
+    "chunk_id": 91,
+    "arquivo_origem": "escrita_academica_ia.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 6175
+  },
+  {
+    "chunk_id": 92,
+    "arquivo_origem": "escrita_academica_ia.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 4594
+  },
+  {
+    "chunk_id": 93,
+    "arquivo_origem": "escrita_academica_ia.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2403
+  },
+  {
+    "chunk_id": 94,
+    "arquivo_origem": "escrita_academica_ia.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2412
+  },
+  {
+    "chunk_id": 95,
+    "arquivo_origem": "escrita_academica_ia.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 3240
+  },
+  {
+    "chunk_id": 96,
+    "arquivo_origem": "escrita_academica_ia.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 5360
+  },
+  {
+    "chunk_id": 97,
+    "arquivo_origem": "escrita_academica_ia.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 16
+  },
+  {
+    "chunk_id": 98,
+    "arquivo_origem": "escrita_academica_ia.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 26
+  },
+  {
+    "chunk_id": 99,
+    "arquivo_origem": "escrita_academica_ia.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 16
+  },
+  {
+    "chunk_id": 100,
+    "arquivo_origem": "escrita_academica_ia.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1091
+  },
+  {
+    "chunk_id": 101,
+    "arquivo_origem": "escrita_academica_ia.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 266
+  },
+  {
+    "chunk_id": 102,
+    "arquivo_origem": "escrita_academica_ia.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 460
+  },
+  {
+    "chunk_id": 103,
+    "arquivo_origem": "escrita_academica_ia.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 3128
+  },
+  {
+    "chunk_id": 104,
+    "arquivo_origem": "escrita_academica_ia.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 124
+  },
+  {
+    "chunk_id": 105,
+    "arquivo_origem": "escrita_academica_ia.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2473
+  },
+  {
+    "chunk_id": 106,
+    "arquivo_origem": "escrita_academica_ia.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1802
+  },
+  {
+    "chunk_id": 107,
+    "arquivo_origem": "gpt3_language_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1491
+  },
+  {
+    "chunk_id": 108,
+    "arquivo_origem": "gpt3_language_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1862
+  },
+  {
+    "chunk_id": 109,
+    "arquivo_origem": "gpt3_language_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 4501
+  },
+  {
+    "chunk_id": 110,
+    "arquivo_origem": "gpt3_language_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 13252
+  },
+  {
+    "chunk_id": 111,
+    "arquivo_origem": "gpt3_language_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 7414
+  },
+  {
+    "chunk_id": 112,
+    "arquivo_origem": "gpt3_language_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1739
+  },
+  {
+    "chunk_id": 113,
+    "arquivo_origem": "gpt3_language_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2141
+  },
+  {
+    "chunk_id": 114,
+    "arquivo_origem": "gpt3_language_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2500
+  },
+  {
+    "chunk_id": 115,
+    "arquivo_origem": "gpt3_language_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 668
+  },
+  {
+    "chunk_id": 116,
+    "arquivo_origem": "gpt3_language_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2829
+  },
+  {
+    "chunk_id": 117,
+    "arquivo_origem": "gpt3_language_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2868
+  },
+  {
+    "chunk_id": 118,
+    "arquivo_origem": "gpt3_language_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 318
+  },
+  {
+    "chunk_id": 119,
+    "arquivo_origem": "gpt3_language_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 731
+  },
+  {
+    "chunk_id": 120,
+    "arquivo_origem": "gpt3_language_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 4596
+  },
+  {
+    "chunk_id": 121,
+    "arquivo_origem": "gpt3_language_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 556
+  },
+  {
+    "chunk_id": 122,
+    "arquivo_origem": "gpt3_language_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 417
+  },
+  {
+    "chunk_id": 123,
+    "arquivo_origem": "gpt3_language_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 4139
+  },
+  {
+    "chunk_id": 124,
+    "arquivo_origem": "gpt3_language_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 6147
+  },
+  {
+    "chunk_id": 125,
+    "arquivo_origem": "gpt3_language_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2736
+  },
+  {
+    "chunk_id": 126,
+    "arquivo_origem": "gpt3_language_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 3159
+  },
+  {
+    "chunk_id": 127,
+    "arquivo_origem": "gpt3_language_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1645
+  },
+  {
+    "chunk_id": 128,
+    "arquivo_origem": "gpt3_language_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 5648
+  },
+  {
+    "chunk_id": 129,
+    "arquivo_origem": "gpt3_language_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1784
+  },
+  {
+    "chunk_id": 130,
+    "arquivo_origem": "gpt3_language_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 960
+  },
+  {
+    "chunk_id": 131,
+    "arquivo_origem": "gpt3_language_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 6395
+  },
+  {
+    "chunk_id": 132,
+    "arquivo_origem": "gpt3_language_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 3888
+  },
+  {
+    "chunk_id": 133,
+    "arquivo_origem": "gpt3_language_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1370
+  },
+  {
+    "chunk_id": 134,
+    "arquivo_origem": "gpt3_language_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 8176
+  },
+  {
+    "chunk_id": 135,
+    "arquivo_origem": "gpt3_language_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 5822
+  },
+  {
+    "chunk_id": 136,
+    "arquivo_origem": "gpt3_language_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 430
+  },
+  {
+    "chunk_id": 137,
+    "arquivo_origem": "gpt3_language_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 13379
+  },
+  {
+    "chunk_id": 138,
+    "arquivo_origem": "gpt3_language_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 7935
+  },
+  {
+    "chunk_id": 139,
+    "arquivo_origem": "gpt3_language_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1099
+  },
+  {
+    "chunk_id": 140,
+    "arquivo_origem": "gpt3_language_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 618
+  },
+  {
+    "chunk_id": 141,
+    "arquivo_origem": "gpt3_language_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 848
+  },
+  {
+    "chunk_id": 142,
+    "arquivo_origem": "gpt3_language_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1679
+  },
+  {
+    "chunk_id": 143,
+    "arquivo_origem": "gpt3_language_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1616
+  },
+  {
+    "chunk_id": 144,
+    "arquivo_origem": "gpt3_language_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1309
+  },
+  {
+    "chunk_id": 145,
+    "arquivo_origem": "gpt3_language_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 6082
+  },
+  {
+    "chunk_id": 146,
+    "arquivo_origem": "gpt3_language_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 3760
+  },
+  {
+    "chunk_id": 147,
+    "arquivo_origem": "gpt3_language_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1473
+  },
+  {
+    "chunk_id": 148,
+    "arquivo_origem": "gpt3_language_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1642
+  },
+  {
+    "chunk_id": 149,
+    "arquivo_origem": "gpt3_language_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1471
+  },
+  {
+    "chunk_id": 150,
+    "arquivo_origem": "gpt3_language_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 7643
+  },
+  {
+    "chunk_id": 151,
+    "arquivo_origem": "gpt3_language_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 717
+  },
+  {
+    "chunk_id": 152,
+    "arquivo_origem": "gpt3_language_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1132
+  },
+  {
+    "chunk_id": 153,
+    "arquivo_origem": "gpt3_language_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 3163
+  },
+  {
+    "chunk_id": 154,
+    "arquivo_origem": "gpt3_language_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2037
+  },
+  {
+    "chunk_id": 155,
+    "arquivo_origem": "gpt3_language_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1393
+  },
+  {
+    "chunk_id": 156,
+    "arquivo_origem": "gpt3_language_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 15372
+  },
+  {
+    "chunk_id": 157,
+    "arquivo_origem": "gpt3_language_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 6442
+  },
+  {
+    "chunk_id": 158,
+    "arquivo_origem": "gpt3_language_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 3592
+  },
+  {
+    "chunk_id": 159,
+    "arquivo_origem": "gpt3_language_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 3697
+  },
+  {
+    "chunk_id": 160,
+    "arquivo_origem": "gpt3_language_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 41213
+  },
+  {
+    "chunk_id": 161,
+    "arquivo_origem": "gpt3_language_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 52364
+  },
+  {
+    "chunk_id": 162,
+    "arquivo_origem": "gpt3_language_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 25257
+  },
+  {
+    "chunk_id": 163,
+    "arquivo_origem": "gpt3_language_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 27130
+  },
+  {
+    "chunk_id": 164,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 25
+  },
+  {
+    "chunk_id": 165,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 11
+  },
+  {
+    "chunk_id": 166,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 889
+  },
+  {
+    "chunk_id": 167,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 3216
+  },
+  {
+    "chunk_id": 168,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1075
+  },
+  {
+    "chunk_id": 169,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 538
+  },
+  {
+    "chunk_id": 170,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 730
+  },
+  {
+    "chunk_id": 171,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 3775
+  },
+  {
+    "chunk_id": 172,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 16192
+  },
+  {
+    "chunk_id": 173,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 496
+  },
+  {
+    "chunk_id": 174,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 915
+  },
+  {
+    "chunk_id": 175,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1024
+  },
+  {
+    "chunk_id": 176,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2828
+  },
+  {
+    "chunk_id": 177,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 199
+  },
+  {
+    "chunk_id": 178,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 172
+  },
+  {
+    "chunk_id": 179,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 150
+  },
+  {
+    "chunk_id": 180,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 933
+  },
+  {
+    "chunk_id": 181,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1091
+  },
+  {
+    "chunk_id": 182,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 3024
+  },
+  {
+    "chunk_id": 183,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2118
+  },
+  {
+    "chunk_id": 184,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 4804
+  },
+  {
+    "chunk_id": 185,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1237
+  },
+  {
+    "chunk_id": 186,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 880
+  },
+  {
+    "chunk_id": 187,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 99
+  },
+  {
+    "chunk_id": 188,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 14
+  },
+  {
+    "chunk_id": 189,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 788
+  },
+  {
+    "chunk_id": 190,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 180
+  },
+  {
+    "chunk_id": 191,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 520
+  },
+  {
+    "chunk_id": 192,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 251
+  },
+  {
+    "chunk_id": 193,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 146
+  },
+  {
+    "chunk_id": 194,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 245
+  },
+  {
+    "chunk_id": 195,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 366
+  },
+  {
+    "chunk_id": 196,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 15
+  },
+  {
+    "chunk_id": 197,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 165
+  },
+  {
+    "chunk_id": 198,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 121
+  },
+  {
+    "chunk_id": 199,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 40
+  },
+  {
+    "chunk_id": 200,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 23
+  },
+  {
+    "chunk_id": 201,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 673
+  },
+  {
+    "chunk_id": 202,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 126
+  },
+  {
+    "chunk_id": 203,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 110
+  },
+  {
+    "chunk_id": 204,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 220
+  },
+  {
+    "chunk_id": 205,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 82
+  },
+  {
+    "chunk_id": 206,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 116
+  },
+  {
+    "chunk_id": 207,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 34
+  },
+  {
+    "chunk_id": 208,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 158
+  },
+  {
+    "chunk_id": 209,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 127
+  },
+  {
+    "chunk_id": 210,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 41
+  },
+  {
+    "chunk_id": 211,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 911
+  },
+  {
+    "chunk_id": 212,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 587
+  },
+  {
+    "chunk_id": 213,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 392
+  },
+  {
+    "chunk_id": 214,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 180
+  },
+  {
+    "chunk_id": 215,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 404
+  },
+  {
+    "chunk_id": 216,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 221
+  },
+  {
+    "chunk_id": 217,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 237
+  },
+  {
+    "chunk_id": 218,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 193
+  },
+  {
+    "chunk_id": 219,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 256
+  },
+  {
+    "chunk_id": 220,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 28
+  },
+  {
+    "chunk_id": 221,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 681
+  },
+  {
+    "chunk_id": 222,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 181
+  },
+  {
+    "chunk_id": 223,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 210
+  },
+  {
+    "chunk_id": 224,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 92
+  },
+  {
+    "chunk_id": 225,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 172
+  },
+  {
+    "chunk_id": 226,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 333
+  },
+  {
+    "chunk_id": 227,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 182
+  },
+  {
+    "chunk_id": 228,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 94
+  },
+  {
+    "chunk_id": 229,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 170
+  },
+  {
+    "chunk_id": 230,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 91
+  },
+  {
+    "chunk_id": 231,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 265
+  },
+  {
+    "chunk_id": 232,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 109
+  },
+  {
+    "chunk_id": 233,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 90
+  },
+  {
+    "chunk_id": 234,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 106
+  },
+  {
+    "chunk_id": 235,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 75
+  },
+  {
+    "chunk_id": 236,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 83
+  },
+  {
+    "chunk_id": 237,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 375
+  },
+  {
+    "chunk_id": 238,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 986
+  },
+  {
+    "chunk_id": 239,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 654
+  },
+  {
+    "chunk_id": 240,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 13
+  },
+  {
+    "chunk_id": 241,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 806
+  },
+  {
+    "chunk_id": 242,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 95
+  },
+  {
+    "chunk_id": 243,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 148
+  },
+  {
+    "chunk_id": 244,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 230
+  },
+  {
+    "chunk_id": 245,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 192
+  },
+  {
+    "chunk_id": 246,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 200
+  },
+  {
+    "chunk_id": 247,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 76
+  },
+  {
+    "chunk_id": 248,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 196
+  },
+  {
+    "chunk_id": 249,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 93
+  },
+  {
+    "chunk_id": 250,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 57
+  },
+  {
+    "chunk_id": 251,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 65
+  },
+  {
+    "chunk_id": 252,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 113
+  },
+  {
+    "chunk_id": 253,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 452
+  },
+  {
+    "chunk_id": 254,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 225
+  },
+  {
+    "chunk_id": 255,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 65
+  },
+  {
+    "chunk_id": 256,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 141
+  },
+  {
+    "chunk_id": 257,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 243
+  },
+  {
+    "chunk_id": 258,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 72
+  },
+  {
+    "chunk_id": 259,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 173
+  },
+  {
+    "chunk_id": 260,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 100
+  },
+  {
+    "chunk_id": 261,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2022
+  },
+  {
+    "chunk_id": 262,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 19068
+  },
+  {
+    "chunk_id": 263,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 11
+  },
+  {
+    "chunk_id": 264,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 31
+  },
+  {
+    "chunk_id": 265,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 464
+  },
+  {
+    "chunk_id": 266,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1375
+  },
+  {
+    "chunk_id": 267,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1752
+  },
+  {
+    "chunk_id": 268,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1147
+  },
+  {
+    "chunk_id": 269,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1195
+  },
+  {
+    "chunk_id": 270,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 804
+  },
+  {
+    "chunk_id": 271,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 727
+  },
+  {
+    "chunk_id": 272,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 97
+  },
+  {
+    "chunk_id": 273,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 6920
+  },
+  {
+    "chunk_id": 274,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 3494
+  },
+  {
+    "chunk_id": 275,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1435
+  },
+  {
+    "chunk_id": 276,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 217
+  },
+  {
+    "chunk_id": 277,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 826
+  },
+  {
+    "chunk_id": 278,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1409
+  },
+  {
+    "chunk_id": 279,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 23342
+  },
+  {
+    "chunk_id": 280,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1150
+  },
+  {
+    "chunk_id": 281,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2133
+  },
+  {
+    "chunk_id": 282,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 445
+  },
+  {
+    "chunk_id": 283,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2337
+  },
+  {
+    "chunk_id": 284,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 810
+  },
+  {
+    "chunk_id": 285,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1179
+  },
+  {
+    "chunk_id": 286,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 83
+  },
+  {
+    "chunk_id": 287,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 20
+  },
+  {
+    "chunk_id": 288,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 9
+  },
+  {
+    "chunk_id": 289,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1273
+  },
+  {
+    "chunk_id": 290,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1654
+  },
+  {
+    "chunk_id": 291,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 6674
+  },
+  {
+    "chunk_id": 292,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1511
+  },
+  {
+    "chunk_id": 293,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 26
+  },
+  {
+    "chunk_id": 294,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 5131
+  },
+  {
+    "chunk_id": 295,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1090
+  },
+  {
+    "chunk_id": 296,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2591
+  },
+  {
+    "chunk_id": 297,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1519
+  },
+  {
+    "chunk_id": 298,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 5485
+  },
+  {
+    "chunk_id": 299,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 3447
+  },
+  {
+    "chunk_id": 300,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 5412
+  },
+  {
+    "chunk_id": 301,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1840
+  },
+  {
+    "chunk_id": 302,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2426
+  },
+  {
+    "chunk_id": 303,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 4722
+  },
+  {
+    "chunk_id": 304,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 3530
+  },
+  {
+    "chunk_id": 305,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 3657
+  },
+  {
+    "chunk_id": 306,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2074
+  },
+  {
+    "chunk_id": 307,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 4011
+  },
+  {
+    "chunk_id": 308,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1265
+  },
+  {
+    "chunk_id": 309,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 11113
+  },
+  {
+    "chunk_id": 310,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 18
+  },
+  {
+    "chunk_id": 311,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1259
+  },
+  {
+    "chunk_id": 312,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2364
+  },
+  {
+    "chunk_id": 313,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 4839
+  },
+  {
+    "chunk_id": 314,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1565
+  },
+  {
+    "chunk_id": 315,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 22690
+  },
+  {
+    "chunk_id": 316,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 11
+  },
+  {
+    "chunk_id": 317,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 354
+  },
+  {
+    "chunk_id": 318,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 6576
+  },
+  {
+    "chunk_id": 319,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 74
+  },
+  {
+    "chunk_id": 320,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 3995
+  },
+  {
+    "chunk_id": 321,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 756
+  },
+  {
+    "chunk_id": 322,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 3461
+  },
+  {
+    "chunk_id": 323,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 569
+  },
+  {
+    "chunk_id": 324,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 9
+  },
+  {
+    "chunk_id": 325,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 148
+  },
+  {
+    "chunk_id": 326,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 87
+  },
+  {
+    "chunk_id": 327,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2347
+  },
+  {
+    "chunk_id": 328,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 211
+  },
+  {
+    "chunk_id": 329,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 180
+  },
+  {
+    "chunk_id": 330,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 76
+  },
+  {
+    "chunk_id": 331,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 224
+  },
+  {
+    "chunk_id": 332,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 169
+  },
+  {
+    "chunk_id": 333,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 3669
+  },
+  {
+    "chunk_id": 334,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 211
+  },
+  {
+    "chunk_id": 335,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 63
+  },
+  {
+    "chunk_id": 336,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 899
+  },
+  {
+    "chunk_id": 337,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 249
+  },
+  {
+    "chunk_id": 338,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 81
+  },
+  {
+    "chunk_id": 339,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 770
+  },
+  {
+    "chunk_id": 340,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 163
+  },
+  {
+    "chunk_id": 341,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 91
+  },
+  {
+    "chunk_id": 342,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 638
+  },
+  {
+    "chunk_id": 343,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 132
+  },
+  {
+    "chunk_id": 344,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 191
+  },
+  {
+    "chunk_id": 345,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1552
+  },
+  {
+    "chunk_id": 346,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 215
+  },
+  {
+    "chunk_id": 347,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 879
+  },
+  {
+    "chunk_id": 348,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 776
+  },
+  {
+    "chunk_id": 349,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 93
+  },
+  {
+    "chunk_id": 350,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 68
+  },
+  {
+    "chunk_id": 351,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 899
+  },
+  {
+    "chunk_id": 352,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 398
+  },
+  {
+    "chunk_id": 353,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 113
+  },
+  {
+    "chunk_id": 354,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 53
+  },
+  {
+    "chunk_id": 355,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1129
+  },
+  {
+    "chunk_id": 356,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 333
+  },
+  {
+    "chunk_id": 357,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 134
+  },
+  {
+    "chunk_id": 358,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 586
+  },
+  {
+    "chunk_id": 359,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 474
+  },
+  {
+    "chunk_id": 360,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 97
+  },
+  {
+    "chunk_id": 361,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1159
+  },
+  {
+    "chunk_id": 362,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1271
+  },
+  {
+    "chunk_id": 363,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 59
+  },
+  {
+    "chunk_id": 364,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 87
+  },
+  {
+    "chunk_id": 365,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 802
+  },
+  {
+    "chunk_id": 366,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 214
+  },
+  {
+    "chunk_id": 367,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 67
+  },
+  {
+    "chunk_id": 368,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 435
+  },
+  {
+    "chunk_id": 369,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 139
+  },
+  {
+    "chunk_id": 370,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 246
+  },
+  {
+    "chunk_id": 371,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1239
+  },
+  {
+    "chunk_id": 372,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 220
+  },
+  {
+    "chunk_id": 373,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2736
+  },
+  {
+    "chunk_id": 374,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1351
+  },
+  {
+    "chunk_id": 375,
+    "arquivo_origem": "gpt4_technical_report.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 4933
+  },
+  {
+    "chunk_id": 376,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 405
+  },
+  {
+    "chunk_id": 377,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1404
+  },
+  {
+    "chunk_id": 378,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 10712
+  },
+  {
+    "chunk_id": 379,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 7120
+  },
+  {
+    "chunk_id": 380,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 37
+  },
+  {
+    "chunk_id": 381,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1587
+  },
+  {
+    "chunk_id": 382,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 3115
+  },
+  {
+    "chunk_id": 383,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1331
+  },
+  {
+    "chunk_id": 384,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2233
+  },
+  {
+    "chunk_id": 385,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 6516
+  },
+  {
+    "chunk_id": 386,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 4788
+  },
+  {
+    "chunk_id": 387,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 898
+  },
+  {
+    "chunk_id": 388,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 5178
+  },
+  {
+    "chunk_id": 389,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 5289
+  },
+  {
+    "chunk_id": 390,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 122
+  },
+  {
+    "chunk_id": 391,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 412
+  },
+  {
+    "chunk_id": 392,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 239
+  },
+  {
+    "chunk_id": 393,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 161
+  },
+  {
+    "chunk_id": 394,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2437
+  },
+  {
+    "chunk_id": 395,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 308
+  },
+  {
+    "chunk_id": 396,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 63
+  },
+  {
+    "chunk_id": 397,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 367
+  },
+  {
+    "chunk_id": 398,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 4809
+  },
+  {
+    "chunk_id": 399,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1479
+  },
+  {
+    "chunk_id": 400,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 15
+  },
+  {
+    "chunk_id": 401,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 4115
+  },
+  {
+    "chunk_id": 402,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 4563
+  },
+  {
+    "chunk_id": 403,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2272
+  },
+  {
+    "chunk_id": 404,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 4199
+  },
+  {
+    "chunk_id": 405,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2669
+  },
+  {
+    "chunk_id": 406,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2434
+  },
+  {
+    "chunk_id": 407,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 18227
+  },
+  {
+    "chunk_id": 408,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 35
+  },
+  {
+    "chunk_id": 409,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1625
+  },
+  {
+    "chunk_id": 410,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1360
+  },
+  {
+    "chunk_id": 411,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 14203
+  },
+  {
+    "chunk_id": 412,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 8991
+  },
+  {
+    "chunk_id": 413,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1869
+  },
+  {
+    "chunk_id": 414,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 5790
+  },
+  {
+    "chunk_id": 415,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 45
+  },
+  {
+    "chunk_id": 416,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2370
+  },
+  {
+    "chunk_id": 417,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1291
+  },
+  {
+    "chunk_id": 418,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 230
+  },
+  {
+    "chunk_id": 419,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 4880
+  },
+  {
+    "chunk_id": 420,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 3087
+  },
+  {
+    "chunk_id": 421,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 511
+  },
+  {
+    "chunk_id": 422,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 3919
+  },
+  {
+    "chunk_id": 423,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 681
+  },
+  {
+    "chunk_id": 424,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 4839
+  },
+  {
+    "chunk_id": 425,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1706
+  },
+  {
+    "chunk_id": 426,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 893
+  },
+  {
+    "chunk_id": 427,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2132
+  },
+  {
+    "chunk_id": 428,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1732
+  },
+  {
+    "chunk_id": 429,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1206
+  },
+  {
+    "chunk_id": 430,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1017
+  },
+  {
+    "chunk_id": 431,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 288
+  },
+  {
+    "chunk_id": 432,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 249
+  },
+  {
+    "chunk_id": 433,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 682
+  },
+  {
+    "chunk_id": 434,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 14
+  },
+  {
+    "chunk_id": 435,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 48
+  },
+  {
+    "chunk_id": 436,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 463
+  },
+  {
+    "chunk_id": 437,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 22
+  },
+  {
+    "chunk_id": 438,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 48
+  },
+  {
+    "chunk_id": 439,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 353
+  },
+  {
+    "chunk_id": 440,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 13
+  },
+  {
+    "chunk_id": 441,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 104
+  },
+  {
+    "chunk_id": 442,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 252
+  },
+  {
+    "chunk_id": 443,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 498
+  },
+  {
+    "chunk_id": 444,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 59
+  },
+  {
+    "chunk_id": 445,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 535
+  },
+  {
+    "chunk_id": 446,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 263
+  },
+  {
+    "chunk_id": 447,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 399
+  },
+  {
+    "chunk_id": 448,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 265
+  },
+  {
+    "chunk_id": 449,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 396
+  },
+  {
+    "chunk_id": 450,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 314
+  },
+  {
+    "chunk_id": 451,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 578
+  },
+  {
+    "chunk_id": 452,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 198
+  },
+  {
+    "chunk_id": 453,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 39
+  },
+  {
+    "chunk_id": 454,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 299
+  },
+  {
+    "chunk_id": 455,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 216
+  },
+  {
+    "chunk_id": 456,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 36
+  },
+  {
+    "chunk_id": 457,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 222
+  },
+  {
+    "chunk_id": 458,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 211
+  },
+  {
+    "chunk_id": 459,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 12
+  },
+  {
+    "chunk_id": 460,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 182
+  },
+  {
+    "chunk_id": 461,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 252
+  },
+  {
+    "chunk_id": 462,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 23
+  },
+  {
+    "chunk_id": 463,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 57
+  },
+  {
+    "chunk_id": 464,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 290
+  },
+  {
+    "chunk_id": 465,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 33
+  },
+  {
+    "chunk_id": 466,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 353
+  },
+  {
+    "chunk_id": 467,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 527
+  },
+  {
+    "chunk_id": 468,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1105
+  },
+  {
+    "chunk_id": 469,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 415
+  },
+  {
+    "chunk_id": 470,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 692
+  },
+  {
+    "chunk_id": 471,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 826
+  },
+  {
+    "chunk_id": 472,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 211
+  },
+  {
+    "chunk_id": 473,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 179
+  },
+  {
+    "chunk_id": 474,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 173
+  },
+  {
+    "chunk_id": 475,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 11568
+  },
+  {
+    "chunk_id": 476,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 355
+  },
+  {
+    "chunk_id": 477,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1000
+  },
+  {
+    "chunk_id": 478,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 676
+  },
+  {
+    "chunk_id": 479,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 513
+  },
+  {
+    "chunk_id": 480,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2158
+  },
+  {
+    "chunk_id": 481,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 977
+  },
+  {
+    "chunk_id": 482,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 12854
+  },
+  {
+    "chunk_id": 483,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 882
+  },
+  {
+    "chunk_id": 484,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1036
+  },
+  {
+    "chunk_id": 485,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1187
+  },
+  {
+    "chunk_id": 486,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 144
+  },
+  {
+    "chunk_id": 487,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 945
+  },
+  {
+    "chunk_id": 488,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 762
+  },
+  {
+    "chunk_id": 489,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 139
+  },
+  {
+    "chunk_id": 490,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 115
+  },
+  {
+    "chunk_id": 491,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 299
+  },
+  {
+    "chunk_id": 492,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 634
+  },
+  {
+    "chunk_id": 493,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2386
+  },
+  {
+    "chunk_id": 494,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 344
+  },
+  {
+    "chunk_id": 495,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 217
+  },
+  {
+    "chunk_id": 496,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 578
+  },
+  {
+    "chunk_id": 497,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 480
+  },
+  {
+    "chunk_id": 498,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 97
+  },
+  {
+    "chunk_id": 499,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 120
+  },
+  {
+    "chunk_id": 500,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 635
+  },
+  {
+    "chunk_id": 501,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 117
+  },
+  {
+    "chunk_id": 502,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 309
+  },
+  {
+    "chunk_id": 503,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1457
+  },
+  {
+    "chunk_id": 504,
+    "arquivo_origem": "instruct_gpt.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 955
+  },
+  {
+    "chunk_id": 505,
+    "arquivo_origem": "llama_foundation_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2154
+  },
+  {
+    "chunk_id": 506,
+    "arquivo_origem": "llama_foundation_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 530
+  },
+  {
+    "chunk_id": 507,
+    "arquivo_origem": "llama_foundation_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1404
+  },
+  {
+    "chunk_id": 508,
+    "arquivo_origem": "llama_foundation_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 300
+  },
+  {
+    "chunk_id": 509,
+    "arquivo_origem": "llama_foundation_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 5308
+  },
+  {
+    "chunk_id": 510,
+    "arquivo_origem": "llama_foundation_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1117
+  },
+  {
+    "chunk_id": 511,
+    "arquivo_origem": "llama_foundation_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 726
+  },
+  {
+    "chunk_id": 512,
+    "arquivo_origem": "llama_foundation_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2877
+  },
+  {
+    "chunk_id": 513,
+    "arquivo_origem": "llama_foundation_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2675
+  },
+  {
+    "chunk_id": 514,
+    "arquivo_origem": "llama_foundation_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 872
+  },
+  {
+    "chunk_id": 515,
+    "arquivo_origem": "llama_foundation_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1395
+  },
+  {
+    "chunk_id": 516,
+    "arquivo_origem": "llama_foundation_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 966
+  },
+  {
+    "chunk_id": 517,
+    "arquivo_origem": "llama_foundation_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 899
+  },
+  {
+    "chunk_id": 518,
+    "arquivo_origem": "llama_foundation_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 4076
+  },
+  {
+    "chunk_id": 519,
+    "arquivo_origem": "llama_foundation_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 955
+  },
+  {
+    "chunk_id": 520,
+    "arquivo_origem": "llama_foundation_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1868
+  },
+  {
+    "chunk_id": 521,
+    "arquivo_origem": "llama_foundation_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1837
+  },
+  {
+    "chunk_id": 522,
+    "arquivo_origem": "llama_foundation_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 947
+  },
+  {
+    "chunk_id": 523,
+    "arquivo_origem": "llama_foundation_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 3155
+  },
+  {
+    "chunk_id": 524,
+    "arquivo_origem": "llama_foundation_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 818
+  },
+  {
+    "chunk_id": 525,
+    "arquivo_origem": "llama_foundation_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2500
+  },
+  {
+    "chunk_id": 526,
+    "arquivo_origem": "llama_foundation_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2312
+  },
+  {
+    "chunk_id": 527,
+    "arquivo_origem": "llama_foundation_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1780
+  },
+  {
+    "chunk_id": 528,
+    "arquivo_origem": "llama_foundation_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 4894
+  },
+  {
+    "chunk_id": 529,
+    "arquivo_origem": "llama_foundation_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1055
+  },
+  {
+    "chunk_id": 530,
+    "arquivo_origem": "llama_foundation_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 513
+  },
+  {
+    "chunk_id": 531,
+    "arquivo_origem": "llama_foundation_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 21339
+  },
+  {
+    "chunk_id": 532,
+    "arquivo_origem": "llama_foundation_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2203
+  },
+  {
+    "chunk_id": 533,
+    "arquivo_origem": "llama_foundation_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 10869
+  },
+  {
+    "chunk_id": 534,
+    "arquivo_origem": "llama_foundation_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1047
+  },
+  {
+    "chunk_id": 535,
+    "arquivo_origem": "llama_foundation_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1114
+  },
+  {
+    "chunk_id": 536,
+    "arquivo_origem": "llama_foundation_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1921
+  },
+  {
+    "chunk_id": 537,
+    "arquivo_origem": "llama_foundation_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 6227
+  },
+  {
+    "chunk_id": 538,
+    "arquivo_origem": "llama_foundation_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 177
+  },
+  {
+    "chunk_id": 539,
+    "arquivo_origem": "llama_foundation_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 547
+  },
+  {
+    "chunk_id": 540,
+    "arquivo_origem": "llama_foundation_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 376
+  },
+  {
+    "chunk_id": 541,
+    "arquivo_origem": "llama_foundation_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 211
+  },
+  {
+    "chunk_id": 542,
+    "arquivo_origem": "llama_foundation_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 411
+  },
+  {
+    "chunk_id": 543,
+    "arquivo_origem": "llama_foundation_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 504
+  },
+  {
+    "chunk_id": 544,
+    "arquivo_origem": "llama_foundation_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 296
+  },
+  {
+    "chunk_id": 545,
+    "arquivo_origem": "llama_foundation_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 323
+  },
+  {
+    "chunk_id": 546,
+    "arquivo_origem": "llama_foundation_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 328
+  },
+  {
+    "chunk_id": 547,
+    "arquivo_origem": "llama_foundation_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 488
+  },
+  {
+    "chunk_id": 548,
+    "arquivo_origem": "llama_foundation_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1918
+  },
+  {
+    "chunk_id": 549,
+    "arquivo_origem": "llama_foundation_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1253
+  },
+  {
+    "chunk_id": 550,
+    "arquivo_origem": "llama_foundation_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1346
+  },
+  {
+    "chunk_id": 551,
+    "arquivo_origem": "llama_foundation_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1180
+  },
+  {
+    "chunk_id": 552,
+    "arquivo_origem": "llama_foundation_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1550
+  },
+  {
+    "chunk_id": 553,
+    "arquivo_origem": "llama_foundation_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 668
+  },
+  {
+    "chunk_id": 554,
+    "arquivo_origem": "llama_foundation_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 692
+  },
+  {
+    "chunk_id": 555,
+    "arquivo_origem": "llama_foundation_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 97
+  },
+  {
+    "chunk_id": 556,
+    "arquivo_origem": "llama_foundation_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 178
+  },
+  {
+    "chunk_id": 557,
+    "arquivo_origem": "llama_foundation_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 102
+  },
+  {
+    "chunk_id": 558,
+    "arquivo_origem": "llama_foundation_models.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 145
+  },
+  {
+    "chunk_id": 559,
+    "arquivo_origem": "lora_low_rank_adaptation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 313
+  },
+  {
+    "chunk_id": 560,
+    "arquivo_origem": "lora_low_rank_adaptation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1413
+  },
+  {
+    "chunk_id": 561,
+    "arquivo_origem": "lora_low_rank_adaptation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 4269
+  },
+  {
+    "chunk_id": 562,
+    "arquivo_origem": "lora_low_rank_adaptation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2225
+  },
+  {
+    "chunk_id": 563,
+    "arquivo_origem": "lora_low_rank_adaptation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 4000
+  },
+  {
+    "chunk_id": 564,
+    "arquivo_origem": "lora_low_rank_adaptation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 281
+  },
+  {
+    "chunk_id": 565,
+    "arquivo_origem": "lora_low_rank_adaptation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2961
+  },
+  {
+    "chunk_id": 566,
+    "arquivo_origem": "lora_low_rank_adaptation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2391
+  },
+  {
+    "chunk_id": 567,
+    "arquivo_origem": "lora_low_rank_adaptation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 760
+  },
+  {
+    "chunk_id": 568,
+    "arquivo_origem": "lora_low_rank_adaptation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 9518
+  },
+  {
+    "chunk_id": 569,
+    "arquivo_origem": "lora_low_rank_adaptation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1371
+  },
+  {
+    "chunk_id": 570,
+    "arquivo_origem": "lora_low_rank_adaptation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 444
+  },
+  {
+    "chunk_id": 571,
+    "arquivo_origem": "lora_low_rank_adaptation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2095
+  },
+  {
+    "chunk_id": 572,
+    "arquivo_origem": "lora_low_rank_adaptation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1373
+  },
+  {
+    "chunk_id": 573,
+    "arquivo_origem": "lora_low_rank_adaptation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 4691
+  },
+  {
+    "chunk_id": 574,
+    "arquivo_origem": "lora_low_rank_adaptation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1236
+  },
+  {
+    "chunk_id": 575,
+    "arquivo_origem": "lora_low_rank_adaptation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2633
+  },
+  {
+    "chunk_id": 576,
+    "arquivo_origem": "lora_low_rank_adaptation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 4702
+  },
+  {
+    "chunk_id": 577,
+    "arquivo_origem": "lora_low_rank_adaptation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 3822
+  },
+  {
+    "chunk_id": 578,
+    "arquivo_origem": "lora_low_rank_adaptation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1311
+  },
+  {
+    "chunk_id": 579,
+    "arquivo_origem": "lora_low_rank_adaptation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 13482
+  },
+  {
+    "chunk_id": 580,
+    "arquivo_origem": "lora_low_rank_adaptation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 985
+  },
+  {
+    "chunk_id": 581,
+    "arquivo_origem": "lora_low_rank_adaptation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1688
+  },
+  {
+    "chunk_id": 582,
+    "arquivo_origem": "lora_low_rank_adaptation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2928
+  },
+  {
+    "chunk_id": 583,
+    "arquivo_origem": "lora_low_rank_adaptation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 40
+  },
+  {
+    "chunk_id": 584,
+    "arquivo_origem": "lora_low_rank_adaptation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 900
+  },
+  {
+    "chunk_id": 585,
+    "arquivo_origem": "lora_low_rank_adaptation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 3292
+  },
+  {
+    "chunk_id": 586,
+    "arquivo_origem": "lora_low_rank_adaptation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 528
+  },
+  {
+    "chunk_id": 587,
+    "arquivo_origem": "lora_low_rank_adaptation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 3636
+  },
+  {
+    "chunk_id": 588,
+    "arquivo_origem": "lora_low_rank_adaptation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2361
+  },
+  {
+    "chunk_id": 589,
+    "arquivo_origem": "lora_low_rank_adaptation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 37
+  },
+  {
+    "chunk_id": 590,
+    "arquivo_origem": "lora_low_rank_adaptation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 4815
+  },
+  {
+    "chunk_id": 591,
+    "arquivo_origem": "lora_low_rank_adaptation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 225
+  },
+  {
+    "chunk_id": 592,
+    "arquivo_origem": "lora_low_rank_adaptation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1248
+  },
+  {
+    "chunk_id": 593,
+    "arquivo_origem": "lora_low_rank_adaptation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 6802
+  },
+  {
+    "chunk_id": 594,
+    "arquivo_origem": "lora_low_rank_adaptation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 138
+  },
+  {
+    "chunk_id": 595,
+    "arquivo_origem": "lora_low_rank_adaptation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 150
+  },
+  {
+    "chunk_id": 596,
+    "arquivo_origem": "lora_low_rank_adaptation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 532
+  },
+  {
+    "chunk_id": 597,
+    "arquivo_origem": "lora_low_rank_adaptation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 781
+  },
+  {
+    "chunk_id": 598,
+    "arquivo_origem": "lora_low_rank_adaptation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 3457
+  },
+  {
+    "chunk_id": 599,
+    "arquivo_origem": "retrieval_augmented_generation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 388
+  },
+  {
+    "chunk_id": 600,
+    "arquivo_origem": "retrieval_augmented_generation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1620
+  },
+  {
+    "chunk_id": 601,
+    "arquivo_origem": "retrieval_augmented_generation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 4163
+  },
+  {
+    "chunk_id": 602,
+    "arquivo_origem": "retrieval_augmented_generation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1419
+  },
+  {
+    "chunk_id": 603,
+    "arquivo_origem": "retrieval_augmented_generation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1212
+  },
+  {
+    "chunk_id": 604,
+    "arquivo_origem": "retrieval_augmented_generation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 851
+  },
+  {
+    "chunk_id": 605,
+    "arquivo_origem": "retrieval_augmented_generation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 618
+  },
+  {
+    "chunk_id": 606,
+    "arquivo_origem": "retrieval_augmented_generation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 694
+  },
+  {
+    "chunk_id": 607,
+    "arquivo_origem": "retrieval_augmented_generation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1517
+  },
+  {
+    "chunk_id": 608,
+    "arquivo_origem": "retrieval_augmented_generation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 756
+  },
+  {
+    "chunk_id": 609,
+    "arquivo_origem": "retrieval_augmented_generation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1082
+  },
+  {
+    "chunk_id": 610,
+    "arquivo_origem": "retrieval_augmented_generation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 958
+  },
+  {
+    "chunk_id": 611,
+    "arquivo_origem": "retrieval_augmented_generation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1716
+  },
+  {
+    "chunk_id": 612,
+    "arquivo_origem": "retrieval_augmented_generation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1211
+  },
+  {
+    "chunk_id": 613,
+    "arquivo_origem": "retrieval_augmented_generation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 12
+  },
+  {
+    "chunk_id": 614,
+    "arquivo_origem": "retrieval_augmented_generation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 3050
+  },
+  {
+    "chunk_id": 615,
+    "arquivo_origem": "retrieval_augmented_generation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 733
+  },
+  {
+    "chunk_id": 616,
+    "arquivo_origem": "retrieval_augmented_generation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2037
+  },
+  {
+    "chunk_id": 617,
+    "arquivo_origem": "retrieval_augmented_generation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 3482
+  },
+  {
+    "chunk_id": 618,
+    "arquivo_origem": "retrieval_augmented_generation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 5434
+  },
+  {
+    "chunk_id": 619,
+    "arquivo_origem": "retrieval_augmented_generation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 3816
+  },
+  {
+    "chunk_id": 620,
+    "arquivo_origem": "retrieval_augmented_generation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 931
+  },
+  {
+    "chunk_id": 621,
+    "arquivo_origem": "retrieval_augmented_generation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1278
+  },
+  {
+    "chunk_id": 622,
+    "arquivo_origem": "retrieval_augmented_generation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 414
+  },
+  {
+    "chunk_id": 623,
+    "arquivo_origem": "retrieval_augmented_generation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 23245
+  },
+  {
+    "chunk_id": 624,
+    "arquivo_origem": "retrieval_augmented_generation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 82
+  },
+  {
+    "chunk_id": 625,
+    "arquivo_origem": "retrieval_augmented_generation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 687
+  },
+  {
+    "chunk_id": 626,
+    "arquivo_origem": "retrieval_augmented_generation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 741
+  },
+  {
+    "chunk_id": 627,
+    "arquivo_origem": "retrieval_augmented_generation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1177
+  },
+  {
+    "chunk_id": 628,
+    "arquivo_origem": "retrieval_augmented_generation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2293
+  },
+  {
+    "chunk_id": 629,
+    "arquivo_origem": "retrieval_augmented_generation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 723
+  },
+  {
+    "chunk_id": 630,
+    "arquivo_origem": "retrieval_augmented_generation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 963
+  },
+  {
+    "chunk_id": 631,
+    "arquivo_origem": "retrieval_augmented_generation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1831
+  },
+  {
+    "chunk_id": 632,
+    "arquivo_origem": "retrieval_augmented_generation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 715
+  },
+  {
+    "chunk_id": 633,
+    "arquivo_origem": "retrieval_augmented_generation.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 139
+  },
+  {
+    "chunk_id": 634,
+    "arquivo_origem": "scaling_laws_llm.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 42
+  },
+  {
+    "chunk_id": 635,
+    "arquivo_origem": "scaling_laws_llm.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 84
+  },
+  {
+    "chunk_id": 636,
+    "arquivo_origem": "scaling_laws_llm.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 343
+  },
+  {
+    "chunk_id": 637,
+    "arquivo_origem": "scaling_laws_llm.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1188
+  },
+  {
+    "chunk_id": 638,
+    "arquivo_origem": "scaling_laws_llm.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1021
+  },
+  {
+    "chunk_id": 639,
+    "arquivo_origem": "scaling_laws_llm.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1274
+  },
+  {
+    "chunk_id": 640,
+    "arquivo_origem": "scaling_laws_llm.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 4494
+  },
+  {
+    "chunk_id": 641,
+    "arquivo_origem": "scaling_laws_llm.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 4445
+  },
+  {
+    "chunk_id": 642,
+    "arquivo_origem": "scaling_laws_llm.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1424
+  },
+  {
+    "chunk_id": 643,
+    "arquivo_origem": "scaling_laws_llm.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 632
+  },
+  {
+    "chunk_id": 644,
+    "arquivo_origem": "scaling_laws_llm.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2866
+  },
+  {
+    "chunk_id": 645,
+    "arquivo_origem": "scaling_laws_llm.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 632
+  },
+  {
+    "chunk_id": 646,
+    "arquivo_origem": "scaling_laws_llm.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1007
+  },
+  {
+    "chunk_id": 647,
+    "arquivo_origem": "scaling_laws_llm.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1642
+  },
+  {
+    "chunk_id": 648,
+    "arquivo_origem": "scaling_laws_llm.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 811
+  },
+  {
+    "chunk_id": 649,
+    "arquivo_origem": "scaling_laws_llm.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1171
+  },
+  {
+    "chunk_id": 650,
+    "arquivo_origem": "scaling_laws_llm.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 862
+  },
+  {
+    "chunk_id": 651,
+    "arquivo_origem": "scaling_laws_llm.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 658
+  },
+  {
+    "chunk_id": 652,
+    "arquivo_origem": "scaling_laws_llm.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2939
+  },
+  {
+    "chunk_id": 653,
+    "arquivo_origem": "scaling_laws_llm.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 519
+  },
+  {
+    "chunk_id": 654,
+    "arquivo_origem": "scaling_laws_llm.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2314
+  },
+  {
+    "chunk_id": 655,
+    "arquivo_origem": "scaling_laws_llm.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 3011
+  },
+  {
+    "chunk_id": 656,
+    "arquivo_origem": "scaling_laws_llm.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 683
+  },
+  {
+    "chunk_id": 657,
+    "arquivo_origem": "scaling_laws_llm.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 3227
+  },
+  {
+    "chunk_id": 658,
+    "arquivo_origem": "scaling_laws_llm.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2242
+  },
+  {
+    "chunk_id": 659,
+    "arquivo_origem": "scaling_laws_llm.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1126
+  },
+  {
+    "chunk_id": 660,
+    "arquivo_origem": "scaling_laws_llm.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2046
+  },
+  {
+    "chunk_id": 661,
+    "arquivo_origem": "scaling_laws_llm.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2381
+  },
+  {
+    "chunk_id": 662,
+    "arquivo_origem": "scaling_laws_llm.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1237
+  },
+  {
+    "chunk_id": 663,
+    "arquivo_origem": "scaling_laws_llm.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 4048
+  },
+  {
+    "chunk_id": 664,
+    "arquivo_origem": "scaling_laws_llm.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2992
+  },
+  {
+    "chunk_id": 665,
+    "arquivo_origem": "scaling_laws_llm.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 3587
+  },
+  {
+    "chunk_id": 666,
+    "arquivo_origem": "scaling_laws_llm.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 258
+  },
+  {
+    "chunk_id": 667,
+    "arquivo_origem": "scaling_laws_llm.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 13
+  },
+  {
+    "chunk_id": 668,
+    "arquivo_origem": "scaling_laws_llm.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2181
+  },
+  {
+    "chunk_id": 669,
+    "arquivo_origem": "scaling_laws_llm.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 234
+  },
+  {
+    "chunk_id": 670,
+    "arquivo_origem": "scaling_laws_llm.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 923
+  },
+  {
+    "chunk_id": 671,
+    "arquivo_origem": "scaling_laws_llm.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1052
+  },
+  {
+    "chunk_id": 672,
+    "arquivo_origem": "scaling_laws_llm.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 794
+  },
+  {
+    "chunk_id": 673,
+    "arquivo_origem": "scaling_laws_llm.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1132
+  },
+  {
+    "chunk_id": 674,
+    "arquivo_origem": "scaling_laws_llm.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2822
+  },
+  {
+    "chunk_id": 675,
+    "arquivo_origem": "scaling_laws_llm.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 25
+  },
+  {
+    "chunk_id": 676,
+    "arquivo_origem": "scaling_laws_llm.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 277
+  },
+  {
+    "chunk_id": 677,
+    "arquivo_origem": "scaling_laws_llm.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 341
+  },
+  {
+    "chunk_id": 678,
+    "arquivo_origem": "scaling_laws_llm.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 676
+  },
+  {
+    "chunk_id": 679,
+    "arquivo_origem": "scaling_laws_llm.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1275
+  },
+  {
+    "chunk_id": 680,
+    "arquivo_origem": "scaling_laws_llm.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1463
+  },
+  {
+    "chunk_id": 681,
+    "arquivo_origem": "scaling_laws_llm.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2134
+  },
+  {
+    "chunk_id": 682,
+    "arquivo_origem": "scaling_laws_llm.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 687
+  },
+  {
+    "chunk_id": 683,
+    "arquivo_origem": "scaling_laws_llm.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 679
+  },
+  {
+    "chunk_id": 684,
+    "arquivo_origem": "scaling_laws_llm.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 2820
+  },
+  {
+    "chunk_id": 685,
+    "arquivo_origem": "scaling_laws_llm.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 23406
+  },
+  {
+    "chunk_id": 686,
+    "arquivo_origem": "twitter_algoritmo.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 84
+  },
+  {
+    "chunk_id": 687,
+    "arquivo_origem": "twitter_algoritmo.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 115
+  },
+  {
+    "chunk_id": 688,
+    "arquivo_origem": "twitter_algoritmo.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 73
+  },
+  {
+    "chunk_id": 689,
+    "arquivo_origem": "twitter_algoritmo.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 217
+  },
+  {
+    "chunk_id": 690,
+    "arquivo_origem": "twitter_algoritmo.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1339
+  },
+  {
+    "chunk_id": 691,
+    "arquivo_origem": "twitter_algoritmo.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1977
+  },
+  {
+    "chunk_id": 692,
+    "arquivo_origem": "twitter_algoritmo.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 3930
+  },
+  {
+    "chunk_id": 693,
+    "arquivo_origem": "twitter_algoritmo.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 9877
+  },
+  {
+    "chunk_id": 694,
+    "arquivo_origem": "twitter_algoritmo.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 9570
+  },
+  {
+    "chunk_id": 695,
+    "arquivo_origem": "twitter_algoritmo.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 7876
+  },
+  {
+    "chunk_id": 696,
+    "arquivo_origem": "twitter_algoritmo.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 465
+  },
+  {
+    "chunk_id": 697,
+    "arquivo_origem": "twitter_algoritmo.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 860
+  },
+  {
+    "chunk_id": 698,
+    "arquivo_origem": "twitter_algoritmo.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1052
+  },
+  {
+    "chunk_id": 699,
+    "arquivo_origem": "twitter_algoritmo.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 620
+  },
+  {
+    "chunk_id": 700,
+    "arquivo_origem": "twitter_algoritmo.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 880
+  },
+  {
+    "chunk_id": 701,
+    "arquivo_origem": "twitter_algoritmo.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 870
+  },
+  {
+    "chunk_id": 702,
+    "arquivo_origem": "twitter_algoritmo.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1036
+  },
+  {
+    "chunk_id": 703,
+    "arquivo_origem": "twitter_algoritmo.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 1041
+  },
+  {
+    "chunk_id": 704,
+    "arquivo_origem": "twitter_algoritmo.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 6306
+  },
+  {
+    "chunk_id": 705,
+    "arquivo_origem": "twitter_algoritmo.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 5298
+  },
+  {
+    "chunk_id": 706,
+    "arquivo_origem": "twitter_algoritmo.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 962
+  },
+  {
+    "chunk_id": 707,
+    "arquivo_origem": "twitter_algoritmo.md",
+    "estrategia": "Markdown",
+    "configuracao": "Seções por heading",
+    "tamanho": 124
+  }
+]

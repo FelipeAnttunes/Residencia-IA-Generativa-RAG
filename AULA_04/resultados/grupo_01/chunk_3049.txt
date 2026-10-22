@@ -1,0 +1,1 @@
+e-response section scores into overall scores using the best available approximations of the real methodologies: for the SAT, we converted multiplechoice scores into scaled scores using the score calc

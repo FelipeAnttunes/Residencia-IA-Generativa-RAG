@@ -1,0 +1,3 @@
+deia  técnica  fundamental,  a arquitetura aberta de redes (Martino, 2015, p. 82), ou seja, a escolha de uma tecnologia específica  da  rede  não  seria  ditada  pela  arquitetura  da  rede,  mas  poderia  antes  ser definida por um fornecedor, e em seguida essa rede poderia interligar-se a outras.
+
+5   Essa  dinâmica  é  bastante  presente  nas school  hackings ,  onde,  principalmente  nos  EUA,  jovens programadores montam  casas em  que passam a trabalhar em softwares e compartilham conhecim

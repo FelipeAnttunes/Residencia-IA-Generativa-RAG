@@ -1,0 +1,5 @@
+n examples, utilizing just the question, context, or equivalent data while ignoring answer, response, or equivalent data. In some cases, the multiple-choice options are also excluded. These exclusions may lead to an increase in false positives.
+
+The RLHF post-training dataset is vastly smaller than the pretraining set and unlikely to have any particular question contaminated. However we did not check explicitly.
+
+As can be seen in tables 9 and 10, contamination overall has very little effect on

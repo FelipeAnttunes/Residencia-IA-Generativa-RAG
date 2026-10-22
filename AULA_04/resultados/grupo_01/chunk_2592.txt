@@ -1,0 +1,2 @@
+neural networks from simulation to the real world. In 2017 IEEE/RSJ international conference on intelligent robots and systems (IROS) , pages 23-30. IEEE, 2017.
+- [TL05] Peter D. Turney and Michael L

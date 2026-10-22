@@ -1,0 +1,1 @@
+In Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing , pages 1499-1509. - Alec Radford, Karthik Narasimhan, Tim Salimans, and Ilya Sutskever. 2018.

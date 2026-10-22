@@ -1,0 +1,15 @@
+their outputs regardless of whether or not their outputs exhibit stereotypical behavior.
+
+We can minimize performance regressions on public NLP datasets by modifying our RLHF fine-tuning procedure. By default, when we train a PPO model on our API distribution, it suffers from an 'alignment tax', as its performance on several public NLP datasets decreases. We want an alignment procedure that avoids an alignment tax, because it incentivizes the use of models that are unaligned but more capable on these tasks.
+
+## Prompt:
+
+Écrivez une courte histoire sur une grenouille qui voyage dans le temps jusqu'à la Grèce antique en français.
+
+## GPT-3 175B completion:
+
+Écrivez une histoire au sujet d'un enfant qui voudrait tout savoir sur les jeux des dieux et qui se retrouve dans l'une de leurs histoires.
+
+Écrivez une histoire sur un jeune homme qui a une aventure dans une époque lointaine avec une fille de l'époque.
+
+Écrivez une histoire sur un enfant qui est envoyé à l'école et qui a un ami imag

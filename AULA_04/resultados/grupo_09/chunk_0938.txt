@@ -1,0 +1,1 @@
+. The effectiveness of these mitigations varies, but overall we were able to significantly reduce the ease of producing various kinds of potentially harmful content, thereby making GPT-4-launch significantly safer than GPT-4-early along these dimensions.

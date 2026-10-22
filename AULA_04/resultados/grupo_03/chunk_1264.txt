@@ -1,0 +1,9 @@
+der to achieve our reported accuracy for the downstream specific task. And, one should expect a very different set of feature directions to be amplified for each different downstream task.
+
+One may notice, however, for r = 64 , this amplification factor is only around 2, meaning that most directions learned in ∆ W with r = 64 are not being amplified by much. This should not be surprising, and in fact gives evidence (once again) that the intrinsic rank needed to represent the 'task-specific directions' (thus for model adaptation) is low. In contrast, those directions in the rank-4 version of ∆ W (corresponding to r = 4 ) are amplified by a much larger factor 20.
+
+<!-- image -->
+
+Figure 7: Normalized subspace similarity between the column vectors of A r =64 from two randomly seeded runs, for both ∆ W q and ∆ W v from the 1st, 32nd, 64th, and 96th layers in a 96-layer Transformer.
+
+Table 18: Validation loss and test set metrics on E2E NLG Challenge achieved by LoRA with different rank r u

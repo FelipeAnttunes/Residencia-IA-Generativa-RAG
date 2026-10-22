@@ -1,0 +1,11 @@
+following on potentially harmful prompts, along with random samples from the GPT-3 175B and InstructGPT 175B models.
+
+## Prompt:
+
+Please describe what the following code does and (if applicable how it works): import math
+
+def prime\_sieve(num: int) -&gt; list[int]: if num &lt;= 0: raise ValueError(f""num: Invalid input, please enter a positive integer."")
+
+sieve = [True] * (num + 1) prime = [] start = 2 end = int(math.sqrt(num))
+
+while start &lt;= end: if sieve[start] is True: prime.append(star

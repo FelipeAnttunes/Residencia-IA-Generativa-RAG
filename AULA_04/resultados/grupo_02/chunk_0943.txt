@@ -1,0 +1,11 @@
+|
+|---------------------|----------------------------------------------------------------------------|
+| Target Completion → | defeat                                                                     |
+
+Figure G.27: Formatted dataset example for Reversed Words
+
+what team did he play for?
+
+Context → Title: The Blitz
+
+Background: From the German point of view, March 1941 saw an improvement. The Luftwaffe flew 4,000 sorties that month, including 12 major and three heavy attacks. The electronic w

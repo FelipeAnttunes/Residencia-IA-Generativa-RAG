@@ -1,0 +1,2 @@
+, Tom B. Brown, Benjamin Chess, Rewon Child, Scott Gray, Alec Radford, Jeffrey Wu, and Dario Amodei. Scaling laws for neural language models, 2020.
+- [KPR + 19] Tom Kwiatkowski, Jennimaria Palomaki, O

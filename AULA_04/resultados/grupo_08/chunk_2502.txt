@@ -1,0 +1,5 @@
+Fine-tuning language models from human preferences. arXiv preprint arXiv:1909.08593 . ## A Additional prompt data details
+
+## A.1 Labeler-written prompts
+
+We first give slightly more details on our prompt boostrapping process.

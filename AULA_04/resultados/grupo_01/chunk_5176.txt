@@ -1,0 +1,4 @@
+ion hyper-parameters.
+
+| params   |   dimension |   n heads |   n layers | learning rate   | batch size   | n tokens   |
+|----------|-------------|-----------|------------|-----------------|----------

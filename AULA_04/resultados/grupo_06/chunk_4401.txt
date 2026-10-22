@@ -1,0 +1,9 @@
+ach for RAG-Sequence models, as Thorough Decoding did not improve performance.
+
+## B Human Evaluation
+
+Figure 4: Annotation interface for human evaluation of factuality. A pop-out for detailed instructions and a worked example appear when clicking "view tool guide".
+
+<!-- image -->
+
+Figure 4 shows the user interface for human evaluation. To avoid any biases for screen position, which model corresponded to sentence A and sentence B was randomly selected for each example. Annotators were encourage

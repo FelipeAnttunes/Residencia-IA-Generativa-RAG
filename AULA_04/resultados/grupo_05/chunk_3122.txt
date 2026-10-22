@@ -1,0 +1,6 @@
+teps, simultaneously       |   5 |
+|   5 | Weak dependence of performance on hyperparameter tuning . . . . . . . . . . . . . . .           |   8 |
+|   6 | Comparison of performance trend when including or excluding embeddings . . . . . . .            |   8 |
+|   7 | LSTM and Transformer performance comparison . . . . . . . . . . . . . . . . . . . . .           |   9 |
+|   8 | Generalization to other test datasets . . . . . . . . . . . . . . . . . . . . . . . . . . . .   |  10 |
+|   9 | Universal

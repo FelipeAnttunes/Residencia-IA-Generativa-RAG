@@ -1,0 +1,14 @@
+| QA, closed     |    1398 |    325 |   426 |     5 |    68 |   166 |   346 |  2032 |
+| QA, open       |    6262 |     89 |   193 |     1 |    10 |    18 |    77 |  1935 |
+| Rewrite        |    3168 |    183 |   237 |     4 |    52 |    99 |   213 |  1887 |
+| Summarization  |    1962 |    424 |   395 |     6 |   136 |   284 |   607 |  1954 |
+| Other          |    1767 |    180 |   286 |     1 |    20 |    72 |   188 |  1937 |
+
+Table 11: Prompt and demonstration lengths
+
+| Prompt source   | Measurement   |   Count |   Mean |   Std |   Min |   25% |   50% |   75% |   Max |
+|-----------------|---------------|---------|--------|-------|-------|-------|-------|-------|-------|
+| Contractor      | prompt length |   12845 |    437 |   441 |     5 |    42 |   324 |   673 |  2048 |
+| Contractor      | demo length   |   12845 |     38 |    76 |     1 |     9 |    18 |    41 |  2048 |
+| Customer        | prompt length |    1533 |    153 |   232 |     1 |    19 |    67 |   186 |  1937 |
+| Customer

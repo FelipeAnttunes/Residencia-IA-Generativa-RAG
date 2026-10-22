@@ -1,0 +1,3 @@
+a pretrained GPT-3 model on this data using supervised learning.
+
+Step 2: Collect comparison data, and train a reward model. Wecollect a dataset of comparisons between model outputs, where labelers i

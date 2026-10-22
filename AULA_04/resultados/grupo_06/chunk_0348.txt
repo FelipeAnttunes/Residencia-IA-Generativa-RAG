@@ -1,0 +1,15 @@
+x B; and
+- Additional ablation studies are presented in Appendix C.
+
+We present additional ablation studies for BERT including:
+
+- -Effect of Number of Training Steps; and
+- -Ablation for Different Masking Procedures.
+
+## A Additional Details for BERT
+
+## A.1 Illustration of the Pre-training Tasks
+
+We provide examples of the pre-training tasks in the following.
+
+Masked LM and the Masking Procedure Assuming the unlabeled sentence is my dog is hairy , and during the random masking procedure we cho

@@ -1,0 +1,2 @@
+uistics , 19(2):313-330, 1993.
+- [26] David McClosky, Eugene Charniak, and Mark Johnson. Effective self-training for parsing. In Proceedings of the Human Language Technology Conference of the NAACL, M

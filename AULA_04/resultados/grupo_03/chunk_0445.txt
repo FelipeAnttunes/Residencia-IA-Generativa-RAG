@@ -1,0 +1,11 @@
+|                  |      |
+
+## G Details of Task Phrasing and Specifications
+
+The following figures illustrate the formatting and phrasing of all the tasks included in the paper. All data comes from the ground truth datasets in this section, and no samples from GPT-3 are included here.
+
+| Article:                                                                                        |
+|-------------------------------------------------------------------------------------------------|
+| Q: What shouldn't you do when talking about sports with colleagues from another country?        |
+| A: Criticizing the sports of your colleagues' country.                                          |
+| Q: Which is typically a friendly topic in most places according to the

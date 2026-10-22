@@ -1,0 +1,5 @@
+ise, fully connected layers for both the encoder and decoder, shown in the left and right halves of Figure 1, respectively.
+
+## 3.1 Encoder and Decoder Stacks
+
+Encoder: The encoder is composed of a st

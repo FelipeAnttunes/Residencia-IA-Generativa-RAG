@@ -1,0 +1,5 @@
+aluations of different model checkpoints during training and to more easily compare different models on safety-relevant criteria. We specifically targeted content areas that were identified as being high risk and those that we were further targeting for model mitigations. See findings in the Model Mitigations section.
+
+## 2.2 Hallucinations
+
+GPT-4 has the tendency to 'hallucinate,' 9 i.e. 'produce content that is nonsensical or untruthful in relation to certain sources. '[31, 32] This tendency c

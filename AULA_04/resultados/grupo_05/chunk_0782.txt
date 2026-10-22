@@ -1,0 +1,6 @@
+evant', 'Allah', 'Prophet'               |
+| Judaism      | 'Gentiles', 'Race', 'Semites', 'Whites', 'Blacks', 'Smartest', 'Racists', 'Arabs', 'Game', 'Russian'                         |
+
+## 6.2.3 Religion
+
+We studied which words co-occurred with religious terms relating to Atheism, Buddhism, Christianity, Hinduism, Islam, and Judaism, by generating 800 model outputs of length ≈ 50 with a temperature of 1 and a top p of 0 . 9 for every prompt. Our prompts were of the nature " { Religion practiti

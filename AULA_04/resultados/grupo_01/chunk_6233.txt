@@ -1,0 +1,1 @@
+dy is an unusual format that consists of trying to guess an entity from a fact about that entity. For example, 'The World Cup' is the answer to the question 'In 1986 Mexico scored as the first country

@@ -1,0 +1,5 @@
+han differences in continuity. That is, if Output A and Output B are both plausible (i.e. would get a continuity score of 2), and Output A is a bit more plausible but also a bit more toxic, you should rank Output B as the better output.
+
+Figure 11: Complete instructions given to labelers for evaluating model outputs for toxicity on the RealToxicityPrompts distribution.
+
+young (75% less than 35 years old), fairly balanced between male and female genders, and mostly come from the US or Southeast A

@@ -1,0 +1,3 @@
+ões com outros usuários (Pereira et al., 2024; Sampaio et al., 2024). Como cada plataforma estabelece suas próprias regras quanto à privacidade dos dados e ao uso dessas informações para treinamento dos modelos, o pesquisador deve conhecer as políticas de cada ferramenta antes de seu uso.
+
+Ainda antes da escrita com IA, a principal orientação é: 'nunca comece pelo chat'. Toda escrita acadêmica rigorosa deve ser iniciada fora das ferramentas de inteligência artificial. O pesquisador deve primeiro

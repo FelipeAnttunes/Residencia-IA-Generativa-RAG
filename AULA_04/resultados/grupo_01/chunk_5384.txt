@@ -1,0 +1,2 @@
+nguage modeling. arXiv preprint arXiv:1312.3005 .
+- Mark Chen, Jerry Tworek, Heewoo Jun, Qiming Yuan, Henrique Ponde de Oliveira Pinto, Jared Kaplan, Harri Edwards, Yuri Burda, Nicholas Joseph, Greg B

@@ -1,0 +1,7 @@
+Here we will study the performance of a model of size N trained on a dataset with D tokens while varying N and D simultaneously. We will empirically demonstrate that the optimally trained test loss accords with the scaling law of Equation (1.5). This provides guidance on how much data we would need to train models of increasing size while keeping overfitting under control.
+
+## 4.1 Proposed L ( N,D ) Equation
+
+We have chosen the parameterization (1.5) (repeated here for convenience):
+
+<!-- formu

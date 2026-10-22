@@ -1,0 +1,6 @@
+he national US average of 0.385 kg CO 2 e per KWh.
+
+|            | GPU Type   | GPU Power consumption   |   GPU-hours | Total power consumption   |   Carbon emitted (tCO 2 eq) |
+|------------|------------|-------------------------|-------------|---------------------------|-----------------------------|
+| OPT-175B   | A100-80GB  | 400W                    |     809,472 | 356MWh                    |                         137 |
+| BLOOM-175B | A100-80GB  | 400W                    |   1,082,880 | 47

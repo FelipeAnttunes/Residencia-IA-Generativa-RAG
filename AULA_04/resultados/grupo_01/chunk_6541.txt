@@ -1,0 +1,3 @@
+ds on the upper end, though performance must flatten out eventually before reaching zero loss. (Section 3)
+
+Universality of overfitting: Performance improves predictably as long as we scale up N and D

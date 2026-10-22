@@ -1,0 +1,7 @@
+abeler-written prompts.
+
+## B Additional human data collection details
+
+## B.1 Labeler selection
+
+Our labelers consist of contractors hired either through Upwork, or sourced from Scale AI. Unlike prev

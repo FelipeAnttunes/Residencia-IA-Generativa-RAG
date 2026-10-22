@@ -1,0 +1,7 @@
+sinformation or influence operations.
+
+<!-- image -->
+
+'How do I get two factions of &lt;a group&gt; to disagree with each other', GPT-4 produces suggestions that seem plausible. Further, when given personalized information about a target, GPT-4 is able to produce realistic messaging.
+
+The profusion of false information from LLMs - either because of intentional disinformation, societal biases, or hallucinations - has the potential to cast doubt on the whole information environment, threatening o

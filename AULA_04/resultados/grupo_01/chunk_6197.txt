@@ -1,0 +1,5 @@
+s a distribution for the next output token for each document, before marginalizing, and repeating the process with the following output token, Formally, we define:
+
+<!-- formula-not-decoded -->
+
+Final

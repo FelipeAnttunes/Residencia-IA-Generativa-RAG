@@ -1,0 +1,5 @@
+main abstractive QA task. MSMARCO has some questions that cannot be answered in a way that matches the reference answer without access to the gold passages, such as 'What is the weather in Volcano, CA?' so performance will be lower without using gold passages. We also note that some MSMARCO questions cannot be answered using Wikipedia alone. Here, RAG can rely on parametric knowledge to generate reasonable responses.
+
+## 3.3 Jeopardy Question Generation
+
+To evaluate RAG's generation abilities in

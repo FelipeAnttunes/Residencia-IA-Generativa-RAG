@@ -1,0 +1,3 @@
+Models Risks Marginalizing Minority Voices,' Apr. 2021.
+- [36] L. Dixon, J. Li, J. Sorensen, N. Thain, and L. Vasserman, 'Measuring and Mitigating Unintended Bias in Text Classification,' in Proceedings of the 2018 AAAI/ACM Conference on AI, Ethics, and Society , AIES '18, (New York, NY, USA), pp. 67-73, Association for Computing Machinery, Dec. 2018.
+- [37] T. Markov, C. Zhang, S. Agarwal, T. Eloundou, T. Lee, S. Adler, A. Jiang, and L. Weng, 'A Holistic Approach to Undesired Content Detection

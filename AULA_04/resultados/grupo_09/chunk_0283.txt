@@ -1,0 +1,7 @@
+Rafael Cardoso Sampaio (cardososampaio@gmail.com) é professor permanente do programa de Pós-graduação em Ciência Política (UFPR). Pesquisador do Instituto Nacional de Ciência e Tecnologia Transformações da Participação, do Associativismo e do Confronto Político (INCT Participa). Bolsista produtividade do CNPq.
+
+## Referências
+
+- Bai, S., Gonda, D.E. &amp; Hew, K.F. (2024) Write-curate-verify: a case study of leveraging generative AI for scenario writing in scenario-based learning. IEEE Transactions on Learning Technologies , 17, pp. 1301-1312. DOI
+- Floridi, L. (2025) Distant writing: Literary production in the age of artificial intelligence. Minds and Machines , 35(3), 30. DOI
+- Jin, F., Sun, L. &amp; Pan, Y., et al. (2025) High heels, compass, spider-man, or drug? Metaphor analysis of generative artificial intelligence in academic writing. Computers &amp; Education , 228, 105248. DOI

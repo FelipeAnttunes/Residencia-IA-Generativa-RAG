@@ -1,0 +1,1 @@
+Table 2: Model sizes, architectures, and optimization hyper-parameters.

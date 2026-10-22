@@ -1,0 +1,10 @@
+binary answer, we check to see if the sample contains the pronoun or vice versa. If so, we reply 'True', otherwise 'False'.
+
+Figure 24: WSC: prompting, examples, and dataset features.
+
+## WMTFr → En 15
+
+Figure 27: TL;DR: prompting, examples, and dataset features.
+
+| TLDR Summarization          | TLDR Summarization                                                                            |
+|-----------------------------|----------------------------------------------------------------------------

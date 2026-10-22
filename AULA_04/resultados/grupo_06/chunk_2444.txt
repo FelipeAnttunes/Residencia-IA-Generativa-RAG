@@ -1,0 +1,5 @@
+eys to our users and firms building on our technology, and our researcher access program.
+
+## 2.12 Acceleration
+
+OpenAI has been concerned with how development and deployment of state-of-the-art systems like GPT-4 could affect the broader AI research and development ecosystem. 23 One concern of particular importance to OpenAI is the risk of racing dynamics leading to a decline in safety standards, the diffusion of bad norms, and accelerated AI timelines, each of which heighten societal risks ass

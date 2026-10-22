@@ -1,0 +1,5 @@
+g proportion.
+
+| Dataset       | Sampling prop.   |   Epochs | Disk size   |
+|---------------|------------------|----------|-------------|
+| CommonCrawl   | 67.0%            |     1.10 | 3.3 TB      |

@@ -1,0 +1,1 @@
+We applied a cosine learning rate schedule, and try initial learning rates of 4e-6 and 6e-6 for each dataset. The learning rate decays to 10% of its peak at the end of training, and we use a batch size of 64 for both experiments. To choose the best FLAN checkpoint, we use our 6B reward model to score the completions on the validation set of prompts.

@@ -1,0 +1,23 @@
+## 7.2 WHAT IS THE OPTIMAL RANK r FOR LORA?  
+We turn our attention to the effect of rank r on model performance. We adapt { W q , W v } , { W q , W k , W v , W c } , and just W q for a comparison.  
+|                       | Weight Type        |   r = 1 |   r = 2 |   r = 4 |   r = |   8 r = 64 |
+|-----------------------|--------------------|---------|---------|---------|-------|------------|
+| WikiSQL( ± 0 . 5 %)   | W q W q ,W v       |    68.8 |    69.6 |    70.5 |  70.4 |       70.0 |
+| WikiSQL( ± 0 . 5 %)   |                    |    73.4 |    73.3 |    73.7 |  73.8 |       73.5 |
+| WikiSQL( ± 0 . 5 %)   | W q ,W k ,W v ,W o |    74.1 |    73.7 |    74.0 |  74.0 |       73.9 |
+| MultiNLI ( ± 0 . 1 %) | W q                |    90.7 |    90.9 |    91.1 |  90.7 |       90.7 |
+| MultiNLI ( ± 0 . 1 %) | W q ,W v           |    91.3 |    91.4 |    91.3 |  91.6 |       91.4 |
+| MultiNLI ( ± 0 . 1 %) | W q ,W k ,W v ,W o |    91.2 |    91.7 |    91.7 |  91.5 |       91.4 |  
+Table 6: Validation accuracy on WikiSQL and MultiNLI with different rank r . To our surprise, a rank as small as one suffices for adapting both W q and W v on these datasets while training W q alone needs a larger r . We conduct a similar experiment on GPT-2 in Section H.2.  
+Table 6 shows that, surprisingly, LoRA already performs competitively with a very small r (more so for { W q , W v } than just W q ). This suggests the update matrix ∆ W could have a very small 'intrinsic rank'. 6 To further support this finding, we check the overlap of the subspaces learned by different choices of r and by different random seeds. We argue that increasing r does not cover a more meaningful subspace, which suggests that a low-rank adaptation matrix is sufficient.  
+6 However, we do not expect a small r to work for every task or dataset. Consider the following thought experiment: if the downstream task were in a different language than the one used for pre-training, retraining the entire model (similar to LoRA with r = d model ) could certainly outperform LoRA with a small r .  
+Subspace similarity between different r . Given A r =8 and A r =64 which are the learned adaptation matrices with rank r = 8 and 64 using the same pre-trained model , we perform singular value decomposition and obtain the right-singular unitary matrices U A r =8 and U A r =64 . 7 We hope to answer: how much of the subspace spanned by the top i singular vectors in U A r =8 (for 1 ≤ i ≤ 8 ) is contained in the subspace spanned by top j singular vectors of U A r =64 (for 1 ≤ j ≤ 64 )? We measure this quantity with a normalized subspace similarity based on the Grassmann distance (See Appendix G for a more formal discussion)  
+<!-- formula-not-decoded -->  
+where U i A r =8 represents the columns of U A r =8 corresponding to the topi singular vectors.  
+φ ( · ) has a range of [0 , 1] , where 1 represents a complete overlap of subspaces and 0 a complete separation. See Figure 3 for how φ changes as we vary i and j . We only look at the 48th layer (out of 96) due to space constraint, but the conclusion holds for other layers as well, as shown in Section H.1.  
+Figure 3: Subspace similarity between column vectors of A r =8 and A r =64 for both ∆ W q and ∆ W v . The third and the fourth figures zoom in on the lower-left triangle in the first two figures. The top directions in r = 8 are included in r = 64 , and vice versa.  
+<!-- image -->  
+We make an important observation from Figure 3.  
+Directions corresponding to the top singular vector overlap significantly between A r =8 and A r =64 , while others do not. Specifically, ∆ W v (resp. ∆ W q ) of A r =8 and ∆ W v (resp. ∆ W q ) of A r =64 share a subspace of dimension 1 with normalized similarity &gt; 0 . 5 , providing an explanation of why r = 1 performs quite well in our downstream tasks for GPT-3.  
+Since both A r =8 and A r =64 are learned using the same pre-trained model, Figure 3 indicates that the top singular-vector directions of A r =8 and A r =64 are the most useful, while other directions potentially contain mostly random noises accumulated during training. Hence, the adaptation matrix can indeed have a very low rank.  
+Subspace similarity between different random seeds. We further confirm this by plotting the normalized subspace similarity between two randomly seeded runs with r = 64 , shown in Figure 4. ∆ W q appears to have a higher 'intrinsic rank' than ∆ W v , since more common singular value directions are learned by both runs for ∆ W q , which is in line with our empirical observation in Table 6. As a comparison, we also plot two random Gaussian matrices, which do not share any common singular value directions with each other.

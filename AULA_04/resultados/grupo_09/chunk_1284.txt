@@ -1,0 +1,4 @@
+|                        | Rating:                                                                                                                                                                                                         |
+| classification         | This is a list of tweets and the sentiment categories they fall into. Tweet: {tweet_content1} Sentiment: {sentiment1} Tweet: {tweet_content2}                                                                   |
+|                        | Sentiment: {sentiment2}                                                                                                                                                                                         |
+| classification         | {java code}                                                                                                                                                                                                     |

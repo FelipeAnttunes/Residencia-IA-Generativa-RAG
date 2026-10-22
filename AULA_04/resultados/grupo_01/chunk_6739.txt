@@ -1,0 +1,5 @@
+Since compute-efficient training uses relatively few optimization steps, additional work on speeding up early training dynamics may be warranted.
+
+## 6.2 Predictions from L ( N,S min )
+
+The results fo

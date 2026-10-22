@@ -1,0 +1,5 @@
+| 4.5%             |     2.23 | 85 GB       |
+| ArXiv         | 2.5%             |     1.06 | 92 GB       |
+| StackExchange | 2.0%             |     1.03 | 78 GB       |
+
+languages, which use eithe

@@ -1,0 +1,3 @@
+the comments from the .tex files, and inline-expanded definitions and macros written by users to increase consistency across papers.
+
+Stack Exchange [2%]. We include a dump of Stack Exchange, a websi

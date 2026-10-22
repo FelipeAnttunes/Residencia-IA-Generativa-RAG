@@ -1,0 +1,3 @@
+the (in)ability of humans to distinguish the two is a potentially important measure of quality. 3
+
+In order to see how well humans can detect model generated text, we arbitrarily selected 25 article titles and subtitles from the website newser.com (mean length: 215 words). We then generated completions of these titles and subtitles from four language models ranging in size from 125M to 175B (GPT-3) parameters (mean length: 200 words). For each model, we presented around 80 US-based participants

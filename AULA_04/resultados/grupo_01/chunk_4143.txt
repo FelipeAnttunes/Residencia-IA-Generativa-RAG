@@ -1,0 +1,7 @@
+| 4.2%  |
+| Classification | 3.5%  |
+| Other          | 3.5%  |
+| Closed QA      | 2.6%  |
+| Extract        | 1.9%  |
+
+| Use-case      | Prompt

@@ -1,0 +1,8 @@
+th an asterisk. See Section 4 for details.
+
+Table 3.7: Results on reading comprehension tasks. All scores are F1 except results for RACE which report accuracy. a [JZC + 19] b [JN20] c [AI19] d [QIA20] e [SPP + 19]
+
+| Setting         | CoQA   | DROP   | QuAC   | SQuADv2   | RACE-h   | RACE-m   |
+|-----------------|--------|--------|--------|-----------|----------|----------|
+| Fine-tuned SOTA | 90.7 a | 89.1 b | 74.4 c | 93.0 d    | 90.0 e   | 93.1 e   |
+| GPT-3 Zero-Shot | 81.5   | 23.6   | 41.5

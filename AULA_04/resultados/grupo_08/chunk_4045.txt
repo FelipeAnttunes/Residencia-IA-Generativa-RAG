@@ -1,0 +1,3 @@
+## 4.4 Identificação de referências ao espaço público
+
+A  hipótese  central  requer  mensurar  a  frequência  com  que  pesquisadores descrevem o Twitter/X como arena de deliberação pública. Para tanto, selecionamos quatro  expressõeschave:  'espaço  público',  'public  sphere',  'arena  de  debate'  e 'opinião pública' (Feldman ; Sanger, 2007; Jurafsky; Martin, 2020). Implementamos em Python uma função de busca baseada em expressões regulares com delimitadores finegrained (`\b...\b`), aplicada de forma iterativa aos campos `Title` e `Abstract` de cada registro.

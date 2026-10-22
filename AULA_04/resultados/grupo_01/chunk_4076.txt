@@ -1,0 +1,1 @@
+ior of GPT-3 to the stated preferences of a specific group of people (mostly our labelers and researchers), rather than any broader notion of 'human values'; we discuss this further in Section 5.2. We

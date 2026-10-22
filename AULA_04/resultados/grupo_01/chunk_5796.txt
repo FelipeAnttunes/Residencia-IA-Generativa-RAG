@@ -1,0 +1,5 @@
+ls are shown for experiments we ran. * indicates numbers published in prior works.
+
+## 5.2 ROBERTA BASE/LARGE
+
+RoBERTa (Liu et al., 2019) optimized the pre-training recipe originally proposed in BERT

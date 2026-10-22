@@ -1,0 +1,9 @@
+| Target → Turkey                                                                                                                                    |
+
+[5 https://competitions.codalab.org/competitions/17208](https://competitions.codalab.org/competitions/17208)
+
+## B MMLU
+
+Table 16: MMLU. Detailed 5-shot results per domain on the test sets.
+
+|                                     |                       | GPT-3     | Gopher    | Chinchilla   | LLaM

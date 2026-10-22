@@ -1,0 +1,5 @@
++,-,* } .
+
+In all 10 tasks the model must generate the correct answer exactly. For each task we generate a dataset of 2,000 random instances of the task and evaluate all models on those instances.
+
+F

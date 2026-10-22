@@ -1,0 +1,4 @@
+sing GPT-2 Medium. Unlike on GPT-3 where r = 1 suffices for many tasks, here the performance peaks at r = 16 for validation loss and r = 4 for BLEU, suggesting the GPT-2 Medium has a similar intrinsic rank for adaptation compared to GPT-3 175B. Note that some of our hyperparameters are tuned on r = 4 , which matches the parameter count of another baseline, and thus might not be optimal for other choices of r .
+
+|   Rank r |   val loss |   BLEU |   NIST |   METEOR |   ROUGE L |   CIDEr |
+|-------

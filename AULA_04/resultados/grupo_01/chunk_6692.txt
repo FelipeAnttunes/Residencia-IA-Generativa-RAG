@@ -1,0 +1,5 @@
+in the appendix. This relation defines the critical batch size
+
+<!-- formula-not-decoded -->
+
+which is a function of the target value of the loss. Training at the critical batch size makes a roughly o

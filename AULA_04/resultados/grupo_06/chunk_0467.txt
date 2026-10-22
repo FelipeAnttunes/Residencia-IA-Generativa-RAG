@@ -1,0 +1,3 @@
+deal hipocrático de tratar igualmente todos os pacientes.
+
+Nesse  contexto,  a  beneficência  exige  não apenas eficácia técnica, mas também vigilância constante sobre a equidade dos sistemas de IA. É necessário desenvolver metodologias de audi -toria algorítmica capazes de identificar padrões discriminatórios,  corrigir  vieses  e  garantir  que os benefícios da IA sejam distribuídos de forma justa 6 . A avaliação ética deve fazer parte do pró -prio ciclo de vida do sistema, desde o design até

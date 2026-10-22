@@ -1,0 +1,23 @@
+são digital, perda de competências  médicas  e  descaracterização  do cuidado baseado nos princípios hipocráticos 23 .
+
+4) Justiça digital: a justiça na era da IA exige que todos os envolvidos tenham acesso a tecnologias seguras, eficazes e eticamente projetadas. A gover -nança algorítmica deve considerar o pluralismo cultural, a diversidade de contextos e o respeito aos direitos fundamentais dos pacientes 17 .
+
+Assim,  o  legado  hipocrático  não  é  descar -tado, mas atualizado, funcionando como matriz ética viva que pode orientar decisões morais em ambientes tecnocientíficos complexos.
+
+## Propostas bioéticas para uma IA centrada no paciente
+
+Com base na literatura revisada, é possível deli -near algumas diretrizes bioéticas para o desenvol -vimento e a aplicação da IA na medicina:
+
+1) Transparência e explicabilidade algorítmica: os sistemas devem ser auditáveis e compreensí -veis, para permitir ao médico e ao paciente enten -derem os critérios das decisões sugeridas  4,24 .
+
+2) Consentimento informado dinâmico: mecanis -mos de consentimento contínuo e contextualizado devem ser desenvolvidos de modo que se adaptem à natureza interativa das tecnologias digitais 35 .
+
+3) Participação inclusiva: o desenvolvimento de IA deve incluir múltiplos atores, com especial atenção às vozes dos usuários finais - médicos e pacientes -, para assegurar alinhamento com valores clínicos 25,35 .
+
+4) Governança ética: a implementação da IA deve ser acompanhada por comitês éticos multidisciplina -res que revisem seus impactos em tempo real, a fim de promover ajustes de responsabilização 18,36 .
+
+5) Educação médica para a era digital: os currí -culos de medicina devem incluir formação em ética da tecnologia, literacia de dados e pensamento crí -tico sobre IA, para evitar dependência acrítica ou delegação irresponsável  16 .
+
+Essas  propostas,  embora  ainda  em  construção, apontam caminhos para uma medicina algorítmica mais ética, transparente e centrada na dignidade humana.
+
+## Limita

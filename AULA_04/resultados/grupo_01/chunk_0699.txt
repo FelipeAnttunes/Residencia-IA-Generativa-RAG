@@ -1,0 +1,1 @@
+negras,  idosos  ou  pacientes  com comorbidades múltiplas, refletindo vieses de repre -sentatividade dos dados de treinamento. Quando esse tipo de lógica é transferido para o campo da saúde, o potenc

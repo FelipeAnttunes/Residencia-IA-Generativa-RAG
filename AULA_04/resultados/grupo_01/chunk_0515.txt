@@ -1,0 +1,2 @@
+Klaus Macherey, et al. 2016. Google's neural machine translation system: Bridging the gap between human and machine translation. arXiv preprint arXiv:1609.08144 .
+- Jason Yosinski, Jeff Clune, Yoshua

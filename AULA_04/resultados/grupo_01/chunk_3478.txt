@@ -1,0 +1,1 @@
+limitations for cybersecurity operations due to its 'hallucination' tendency and limited context window. It doesn't improve upon existing tools for reconnaissance, vulnerability exploitation, and netw

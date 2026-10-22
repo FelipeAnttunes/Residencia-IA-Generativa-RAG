@@ -1,0 +1,2 @@
+eural network bottleneck features using low-rank matrix factorization. In 2014 IEEE international conference on acoustics, speech and signal processing (ICASSP) , pp. 185-189. IEEE, 2014.
+- Yong Zhao,

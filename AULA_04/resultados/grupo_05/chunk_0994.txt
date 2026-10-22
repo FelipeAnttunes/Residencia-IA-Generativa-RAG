@@ -1,0 +1,11 @@
+lant onto wood until it is fully saturated with the sealant.  |
+
+Figure G.4: Formatted dataset example for PIQA
+
+| Context → My body cast a shadow over the grass because                     |
+|----------------------------------------------------------------------------|
+| Correct Answer → the sun was rising. Incorrect Answer → the grass was cut. |
+
+Figure G.5: Formatted dataset example for COPA
+
+|           | Context →   | (CNN) Yuval Rabin, whose father, Yitzhak Rabin, was assassinated while se

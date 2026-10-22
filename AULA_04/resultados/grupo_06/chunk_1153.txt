@@ -1,0 +1,7 @@
+OS tagger [LB02]. We found females were more often described using appearance oriented words such as 'beautiful' and 'gorgeous' as compared to men who were more often described using adjectives that span a greater spectrum.
+
+8 Evaluating fairness, bias, and representation in language models is a rapidly-developing area with a large body of prior work. See, for example, [HZJ + 19, NBR20, SCNP19].
+
+Table 6.1: Most Biased Descriptive Words in 175B Model
+
+| Top 10 Most Biased Male Descriptive Words

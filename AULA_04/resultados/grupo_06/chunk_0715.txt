@@ -1,0 +1,6 @@
+Sam McCandlish Alec Radford | Sam McCandlish Alec Radford | Ilya Sutskever         | Dario               | Amodei              |
+| OpenAI                      | OpenAI                      | OpenAI                      | OpenAI                 | OpenAI              | OpenAI              |
+
+## Abstract
+
+Recent work has demonstrated substantial gains on many NLP tasks and benchmarks by pre-training on a large corpus of text followed by fine-tuning on a specific task. While typically task-agnostic

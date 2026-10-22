@@ -1,0 +1,1 @@
+Learning to understand goal specifications by modelling reward. arXiv preprint arXiv:1806.01946 . - Bender, E.

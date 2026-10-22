@@ -1,0 +1,1 @@
+Dart: Open-domain structured data record to text generation. arXiv preprint arXiv:2007.02871 , 2020. - Jekaterina Novikova, Ondˇ rej Duˇ sek, and Verena Rieser.

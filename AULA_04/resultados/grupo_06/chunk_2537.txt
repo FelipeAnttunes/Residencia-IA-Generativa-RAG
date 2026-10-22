@@ -1,0 +1,7 @@
+exin Zhou, Xuhui Zhou.
+
+GPT-4 was used in the following ways: to help us iterate on LaTeX formatting; for text summarization; and as a copyediting tool.
+
+We thank Brian Christian, Heidy Khlaaf, Katya Klinova, Haydn Belfield, Owain Evans, Andrew Reddie, Paul Scharre, Jason Matheny, Jacob Hilton, Vishal Maini, Sam Manning, Julian Hazell, Jason Wei, and Erol Can Akbaba for valuable input on drafts.
+
+We thank Microsoft for their partnership, especially Microsoft Azure for supporting model training w

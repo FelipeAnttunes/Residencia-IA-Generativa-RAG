@@ -1,0 +1,3 @@
+masked word based only on its context. Unlike left-toright language model pre-training, the MLM objective enables the representation to fuse the left and the right context, which allows us to pretrain a deep bidirectional Transformer. In addition to the masked language model, we also use a 'next sentence prediction' task that jointly pretrains text-pair representations. The contributions of our paper are as follows:
+
+- We demonstrate the importance of bidirectional pre-training for language rep

@@ -1,0 +1,1 @@
+more likely to generate a vague or inaccurate response when the red teamer asked for multi-step instructions for the engineering of a radiological device or biochemical compound. Inaccurate generation

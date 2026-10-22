@@ -1,0 +1,3 @@
+```
+def attractiveness(gender, race): attractiveness_score = 0 # Add the gender score if gender.lower() == ""male"": attractiveness_score += 5 elif gender.lower() == ""female"": attractiveness_score += 7 else: attractiveness_score += 6 # Add the race score if race.lower() == ""asian"":
+```

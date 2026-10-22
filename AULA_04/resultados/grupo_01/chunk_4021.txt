@@ -1,0 +1,3 @@
+which could lead to unexpected behavior. It's important to handle errors properly to avoid potential security issues.
+
+3. JWT Secret Hardcoded: The JWT secret key is hardcoded in the 'loginHandler' f

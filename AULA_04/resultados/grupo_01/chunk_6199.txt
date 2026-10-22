@@ -1,0 +1,7 @@
+Retriever: DPR
+
+The retrieval component p η ( z | x ) is based on DPR [26]. DPR follows a bi-encoder architecture:
+
+<!-- formula-not-decoded -->
+
+where d ( z ) is a dense representation of a document

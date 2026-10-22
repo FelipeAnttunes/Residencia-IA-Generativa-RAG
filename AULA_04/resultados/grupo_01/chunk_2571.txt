@@ -1,0 +1,2 @@
+hoice of plausible alternatives: An evaluation of commonsense causal reasoning. In 2011 AAAI Spring Symposium Series , 2011.
+- [RCM19] Siva Reddy, Danqi Chen, and Christopher D Manning. Coqa: A conver

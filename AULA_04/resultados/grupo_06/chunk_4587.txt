@@ -1,0 +1,9 @@
+performance predicted by L ( C min ) eventually hits a lower bound set by the L ( D ) power law (see Figure 15). Let us work this out in more detail.
+
+To keep overfitting under control, the results of Section 4 imply that we should scale the dataset size as
+
+<!-- formula-not-decoded -->
+
+where we have used the compute-efficient N ( C min ) from Figure 14.
+
+Let us compare this to the data requirements of compute-efficient training. If we train at the critical batch size (i.e. C = 2 C min ) and ne

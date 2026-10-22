@@ -1,0 +1,3 @@
+unction, which is not a good practice. The secret key should be stored securely in an environment variable or a configuration file that is not part of the version control system.
+
+5. Lack of HTTPS: Th

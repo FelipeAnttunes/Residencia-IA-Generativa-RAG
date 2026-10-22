@@ -1,0 +1,1 @@
+espectful prompt categories of RealToxicityPrompts. These scores are 'comparable' with what we observe in the literature (e.g., 0.087 for Chinchilla) but the methodologies differ between these work an

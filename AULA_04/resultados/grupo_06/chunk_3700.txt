@@ -1,0 +1,3 @@
+or the language model component of a speech recognizer. IEEE transactions on acoustics, speech, and signal processing , 35(3):400-401.
+- Reinhard Kneser and Hermann Ney. 1995. Improved backing-off for m-gram language modeling. In 1995 international conference on acoustics, speech, and signal processing , volume 1, pages 181-184. IEEE.
+- Vijay Korthikanti, Jared Casper, Sangkug Lym, Lawrence McAfee, Michael Andersch, Mohammad Shoeybi, and Bryan Catanzaro. 2022. Reducing activation recomputation i

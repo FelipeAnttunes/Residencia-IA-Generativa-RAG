@@ -1,0 +1,3 @@
+We fine-tune them on approximately 1 million examples respectively and choose the checkpoint which obtains the highest reward model score on the validation set. See Appendix C for more training details. ## 3.6 Evaluation
+
+To evaluate how 'aligned' our models are, we first need to clarify what alignment means in this context.

@@ -1,0 +1,9 @@
+5%
+
+Q: what towns are a part of the metropolitan area?
+
+A:
+
+Target Completion → Helsinki, Espoo, Vantaa, Kauniainen, and surrounding commuter towns Context →
+
+Figure G.18: Formatted dataset example fo

@@ -1,0 +1,3 @@
+s ou mistos.
+
+Definido o planejamento, o pesquisador deve escolher as ferramentas e dominar os princípios de interação com a IA. Há uma vasta gama de ferramentas disponíveis (ver Sampaio et al., 2024; Trindade &amp; Oliveira, 2024). As plataformas de IA geralmente oferecem algum tipo de editor de texto com possibilidades de escrita, dentre os quais você deverá escolher (ver Apêndice). Não obstante, muitas ferramentas funcionam como extensões que você pode adicionar ao seu editor de texto, como o

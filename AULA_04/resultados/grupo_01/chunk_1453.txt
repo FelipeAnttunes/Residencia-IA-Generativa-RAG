@@ -1,0 +1,3 @@
+it has some robustness beyond just single operations.
+
+As Figure 3.10 makes clear, small models do poorly on all of these tasks - even the 13 billion parameter model (the second largest after the 175

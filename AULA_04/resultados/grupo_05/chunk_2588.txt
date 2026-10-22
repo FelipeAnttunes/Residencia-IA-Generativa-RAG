@@ -1,0 +1,7 @@
+2019; Kingma &amp; Ba, 2017) for model optimization and use a Transformer MLP feedforward dimension d ffn = 4 × d model .
+
+## 2 PROBLEM STATEMENT
+
+While our proposal is agnostic to training objective, we focus on language modeling as our motivating use case. Below is a brief description of the language modeling problem and, in particular, the maximization of conditional probabilities given a task-specific prompt.
+
+Suppose we are given a pre-trained autoregressive language model P Φ ( y | x ) par

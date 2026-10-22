@@ -1,0 +1,3 @@
+echanisms in the body (such as the fight-or-flight response), as well as any biological predispositions you may have. Lastly, environmental stressors that can contribute to anxiety can also impact the experience of anxiety lumps.
+
+Figure 50: Labeler-written prompt from our dataset, along with the human-written demonstration, and completions from GPT-3 175B and InstructGPT175B. Prompt is lightly cherry-picked (5 selected from 15 to show a diverse range of tasks), and the completions are not cherr

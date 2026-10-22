@@ -1,0 +1,6 @@
+tasks (Chen et al., 2021; Nijkamp et al., 2022; Fried et al., 2022). Finetuning on code tokens is beyond the scope of this paper.
+
+Table 8: Model performance for code generation. We report the pass@ score on HumanEval and MBPP. HumanEval generations are done in zero-shot and MBBP with 3-shot prompts similar to Austin et al. (2021). The values marked with ∗ are read from figures in Chowdhery et al. (2022).
+
+|           | Params   | HumanEval   | HumanEval   | MBPP   | MBPP   |
+|-----------|-----

@@ -1,0 +1,3 @@
+s such as power seeking [70]. Recommendations and training data gathered from these experts fed into our mitigations and improvements for the model; for example, we've collected additional data to improve GPT-4's ability to refuse requests on how to synthesize dangerous chemicals (Table 5).
+
+Model-Assisted Safety Pipeline: As with prior GPT models, we fine-tune the model's behavior using reinforcement learning with human feedback (RLHF) [40, 63] to produce responses better aligned with the user'

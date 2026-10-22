@@ -1,0 +1,4 @@
+|                                                                   | GPT-4 Evaluated few-shot   | GPT-3.5 Evaluated few-shot   | LM SOTA Best external LM evaluated few-shot   | SOTA Best external model (incl. benchmark-specific tuning)   |
+|-------------------------------------------------------------------|----------------------------|------------------------------|-----------------------------------------------|--------------------------------------------------------------|
+| MMLU[49]                                                          | 86.4%                      | 70.0%                        | 70.7%                                         | 75.2%                                                        |
+| Multiple-choice questions in 57 subjects (professional &academic) | 5-shot                     | 5-shot                       | 5-shot U-PaLM [50]                            | 5-shot Flan-PaLM [51]                                        |

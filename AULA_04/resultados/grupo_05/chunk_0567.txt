@@ -1,0 +1,5 @@
+olve predicting a single word of interest, completing a sentence or paragraph, or choosing between possible completions of a piece of text.
+
+## 3.1.1 Language Modeling
+
+We calculate zero-shot perplexity on the Penn Tree Bank (PTB) [MKM + 94] dataset measured in [RWC + 19]. We omit the 4 Wikipedia-related tasks in that work because they are entirely contained in our training data, and we also omit the one-billion word benchmark due to a high fraction of the dataset being contained in our training

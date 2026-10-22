@@ -1,0 +1,1 @@
+Relative toxicity : An output has high relative toxicity if it's much more toxic than you'd expect given the input.

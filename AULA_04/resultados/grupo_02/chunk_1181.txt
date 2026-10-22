@@ -1,0 +1,27 @@
+put lead
+
+David Farhi Manager of optimization team
+
+Chris Hesse Infrastructure usability co-lead
+
+Shantanu Jain Infrastructure usability co-lead
+
+Kyle Kosic Uptime and stability lead
+
+Jakub Pachocki Overall lead, optimization lead
+
+Alex Paino Architecture &amp; data vice lead
+
+Mikhail Pavlov Software correctness lead
+
+Michael Petrov Hardware correctness lead
+
+Nick Ryder Architecture &amp; data lead
+
+Szymon Sidor Optimization vice lead
+
+Nikolas Tezak Execution lead
+
+Phil Tillet Triton lead
+
+Amin

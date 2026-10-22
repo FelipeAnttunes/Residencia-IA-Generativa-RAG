@@ -1,0 +1,5 @@
+of the query with the corresponding key.
+
+## 3.2.1 Scaled Dot-Product Attention
+
+We call our particular attention "Scaled Dot-Product Attention" (Figure 2). The input consists of queries and keys of d

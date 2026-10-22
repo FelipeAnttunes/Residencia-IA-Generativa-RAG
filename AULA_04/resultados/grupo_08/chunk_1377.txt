@@ -1,0 +1,1 @@
+Scaling instruction-finetuned language models. arXiv preprint arXiv:2210.11416 , 2022. - [52] Rowan Zellers, Ari Holtzman, Yonatan Bisk, Ali Farhadi, and Yejin Choi.

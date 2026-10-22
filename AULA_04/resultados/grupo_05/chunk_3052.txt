@@ -1,0 +1,5 @@
+13, along with a power-law fit. We see that as compared to the compute plot of Figure 1, the new fit with C min is somewhat improved.
+
+Given L ( C min ) , it is natural to ask for the optimal model size N ( C min ) that provides the minimal loss with a given quantity of training compute. The optimal model size is shown in Figure 14. We observe that N ( C min )
+
+6 One might ask why we did not simply train at B crit in the first place. The reason is that it depends not only on the model but also

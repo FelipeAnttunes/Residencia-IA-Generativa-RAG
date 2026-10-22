@@ -1,0 +1,3 @@
+broader set of explicit tasks for multi-task learning, for example through procedural generation [TFR + 17], human interaction [ZSW + 19b], or active learning [Mac92].
+
+Algorithmic innovation in lang

@@ -1,0 +1,2 @@
+adford, A., Wu, J., Child, R., Luan, D., Amodei, D., and Sutskever, I. (2019). Language models are unsupervised multitask learners. OpenAI Blog , 1(8):9.
+- Rae, J. W., Borgeaud, S., Cai, T., Millican,

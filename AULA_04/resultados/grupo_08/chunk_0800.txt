@@ -1,0 +1,3 @@
+Scaling of one-shot and zero-shot performance is shown in the appendix. All tasks are done with K = 100 . <!-- image -->
+
+In the one-shot setting, performance is significantly weaker (dropping by half or more), and in the zero-shot setting the model can rarely perform any of the tasks (Table 3.10).

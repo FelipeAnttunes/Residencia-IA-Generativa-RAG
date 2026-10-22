@@ -1,0 +1,3 @@
+els, reaching the same level of performance with fewer optimization steps (Figure 2) and using fewer data points (Figure 4).
+
+Convergence is inefficient: When working within a fixed compute budget C but without any other restrictions on the model size N or available data D , we attain optimal performance by training very large models and stopping significantly short of convergence (see Figure 3). Maximally compute-efficient training would therefore be far more sample efficient than one might exp

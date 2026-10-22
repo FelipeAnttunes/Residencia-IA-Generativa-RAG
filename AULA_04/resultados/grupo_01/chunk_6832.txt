@@ -1,0 +1,3 @@
+s to our analysis.
+
+- At present we do not have a solid theoretical understanding for any of our proposed scaling laws. The scaling relations with model size and compute are especially mysterious. It

@@ -1,0 +1,7 @@
+prove how users experience the model (e.g., to reduce risk of overreliance). 27
+
+## 3.1 Model Mitigations
+
+We used a combination of dataset interventions and interventions after pre-training to mitigate harms at the model level.
+
+After the pre-training stage, our primary method for shaping GPT-4-launch behavior was RLHF. We used methods outlined in [12]. We collect demonstration data (given an input, demonstrating how the model should respond) and ranking data on outputs from our models (given a

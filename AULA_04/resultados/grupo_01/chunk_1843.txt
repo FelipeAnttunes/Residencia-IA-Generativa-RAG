@@ -1,0 +1,3 @@
+ised the project from an NLP perspective, suggested tasks, put the results in context, and demonstrated the benefit of weight decay for training.
+
+Ilya Sutskever was an early advocate for scaling larg

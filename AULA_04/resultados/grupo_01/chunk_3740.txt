@@ -1,0 +1,2 @@
+logy) is Power: A Critical Survey of "Bias" in NLP.' https://arxiv.org/abs/2005.14050v2, May 2020.
+- [41] S. Dev, E. Sheng, J. Zhao, A. Amstutz, J. Sun, Y. Hou, M. Sanseverino, J. Kim, A. Nishi, N. Pe

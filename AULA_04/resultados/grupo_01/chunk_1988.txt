@@ -1,0 +1,4 @@
+|
+| GPT-3 175B   |                       80 |                       9 | 42:29:0               |         37 | 216:216                            |
+
+## Average time spent trying to dete

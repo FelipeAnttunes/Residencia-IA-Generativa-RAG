@@ -1,0 +1,25 @@
+x)
+
+∗ Equal contribution.
+
+0
+
+1 mance significantly as shown in Appendix A.
+
+Compared to V1, this draft includes better baselines, experiments on GLUE, and more on adapter latency. While GPT-3 175B achieves non-trivial performance with few-shot learning, fine-tuning boosts its perfor-
+
+Figure 1: Our reparametrization. We only train A and B .
+
+<!-- image -->
+
+Pretrained
+
+Weights
+
+𝑊 ∈ ℝ 𝑑×𝑑
+
+x
+
+𝑑
+
+often introduce inference latency (Houlsby et al., 2019; Rebuffi et al., 2017) by extending model dep

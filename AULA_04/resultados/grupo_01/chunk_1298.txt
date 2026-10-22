@@ -1,0 +1,3 @@
+ed-Book) [RRS20] |        36.6 |    44.7 |       60.5 |
+| T5-11B (Fine-tuned, Closed-Book)             |        34.5 |    37.4 |       50.1 |
+| GPT-3 Zero-Shot                              |        14

@@ -1,0 +1,4 @@
+on Processing Systems 26 , pages 3111-3119. Curran Associates, Inc.
+- Andriy Mnih and Geoffrey E Hinton. 2009. A scalable hierarchical distributed language model. In D. Koller, D. Schuurmans, Y. Bengio, and L. Bottou, editors, Advances in Neural Information Processing Systems 21 , pages 1081-1088. Curran Associates, Inc.
+- Ankur P Parikh, Oscar T¨ ackstr¨ om, Dipanjan Das, and Jakob Uszkoreit. 2016. A decomposable attention model for natural language inference. In EMNLP .
+- Jeffrey Pennington, R

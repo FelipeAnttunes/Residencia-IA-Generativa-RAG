@@ -1,0 +1,2 @@
+nd Neelakantan, Pranav Shyam, Girish Sastry, Amanda Askell, et al. Language models are few-shot learners. Advances in Neural Information Processing Systems , 33:1877-1901, 2020.
+- [2] Jordan Hoffmann,

@@ -1,0 +1,9 @@
+n proportion to their size, but rather datasets we view as higher-quality are sampled more frequently, such that CommonCrawl and Books2 datasets are sampled less than once during training, but the other datasets are sampled 2-3 times. This essentially accepts a small amount of overfitting in exchange for higher quality training data.
+
+[2 https://commoncrawl.org/the-data/](https://commoncrawl.org/the-data/)
+
+10000
+
+## Total Compute Used During Training
+
+Figure 2.2: Total compute used during train

@@ -1,0 +1,3 @@
+```
+A. to store the value of C[0] B. to store the value of C[1] C. to store the value of C[i]
+```

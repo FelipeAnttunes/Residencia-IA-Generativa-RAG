@@ -1,0 +1,6 @@
+tions.' https://openai.com/research/better-language-models, Feb. 2019.
+- [10] T. B. Brown, B. Mann, N. Ryder, M. Subbiah, J. Kaplan, P. Dhariwal, A. Neelakantan, P. Shyam, G. Sastry, A. Askell, S. Agarwal, A. Herbert-Voss, G. Krueger, T. Henighan, R. Child, A. Ramesh, D. M. Ziegler, J. Wu, C. Winter, C. Hesse, M. Chen, E. Sigler, M. Litwin, S. Gray, B. Chess, J. Clark, C. Berner, S. McCandlish, A. Radford, I. Sutskever, and D. Amodei, 'Language Models are Few-Shot Learners,' July 2020.
+- [11] S. Altman, 'Planning for AGI and beyond.' https://openai.com/blog/planning-for-agi-andbeyond, Feb. 2023.
+- [12] L. Ouyang, J. Wu, X. Jiang, D. Almeida, C. L. Wainwright, P. Mishkin, C. Zhang, S. Agarwal, K. Slama, A. Ray, J. Schulman, J. Hilton, F. Kelton, L. Miller, M. Simens, A. Askell, P. Welinder, P. Christiano, J. Leike, and R. Lowe, 'Training language models to follow instructions with human feedback,' Mar. 2022.
+
+- [13] P. Christiano, J. Leike, T. B. Brown, M. Martic, S. Legg, and D. Amodei

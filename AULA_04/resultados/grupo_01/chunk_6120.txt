@@ -1,0 +1,4 @@
+82.5 |          85.9 |           89.6 |
+| GPT-3 (LoRA)        |          63.8 |         85.6 |          89.2 |           91.7 |
+
+To be concrete, let the singular values of U i ⊤ A U j B to be

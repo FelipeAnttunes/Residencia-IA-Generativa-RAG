@@ -1,0 +1,3 @@
+preliminary analysis and does not reflect all of the model's biases even within the studied categories.
+
+Broadly, our analysis indicates that internet-trained models have internet-scale biases; models

@@ -1,0 +1,3 @@
+' and used this as part of our selection process.
+
+After collecting this data, we selected the labelers who did well on all of these criteria (we performed selections on an anonymized version of the d

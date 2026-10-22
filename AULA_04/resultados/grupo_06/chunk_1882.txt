@@ -1,0 +1,4 @@
+ix (see Appendix E), and we use chain-of-thought prompting [11] when evaluating. For multiple-choice questions, we present all answers (ABCD) to the model and ask it to choose the letter of the answer, similarly to how a human would solve such a problem.
+
+|                                                                   | GPT-4 Evaluated few-shot   | GPT-3.5 Evaluated few-shot   | LM SOTA Best external LM evaluated few-shot   | SOTA Best external model (incl. benchmark-specific tuning)   |
+|--

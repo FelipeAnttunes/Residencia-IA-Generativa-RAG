@@ -1,0 +1,5 @@
+b Pachocki, Mikhail Pavlov, Szymon Sidor, Nikolas Tezak, Madeleine Thompson, Amin Tootoonchian, Qiming Yuan
+
+## Hardware correctness 11
+
+Greg Brockman, Shantanu Jain, Kyle Kosic, Michael Petrov, Nikol

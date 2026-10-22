@@ -1,0 +1,3 @@
+0 · 10 19           | 1 . 2 · 10 20           |
+| Deep-Att + PosUnk Ensemble [39] |        | 40.4   |                         | 8 . 0 · 10 20           |
+| GNMT + RL Ensemble [38]         | 26.30  | 41.16  | 1 .

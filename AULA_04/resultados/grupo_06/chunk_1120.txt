@@ -1,0 +1,5 @@
+th this, we can think in terms of traditional security risk assessment frameworks, which outline key steps such as identifying threats and potential impacts, assessing likelihood, and determining risk as a combination of likelihood and impact [Ros12]. We discuss three factors: potential misuse applications, threat actors, and external incentive structures.
+
+## 6.1.1 Potential Misuse Applications
+
+Any socially harmful activity that relies on generating text could be augmented by powerful language

@@ -1,0 +1,3 @@
+nd technical solutions, such as minimizing structural risk, reworking the loss function, and using a soft margin.
+
+In contrast, the neural networks character simply suggests adding more layers to the

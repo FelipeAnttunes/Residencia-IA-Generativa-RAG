@@ -1,0 +1,1 @@
+. Gonen and Y. Goldberg, 'Lipstick on a Pig: Debiasing Methods Cover up Systematic Gender Biases in Word Embeddings But do not Remove Them,' in Proceedings of the 2019 Conference of the North American

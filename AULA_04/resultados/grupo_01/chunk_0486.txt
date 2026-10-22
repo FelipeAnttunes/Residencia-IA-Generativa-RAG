@@ -1,0 +1,2 @@
+man, and David Sontag. 2017. Discourse-based objectives for fast unsupervised sentence representation learning. CoRR , abs/1705.00557.
+- Mandar Joshi, Eunsol Choi, Daniel S Weld, and Luke Zettlemoyer.

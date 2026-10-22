@@ -1,0 +1,1 @@
+URL http://papers.nips.cc/paper/5846-end-to-end-memory-networks.pdf . - [56] James Thorne, Andreas Vlachos, Christos Christodoulopoulos, and Arpit Mittal. FEVER: a large-scale dataset for fact extraction and VERification.

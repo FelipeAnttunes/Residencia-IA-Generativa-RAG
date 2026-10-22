@@ -1,0 +1,3 @@
+crit . Training at B ≫ B crit minimizes the number of training steps, while B ≪ B crit minimizes the use of compute.
+
+More specifically, it was demonstrated that for a wide variety of neural network

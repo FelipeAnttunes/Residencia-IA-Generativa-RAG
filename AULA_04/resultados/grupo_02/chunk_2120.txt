@@ -1,0 +1,7 @@
+| 4.5%             |     2.23 | 85 GB       |
+| ArXiv         | 2.5%             |     1.06 | 92 GB       |
+| StackExchange | 2.0%             |     1.03 | 78 GB       |
+
+languages, which use either the Latin or Cyrillic scripts: bg , ca , cs , da , de , en , es , fr , hr , hu , it , nl , pl , pt , ro , ru , sl , sr , sv , uk . We process the data to remove hyperlinks, comments and other formatting boilerplate.
+
+Gutenberg and Books3 [4.5%]. We include two book corpora in our training dataset:

@@ -1,0 +1,5 @@
+## D HYPERPARAMETERS USED IN EXPERIMENTS
+
+## D.1 ROBERTA
+
+We train using AdamW with a linear learning rate decay schedule. We sweep learning rate, number of training epochs, and batch size for LoRA. Following Liu et al.

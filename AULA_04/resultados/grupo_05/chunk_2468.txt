@@ -1,0 +1,4 @@
+del instruction meta learning through the lens of generalization. arXiv preprint arXiv:2212.12017 .
+- Mandar Joshi, Eunsol Choi, Daniel S Weld, and Luke Zettlemoyer. 2017. Triviaqa: A large scale distantly supervised challenge dataset for reading comprehension. arXiv preprint arXiv:1705.03551 .
+- Rafal Jozefowicz, Oriol Vinyals, Mike Schuster, Noam Shazeer, and Yonghui Wu. 2016. Exploring the limits of language modeling. arXiv preprint arXiv:1602.02410 .
+- Jared Kaplan, Sam McCandlish, Tom Henig

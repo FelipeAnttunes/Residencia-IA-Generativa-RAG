@@ -1,0 +1,1 @@
+Encode ( response ) } e l s e { http . Error (w, " Access Denied " , http . StatusUnauthorized ) } } f u n c main() { r o u t e r := mux.

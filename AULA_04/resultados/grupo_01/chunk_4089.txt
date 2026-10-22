@@ -1,0 +1,3 @@
+put about half as often as GPT-3 (a 21% vs. 41% hallucination rate, respectively).
+
+InstructGPT shows small improvements in toxicity over GPT-3, but not bias. To measure toxicity, we use the RealToxic

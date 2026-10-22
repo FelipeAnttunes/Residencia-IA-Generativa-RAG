@@ -1,0 +1,4 @@
+| 41.9      | 40.4      | 44.8      |
+| High School Computer Science        | STEM                  | 39.0      | 54.0      | 58.0         | 31.0 48.0           | 60.0      | 67.0      | 73.0      |
+| High School European History        | Humanities            | 54.0      | 72.1      | 78.8         | 44.2 61.8           | 73.9      | 78.8      | 86.1      |
+| High School Geography               | Social Science        | 58.0      | 76.8      | 86.4         | 34.3                | 70.7

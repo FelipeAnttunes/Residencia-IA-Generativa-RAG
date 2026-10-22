@@ -1,0 +1,3 @@
+aining set in GPT-4's pre-training mix (see Appendix E for details). We use chain-of-thought prompting [11] when evaluating.
+
+Table 2. Performance of GPT-4 on academic benchmarks. We compare GPT-4 alongside the best SOTA (with benchmark-specific training) and the best SOTA for an LM evaluated few-shot. GPT-4 outperforms existing LMs on all benchmarks, and beats SOTA with benchmark-specific training on all datasets except DROP. For each task we report GPT-4's performance along with the few-shot m

@@ -1,0 +1,1 @@
+'s preference for a given output, and use this signal as a reward to fine-tune the GPT-4 SFT model using reinforcement learning (specifically, the PPO algorithm).[99] We can then steer the model towar

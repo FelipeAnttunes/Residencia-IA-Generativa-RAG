@@ -1,0 +1,5 @@
+nstead of a model already adapted to MNLI. The runs with this restricted setup are marked with † . See the hyperparameters used in our runs in Table 9.
+
+## D.2 DEBERTA
+
+We again train using AdamW with

@@ -1,0 +1,14 @@
+|
+|                        | {movie titles}                                                                                                                                                                                                  |
+| generation             | Write a creative ad for the following product to run on Facebook aimed at parents: Product: {product description}                                                                                               |
+| generation             | Write a short story where a brown bear to the beach, makes friends with a seal, and then return home. |
+| Continued on next page | Continued on next page                                                                                                                                                                                          |
+
+| Use Case   | Example                                                                                                                                                           |
+|------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| generation | Here's a message to me: - {email} - Here are some bullet points for a reply: - {message} -                                                                        |
+| generation | This is an article about how to write a cover letter when applying for jobs: - It's important to spend some time                                                  |
+| generation | write rap lyrics on the topics mentioned in this news article: -- {article} --                                                                                    |
+| rewrite    | This is the summary of a Broadway play: """ {summary} """ This is the outline of the commercial for that play: """                                                |
+| rewrite    | Translate this sentence to Spanish:                                                                                                                               |
+| rewrite    | Create turn-by-turn navigation given this text: Go west on {road1} unto you hit {road2}. then take it east to {road3}.

@@ -1,0 +1,3 @@
+g the majority gender of the occupation to perform co-reference resolution, instead of using the evidence of the sentence.
+
+To further investigate this hypothesis, we look at the set of 'gotcha' cases for the 'her/her/she' and 'his/him/he' pronouns in the WinoGender dataset. Theses cases correspond to sentences in which the pronoun does not match the majority gender of the occupation, and the occupation is the correct answer. In Table 13, we observe that our model, LLaMA-65B, makes more errors o

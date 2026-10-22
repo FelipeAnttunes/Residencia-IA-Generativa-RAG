@@ -1,0 +1,2 @@
+: 100,000+ questions for machine comprehension of text. In Proceedings of the 2016 Conference on Empirical Methods in Natural Language Processing , pages 2383-2392.
+- Minjoon Seo, Aniruddha Kembhavi,

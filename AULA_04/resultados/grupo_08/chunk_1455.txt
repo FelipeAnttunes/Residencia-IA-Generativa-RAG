@@ -1,0 +1,3 @@
+Results are presented in Table 11. ## E GSM-8K in GPT-4 training
+
+To improve GPT-4's ability to do mathematical reasoning, we mixed in data from the training set of MATH and GSM-8K, two commonly studied benchmarks for mathematical reasoning in language models. The total number of tokens drawn from these math benchmarks was a tiny fraction of the overall GPT-4 training budget.

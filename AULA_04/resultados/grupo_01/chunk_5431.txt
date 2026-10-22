@@ -1,0 +1,3 @@
+nd evaluation. White Paper. AI21 Labs , 1.
+- Stephanie Lin, Jacob Hilton, and Owain Evans. 2021. Truthfulqa: Measuring how models mimic human falsehoods. arXiv preprint arXiv:2109.07958 .
+- Ilya Loshc

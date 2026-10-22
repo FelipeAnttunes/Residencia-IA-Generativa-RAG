@@ -1,0 +1,3 @@
+imension d k , and values of dimension d v . We compute the dot products of the query with all keys, divide each by √ d k , and apply a softmax function to obtain the weights on the values.
+
+In practi

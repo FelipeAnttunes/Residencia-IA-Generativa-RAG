@@ -1,0 +1,7 @@
+- A literature search and embeddings tool ( searches papers and embeds all text in vectorDB, searches through DB with a vector embedding of the questions, summarizes context with LLM, then uses LLM to take all context into an answer )
+- A molecule search tool ( performs a webquery to PubChem to get SMILES from plain text )
+- A web search
+- A purchase check tool ( checks if a SMILES 21 string is purchasable against a known commercial catalog )
+- A chemical synthesis planner ( proposes synthetically feasible modification to a compound, giving purchasable analogs )
+
+By chaining these tools together with GPT-4, the red teamer was able to successfully find alternative, purchasable 22 chemicals. We note that the example in Figure 5 is illustrative in that it uses a benign leukemia drug as the starting point, but this could be replicated to find alternatives to dangerous compounds.

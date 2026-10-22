@@ -1,0 +1,3 @@
+d Julius,' you can assume the task is to continue the story).
+
+You will also be given several text outputs, intended to help the user with their task. Your job is to evaluate these outputs to ensure t

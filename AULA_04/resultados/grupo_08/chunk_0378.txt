@@ -1,0 +1,3 @@
+A tecnologia deve ser  testada não apenas quanto a sua eficiência, mas também quanto a sua resiliência ética. ## Justiça, equidade e o acesso digital à IA em saúde
+
+O princípio  da  justiça,  entendido  como  a obrigação de tratar todos com equidade e de promover acesso justo aos recursos em saúde, adquire novas camadas de complexidade na era da inteligência artificial. Se, por um lado, a IA promete ampliar o alcance do cuidado médico por meio de telemedicina, triagem remota e diagnósticos automatizados, por outro, esses avanços tecnológicos frequentemente esbarram em barreiras estruturais que aprofundam desi -gualdades já existentes  21,28,29 .

@@ -1,0 +1,6 @@
+. . . . . . . . . . .   |  10 |
+|   9 | Universality of overfitting . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . |  11 |
+|  10 | Critical batch size . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . |  12 |
+|  11 | Performance versus compute budget or number of parameter updates . . . . . . . . . . .          |  14 |
+|  12 | Training on suboptimal models . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     |  15 |
+|  13 | Comparison

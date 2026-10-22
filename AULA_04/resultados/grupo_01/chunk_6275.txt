@@ -1,0 +1,5 @@
+red in the parametric memory.
+
+## 4.4 Fact Verification
+
+Table 2 shows our results on FEVER. For 3-way classification, RAG scores are within 4.3% of state-of-the-art models, which are complex pipeline

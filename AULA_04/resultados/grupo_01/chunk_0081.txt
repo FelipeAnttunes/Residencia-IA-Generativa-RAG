@@ -1,0 +1,5 @@
+dings, so that the two can be summed. There are many choices of positional encodings, learned and fixed [9].
+
+In this work, we use sine and cosine functions of different frequencies:
+
+<!-- formula-not

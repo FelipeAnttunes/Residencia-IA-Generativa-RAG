@@ -1,0 +1,5 @@
+0.44 |
+| WebText2                | 19 billion          | 22%                      |                                            2.9 |
+| Books1                  | 12 billion          | 8%                       |                                            1.9 |
+| Books2                  | 55 billion          | 8%                       |                                           0.43 |
+| Wikipedia               | 3 billion           | 3%                       |

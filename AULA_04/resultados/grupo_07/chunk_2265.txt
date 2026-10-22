@@ -1,0 +1,1 @@
+Step 2: Collect comparison data, and train a reward model. Wecollect a dataset of comparisons between model outputs, where labelers indicate which output they prefer for a given input. We then train a reward model to predict the human-preferred output.

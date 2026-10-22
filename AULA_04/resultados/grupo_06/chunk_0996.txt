@@ -1,0 +1,7 @@
+acy in the few-shot setting, and also demonstrates significant gains to in-context learning which are not present in smaller models.
+
+<!-- image -->
+
+## 3.9.4 News Article Generation
+
+Previous work on generative language models qualitatively tested their ability to generate synthetic 'news articles' by conditional sampling from the model given a human-written prompt consisting of a plausible first sentence for a news story [RWC + 19]. Relative to [RWC + 19], the dataset used to train GPT-3 is mu

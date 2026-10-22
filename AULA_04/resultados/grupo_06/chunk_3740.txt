@@ -1,0 +1,5 @@
+he list of answers after normalization. For this normalization step we lowercase generated answers and remove articles, punctuation and duplicate whitespaces. Figure 3 presents formatted examples in the 1-shot setting for Natural Questions and TriviaQA respectively. In all settings, we preprend the string Answer these questions:\n to the list of questions and answers.
+
+Figure 3: Formatted dataset example for Natural Questions (left) &amp; TriviaQA (right).
+
+| Context → Answer these questions: Q:

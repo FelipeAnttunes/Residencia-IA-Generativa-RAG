@@ -1,0 +1,6 @@
+s nonlinearities, biases, and layer normalization are omitted.
+
+| Operation             | Parameters                               | FLOPs per Token                         |
+|-----------------------|------------------------------------------|-----------------------------------------|
+| Embed                 | ( n vocab + n ctx ) d model              | 4 d model                               |
+| Attention: QKV        | n layer d model 3 d attn                 | 2 n layer d model 3 d attn

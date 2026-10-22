@@ -1,0 +1,7 @@
+ntext-learning' to refer to the inner loop of meta-learning. We further specialize the description to 'zero-shot', 'one-shot', or 'few-shot' depending on how many demonstrations are provided at inference time. These terms are intended to remain agnostic on the question of whether the model learns new tasks from scratch at inference time or simply recognizes patterns seen during training - this is an important issue which we discuss later in the paper, but 'meta-learning' is intended to encompass both possibilities, and simply describes the inner-outer loop structure.
+
+Figure 1.3: Aggregate performance for all 42 accuracy-denominated benchmarks While zero-shot performance improves steadily with model size, few-shot performance increases more rapidly, demonstrating that larger models are more proficient at in-context learning. See Figure 3.8 for a more detailed analysis on SuperGLUE, a standard NLP benchmark suite.
+
+<!-- image -->
+
+In this paper, we test this hypothesis by training a 175

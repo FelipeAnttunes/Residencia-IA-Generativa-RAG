@@ -1,0 +1,7 @@
+er (4 layers)             | WSJ only, discriminative |        91.3 |
+| Zhu et al. (2013) [40]             | semi-supervised          |        91.3 |
+| Huang &Harper (2009) [14]          | semi-supervised          |        91.3 |
+| McClosky et al. (2006) [26]        | semi-supervised          |        92.1 |
+| Vinyals &Kaiser el al. (2014) [37] | semi-supervised          |        92.1 |
+| Transformer (4 layers)             | semi-supervised          |        92.7 |
+| Luong et al. (2015) [23]

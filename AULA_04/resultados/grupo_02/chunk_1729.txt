@@ -1,0 +1,6 @@
+is, if each of the possible ( K 2 ) comparisons is treated as a separate data point, then each completion will potentially be used for K -1 separate gradient updates. The model tends to overfit after a single epoch, so repeating data within an epoch also causes it to overfit.
+
+Table 3: Labeler-collected metadata on the API distribution.
+
+| Metadata                                                             | Scale             |
+|-----------------------------------------------------------------

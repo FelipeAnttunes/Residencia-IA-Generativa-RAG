@@ -1,0 +1,5 @@
+fied for the feature-based approach as the model will not have the chance to adjust the representations.
+
+Table 8: Ablation over different masking strategies.
+
+| Masking Rates   | Masking Rates   | Ma

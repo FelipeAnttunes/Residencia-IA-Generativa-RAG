@@ -1,0 +1,5 @@
+## Example prompt  
+For each snippet of text, label the sentiment of the text as positive or negative.  
+Text: this film seems thirsty for reflection, itself taking on adolescent qualities.  
+Label:  
+[positive / negative]

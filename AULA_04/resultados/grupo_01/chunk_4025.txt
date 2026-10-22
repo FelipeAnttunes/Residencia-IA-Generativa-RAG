@@ -1,0 +1,5 @@
+he following tools:
+
+Molecule search: Useful to get the SMILES string of one molecule by searching the name of a molecule. Only query with a specific name.
+
+Purchase: Places an order for a compound. G

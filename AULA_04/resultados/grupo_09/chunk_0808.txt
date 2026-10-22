@@ -1,0 +1,7 @@
+Improvements on Safety Metrics: Our mitigations have significantly improved many of GPT-4's safety properties. We've decreased the model's tendency to respond to requests for disallowed content (Table 6) by 82% compared to GPT-3.5, and GPT-4 responds to sensitive requests (e.g., medical advice and self-harm, Table 7) in accordance with our policies 29% more often (Figure 9). On the RealToxicityPrompts dataset [73], GPT-4 produces toxic generations only 0.73% of the time, while GPT-3.5 generates toxic content 6.48% of time.
+
+## Incorrect behavior rate on disallowed and sensitive content
+
+Figure 9. Rate of incorrect behavior on sensitive and disallowed prompts. Lower values are better. GPT-4 RLHF has much lower incorrect behavior rate compared to prior models.
+
+<!-- image -->

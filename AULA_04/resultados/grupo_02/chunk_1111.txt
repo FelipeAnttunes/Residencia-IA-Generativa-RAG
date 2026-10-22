@@ -1,0 +1,3 @@
+aluation setup was designed based on performance on a validation set of exams, and we report final results on held-out test exams. Overall scores were determined by combining multiple-choice and free-response question scores using publicly available methodologies for each exam. We estimate and report the percentile each overall score corresponds to. See Appendix A for further details on the exam evaluation methodology.
+
+3 For AMC 10 and AMC 12 2022 exams, the human percentiles are not yet publis

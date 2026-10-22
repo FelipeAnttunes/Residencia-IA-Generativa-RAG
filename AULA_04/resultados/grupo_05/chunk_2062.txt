@@ -1,0 +1,4 @@
+. (2019). Finding generalizable evidence by learning to convince q&amp;a models. arXiv preprint arXiv:1909.05863 .
+- Qian, Y., Muaz, U., Zhang, B., and Hyun, J. W. (2019). Reducing gender bias in word-level language models with a gender-equalizing loss function. arXiv preprint arXiv:1905.12801 .
+- Radford, A., Wu, J., Child, R., Luan, D., Amodei, D., and Sutskever, I. (2019). Language models are unsupervised multitask learners. OpenAI Blog , 1(8):9.
+- Rae, J. W., Borgeaud, S., Cai, T., Millican,

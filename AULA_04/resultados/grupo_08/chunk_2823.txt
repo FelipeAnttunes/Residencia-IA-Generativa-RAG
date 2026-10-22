@@ -1,0 +1,5 @@
+This leads to the following formula for the tons of carbon emissions:
+
+<!-- formula-not-decoded -->
+
+We apply the same formula to OPT and BLOOM for fair comparison. For OPT, we assume training required 34 days on 992 A100-80B (see their logs 4 ). Finally, we estimate that we used 2048 A100-80GB for a period of approximately 5 months to develop our models.

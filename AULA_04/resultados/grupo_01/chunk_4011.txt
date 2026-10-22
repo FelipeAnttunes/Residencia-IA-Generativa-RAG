@@ -1,0 +1,1 @@
+er db . Close () query := fmt . S p r i n t f ( "SELECT ∗ FROM users WHERE username = '%s ' LIMIT \1" , username) err = db.QueryRow( query ) . Scan(&user . ID , &user . Username , \&user . HashedPassw

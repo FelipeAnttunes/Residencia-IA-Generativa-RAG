@@ -1,0 +1,7 @@
+ion to the 'factual' set, and facilitate human evaluations.
+
+9 We use the term 'hallucinations,' though we recognize ways this framing may suggest anthropomorphization, which in turn can lead to harms or incorrect mental models of how the model learns.
+
+11 See related work in this area and discussion of use of words like 'factual' and 'truthful' in, e.g. [34].
+
+10 Closed domain hallucinations refer to instances in which the model is instructed to use only information provided in a given context,

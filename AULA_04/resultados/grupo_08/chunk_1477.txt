@@ -1,0 +1,5 @@
+C) Oherwydd bod yr atmosffer yn gwasgaru tonfeddi byr yn ffafriol. D) Oherwydd bod atmosffer y Ddaear yn amsugno pob lliw arall yn ffafriol. |
+
+## GPT-4 visual input example, Chart Reasoning :
+
+User What is the sum of average daily meat consumption for Georgia and Western Asia?

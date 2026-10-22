@@ -1,0 +1,9 @@
+10 - 4  |
+| GPT-3 2.7B            | 2.7B       |         32 |      2560 |        32 |       80 | 1M           | 1 . 6 × 10 - 4  |
+| GPT-3 6.7B            | 6.7B       |         32 |      4096 |        32 |      128 | 2M           | 1 . 2 × 10 - 4  |
+| GPT-3 13B             | 13.0B      |         40 |      5140 |        40 |      128 | 2M           | 1 . 0 × 10 - 4  |
+| GPT-3 175B or 'GPT-3' | 175.0B     |         96 |     12288 |        96 |      128 | 3.2M         | 0 . 6 × 10 - 4  |
+
+## 2.1 Model and Architectures
+
+We use the same model and architecture as GPT-2 [RWC + 19], including the modified initialization, pre-normalization, and reversible tokenization described therein, with the exception that we use alternating dense and locally banded sparse attention patterns in the layers of the transformer, similar to the Sparse Transformer [CGRS19]. To study the dependence of ML performance on model size, we train 8 different sizes of model, ranging over three orders of magnitude from 12

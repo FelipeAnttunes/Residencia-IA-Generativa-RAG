@@ -1,0 +1,3 @@
+ion 7.1. We leave the empirical investigation of adapting the MLP layers, LayerNorm layers, and biases to a future work.
+
+Practical Benefits and Limitations. The most significant benefit comes from the reduction in memory and storage usage. For a large Transformer trained with Adam, we reduce that VRAM usage by up to 2 / 3 if r ≪ d model as we do not need to store the optimizer states for the frozen parameters. On GPT-3 175B, we reduce the VRAM consumption during training from 1.2TB to 350GB. Wi

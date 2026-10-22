@@ -1,0 +1,3 @@
+cuss the risks of GPT-4 we will often refer to the behavior of GPT-4-early, because it reflects the risks of GPT-4 when minimal safety mitigations are applied. In most cases, GPT-4-launch exhibits much safer behavior due to the safety mitigations we applied.
+
+To understand the extent of these risks, we engaged more than 50 experts to help us gain a more robust understanding of the GPT-4 model and potential deployment risks. We selected these areas based on a number of factors, including prior ob

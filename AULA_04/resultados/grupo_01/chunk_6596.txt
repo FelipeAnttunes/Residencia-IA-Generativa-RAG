@@ -1,0 +1,4 @@
+s nonlinearities, biases, and layer normalization are omitted.
+
+| Operation             | Parameters                               | FLOPs per Token                         |
+|-----------------------|

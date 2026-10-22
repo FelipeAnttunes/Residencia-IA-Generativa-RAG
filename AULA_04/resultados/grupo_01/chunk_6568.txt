@@ -1,0 +1,5 @@
+ines the speed/efficiency tradeoff for data parallelism ([MKAT18]), also roughly obeys a power law in L :
+
+<!-- formula-not-decoded -->
+
+Equation (1.1) and (1.2) together suggest that as we increase t

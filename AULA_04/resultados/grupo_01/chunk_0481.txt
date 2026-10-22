@@ -1,0 +1,3 @@
+(IWP2005) .
+- William Fedus, Ian Goodfellow, and Andrew M Dai. 2018. Maskgan: Better text generation via filling in the . arXiv preprint arXiv:1801.07736 .
+- [Dan Hendrycks and Kevin Gimpel. 2016. Bri

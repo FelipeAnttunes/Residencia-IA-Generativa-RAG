@@ -1,0 +1,3 @@
+16 |
+|  15 | Contradiction between compute and data trends . . . . . . . . . . . . . . . . . . . . . .       |  17 |
+|  16 | Early stopping lower bound and training curves for overfit models . . . . .

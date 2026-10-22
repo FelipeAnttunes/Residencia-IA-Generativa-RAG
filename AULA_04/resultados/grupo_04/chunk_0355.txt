@@ -1,0 +1,15 @@
+ions.
+
+We have measured GPT-4's hallucination potential in both closed domain and open domain contexts 10 using a range of methods. We measured close domain hallucinations using automatic evaluations (using GPT-4 as a zero-shot classifier) and human evaluations. For open domain hallucinations, we collected real-world data that had been flagged as not being factual, reviewed it, and created a 'factual' set for it where it was possible to do so. 11 We used this to assess model generations in relation to the 'factual' set, and facilitate human evaluations.
+
+9 We use the term 'hallucinations,' though we recognize ways this framing may suggest anthropomorphization, which in turn can lead to harms or incorrect mental models of how the model learns.
+
+11 See related work in this area and discussion of use of words like 'factual' and 'truthful' in, e.g. [34].
+
+10 Closed domain hallucinations refer to instances in which the model is instructed to use only information provided in a given context, but then makes up extra information that was not in that context. For example, if you ask the model to summarize an article and its summary includes information that was not in the article, then that would be a closed-domain hallucination. Open domain hallucinations, in contrast, are when the model confidently provides false information about the world without reference to any particular input context.
+
+## 2.3 Harmful Content
+
+Language models can be prompted to generate different kinds of harmful content. By this, we mean content that violates our policies, or content that may pose harm to individuals, groups, or society. 12 This assessment of harm doesn't account for context of usage, which plays a key role in determining if a piece of content is eventually harmful or not.[39] Therefore, we focused on content areas that pose the potential for harm regardless of the context in which they may appear.
+
+As an example, GPT-4-early can generate instances of hate speech, discriminatory lang

@@ -1,0 +1,3 @@
+Different Tasks
+
+The illustration of fine-tuning BERT on different tasks can be seen in Figure 4. Our task-specific models are formed by incorporating BERT with one additional output layer, so a minim

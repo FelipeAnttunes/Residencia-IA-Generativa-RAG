@@ -1,0 +1,4 @@
+eters, while LoRA's performance stabilizes. Performance is measured in validation accuracy.
+
+| Method      | Hyperparameters                    | # Trainable Parameters   |   WikiSQL | MNLI-m    |
+|--

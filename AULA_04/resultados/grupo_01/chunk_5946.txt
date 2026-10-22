@@ -1,0 +1,2 @@
+guarantee of weighted low-rank approximation via alternating minimization. In International Conference on Machine Learning , pp. 2358-2367. PMLR, 2016.
+- Yuanzhi Li, Tengyu Ma, and Hongyang Zhang. Al

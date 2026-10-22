@@ -1,0 +1,5 @@
+|
+
+Figure G.19: Formatted dataset example for Cycled Letters
+
+Passage: Saint Jean de Br´ ebeuf was a French Jesuit missionary who travelled to New France in 1625. There he worked primarily with the Huron for the rest of his life, except for a few years in France from 1629 to 1633. He learned their language and culture, writing extensively about each to aid other missionaries. In 1649, Br´ ebeuf and another missionary were captured when an Iroquois raid took over a Huron village . Togeth

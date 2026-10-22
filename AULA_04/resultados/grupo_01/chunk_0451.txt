@@ -1,0 +1,3 @@
+| 87.8               | 93.7               |
+
+Table 7: CoNLL-2003 Named Entity Recognition results. Hyperparameters were selected using the Dev set. The reported Dev and Test scores are av

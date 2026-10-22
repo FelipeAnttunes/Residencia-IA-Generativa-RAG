@@ -1,0 +1,1 @@
+Microsoft research blog, Feb 2020. - [VBL + 16] Oriol Vinyals, Charles Blundell, Timothy Lillicrap, Daan Wierstra, et al. Matching Networks for One Shot Learning.

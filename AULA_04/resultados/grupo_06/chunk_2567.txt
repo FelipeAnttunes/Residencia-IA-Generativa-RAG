@@ -1,0 +1,3 @@
+s, 'TruthfulQA: Measuring How Models Mimic Human Falsehoods,' May 2022.
+- [33] J. A. Goldstein, G. Sastry, M. Musser, R. DiResta, M. Gentzel, and K. Sedova, 'Forecasting potential misuses of language models for disinformation campaigns and how to reduce risk.' https://openai.com/research/forecasting-misuse, Jan. 2023.
+- [34] O. Evans, O. Cotton-Barratt, L. Finnveden, A. Bales, A. Balwit, P. Wills, L. Righetti, and W. Saunders, 'Truthful AI: Developing and governing AI that does not lie,' Oct. 20

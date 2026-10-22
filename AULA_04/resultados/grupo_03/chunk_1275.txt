@@ -1,0 +1,17 @@
+for each document, which are then marginalized,
+
+<!-- formula-not-decoded -->
+
+RAG-Token Model In the RAG-Token model we can draw a different latent document for each target token and marginalize accordingly. This allows the generator to choose content from several documents when producing an answer. Concretely, the top K documents are retrieved using the retriever, and then the generator produces a distribution for the next output token for each document, before marginalizing, and repeating the process with the following output token, Formally, we define:
+
+<!-- formula-not-decoded -->
+
+Finally, we note that RAG can be used for sequence classification tasks by considering the target class as a target sequence of length one, in which case RAG-Sequence and RAG-Token are equivalent.
+
+## 2.2 Retriever: DPR
+
+The retrieval component p η ( z | x ) is based on DPR [26]. DPR follows a bi-encoder architecture:
+
+<!-- formula-not-decoded -->
+
+where d ( z ) is a dense representation of a document

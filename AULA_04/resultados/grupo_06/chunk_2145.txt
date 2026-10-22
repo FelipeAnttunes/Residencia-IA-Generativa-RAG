@@ -1,0 +1,8 @@
+ter base model capability.
+
+| Exam                                           | Base model   | RLHF model   |
+|------------------------------------------------|--------------|--------------|
+| LSAT (MCQ)                                     | 67.0%        | 72.0%        |
+| SAT EBRW - Reading Portion                     | 92.3%        | 90.4%        |
+| SAT EBRW - Writing Portion                     | 90.9%        | 84.1%        |
+| SAT Math (MCQ)                                 | 91.4%        | 8

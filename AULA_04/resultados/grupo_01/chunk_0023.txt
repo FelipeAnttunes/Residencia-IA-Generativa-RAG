@@ -1,0 +1,1 @@
+ing entirely on an attention mechanism to draw global dependencies between input and output. The Transformer allows for significantly more parallelization and can reach a new state of the art in trans

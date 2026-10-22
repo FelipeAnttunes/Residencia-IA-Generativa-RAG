@@ -1,0 +1,2 @@
+GPT-2 Medium | GPT-2 Medium | GPT-2 Medium | GPT-2 Medium |
+| Fine-Tune (354M)  | 27.7         | 64.2         | 46.5         | .30          | .45          | .38          | .76          | .33

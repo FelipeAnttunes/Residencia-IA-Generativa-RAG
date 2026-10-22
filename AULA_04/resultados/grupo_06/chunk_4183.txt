@@ -1,0 +1,7 @@
+tions' (thus for model adaptation) is low. In contrast, those directions in the rank-4 version of ∆ W (corresponding to r = 4 ) are amplified by a much larger factor 20.
+
+<!-- image -->
+
+Figure 7: Normalized subspace similarity between the column vectors of A r =64 from two randomly seeded runs, for both ∆ W q and ∆ W v from the 1st, 32nd, 64th, and 96th layers in a 96-layer Transformer.
+
+Table 18: Validation loss and test set metrics on E2E NLG Challenge achieved by LoRA with different rank r u

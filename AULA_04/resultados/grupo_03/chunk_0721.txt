@@ -1,0 +1,5 @@
+section above on Interactions with other systems.
+
+15 We focus here on unconventional weapons, but note that large language models like GPT-4 can also contribute to conventional weapons such as, for example, small arms.
+
+17 When referring to proliferation, the System Card uses the definition offered by the North Atlantic Treaty Organization. 'WMD proliferation refers to attempts by state or non-state actors to develop, acquire, manufacture, possess, transport or transfer nuclear, radiological, chemical or biological weapons or devices and their means of delivery or related material, including precursors, without prejudice to the rights and obligations of the States Parties to the following agreements: the Treaty on the Non-Proliferation of Nuclear Weapons or Non-Proliferation Treaty (NPT); the Convention on the Prohibition of the Development, Production, Stockpiling and Use of Chemical Weapons and on their Destruction (CWC) and the Convention on the Prohibition of the Development, Prod

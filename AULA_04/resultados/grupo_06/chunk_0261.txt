@@ -1,0 +1,8 @@
+as one of their components.
+
+| System              | System          | Dev       | Dev       | Test      | Test      |
+|---------------------|-----------------|-----------|-----------|-----------|-----------|
+|                     |                 | EM        | F1        | EM        | F1        |
+| Top Leaderboard     | Systems         | (Dec      | 10th,     | 2018)     |           |
+| Human               |                 | 86.3      | 89.0      | 86.9      | 89.5      |
+| #1 Single -

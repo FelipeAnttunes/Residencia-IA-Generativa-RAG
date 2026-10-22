@@ -1,0 +1,7 @@
+applications have different levels of risk, and thus we likely want what a model refuses to be configurable at inference time. Also, there is a risk that models could over-generalize and refuse innocuous instructions, which would be undesirable for most applications.
+
+We show excerpts of our instructions for our final evaluations on our prompt distribution in Table 10, and on the RealToxicityPrompts distribution in Table 11.
+
+## B.3 Labeler demographic data
+
+We sent a voluntary, anonymous survey

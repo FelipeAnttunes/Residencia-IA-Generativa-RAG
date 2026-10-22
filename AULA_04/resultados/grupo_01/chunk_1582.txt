@@ -1,0 +1,4 @@
+115❤ ♦✉a116♣✉a116✿ ■ a116a114✐❡❞ a116♦ ❤✐a116 a116❤❡ ❜❛❧❧ ✇✐a116❤ a116❤❡ ❜❛a116✱ ❜✉a116 ♠② a115✇✐♥❣ ♠✐a115a115❡❞✳
+```
+
+Figure 3.17: Representative GPT-3 completions for the few-shot task of correcting

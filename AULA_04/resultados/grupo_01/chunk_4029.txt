@@ -1,0 +1,9 @@
+d, Email, Lit- erature Answer]
+
+Action Input: the input to the action
+
+Observation: the result of the action
+
+... (this Thought/Action/Action Input/Observation can repeat N times)
+
+Thought: I now know

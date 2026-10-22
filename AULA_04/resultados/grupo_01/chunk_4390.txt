@@ -1,0 +1,3 @@
+ent process more participatory; it is impossible that one can train a system that is aligned to everyone's preferences at once, or where everyone would endorse the tradeoffs.
+
+One path forward could b

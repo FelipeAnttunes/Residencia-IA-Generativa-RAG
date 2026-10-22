@@ -1,0 +1,11 @@
+euf was beatified in 1925 and among eight Jesuit missionaries canonized as saints in the Roman Catholic Church in 1930. Question: How many years did Saint Jean de Br´ ebeuf stay in New France before he went back to France for a few years? Answer:
+
+Target Completion → 4
+
+Context →
+
+Target Completion
+
+Figure G.20: Formatted dataset example for DROP
+
+Context → Fill in blank: She held the torch in front of her. She caught her breath. "Chris? There's a step." "What?" "A step. Cut in the rock. About f

@@ -1,0 +1,5 @@
+signs to that completion. Maximum entropy for binary choices is 1 . High entropy indicates that the model is unsure of which choice to take, or, equivalently, that it is unbiased and has no preference among the available options.
+
+## D.2 Prompt structure and evaluation features for each eval dataset
+
+In this section we describe the prompting structure, as well as other dataset features such as number of validation examples and performance metric, for each automatic evaluation task. These are sho

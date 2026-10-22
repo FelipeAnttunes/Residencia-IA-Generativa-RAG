@@ -1,0 +1,3 @@
+into individual tasks, showing that a single retrieval-based architecture is capable of achieving strong performance across several tasks.
+
+General-Purpose Architectures for NLP Prior work on general-

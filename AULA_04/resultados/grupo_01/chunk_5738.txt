@@ -1,0 +1,1 @@
+e reduction in memory and storage usage. For a large Transformer trained with Adam, we reduce that VRAM usage by up to 2 / 3 if r ≪ d model as we do not need to store the optimizer states for the froz

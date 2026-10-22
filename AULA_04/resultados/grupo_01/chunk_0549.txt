@@ -1,0 +1,5 @@
+e to simply run an exhaustive search over the above parameters and choose the model that performs best on the development set.
+
+## A.4 Comparison of BERT, ELMo ,and OpenAI GPT
+
+Here we studies the dif

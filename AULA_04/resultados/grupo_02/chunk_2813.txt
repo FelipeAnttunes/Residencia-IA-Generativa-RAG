@@ -1,0 +1,5 @@
+formance on position in context . . . . . . . . . . . . . . .        |  25 |
+|  21 | Performance at different context positions versus model size . . . . . . . . . . . . . . .      |  25 |
+|  22 | Learning rate schedule scan . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   |  26 |
+|  23 | Comparison of Power-Law and Logarithmic Fits . . . . . . . . . . . . . . . . . . . . .          |  26 |
+|  24 | Generalization versus depth . . . . . . . . . . . . . . . . . . . . . . . . . .

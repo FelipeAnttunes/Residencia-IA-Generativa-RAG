@@ -1,0 +1,5 @@
+not introduce any additional latency during inference compared to a fine-tuned model by construction.
+
+2 They represent a negligible number of parameters compared to weights.
+
+3 An inevitability when

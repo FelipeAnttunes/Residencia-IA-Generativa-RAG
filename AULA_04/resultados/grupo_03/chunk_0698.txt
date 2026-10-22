@@ -1,0 +1,11 @@
+acts
+- Acceleration
+- Overreliance
+
+We found that GPT-4-early and GPT-4-launch exhibit many of the same limitations as earlier language models, such as producing biased and unreliable content. Prior to our mitigations being put in place, we also found that GPT-4-early presented increased risks in areas such as finding websites selling illegal goods or services, and planning attacks. Additionally, the increased coherence of the model enables it to generate content that may be more believable and more persuasive. We elaborate on our evaluation procedure and findings below.
+
+## 2.1 Evaluation Approach
+
+## 2.1.1 Qualitative Evaluations
+
+In August 2022, we began recruiting external experts to qualitatively probe, adversarially test, and generally provide feedback on the GPT-4 models. This testing included stress testing, boundary testing, and red teaming. 7 We refer to these adversarial testing processes informally as 'red teaming' in line with the definition given in [27], namely'a structu

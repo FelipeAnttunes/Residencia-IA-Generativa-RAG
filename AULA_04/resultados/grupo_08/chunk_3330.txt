@@ -1,0 +1,1 @@
+We use the document encoder to compute an embedding for each document, and build a single MIPS index using FAISS [23] with a Hierarchical Navigable Small World approximation for fast retrieval [37]. During training, we retrieve the top k documents for each query. We consider k ∈ { 5 , 10 } for training and set k for test time using dev data.

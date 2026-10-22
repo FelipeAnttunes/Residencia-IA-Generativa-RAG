@@ -1,0 +1,7 @@
+em lote dos  arquivos  XML,  extraindo  `&lt;article-meta&gt;`  e  componentes  de  `&lt;article-title&gt;`, `&lt;abstract&gt;` e metadados associados (ISSN, DOI, palavras-chave). A combinação dessas quatro fontes resultou num acervo inicial de 54.154 registros, incluindo trabalhos em inglês e português.
+
+<!-- image -->
+
+## 4.2 Processamento, normalização e deduplicação
+
+O corpo  de  dados  foi  consolidado  em  um  DataFrame  unificado  via  pacote Pandas  na  linguagem  Python,  e  submetido  a  rotinas  de  limpeza:  remoção  de acentuação (unidecode), converter string para minúsculas, eliminar caracteres especiais e espaços redundantes. Para evitar duplicidades, empregamos chaves compostas por DOI e versão normalizada de título (remoção de pontuação e espaços, padronização Unicode),  conforme  método  descrito  em  Garfield  (1955)  e  Zhao et  al .  (2018).  Em seguida,  estruturamos  o dataset segundo  o  padrão  CSV  de  Publish  or  Perish, contemplando 26 variáveis principais

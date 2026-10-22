@@ -1,0 +1,1 @@
+-width) neural tangent kernels (Allen-Zhu et al., 2019; Li &amp; Liang, 2018) when the underlying concept class has certain low-rank structure (Ghorbani et al., 2020; Allen-Zhu &amp; Li, 2019; Allen-Z

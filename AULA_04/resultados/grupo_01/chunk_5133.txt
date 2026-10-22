@@ -1,0 +1,5 @@
+c Hambro, Faisal Azhar, Aurelien Rodriguez, Armand Joulin Edouard Grave ∗ , Guillaume Lample ∗
+
+Meta AI
+
+performance, a smaller one trained longer will ultimately be cheaper at inference. For instance

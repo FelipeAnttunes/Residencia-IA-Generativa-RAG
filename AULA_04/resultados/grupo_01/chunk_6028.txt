@@ -1,0 +1,2 @@
+4       | 20 3E-04       | 32 20 3E-04 16 128        | 10 3E-04             | 20 3E-04       | 20 3E-04       | 20 3E-04       |
+| RoBERTa large Adpt H (6M) †   | Batch Size # Epochs Learning Rate Bot

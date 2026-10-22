@@ -1,0 +1,11 @@
+of this paper, we only conducted a single experiment following the same protocol as Chung et al. (2022) to train an instruct model, LLaMA-I.
+
+Table 10: Instruction finetuning - MMLU (5-shot). Comparison of models of moderate size with and without instruction finetuning on MMLU.
+
+| OPT            | 30B   |   26.1 |
+|----------------|-------|--------|
+| GLM            | 120B  |   44.8 |
+| PaLM           | 62B   |   55.1 |
+| PaLM-cont      | 62B   |   62.8 |
+| Chinchilla     | 70B   |   67.5 |
+| L

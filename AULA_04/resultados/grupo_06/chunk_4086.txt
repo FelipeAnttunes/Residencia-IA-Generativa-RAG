@@ -1,0 +1,5 @@
+d metric to evaluate NLU models such as RoBERTa and DeBERTa. The individual datasets are released under different permissive licenses.
+
+8 https://quoradata.quora.com/First-Quora-Dataset-Release-Question-Pairs
+
+WikiSQL is introduced in Zhong et al. (2017) and contains 56 , 355 / 8 , 421 training/validation examples. The task is to generate SQL queries from natural language questions and table schemata. We encode context as x = { table schema , query } and target as y = { SQL } . The dataset is re

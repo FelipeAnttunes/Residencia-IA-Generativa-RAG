@@ -1,0 +1,3 @@
+embeddings and the positional encodings in both the encoder and decoder stacks. For the base model, we use a rate of P drop = 0 . 1 .
+
+Label Smoothing During training, we employed label smoothing of v

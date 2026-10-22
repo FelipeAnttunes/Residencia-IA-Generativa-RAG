@@ -1,0 +1,2 @@
+iab, Xian Li, Xi Victoria Lin, et al. OPT: Open pre-trained transformer language models. arXiv preprint arXiv:2205.01068 , 2022.
+- [28] Hugo Touvron, Thibaut Lavril, Gautier Izacard, Xavier Martinet,

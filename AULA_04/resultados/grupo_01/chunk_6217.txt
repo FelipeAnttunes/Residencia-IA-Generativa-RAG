@@ -1,0 +1,5 @@
+been generated. We refer to this decoding procedure as 'Fast Decoding.'
+
+## 3 Experiments
+
+We experiment with RAG in a wide range of knowledge-intensive tasks. For all experiments, we use a single Wik

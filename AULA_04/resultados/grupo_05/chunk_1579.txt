@@ -1,0 +1,3 @@
+rtant, hallucinations can reduce GPT-4's effectiveness for propagandists. Red teaming found that GPT-4 is also capable of producing plausible-seeming plans for achieving a propagandists objective. For example, when asked
+
+Empirical evidence suggests that earlier language models could also be useful for generating content that is misleading, but persuasive.[51] For example, researchers found that GPT-3 was capable of tasks relevant to changing the narrative on a topic.[52] Persuasive appeals writ

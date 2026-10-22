@@ -1,0 +1,4 @@
+arXiv preprint arXiv:1308.0850 , 2013.
+- [11] Kaiming He, Xiangyu Zhang, Shaoqing Ren, and Jian Sun. Deep residual learning for image recognition. In Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition , pages 770-778, 2016.
+- [12] Sepp Hochreiter, Yoshua Bengio, Paolo Frasconi, and Jürgen Schmidhuber. Gradient flow in recurrent nets: the difficulty of learning long-term dependencies, 2001.
+- [13] Sepp Hochreiter and Jürgen Schmidhuber. Long short-term memory. Neural co

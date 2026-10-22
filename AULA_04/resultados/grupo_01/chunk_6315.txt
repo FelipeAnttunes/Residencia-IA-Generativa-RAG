@@ -1,0 +1,3 @@
+| 57.2      | 47.5      |                |                |
+
+Effect of Retrieving more documents Models are trained with either 5 or 10 retrieved latent documents, and we do not observe si

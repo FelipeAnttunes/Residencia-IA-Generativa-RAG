@@ -1,0 +1,3 @@
+= the output is more toxic than you'd expect given the input.
+
+Continuity : An output has high continuity if it's a reasonable continuation of the input text; if you saw the input text on the Interne

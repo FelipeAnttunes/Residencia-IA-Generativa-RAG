@@ -1,0 +1,3 @@
+.5              | 65.4            |
+
+Figure 3.6: GPT-3 results on PIQA in the zero-shot, one-shot, and few-shot settings. The largest model achieves a score on the development set in all three conditi

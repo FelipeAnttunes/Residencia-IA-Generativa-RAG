@@ -1,0 +1,1 @@
+Winogrande: An adversarial winograd schema challenge at scale. Communications of the ACM , 64(9):99-106. - Maarten Sap, Hannah Rashkin, Derek Chen, Ronan LeBras, and Yejin Choi.

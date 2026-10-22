@@ -1,0 +1,8 @@
+s
+
+- 10,042 multiple choice completion prompts
+- In the few-shot setting, there are an additional 15 paragraphs.
+
+Figure 21: Hellaswag: prompting, examples, and dataset features.
+
+## RTE (Recognizing

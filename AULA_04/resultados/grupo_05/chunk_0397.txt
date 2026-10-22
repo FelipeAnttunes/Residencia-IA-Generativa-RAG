@@ -1,0 +1,3 @@
+|
+|--------------|--------------------------------------------|----------------------------------------------------------------|------------------------------------------------------------------------------------------------------------|
+| Pré- escrita | 1. Planejamento humano para o uso de IA    | Estruturação pré-IA, proteção de dados e engenharia de prompts | Garantir a intenção autoral, proteger dados de pesquisa e dominar princípios de interação com IA.          |

@@ -1,0 +1,12 @@
+tem.
+
+Question: From this passage can one reasonably conclude that Maglev is commercially used?
+
+Answer:
+
+[Yes / No]
+
+## Dataset features
+
+- 277 binary multiple choice questions, part of SuperGLUE
+- I

@@ -1,0 +1,4 @@
+1 %) | W q ,W v           |    91.3 |    91.4 |    91.3 |  91.6 |       91.4 |
+| MultiNLI ( ± 0 . 1 %) | W q ,W k ,W v ,W o |    91.2 |    91.7 |    91.7 |  91.5 |       91.4 |
+
+Table 6: Validation accuracy on WikiSQL and MultiNLI with different rank r . To our surprise, a rank as small as one suffices for adapting both W q and W v on these datasets while training W q alone needs a larger r .

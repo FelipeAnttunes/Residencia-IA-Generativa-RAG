@@ -1,0 +1,3 @@
+he dropout probability was always kept at 0.1. The optimal hyperparameter values are task-specific, but we found the following range of possible values to work well across all tasks:
+
+- Batch size : 1
